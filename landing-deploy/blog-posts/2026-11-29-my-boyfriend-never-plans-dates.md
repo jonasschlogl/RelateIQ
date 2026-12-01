@@ -1,10 +1,7 @@
 ---
 title: "My boyfriend never plans dates: 7 real reasons, and what to say about each one"
 seo_title: "My Boyfriend Never Plans Dates: 7 Reasons + What to Say"
-date: 2026-11-29
-draft: true
-approved: true
-topics: communication
+date: 2026-12-01
 checker: tone
 description: "My boyfriend never plans dates, and I'm tired of always being the one. 7 real reasons it happens, what research says about date nights, and what to say."
 tags: my boyfriend never plans dates, planning dates in a relationship

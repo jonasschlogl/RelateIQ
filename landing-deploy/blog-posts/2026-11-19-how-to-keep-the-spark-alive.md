@@ -69,6 +69,8 @@ How you think about desire matters too. In six studies with almost 1,900 people,
 /blog/how-to-say-i-love-you-without-words/ | How to show love without saying it | 25 small daily signals
 :::
 
+If you're always the one planning, our article on [what to do when your boyfriend never plans dates](/blog/my-boyfriend-never-plans-dates/) can help you share the load.
+
 ## If attention is low: get curious again
 
 **What research shows.** In the O'Leary study, the couples who stayed intensely in love thought positively about their partner and thought about them when apart. That sounds passive, but much of it comes from knowing what's going on in each other's inner life. After years together, many couples stop asking because they assume they already know the answers.

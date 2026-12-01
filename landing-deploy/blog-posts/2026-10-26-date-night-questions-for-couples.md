@@ -125,6 +125,8 @@ For more serious, vulnerable questions, see our full guide to [deep questions to
 Planning a date night and stuck for ideas? Ask the coach
 :::
 
+And if date nights only happen when you organize them, see [my boyfriend never plans dates](/blog/my-boyfriend-never-plans-dates/).
+
 ## Make the evening itself a little different
 
 Questions work best when the setting feels different from an ordinary Tuesday. Wilcox and Dew's report and older experiments by Arthur Aron and colleagues both point in the same direction: doing something new together goes with feeling better about the relationship. It doesn't have to be expensive:
