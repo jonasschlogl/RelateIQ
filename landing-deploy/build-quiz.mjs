@@ -6,7 +6,7 @@ import path from "node:path";
 import { page, LANDING, esc } from "./shell.mjs";
 
 const write = (rel, html) => { const f = path.join(LANDING, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
-const HEAD = `  <link rel="stylesheet" href="/css/quiz.css?v=6" />`;
+const HEAD = `  <link rel="stylesheet" href="/css/quiz.css?v=7" />`;
 const REG = "https://app.relationshipaiadvice.com/register.html";
 
 export const QUIZZES = [
@@ -504,6 +504,12 @@ const card = (q, ev) => `<a class="post-card qz-pc" href="/quiz/${q.slug}/" data
         <span class="section-tag">Free quizzes</span>
         <h1>Get to know how you love</h1>
         <p>Short psychology quizzes about you and your relationship. Seven questions, two minutes, and one thing to try with your partner this week.</p>
+        <div class="qz-pick" role="group" aria-label="Not sure where to start?">
+          <p class="qz-pick-t">Not sure where to start? Pick one:</p>
+          <a class="qz-pick-btn" href="/quiz/attachment-style/" data-umami-event="quiz-pick-attachment-style"><b>About me</b><span>What's my attachment style?</span>${arrow}</a>
+          <a class="qz-pick-btn" href="/quiz/relationship-needs/" data-umami-event="quiz-pick-relationship-needs"><b>About us</b><span>What does our relationship need?</span>${arrow}</a>
+          <a class="qz-pick-btn" href="/quiz/fight-style/" data-umami-event="quiz-pick-fight-style"><b>After a fight</b><span>What's my conflict style?</span>${arrow}</a>
+        </div>
         <div class="qz-chips" role="group" aria-label="Quiz topics">${chips}</div>
       </div>
     </section>
@@ -543,11 +549,11 @@ for (const q of QUIZZES) {
           <div class="article-tags"><a class="post-tag" href="/quiz/#${q.cat}">${esc(catName(q.cat))}</a><span class="post-tag qz-tag-soft">${META}</span></div>
           <h1>${q.h}</h1>
           <p class="qz-lead">${esc(q.sub)}</p>
-          <figure class="article-fig article-hero qz-hero"><img src="${img(q)}" alt="" width="1200" height="800" decoding="async" fetchpriority="high" /></figure>
           <div class="qz-box" id="quiz" data-quiz="${q.slug}" aria-live="polite">
             <noscript><p>Please turn on JavaScript to take the quiz.</p></noscript>
           </div>
           <p class="qz-note">${esc(q.note)}</p>
+          <figure class="article-fig article-hero qz-hero qz-hero-after"><img src="${img(q)}" alt="" width="1200" height="800" decoding="async" loading="lazy" /></figure>
         </div>
         <aside class="article-aside">
           <nav class="toc qz-facts" aria-label="About this quiz">

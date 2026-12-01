@@ -15,7 +15,9 @@
     if (st && heroEl && joinEl) {
       var past = y > heroEl.offsetHeight * 0.8;
       var inJoin = joinEl.getBoundingClientRect().top < window.innerHeight * 0.85;
-      var show = past && !inJoin;
+      var tc = document.getElementById("try-card"), inTry = false;
+      if (tc) { var r = tc.getBoundingClientRect(); inTry = r.top < window.innerHeight && r.bottom > 0; }
+      var show = past && !inJoin && !inTry;
       if (show !== isShown) { isShown = show; st.classList.toggle("show", show); }
     }
   }

@@ -168,3 +168,10 @@ body.hx .tl-lead { font-size: 19px; line-height: 1.55; color: #5a4036; margin: 1
 .tw-b.tip.tw-locked .tw-lk::before { background: #3b2218; } .tw-b.tip.tw-locked .tw-lk::after { border-color: #3b2218; }
 .tw-b.them.tw-locked, .tw-b.note.tw-locked { max-width: 100%; }
 .tw-b.tip p, .tw-b.tip small { color: #fff3e2; }
+
+/* Dec 2026: examples as clear tap targets (nobody used the underlined ones) */
+.tw-min .tw-ex::before { content: "Tap one to try it free:"; width: 100%; font: 700 12px/1.2 "DM Sans", Inter, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #c93f6b; }
+.tw-min .tw-ex { gap: 10px; }
+.tw-min .tw-ex button { background: #fff; border: 1.5px solid rgba(233,101,143,.55); border-radius: 99px; padding: 10px 16px; box-shadow: 0 2px 0 rgba(59,34,24,.12); }
+.tw-min .tw-ex button:hover { background: #fff3f6; border-color: #e9658f; transform: translateY(-1px); }
+@media (max-width: 900px) { .tw-min .tw-scr { height: 380px; } }
