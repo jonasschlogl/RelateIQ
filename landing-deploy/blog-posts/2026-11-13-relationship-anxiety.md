@@ -73,6 +73,8 @@ For example: "I'm feeling a bit wobbly today. Could we have dinner together toni
 Spiralling right now? Talk it through before you text
 :::
 
+If your anxiety spikes every time a message goes unanswered, read [my boyfriend takes hours to text back](/blog/my-boyfriend-takes-hours-to-text-back/).
+
 ## The next month: changing the pattern
 
 **Tell your partner once, calmly.** Not as an accusation, as information.

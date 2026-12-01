@@ -2,6 +2,8 @@
 title: "My boyfriend is always on his phone when we're together: why it hurts more than it looks, and what to say"
 seo_title: "My Boyfriend Is Always on His Phone: What to Say"
 date: 2026-11-30
+draft: true
+approved: true
 topics: communication
 checker: tone
 description: "My boyfriend is always on his phone when we're together. Why it stings, what research says about phubbing, and what to say without starting a fight."

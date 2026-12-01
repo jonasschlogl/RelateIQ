@@ -1,8 +1,7 @@
 ---
 title: "My boyfriend takes hours to text back: should you worry, and how to bring it up without sounding needy"
 seo_title: "My Boyfriend Takes Hours to Text Back: Should I Worry?"
-date: 2026-11-28
-topics: communication, overthinking
+date: 2026-12-01
 checker: tone
 description: "My boyfriend takes hours to text back. Is it a red flag or just how he texts? A quick self-check, what research says about texting, and what to say to him."
 tags: my boyfriend takes hours to text back, slow texter

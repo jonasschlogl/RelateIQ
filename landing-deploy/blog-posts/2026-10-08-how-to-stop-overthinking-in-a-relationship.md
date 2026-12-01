@@ -46,6 +46,8 @@ If you want to understand that part better, we explain it in our guide to [attac
 /blog/silent-treatment-vs-needing-space/ | Silent treatment vs needing space | For when silence starts the spiral
 :::
 
+If the spiral usually starts with a slow reply, our guide on [what it means when your boyfriend takes hours to text back](/blog/my-boyfriend-takes-hours-to-text-back/) looks at the most common reasons.
+
 ## What an overthinking spiral looks like
 
 Most spirals follow the same four steps. Seeing them laid out helps you catch the spiral earlier.
