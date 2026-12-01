@@ -10,10 +10,16 @@ document.addEventListener("DOMContentLoaded", () => {
   const resetPasswordForm = document.getElementById("reset-password-form");
   const errorBox = document.getElementById("form-error");
   const successBox = document.getElementById("form-success");
+  // Umami funnel events for the sign-up / log-in flow (no email or code is ever sent to Umami).
+  const authPage = /register/.test(location.pathname) ? "register" : (/login/.test(location.pathname) ? "login" : "other");
+  function track(name, data) {
+    try { if (window.umami && window.umami.track) window.umami.track(name, Object.assign({ page: authPage }, data || {})); } catch (e) { /* ignore */ }
+  }
 
   // Already signed in (e.g. coming from the website's "Try it free" or "Log in"):
   // skip the form. A plan picked on the website goes straight to checkout.
   if ((registerForm || loginForm || emailForm) && typeof getToken === "function" && getToken()) {
+    track("auth-already-signed-in");
     const plan = consumePendingPlan();
     if (plan) startCheckout(plan);
     else window.location.replace("chat.html");
@@ -90,7 +96,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     const googleErrors = { cancelled: "Google sign-in was cancelled.", expired: "That sign-in took too long. Please try again.", unverified: "Your Google email isn't verified, so we can't use it. Try the email code instead.", failed: "Google sign-in didn't work. Please try again or use your email.", off: "Google sign-in isn't available right now." };
     const gErr = new URLSearchParams(window.location.search).get("google");
-    if (gErr) showError(googleErrors[gErr] || googleErrors.failed);
+    if (gErr) { showError(googleErrors[gErr] || googleErrors.failed); track("auth-google-error", { reason: gErr }); }
 
     function showCodeStep() {
       emailForm.style.display = "none";
@@ -112,15 +118,18 @@ document.addEventListener("DOMContentLoaded", () => {
       e.preventDefault();
       showError("");
       const email = emailInput.value.trim().toLowerCase();
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showError("Enter a valid email address."); return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showError("Enter a valid email address."); track("auth-email-invalid"); return; }
+      track("auth-email-submit");
       const btn = emailForm.querySelector("button[type=submit]");
       const label = btn.textContent;
       btn.disabled = true; btn.textContent = "Sending code…";
       try {
         await requestCode(email);
+        track("auth-code-sent");
         showCodeStep();
       } catch (err) {
         showError(err.message);
+        track("auth-code-send-error");
       } finally {
         btn.disabled = false; btn.textContent = label;
       }
@@ -131,6 +140,7 @@ document.addEventListener("DOMContentLoaded", () => {
       resendBtn.disabled = true;
       try {
         await requestCode(sentTo);
+        track("auth-code-resend");
         codeInput.value = ""; codeInput.focus();
         startCooldown(30);
       } catch (err) {
@@ -173,6 +183,7 @@ document.addEventListener("DOMContentLoaded", () => {
           err.expired = !!data.expired;
           throw err;
         }
+        track("auth-code-ok", { isNew: data.isNew ? "yes" : "no" });
         setSession(data.token, data.user);
         const pendingPlan = consumePendingPlan();
         if (pendingPlan) {
@@ -183,6 +194,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
       } catch (err) {
         showError(err.message);
+        track("auth-code-error", { expired: err.expired ? "yes" : "no" });
         if (err.expired) { challenge = null; }
         codeSubmit.disabled = false; codeSubmit.textContent = label;
         codeInput.select();
