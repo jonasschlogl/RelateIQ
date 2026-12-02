@@ -48,7 +48,7 @@ for (const p of PAGES) {
 }
 
 // about
-write("about/index.html", page({ title: "About RelationshipAI | Founded by Jonáš Schlögl", description: "RelationshipAI was founded by Jonáš Schlögl, who studied social sciences and wanted calm, structured help for the hardest conversations, available at 2am.", path: "/about/", cls: "sp-about",
+write("about/index.html", page({ title: "About RelationshipAI | Built for the 2am moment", description: "RelationshipAI was founded by Jonas, who wanted calm, structured help for the hardest conversations, available at 2am.", path: "/about/", cls: "sp-about",
   body: `<div class="sp-wrap">${read("about.html").replace('href="#join"', 'href="https://app.relationshipaiadvice.com/register.html"').replace('href="method.html"', 'href="/method/"').replace(/\sdata-close/g, "")}</div>` }));
 
 // legal + method (existing copy, new shell)
