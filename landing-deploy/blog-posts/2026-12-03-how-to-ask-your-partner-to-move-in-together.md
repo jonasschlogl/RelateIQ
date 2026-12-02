@@ -3,6 +3,7 @@ title: "How to ask your partner to move in together (and make it a real decision
 seo_title: "How to Ask Your Partner to Move In Together"
 date: 2026-12-03
 draft: true
+approved: true
 topics: communication
 checker: tone
 description: "How to ask your partner to move in together: what to say, when to bring it up, what to agree on first, and what research says about couples who just slide into it."
