@@ -95,7 +95,24 @@ body.hx .ab .hx-btn.ghost{background:transparent;border:2px solid #3b2218;border
 .ab-faq details[open] summary:after{content:"\2212"}
 .ab-faq details p{margin:0 0 14px}
 .ab-cta{display:flex;flex-wrap:wrap;gap:16px 20px;margin-top:44px}
-@media(max-width:640px){.ab-prof{grid-template-columns:1fr;padding:20px}.ab-photo{max-width:150px}.ab p{font-size:17px}.ab th{white-space:normal;width:34%}}
+@media(max-width:640px){
+.ab{padding:0 0 24px}
+.ab h1{font-size:34px;line-height:1.08}
+.ab h2{margin-top:44px;font-size:27px}
+.ab p{font-size:16.5px;line-height:1.65}
+.ab-lead{font-size:18px;line-height:1.55;margin-top:22px}
+.ab-prof{grid-template-columns:1fr;gap:18px;padding:18px;border-radius:24px}
+.ab-photo{width:128px;border-radius:20px}
+.ab table,.ab tbody,.ab tr,.ab th,.ab td{display:block;width:auto}
+.ab table{margin-top:16px;border-top:1px solid rgba(59,34,24,.14)}
+.ab tr{padding:13px 0;border-bottom:1px solid rgba(59,34,24,.14)}
+.ab th,.ab td,.ab tr:first-child th,.ab tr:first-child td{padding:0;border:0}
+.ab th{white-space:normal;margin-bottom:3px}
+.ab td{overflow-wrap:anywhere;font-size:16px}
+.ab-faq summary{font-size:16px;padding:13px 0}
+.ab-cta{flex-direction:column;align-items:stretch;gap:12px;margin-top:34px}
+.ab-cta .hx-btn{justify-content:center;text-align:center;width:100%;box-sizing:border-box}
+}
 </style>
 <article class="ab">
   <span class="ab-kicker">About</span>
