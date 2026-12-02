@@ -150,11 +150,19 @@ for slug, name in TOOLS.items():
 mod_assets = ["css/" + c for c in ["home.css", "f-skin.css", "premium.css", "polish.css", "light-pages.css", "pages.css",
               "mobile.css", "sections.css", "light.css", "style.css", "proof.css"]] + ["js/motion.js", "js/mobile-motion.js"]
 SKIP = ("blog/", "es/", "sv/", "ro/", "fi/", "nl/", "node_modules/")
-for f in root.rglob("index.html"):
+import os
+def _pages():
+    for dp, dns, fns in os.walk(root):
+        rel_dir = os.path.relpath(dp, root)
+        dns[:] = [d for d in dns if not (rel_dir == "." and d + "/" in SKIP) and not re.search(r" \d+$", d) and d not in ("node_modules", ".git")]
+        if "index.html" in fns:
+            yield Path(dp) / "index.html"
+for f in _pages():
     rel = str(f.relative_to(root))
-    if rel.startswith(SKIP):
+    try:
+        t = f.read_text(encoding="utf-8")
+    except OSError:
         continue
-    t = f.read_text(encoding="utf-8")
     n = t
     for a in set(mod_assets):
         n = re.sub(r'((?:/)?' + re.escape(a) + r')\?v=([\w.]+?)(?:h1)?(?=["\'&])', r'\1?v=\2h1', n)
