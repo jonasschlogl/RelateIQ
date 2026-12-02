@@ -25,11 +25,11 @@
 html, body.hx { background: #3b2218 !important; color: var(--f-cream); }
 html.hc, html.hc * { cursor: auto !important; }
 meta[name=theme-color] { }
-body.hx h1, body.hx h2, body.hx h3 { color: var(--f-cream); }
-body.hx h1, body.hx h2, body.hx h3, body.hx .hx-brand { font-family: "Fraunces", Georgia, serif; font-variation-settings: "SOFT" 100, "WONK" 0; }
-body.hx .hx-head h2 em, body.hx .chap-copy h2 em, body.hx #blog .section-head h2 em, body.hx #faq h2 em,
-body.hx .apr-head h2 em, body.hx #trust .hx-head h2 em, body.hx .hx-grad em { color: var(--f-pink) !important; font-style: italic; font-weight: 480; }
-body.hx .hx-head h2, body.hx #blog .section-head h2, body.hx .apr-head h2, body.hx .hx-final h2 {
+body.hx h1, body.hx :is(h1,h2), body.hx h3 { color: var(--f-cream); }
+body.hx h1, body.hx :is(h1,h2), body.hx h3, body.hx .hx-brand { font-family: "Fraunces", Georgia, serif; font-variation-settings: "SOFT" 100, "WONK" 0; }
+body.hx .hx-head :is(h1,h2) em, body.hx .chap-copy :is(h1,h2) em, body.hx #blog .section-head :is(h1,h2) em, body.hx #faq :is(h1,h2) em,
+body.hx .apr-head :is(h1,h2) em, body.hx #trust .hx-head :is(h1,h2) em, body.hx .hx-grad em { color: var(--f-pink) !important; font-style: italic; font-weight: 480; }
+body.hx .hx-head :is(h1,h2), body.hx #blog .section-head :is(h1,h2), body.hx .apr-head :is(h1,h2), body.hx .hx-final :is(h1,h2) {
   font-weight: 520; letter-spacing: -.03em; line-height: .98; font-size: clamp(40px, 5.6vw, 84px); color: var(--f-cream);
 }
 body.hx .hx-head p, body.hx #blog .section-head p, body.hx .apr-head p, body.hx .hx-final p.sub { color: var(--p-ink-2); }
@@ -172,8 +172,8 @@ body.hx .faq-item summary .plus, body.hx .faq-item summary i { background: var(-
 
 /* ---------- final CTA ---------- */
 body.hx .hx-final { background: var(--f-pink) !important; border-radius: 56px !important; box-shadow: none !important; position: relative; overflow: hidden; }
-body.hx .hx-final h2, body.hx .hx-final p, body.hx .hx-final .hx-note { color: #3b2218; }
-body.hx .hx-final h2 em, body.hx .hx-final .hx-grad em { color: var(--f-cream) !important; }
+body.hx .hx-final :is(h1,h2), body.hx .hx-final p, body.hx .hx-final .hx-note { color: #3b2218; }
+body.hx .hx-final :is(h1,h2) em, body.hx .hx-final .hx-grad em { color: var(--f-cream) !important; }
 body.hx .hx-final .hx-form { background: var(--f-cream); }
 body.hx .hx-final .fclover { display: block !important; opacity: .5; }
 body.hx .hx-final > * { position: relative; z-index: 1; } body.hx .hx-final > .fclover { position: absolute; z-index: 0; }
@@ -209,7 +209,7 @@ body.hx #pricing .hx-kicker, body.hx #faq .hx-kicker, body.hx #blog .section-tag
 body.hx .hx-kicker::before, body.hx .section-tag::before { background: var(--f-pink) !important; }
 body.hx #approach, body.hx #trust, body.hx #compare, body.hx #tools { background: transparent !important; margin: 0 !important; border-radius: 0 !important; box-shadow: none !important; border: 0 !important; color: var(--f-cream); }
 body.hx #approach { padding: 40px 0 120px !important; }
-body.hx #approach .apr-head h2 em { background: none !important; color: var(--f-pink) !important; font-style: italic !important; }
+body.hx #approach .apr-head :is(h1,h2) em { background: none !important; color: var(--f-pink) !important; font-style: italic !important; }
 body.hx #approach .apr-head p, body.hx .apr-head p { color: var(--p-ink-2) !important; opacity: 1 !important; }
 body.hx #approach .apr-pt, body.hx .apr-pt { background: transparent !important; border: 1.5px solid rgba(255,243,226,.2) !important; box-shadow: none !important; transition: background .4s, transform .5s cubic-bezier(.2,.8,.2,1) !important; }
 body.hx #approach .apr-pt:hover { background: var(--f-butter) !important; transform: translateY(-8px) !important; }
@@ -245,7 +245,7 @@ body.hx #trust .trust-item { background: rgba(255,243,226,.07) !important; borde
 body.hx #trust .trust-item:hover { background: rgba(245,143,171,.26) !important; }
 body.hx #trust .trust-icon { background: var(--f-pink) !important; }
 body.hx #trust .trust-item:nth-child(even) .trust-icon { background: var(--f-butter) !important; }
-body.hx #trust h2, body.hx #trust h2 em { color: var(--f-cream) !important; } body.hx #trust h2 em { color: var(--f-pink) !important; }
+body.hx #trust :is(h1,h2), body.hx #trust :is(h1,h2) em { color: var(--f-cream) !important; } body.hx #trust :is(h1,h2) em { color: var(--f-pink) !important; }
 
 /* pricing: premium uses .price-card.featured */
 body.hx .price-card, body.hx .price-card.featured { border: 1.5px solid rgba(255,243,226,.22) !important; background: transparent !important; box-shadow: none !important; color: var(--f-cream) !important; }
@@ -270,9 +270,9 @@ body.hx .post-card h3, body.hx .post-card h3 a { color: var(--f-cream) !importan
 
 /* final + footer */
 body.hx .hx-final { background: var(--f-pink) !important; border-radius: 56px !important; box-shadow: none !important; padding: 130px 32px 120px !important; }
-body.hx .hx-final h2, body.hx .hx-final p.sub, body.hx .hx-final .hx-note { color: #3b2218 !important; opacity: 1 !important; }
-body.hx .hx-final h2 { font-size: clamp(46px, 7.4vw, 120px); }
-body.hx .hx-final h2 em, body.hx .hx-final .hx-grad, body.hx .hx-final .hx-grad em { background: none !important; color: var(--f-cream) !important; font-style: italic !important; }
+body.hx .hx-final :is(h1,h2), body.hx .hx-final p.sub, body.hx .hx-final .hx-note { color: #3b2218 !important; opacity: 1 !important; }
+body.hx .hx-final :is(h1,h2) { font-size: clamp(46px, 7.4vw, 120px); }
+body.hx .hx-final :is(h1,h2) em, body.hx .hx-final .hx-grad, body.hx .hx-final .hx-grad em { background: none !important; color: var(--f-cream) !important; font-style: italic !important; }
 body.hx .hx-final .fclover { display: block !important; opacity: .5; width: 520px; right: -140px; bottom: -190px; }
 body.hx .hx-foot { background: #2a1710 !important; border-radius: 56px 56px 0 0 !important; margin: 110px 10px 0 !important; }
 body.hx .deck-gate:not(:empty) { color: var(--f-cream); }
@@ -314,8 +314,8 @@ body.hx #approach .acc-btn .acc-i, body.hx #compare .acc-btn .acc-i { background
   --p-bg: #faf6f0; --p-ink: #3b2218; --p-ink-2: #6b5246; --p-ink-3: #7d675b; --p-card: #fff; --p-line: rgba(59,34,24,.1); --p-line-2: rgba(59,34,24,.18);
   --deep: #3b2218; --muted: #6b5246; --faint: #7d675b; --line: rgba(59,34,24,.1); --line-2: rgba(59,34,24,.18); color: #3b2218;
 }
-body.hx #about h1, body.hx #about h2, body.hx #about h3, body.hx #feature h1, body.hx #feature h2, body.hx #feature h3 { color: #3b2218 !important; }
-body.hx #about h1 em, body.hx #about h2 em, body.hx #feature h2 em, body.hx #feature h1 em { color: #c4486a !important; }
+body.hx #about h1, body.hx #about :is(h1,h2), body.hx #about h3, body.hx #feature h1, body.hx #feature :is(h1,h2), body.hx #feature h3 { color: #3b2218 !important; }
+body.hx #about h1 em, body.hx #about :is(h1,h2) em, body.hx #feature :is(h1,h2) em, body.hx #feature h1 em { color: #c4486a !important; }
 body.hx #about .hx-kicker, body.hx #about .section-tag, body.hx #feature .hx-kicker, body.hx #feature .section-tag { color: #8a4a30 !important; }
 body.hx #about .hx-nav .hx-brand, body.hx #feature .hx-nav .hx-brand, body.hx #about .hx-brand b, body.hx #feature .hx-brand b, body.hx #about .hx-brand span, body.hx #feature .hx-brand span,
 body.hx #about .hx-nav a, body.hx #feature .hx-nav a { color: #3b2218 !important; }

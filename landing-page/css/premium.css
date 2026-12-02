@@ -37,18 +37,18 @@ body.hx::before { display: none; }
 body.hx > .page-bg, .page-bg, .fm-wrap > .page-bg, .about-wrap > .page-bg,
 body.hx .hx-hero .fl, body.hx .hx-hero .hero-bg, body.hx .hx-final .fl, body.hx .fclover,
 body.hx .hx-final > svg, body.hx .page .dc, body.hx .deck-stage .dc { display: none !important; }
-.hx h1, .hx h2, .hx h3 { color: var(--p-ink); }
+.hx h1, .hx :is(h1,h2), .hx h3 { color: var(--p-ink); }
 .hx em { font-style: normal; }
 
 /* ---------- type: one scale ---------- */
 body.hx .hx-head { margin-bottom: 56px; }
-body.hx .hx-head h2, body.hx #blog .section-head h2, body.hx .apr-head h2, body.hx .hx-final h2 {
+body.hx .hx-head :is(h1,h2), body.hx #blog .section-head :is(h1,h2), body.hx .apr-head :is(h1,h2), body.hx .hx-final :is(h1,h2) {
   font-weight: 600; letter-spacing: -.035em; line-height: 1.04; color: var(--p-ink);
   font-size: clamp(34px, 4.4vw, 56px);
 }
 /* emphasised words are NOT coloured: same ink, softer weight */
-body.hx .hx-head h2 em, body.hx .chap-copy h2 em, body.hx #blog .section-head h2 em, body.hx #faq h2 em,
-body.hx .apr-head h2 em, body.hx .hx-final h2 em, body.hx #trust .hx-head h2 em, body.hx .hx-grad em,
+body.hx .hx-head :is(h1,h2) em, body.hx .chap-copy :is(h1,h2) em, body.hx #blog .section-head :is(h1,h2) em, body.hx #faq :is(h1,h2) em,
+body.hx .apr-head :is(h1,h2) em, body.hx .hx-final :is(h1,h2) em, body.hx #trust .hx-head :is(h1,h2) em, body.hx .hx-grad em,
 body.hx .pg-head h3 em, body.hx .ftxt h3 em {
   background: none !important; color: var(--p-ink-3) !important; font-weight: 500; padding: 0;
 }
@@ -153,7 +153,7 @@ body.hx .xt-bub-ic, body.hx .xt-bub-go { background: var(--p-gold-tint); }
   body.hx #approach::before, body.hx #approach::after, body.hx #trust::before, body.hx #trust::after { display: none !important; }
 }
 body.hx #approach, body.hx #trust { background: transparent; color: var(--p-ink); }
-body.hx #trust h2, body.hx #trust .trust-item h3 { color: var(--p-ink); }
+body.hx #trust :is(h1,h2), body.hx #trust .trust-item h3 { color: var(--p-ink); }
 body.hx .apr-pt, body.hx .trust-item, body.hx .mb-card {
   background: #fff; border: 1px solid var(--p-line); border-radius: var(--p-r); box-shadow: var(--p-sh-1); color: var(--p-ink);
 }
@@ -209,7 +209,7 @@ body.hx .faq-item p { color: var(--p-ink-2); }
 
 /* ---------- final CTA: same white card language ---------- */
 body.hx .hx-final { border: 0; border-radius: var(--p-r-lg); background: #fff; box-shadow: inset 0 0 0 1px var(--p-line), var(--p-sh-1); padding: 96px 32px 88px; }
-body.hx .hx-final h2 { font-size: clamp(36px, 5vw, 60px); letter-spacing: -.04em; }
+body.hx .hx-final :is(h1,h2) { font-size: clamp(36px, 5vw, 60px); letter-spacing: -.04em; }
 body.hx .hx-final .hx-note, body.hx .hx-final p.sub { color: var(--p-ink-2); }
 
 /* ---------- footer ---------- */
@@ -276,8 +276,8 @@ body.hx .hx-form { border: 0; box-shadow: 0 18px 40px -22px rgba(59,34,24,.55); 
 body.hx .hph-frame { box-shadow: 0 2px 4px rgba(59,34,24,.15), 0 50px 80px -34px rgba(59,34,24,.65); }
 
 /* ---- headings: marker underline in brand gold (original signature) ---- */
-body.hx .hx-head h2 em, body.hx .chap-copy h2 em, body.hx #blog .section-head h2 em, body.hx #faq h2 em,
-body.hx .apr-head h2 em, body.hx .hx-final h2 em, body.hx .hx-grad em {
+body.hx .hx-head :is(h1,h2) em, body.hx .chap-copy :is(h1,h2) em, body.hx #blog .section-head :is(h1,h2) em, body.hx #faq :is(h1,h2) em,
+body.hx .apr-head :is(h1,h2) em, body.hx .hx-final :is(h1,h2) em, body.hx .hx-grad em {
   color: var(--p-ink) !important; font-weight: inherit;
   background: linear-gradient(transparent 62%, var(--p-gold) 62%, var(--p-gold) 92%, transparent 92%) !important;
   -webkit-box-decoration-break: clone; box-decoration-break: clone; padding: 0 .08em;
@@ -314,7 +314,7 @@ body.hx .xt-bub-ic, body.hx .xt-bub-go { background: var(--p-gold); }
   body.hx #approach { margin: 40px 16px; padding: 104px 0 112px; border-radius: var(--p-r-lg); background: var(--p-rose); }
 }
 body.hx #approach .hx-kicker { background: #fff3e2 !important; }
-body.hx #approach .apr-head h2 em { background: linear-gradient(transparent 62%, #fff3e2 62%, #fff3e2 92%, transparent 92%) !important; }
+body.hx #approach .apr-head :is(h1,h2) em { background: linear-gradient(transparent 62%, #fff3e2 62%, #fff3e2 92%, transparent 92%) !important; }
 body.hx #approach .apr-head p { opacity: .85; }
 body.hx .apr-pt { border: 0; box-shadow: 0 24px 44px -28px rgba(59,34,24,.5); }
 body.hx .apr-ic { background: var(--p-gold) !important; }
@@ -330,8 +330,8 @@ body.hx .compare-table td.yes::before { color: var(--p-ink); }
 @media (min-width: 761px) {
   body.hx #trust { margin: 40px 16px; padding: 104px 0 112px; border-radius: var(--p-r-lg); background: var(--p-ink); }
 }
-body.hx #trust h2, body.hx #trust .trust-item h3 { color: #fff3e2; }
-body.hx #trust .hx-head h2 em { color: var(--p-ink) !important; background: var(--p-gold) !important; padding: 0 .14em; border-radius: .2em; }
+body.hx #trust :is(h1,h2), body.hx #trust .trust-item h3 { color: #fff3e2; }
+body.hx #trust .hx-head :is(h1,h2) em { color: var(--p-ink) !important; background: var(--p-gold) !important; padding: 0 .14em; border-radius: .2em; }
 body.hx #trust .trust-item { background: rgba(255,243,226,.07); border: 1px solid rgba(255,243,226,.14); box-shadow: none; }
 body.hx #trust .trust-item p { color: rgba(255,243,226,.78); }
 body.hx #trust .trust-icon { background: var(--p-gold) !important; }
@@ -350,10 +350,10 @@ body.hx .faq-item[open] summary::after { background: var(--p-rose); }
 
 /* ---- final CTA: bookends the hero ---- */
 body.hx .hx-final { background: var(--p-brand); box-shadow: none; overflow: hidden; }
-body.hx .hx-final h2, body.hx .hx-final .hx-note, body.hx .hx-final p.sub { color: var(--p-ink); }
+body.hx .hx-final :is(h1,h2), body.hx .hx-final .hx-note, body.hx .hx-final p.sub { color: var(--p-ink); }
 body.hx .hx-final p.sub { opacity: .85; }
 body.hx .hx-final .hx-form { border: 0; box-shadow: 0 18px 40px -22px rgba(59,34,24,.55); }
-body.hx .hx-final h2 em { background: linear-gradient(transparent 62%, #fff3e2 62%, #fff3e2 92%, transparent 92%) !important; }
+body.hx .hx-final :is(h1,h2) em { background: linear-gradient(transparent 62%, #fff3e2 62%, #fff3e2 92%, transparent 92%) !important; }
 
 /* ---- footer: cocoa base for the page end ---- */
 body.hx .hx-foot { background: var(--p-ink) !important; color: rgba(255,243,226,.72); border-radius: var(--p-r-lg) var(--p-r-lg) 0 0; margin: 96px 10px 0; padding: 64px 0 56px; }
@@ -385,10 +385,10 @@ body.hx .hx-foot p { color: rgba(255,243,226,.6); }
   --font-body: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
 }
 body.hx { font-family: var(--font-body); }
-body.hx h1, body.hx h2, body.hx h3, body.hx .hx-brand, body.hx .price-card h3, body.hx .faq-item summary, body.hx .compare-table thead th {
+body.hx h1, body.hx :is(h1,h2), body.hx h3, body.hx .hx-brand, body.hx .price-card h3, body.hx .faq-item summary, body.hx .compare-table thead th {
   font-family: var(--font-display); font-variation-settings: "SOFT" 100, "WONK" 0; font-optical-sizing: auto;
 }
-body.hx .hx-hero h1, body.hx .hx-head h2, body.hx .apr-head h2, body.hx .hx-final h2, body.hx #blog .section-head h2 {
+body.hx .hx-hero h1, body.hx .hx-head :is(h1,h2), body.hx .apr-head :is(h1,h2), body.hx .hx-final :is(h1,h2), body.hx #blog .section-head :is(h1,h2) {
   font-weight: 560; letter-spacing: -.028em; line-height: 1.04;
 }
 body.hx .hx-hero h1 { font-size: clamp(44px, 5.6vw, 82px); line-height: 1; letter-spacing: -.032em; }
@@ -401,13 +401,13 @@ body.hx .hx-kicker, body.hx .section-tag { font-weight: 700; }
 body.hx .meth-strip span { font-family: var(--font-display); font-weight: 560; font-size: 18px; }
 
 /* ---------- v3.2 headings: one colour, no marker underline ---------- */
-body.hx h1 em, body.hx h2 em, body.hx h3 em, body.hx .hx-head h2 em, body.hx .chap-copy h2 em, body.hx #blog .section-head h2 em,
-body.hx #faq h2 em, body.hx .apr-head h2 em, body.hx .hx-final h2 em, body.hx .hx-grad em, body.hx #approach .apr-head h2 em,
-body.hx #trust .hx-head h2 em, body.hx .pg-head h3 em, body.hx .ftxt h3 em, body.hx .hx-final .hx-grad {
+body.hx h1 em, body.hx :is(h1,h2) em, body.hx h3 em, body.hx .hx-head :is(h1,h2) em, body.hx .chap-copy :is(h1,h2) em, body.hx #blog .section-head :is(h1,h2) em,
+body.hx #faq :is(h1,h2) em, body.hx .apr-head :is(h1,h2) em, body.hx .hx-final :is(h1,h2) em, body.hx .hx-grad em, body.hx #approach .apr-head :is(h1,h2) em,
+body.hx #trust .hx-head :is(h1,h2) em, body.hx .pg-head h3 em, body.hx .ftxt h3 em, body.hx .hx-final .hx-grad {
   background: none !important; color: inherit !important; padding: 0 !important; border-radius: 0 !important;
   font-weight: inherit !important; font-style: normal !important;
 }
-body.hx #trust h2, body.hx #trust h2 em { color: #fff3e2 !important; }
+body.hx #trust :is(h1,h2), body.hx #trust :is(h1,h2) em { color: #fff3e2 !important; }
 /* hero chat-bubble phrase stays */
 body.hx .hx-hero h1 .hx-rot em {
   background: var(--p-ink) !important; color: #fff3e2 !important; -webkit-text-fill-color: #fff3e2;

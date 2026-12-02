@@ -11,9 +11,9 @@ body.hx main > section:not(.hx-hero), body.hx footer.hx-foot {
   --line: rgba(59,34,24,.12); --line-2: rgba(59,34,24,.22);
   --p-sh-2: 0 40px 80px -40px rgba(59,34,24,.25);
 }
-body.hx main > section:not(.hx-hero) h1, body.hx main > section:not(.hx-hero) h2, body.hx main > section:not(.hx-hero) h3,
+body.hx main > section:not(.hx-hero) h1, body.hx main > section:not(.hx-hero) :is(h1,h2), body.hx main > section:not(.hx-hero) h3,
 body.hx footer.hx-foot h4 { color: #3b2218; }
-body.hx main > section:not(.hx-hero) h2 em, body.hx main > section:not(.hx-hero) h3 em { color: #e9658f !important; -webkit-text-fill-color: #e9658f; }
+body.hx main > section:not(.hx-hero) :is(h1,h2) em, body.hx main > section:not(.hx-hero) h3 em { color: #e9658f !important; -webkit-text-fill-color: #e9658f; }
 body.hx main > section:not(.hx-hero), body.hx #approach, body.hx #trust, body.hx #compare, body.hx #tools { background: #fff !important; }
 body.hx .hx-foot { background: #fff !important; color: #3b2218; border-radius: 0 !important; margin: 0 !important; border-top: 1px solid rgba(59,34,24,.12); }
 /* kickers / eyebrows */
@@ -35,7 +35,7 @@ body.hx .compare-table th, body.hx .compare-table td { color: #3b2218 !important
 /* trust */
 body.hx .trust-item, body.hx #trust .trust-item { background: #fff3e2 !important; color: #3b2218; }
 body.hx .trust-item h3 { color: #3b2218; } body.hx .trust-item p { color: #6b5246; }
-body.hx #trust h2 { color: #3b2218 !important; } body.hx #trust h2 em { color: #e9658f !important; }
+body.hx #trust :is(h1,h2) { color: #3b2218 !important; } body.hx #trust :is(h1,h2) em { color: #e9658f !important; }
 /* pricing */
 body.hx .billing-toggle { background: #fff3e2 !important; }
 body.hx .billing-btn { color: #3b2218 !important; }
@@ -57,7 +57,7 @@ body.hx .deck-dots button.on { background: #3b2218 !important; color: #fff3e2 !i
 /* accordion buttons */
 body.hx .acc-btn, body.hx .acc-btn .acc-t b, body.hx #trust .acc-btn, body.hx #trust .acc-btn b, body.hx #trust .acc-btn small, body.hx .acc-btn small { color: #3b2218 !important; }
 /* final CTA card */
-body.hx .hx-final h2 em, body.hx .hx-final h2 .hx-grad, body.hx main > section .hx-final h2 em { color: #fff3e2 !important; -webkit-text-fill-color: #fff3e2; }
+body.hx .hx-final :is(h1,h2) em, body.hx .hx-final :is(h1,h2) .hx-grad, body.hx main > section .hx-final :is(h1,h2) em { color: #fff3e2 !important; -webkit-text-fill-color: #fff3e2; }
 /* footer */
 body.hx .hx-foot, body.hx .hx-foot p, body.hx .ft-base, body.hx .ft-base p { color: #6b5246 !important; }
 body.hx .hx-foot a, body.hx .hx-foot .ft-col a { color: #3b2218 !important; }

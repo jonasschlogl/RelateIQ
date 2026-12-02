@@ -54,7 +54,7 @@
       });
     })(root);
   }
-  var heads = Array.prototype.slice.call(document.querySelectorAll('.hx-head h2, .hx-final h2, .hx-sec .apr-head h2'));
+  var heads = Array.prototype.slice.call(document.querySelectorAll('.hx-head :is(h1,h2), .hx-final :is(h1,h2), .hx-sec .apr-head :is(h1,h2)'));
   heads.forEach(function (h) { h.setAttribute('aria-label', h.textContent); splitWords(h); h.classList.add('m-split'); });
   var io2 = new IntersectionObserver(function (es) {
     es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('m-in'); io2.unobserve(e.target); } });

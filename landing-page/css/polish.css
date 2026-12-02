@@ -13,7 +13,7 @@ body.hx .tw { box-shadow: 0 26px 44px -30px rgba(59,34,24,.5), inset 0 0 0 1px r
 body.hx .f-hc { box-shadow: 0 46px 80px -56px rgba(59,34,24,.5), inset 0 0 0 1px rgba(59,34,24,.05); }
 
 /* 4. Headings: tighter and a touch bolder so they hold up next to the cards */
-body.hx main > section:not(.hx-hero) .hx-head h2 { letter-spacing: -.03em; line-height: 1.02; font-weight: 520; }
+body.hx main > section:not(.hx-hero) .hx-head :is(h1,h2) { letter-spacing: -.03em; line-height: 1.02; font-weight: 520; }
 
 @media (max-width: 880px) {
   body.hx main > section.try-sec { padding-top: 40px; }

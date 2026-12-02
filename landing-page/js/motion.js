@@ -5,7 +5,7 @@
   var root = document.documentElement; root.classList.add("mo");
 
   /* 1. section headings: words fill in with scroll */
-  var heads = [].slice.call(document.querySelectorAll("main > section:not(.hx-hero):not(.try-sec) .hx-head h2")), items = [];
+  var heads = [].slice.call(document.querySelectorAll("main > section:not(.hx-hero):not(.try-sec) .hx-head :is(h1,h2)")), items = [];
   function split(node, out) {
     [].slice.call(node.childNodes).forEach(function (c) {
       if (c.nodeType === 3) {

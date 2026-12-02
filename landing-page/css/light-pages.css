@@ -47,7 +47,7 @@ body.spg .sp-panel .mo-b li::marker { color: #c93f6b; }
 body.spg .sp-panel .mo-also b { color: #c93f6b; }
 body.spg .sp-panel .mo-also { color: #5b3a2c; }
 /* hero headlines that sat on the dark page */
-body.spg.sp-method .mt-hero h1, body.spg .blog-hero h1, body.spg.sp-method .hx-sec .hx-head h2, body.spg .more-head h2, body.spg .more-head, body.spg .more-posts .more-head h2 { color: #3b2218; }
+body.spg.sp-method .mt-hero h1, body.spg .blog-hero h1, body.spg.sp-method .hx-sec .hx-head :is(h1,h2), body.spg .more-head :is(h1,h2), body.spg .more-head, body.spg .more-posts .more-head :is(h1,h2) { color: #3b2218; }
 body.spg.sp-method .mt-lead, body.spg .blog-hero p { color: #5b3a2c; }
 body.spg.sp-method .mt-hero h1 em { color: #e9658f; }
 body.spg .ig-line { color: #4a2d20 !important; } body.spg .ig-line a { color: #3b2218; }
