@@ -14,6 +14,12 @@ These rules apply to every new article and every refresh. They override the form
 
 9. **Every article is made on its own, but variety is never forced (Jonas, 26 Nov 2026).** The topic and the reader's search decide the format, blocks and structure first. If the best fit is similar to a recent post, that's fine. What to avoid is one fixed template: the same headings, the same boxes in the same order, the same opening in every post. Glance at the last few lines of `_format-log.md` and, when two options fit equally well, take the one that hasn't been used lately. Variety never overrides rules 1 to 8: Unsplash photos, Jonas's opinion, front-loaded value, real statistics and visual blocks, links spread through the article and the single author box stay in every post. Section names are written for the topic, not copied. After publishing, add one line to `_format-log.md`.
 
+10. **Originality and authenticity over examples (Jonas, 2 Dec 2026).** No invented example stories or "Example:" boxes with made-up names any more. Value comes from real research (primary sources first, newest available, honest limits), Jonas's own opinions, ready-to-use lines, and real product output. Never fabricate quotes, reviews, users or results.
+11. **Real screenshots of the app where it genuinely fits (Jonas, 2 Dec 2026).** E.g. a real Message check result for a realistic text about the topic: run it on the public tool, render the result with the site CSS, compose a wide image (`<post-file-name>-shot.jpg`), caption it as a real result. Never mock up or edit the AI's output.
+12. **Blocks follow the topic, not a checklist (2 Dec 2026).** Rule 5 and 7 set minimums, not a fixed set: do not put stats + read box + tool card + quiz + 2 takes into every post by habit. Pick what this topic needs; skip the `:::read` box when inline links already do the job. Weave internal links into sentences where they fit; never append standalone "If ..., read ..." lines before headings.
+13. **Topic spread (2 Dec 2026).** Before choosing, check for overlap with existing posts (they must not compete for the same search). Rotate perspectives and life stages: men's point of view, married couples, moving in, parents, LGBTQ couples, friends and family, not only "my boyfriend ..." from a woman's view.
+14. **Pace (2 Dec 2026).** At most one new article a day. Quality and something no other page has beat volume.
+
 Rich block syntax (built by build-blog.mjs):
 ```
 :::stats Optional heading
