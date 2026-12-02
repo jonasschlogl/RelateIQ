@@ -1025,3 +1025,11 @@ function build() {
 
 try { build(); } catch (e) { console.error("site build failed (site will deploy without these changes):", e); }
 try { await import("./build-pages.mjs"); } catch (e) { console.error("pages build failed:", e); }
+// Final step: real <h1>, JSON-LD and asset versions on the generated pages (idempotent, see seo-post.py)
+try {
+  const { execFileSync } = await import("node:child_process");
+  const { fileURLToPath } = await import("node:url");
+  execFileSync("python3", [fileURLToPath(new URL("./seo-post.py", import.meta.url)), fileURLToPath(new URL("../landing-page", import.meta.url))], { stdio: ["ignore", "ignore", "inherit"] });
+  console.log("seo post-process: done");
+} catch (e) { console.error("seo post-process skipped:", e.message); }
+
