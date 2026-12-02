@@ -71,6 +71,8 @@ Different people valued different parts. People who think of themselves more as 
 >
 > *Names and details in this example are invented to show the idea.*
 
+If you're on the other side and your partner rarely says sorry, read [my boyfriend never apologizes](/blog/my-boyfriend-never-apologizes/).
+
 ## A simple 5-step structure for apologizing to your partner
 
 You don't need all six elements every time. Here is a short structure built on the most important ones, with the reason each step matters.

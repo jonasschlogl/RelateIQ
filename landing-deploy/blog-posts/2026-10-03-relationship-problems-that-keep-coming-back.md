@@ -71,6 +71,8 @@ You could say: "I miss talking to you in the evenings. Could we keep phones away
 /blog/how-to-keep-the-spark-alive/ | How to keep the spark alive | When the fights have pushed the fun out
 :::
 
+If one of you always ends up apologizing first, our article on [why some people never apologize](/blog/my-boyfriend-never-apologizes/) explains what helps.
+
 ## 3. Money
 
 Money fights are usually about what money means to each person. For one of you it's security, a buffer in the account. For the other it's freedom, being able to buy something without explaining it. Neither view is wrong. They're just different.

@@ -1,10 +1,7 @@
 ---
 title: "My boyfriend never apologizes: why some people can't say sorry, and what actually helps"
 seo_title: "My Boyfriend Never Apologizes: Why, and What Helps"
-date: 2026-12-01
-draft: true
-approved: true
-topics: conflict, repair
+date: 2026-12-02
 checker: tone
 description: "My boyfriend never apologizes, even when he's clearly wrong. Why some people can't say sorry, what a new 2026 study found, and what to say instead."
 tags: my boyfriend never apologizes, partner won't say sorry
