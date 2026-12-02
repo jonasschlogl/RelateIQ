@@ -7,7 +7,7 @@ root = Path(sys.argv[1])
 SITE = "https://relationshipaiadvice.com"
 ORG = {"@type": "Organization", "@id": SITE + "/#org", "name": "RelationshipAI", "url": SITE + "/",
        "logo": SITE + "/icon-512.png", "sameAs": ["https://www.instagram.com/relationshipai_/"]}
-FOUNDER = {"@type": "Person", "@id": SITE + "/about/#founder", "name": "Jonáš Schlögl", "jobTitle": "Founder",
+FOUNDER = {"@type": "Person", "@id": SITE + "/about/#founder", "name": "Jonáš Schlögl", "jobTitle": "Founder", "description": "Founder of RelationshipAI. Studied social sciences at Comenius University.", "alumniOf": {"@type": "CollegeOrUniversity", "name": "Comenius University", "url": "https://uniba.sk/en/"}, "email": "relationshipai.advice@gmail.com",
            "url": SITE + "/about/", "worksFor": {"@id": SITE + "/#org"}}
 changed = []
 
@@ -104,7 +104,7 @@ rw("index.html", home_ld)
 
 def about_ld(s):
     return add_ld(s, {"@context": "https://schema.org", "@graph": [
-        {"@type": "AboutPage", "@id": SITE + "/about/#page", "url": SITE + "/about/", "name": "About RelationshipAI",
+        {"@type": "AboutPage", "@id": SITE + "/about/#page", "dateModified": "2026-12-02", "url": SITE + "/about/", "name": "About RelationshipAI",
          "about": {"@id": SITE + "/#org"}, "mainEntity": {"@id": SITE + "/about/#founder"}},
         dict(ORG, founder={"@id": SITE + "/about/#founder"}), FOUNDER,
         crumbs([("RelationshipAI", SITE + "/"), ("About", SITE + "/about/")])]})
