@@ -7,7 +7,7 @@ root = Path(sys.argv[1])
 SITE = "https://relationshipaiadvice.com"
 ORG = {"@type": "Organization", "@id": SITE + "/#org", "name": "RelationshipAI", "url": SITE + "/",
        "logo": SITE + "/icon-512.png", "sameAs": ["https://www.instagram.com/relationshipai_/"]}
-FOUNDER = {"@type": "Person", "@id": SITE + "/about/#founder", "name": "Jonáš Schlögl", "jobTitle": "Founder", "image": SITE + "/img/founder/jonas-schlogl.webp", "description": "Founder of RelationshipAI. Studied social sciences at Comenius University.", "alumniOf": {"@type": "CollegeOrUniversity", "name": "Comenius University", "url": "https://uniba.sk/en/"}, "email": "relationshipai.advice@gmail.com",
+FOUNDER = {"@type": "Person", "@id": SITE + "/about/#founder", "name": "Jonáš Schlögl", "jobTitle": "Founder", "sameAs": ["https://www.linkedin.com/in/jon%C3%A1%C5%A1-schl%C3%B6gl-a15b25453"], "image": SITE + "/img/founder/jonas-schlogl.webp", "description": "Founder of RelationshipAI. Studied social sciences at Comenius University.", "alumniOf": {"@type": "CollegeOrUniversity", "name": "Comenius University", "url": "https://uniba.sk/en/"}, "email": "relationshipai.advice@gmail.com",
            "url": SITE + "/about/", "worksFor": {"@id": SITE + "/#org"}}
 changed = []
 
