@@ -88,7 +88,7 @@ rw("method/index.html", lambda s: s if "mt-h1-keep" in s else s.replace("</head>
 def home_ld(s):
     s2 = re.sub(r'<script type="application/ld\+json">\{"@context":"https://schema.org","@graph":\[\{"@type":"Organization".*?</script>',
                 lambda m: ld({"@context": "https://schema.org", "@graph": [
-                    dict(ORG, description="RelationshipAI is a private AI relationship coach: talk things through, check a message before you send it, and rehearse hard conversations.",
+                    dict(ORG, foundingDate="2026", description="RelationshipAI is a private AI relationship coach: talk things through, check a message before you send it, and rehearse hard conversations.",
                          founder={"@id": SITE + "/about/#founder"},
                          contactPoint={"@type": "ContactPoint", "contactType": "customer support", "email": "relationshipai.advice@gmail.com", "availableLanguage": ["en"]}),
                     FOUNDER,
@@ -106,7 +106,7 @@ def about_ld(s):
     return add_ld(s, {"@context": "https://schema.org", "@graph": [
         {"@type": "AboutPage", "@id": SITE + "/about/#page", "dateModified": "2026-12-02", "url": SITE + "/about/", "name": "About RelationshipAI",
          "about": {"@id": SITE + "/#org"}, "mainEntity": {"@id": SITE + "/about/#founder"}},
-        dict(ORG, founder={"@id": SITE + "/about/#founder"}), FOUNDER,
+        dict(ORG, foundingDate="2026", founder={"@id": SITE + "/about/#founder"}), FOUNDER,
         crumbs([("RelationshipAI", SITE + "/"), ("About", SITE + "/about/")])]})
 rw("about/index.html", about_ld)
 
