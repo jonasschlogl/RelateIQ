@@ -54,6 +54,8 @@ In a 2017 study of 67 couples, researchers Bunt and Hazelwood tested exactly thi
 /blog/long-distance-relationship-tips/ | How to make a long distance relationship work | When love has to travel through a screen
 :::
 
+If quality time is your language and the phone keeps winning, our guide on [what to say when your boyfriend is always on his phone](/blog/my-boyfriend-is-always-on-his-phone/) has scripts that help.
+
 ## Belief 4: "Speaking your partner's language makes a real difference"
 
 **What research says: this part holds up.**

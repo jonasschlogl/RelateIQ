@@ -104,6 +104,8 @@ I'd spend real time on this step. A busy month and a fading relationship can loo
 Not sure how to start this conversation? Rehearse it first
 :::
 
+If the phone is the main thing coming between you, read [my boyfriend is always on his phone when we're together](/blog/my-boyfriend-is-always-on-his-phone/).
+
 ## What to say
 
 Lead with what you notice and how you feel, not with a conclusion.
