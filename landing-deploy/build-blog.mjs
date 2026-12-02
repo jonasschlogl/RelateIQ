@@ -738,8 +738,8 @@ function postPage(ctx, p0, all) {
   const url = `${SITE}${ctx.prefix}/blog/${p.slug}/`;
   const toc = tocOf(p);
   const tocList = toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("");
-  const avatar = fs.existsSync(path.join(LANDING, "img", "jonas.jpg"))
-    ? `<img class="avatar" src="/img/jonas.jpg" alt="" width="64" height="64" />`
+  const avatar = fs.existsSync(path.join(LANDING, "img", "founder", "jonas-schlogl.webp"))
+    ? `<img class="avatar" src="/img/founder/jonas-schlogl.webp" alt="${attr(AUTHOR)}" width="64" height="64" style="object-fit:cover" />`
     : `<img class="avatar" src="/logo-tile.svg" alt="" width="64" height="64" />`;
   const ogPng = imgExt(p.key) === "jpg" && hasImgs(p.key) ? `${SITE}${imgFile(p.key, 1, "jpg")}` : hasImgs(p.key) && fs.existsSync(path.join(IMG_DIR, `${p.key}-1.png`)) ? `${SITE}${imgFile(p.key, 1, "png")}` : null;
   return page(ctx, {
@@ -826,7 +826,7 @@ function articleLd(ctx, p, url, ogPng) {
       datePublished: p.date, dateModified: p.updated || p.date, mainEntityOfPage: url,
       inLanguage: ctx.lang.htmlLang,
       image: ogPng || `${SITE}/og-image.png?v=2`,
-      author: { "@type": "Person", name: AUTHOR, url: `${SITE}/about/`, jobTitle: "Founder", worksFor: { "@type": "Organization", name: CONFIG.siteName, url: `${SITE}/` }, sameAs: [INSTAGRAM] },
+      author: { "@type": "Person", name: AUTHOR, url: `${SITE}/about/`, jobTitle: "Founder", image: `${SITE}/img/founder/jonas-schlogl.webp`, worksFor: { "@type": "Organization", name: CONFIG.siteName, url: `${SITE}/` }, sameAs: ["https://www.linkedin.com/in/jon%C3%A1%C5%A1-schl%C3%B6gl-a15b25453"] },
       publisher: { "@type": "Organization", name: CONFIG.siteName, sameAs: [INSTAGRAM], logo: { "@type": "ImageObject", url: `${SITE}/icon-512.png` } },
   };
 }
