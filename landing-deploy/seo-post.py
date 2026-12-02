@@ -7,7 +7,7 @@ root = Path(sys.argv[1])
 SITE = "https://relationshipaiadvice.com"
 ORG = {"@type": "Organization", "@id": SITE + "/#org", "name": "RelationshipAI", "url": SITE + "/",
        "logo": SITE + "/icon-512.png", "sameAs": ["https://www.instagram.com/relationshipai_/"]}
-FOUNDER = {"@type": "Person", "@id": SITE + "/about/#founder", "name": "Jonáš Schlögl", "jobTitle": "Founder", "sameAs": ["https://www.linkedin.com/in/jon%C3%A1%C5%A1-schl%C3%B6gl-a15b25453"], "image": SITE + "/img/founder/jonas-schlogl.webp", "description": "Founder of RelationshipAI. Studied social sciences at Comenius University.", "alumniOf": {"@type": "CollegeOrUniversity", "name": "Comenius University", "url": "https://uniba.sk/en/"}, "email": "relationshipai.advice@gmail.com",
+FOUNDER = {"@type": "Person", "@id": SITE + "/about/#founder", "name": "Jonáš Schlögl", "jobTitle": "Founder", "sameAs": ["https://www.linkedin.com/in/jon%C3%A1%C5%A1-schl%C3%B6gl-a15b25453"], "image": SITE + "/img/founder/jonas-schlogl.webp", "description": "Founder of RelationshipAI. Studied social sciences at Comenius University.", "alumniOf": {"@type": "CollegeOrUniversity", "name": "Comenius University", "url": "https://uniba.sk/en/"}, "email": "hello@relationshipaiadvice.com",
            "url": SITE + "/about/", "worksFor": {"@id": SITE + "/#org"}}
 changed = []
 
@@ -90,7 +90,7 @@ def home_ld(s):
                 lambda m: ld({"@context": "https://schema.org", "@graph": [
                     dict(ORG, foundingDate="2026", description="RelationshipAI is a private AI relationship coach: talk things through, check a message before you send it, and rehearse hard conversations.",
                          founder={"@id": SITE + "/about/#founder"},
-                         contactPoint={"@type": "ContactPoint", "contactType": "customer support", "email": "relationshipai.advice@gmail.com", "availableLanguage": ["en"]}),
+                         contactPoint={"@type": "ContactPoint", "contactType": "customer support", "email": "hello@relationshipaiadvice.com", "availableLanguage": ["en"]}),
                     FOUNDER,
                     {"@type": "WebSite", "@id": SITE + "/#website", "name": "RelationshipAI", "url": SITE + "/", "publisher": {"@id": SITE + "/#org"}, "inLanguage": "en"},
                     {"@type": "WebApplication", "name": "RelationshipAI", "url": SITE + "/", "applicationCategory": "LifestyleApplication",
@@ -133,7 +133,7 @@ rw("faq/index.html", faq_ld)
 
 rw("contact/index.html", lambda s: add_ld(s, {"@context": "https://schema.org", "@graph": [
     {"@type": "ContactPage", "url": SITE + "/contact/", "name": "Contact RelationshipAI", "about": {"@id": SITE + "/#org"}},
-    dict(ORG, contactPoint={"@type": "ContactPoint", "contactType": "customer support", "email": "relationshipai.advice@gmail.com"}),
+    dict(ORG, contactPoint={"@type": "ContactPoint", "contactType": "customer support", "email": "hello@relationshipaiadvice.com"}),
     crumbs([("RelationshipAI", SITE + "/"), ("Contact", SITE + "/contact/")])]}))
 
 TOOLS = {"partner-practice": "Partner Practice", "coach-chat": "Coach Chat", "message-check": "Message check", "other-tools": "More tools"}
