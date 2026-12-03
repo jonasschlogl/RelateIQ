@@ -1,0 +1,160 @@
+/* ==========================================================================
+   Journey layer: calmer surfaces, one clear action per screen, guided next steps.
+   Loaded after app-theme.css. Everything here is additive / overriding, so it can be
+   removed without touching the base theme.
+   Principles: white space over colour blocks; colour marks the ONE thing that matters;
+   cards are warm white, pastel only as small accents.
+   ========================================================================== */
+:root {
+  --card: #fffaf4;
+  --card-line: rgba(59, 34, 24, 0.09);
+  --card-shadow: 0 1px 0 rgba(59, 34, 24, 0.03), 0 22px 44px -34px rgba(59, 34, 24, 0.4);
+}
+
+/* ---------- navigation: two dropdown groups ---------- */
+.site-nav-app .nav-dd .nav-more-btn { display: inline-flex; align-items: center; gap: 6px; }
+.site-nav-app .nav-dd.has-current .nav-more-btn { background: var(--pink); color: var(--cocoa); font-weight: 700; text-decoration: none; }
+.site-nav-app .nav-more-menu a.nav-current { background: var(--surface) !important; font-weight: 700; }
+.nav-dd .nav-more-menu { min-width: 230px; }
+
+/* ---------- Welcome: pick a situation ---------- */
+.welcome-v2 { max-width: 860px; }
+.welcome-v2 h1 { font-size: clamp(34px, 6vw, 54px); }
+.sit-grid { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; text-align: left; }
+.sit-card {
+  display: flex; align-items: center; gap: 16px; padding: 18px 20px; border-radius: 24px;
+  background: var(--card); border: 1px solid var(--card-line); box-shadow: var(--card-shadow); color: var(--cocoa);
+  transition: transform .25s cubic-bezier(.2, .8, .2, 1), box-shadow .25s, border-color .25s, background .25s;
+}
+.sit-card:hover { transform: translateY(-3px); border-color: var(--cocoa); background: #fff; }
+.sit-card:focus-visible { outline: 3px solid var(--pink); outline-offset: 2px; }
+.sit-ico { flex: none; width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; background: var(--butter); }
+.sit-card:nth-child(3n+2) .sit-ico { background: var(--blush); }
+.sit-card:nth-child(3n+3) .sit-ico { background: var(--peach); }
+.sit-ico svg { width: 22px; height: 22px; stroke: var(--cocoa); }
+.sit-txt { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.sit-txt b { font-family: var(--font-display); font-weight: 500; font-size: 20px; line-height: 1.15; }
+.sit-txt small { font-size: 14px; line-height: 1.4; color: var(--text-muted); }
+@media (max-width: 640px) {
+  .sit-grid { grid-template-columns: 1fr; gap: 10px; }
+  .sit-card { padding: 14px 16px; border-radius: 20px; }
+  .sit-txt b { font-size: 18px; }
+}
+
+/* ---------- Home hero: a calm card, one big action ---------- */
+.dash-hero { background: var(--card); border: 1px solid var(--card-line); box-shadow: var(--card-shadow); }
+.dash-hero::after { background: radial-gradient(circle at 30% 30%, rgba(245, 143, 171, 0.42), rgba(245, 143, 171, 0) 70%); width: 340px; height: 340px; right: -90px; top: -110px; }
+.dash-hero h1 { max-width: 620px; }
+.dash-lead { position: relative; max-width: 560px; margin: 0 0 22px; font-size: 17px; color: var(--text-muted); }
+.dash-actions { position: relative; display: flex; align-items: center; flex-wrap: wrap; gap: 14px 22px; }
+.dash-secondary { color: var(--cocoa); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; font-size: 15px; }
+.dash-secondary[hidden] { display: none; }
+.dash-hero[data-state="planned"] { background: linear-gradient(135deg, #fffaf4 0%, #fde7ee 100%); }
+.dash-meta:empty { display: none; }
+
+/* ---------- plan a talk ---------- */
+.plan-talk { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; padding: 0 6px; font-size: 14.5px; color: var(--text-muted); }
+.plan-talk[hidden] { display: none; }
+.plan-talk-chips { display: inline-flex; gap: 8px; flex-wrap: wrap; }
+.plan-chip { border: 0; cursor: pointer; font: inherit; font-weight: 600; font-size: 13.5px; padding: 8px 14px; border-radius: 999px; background: var(--card); color: var(--cocoa); box-shadow: inset 0 0 0 1.5px var(--card-line); transition: background .2s, box-shadow .2s; }
+.plan-chip:hover { background: #fff; box-shadow: inset 0 0 0 1.5px var(--cocoa); }
+
+/* ---------- first week: one step at a time ---------- */
+.first-week { background: var(--cocoa); color: var(--cream); border-radius: 30px; padding: 24px 28px 26px; position: relative; overflow: hidden; }
+.first-week[hidden] { display: none; }
+.fw-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.fw-label { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--butter); }
+.fw-dots { display: inline-flex; gap: 6px; }
+.fw-dots i { width: 22px; height: 6px; border-radius: 99px; background: rgba(255, 243, 226, .22); }
+.fw-dots i.done { background: var(--butter); }
+.fw-dots i.now { background: var(--pink); }
+.fw-title { font-family: var(--font-display); font-weight: 500; font-size: clamp(22px, 3.4vw, 28px); line-height: 1.15; margin: 0 0 6px; color: var(--cream); }
+.fw-why { margin: 0 0 18px; color: rgba(255, 243, 226, .78); font-size: 15.5px; max-width: 520px; }
+.fw-actions { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.first-week .btn-primary { background: var(--pink); color: var(--cocoa); }
+.first-week .btn-primary:hover:not(:disabled) { background: var(--cream); color: var(--cocoa); }
+.fw-skip { background: none; border: 0; font: inherit; font-size: 14px; color: rgba(255, 243, 226, .7); cursor: pointer; text-decoration: underline; text-underline-offset: 3px; padding: 4px; }
+.fw-skip:hover { color: var(--cream); }
+
+/* ---------- tools on Home: quieter ---------- */
+.dash-simple #explore-card .modes-grid-core .mode-card { background: var(--card); border: 1px solid var(--card-line); box-shadow: var(--card-shadow); }
+.dash-simple #explore-card .modes-grid-core .mode-card:hover { background: #fff; border-color: var(--cocoa); }
+.dash-simple #explore-card .mode-card .mode-card-icon { background: var(--butter); }
+.dash-simple #explore-card .modes-grid-core .mode-card:nth-child(2) .mode-card-icon { background: var(--blush); }
+.dash-simple #explore-card .modes-grid-core .mode-card:nth-child(3) .mode-card-icon { background: var(--peach); }
+.dash-simple #explore-card .mode-card .mode-card-icon svg { stroke: var(--cocoa); }
+.dash-simple #explore-card .modes-grid-more .mode-card { background: var(--card); border: 1px solid var(--card-line); box-shadow: none; }
+.dash-simple #explore-card .modes-grid-more .mode-card:hover { background: #fff; border-color: var(--cocoa); }
+.dash-simple #explore-card .modes-grid-more .mode-card .mode-card-icon { background: var(--surface); }
+.plan-tag.tag-free { display: none; }
+.after-fight-strip {
+  display: flex; align-items: center; gap: 10px; margin-top: 14px; padding: 14px 20px; border-radius: 999px;
+  background: var(--card); border: 1px solid var(--card-line); color: var(--cocoa); font-size: 15px;
+  transition: border-color .2s, background .2s;
+}
+.after-fight-strip span { color: var(--text-muted); }
+.after-fight-strip strong { font-weight: 700; }
+.after-fight-strip svg { margin-left: auto; flex: none; }
+.after-fight-strip:hover { border-color: var(--cocoa); background: #fff; }
+.mode-card.is-soft-locked { opacity: .78; }
+.mode-card-lock { display: inline-block; margin-top: 8px; font-size: 12.5px; font-weight: 600; color: var(--accent-2-text); }
+
+/* ---------- calmer tool pages ---------- */
+.tool-page .dashboard-card { background: var(--card); border: 1px solid var(--card-line); box-shadow: var(--card-shadow); }
+.tool-page .dashboard-card h2 { font-size: 22px; }
+.tool-page .dashboard-card input[type="text"], .tool-page .dashboard-card textarea, .tool-page .dashboard-card select { background: #fff; }
+.pb-tabs a { background: var(--card); box-shadow: inset 0 0 0 1.5px var(--card-line); }
+.pb-tabs a:hover { background: #fff; }
+
+/* ---------- "what next?" under the coach's last reply ---------- */
+.next-steps { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--card-line); }
+.next-steps-label { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--text-faint); margin-right: 4px; }
+.next-chip { padding: 8px 14px; border-radius: 999px; background: var(--surface); color: var(--cocoa); font-size: 13.5px; font-weight: 600; box-shadow: inset 0 0 0 1.5px var(--card-line); transition: background .2s, box-shadow .2s; }
+.next-chip:hover { background: #fff; box-shadow: inset 0 0 0 1.5px var(--cocoa); }
+
+/* ---------- goal card (Insights / Review before there is enough history) ---------- */
+.unlock-card { display: flex; align-items: center; gap: 22px; background: var(--card); border: 1px solid var(--card-line); box-shadow: var(--card-shadow); border-radius: 26px; padding: 22px 26px; margin: 16px auto 22px; max-width: 760px; }
+.unlock-card h2 { font-family: var(--font-display); font-weight: 500; font-size: 22px; margin: 0 0 4px; }
+.unlock-card p { margin: 0 0 14px; color: var(--text-muted); font-size: 15px; }
+.unlock-dots { display: flex; flex-direction: column; gap: 6px; flex: none; }
+.unlock-dots i { width: 14px; height: 14px; border-radius: 50%; background: var(--surface-hover); box-shadow: inset 0 0 0 1.5px var(--card-line); }
+.unlock-dots i.on { background: var(--pink); box-shadow: none; }
+@media (max-width: 560px) { .unlock-card { flex-direction: column; align-items: flex-start; gap: 14px; padding: 20px; } .unlock-dots { flex-direction: row; } }
+
+/* ---------- Home: lower sections in the same calm style ---------- */
+.dash-simple #convos-card .conversation-list { background: var(--card); border: 1px solid var(--card-line); box-shadow: var(--card-shadow); }
+.dash-simple .conversation-row { border-color: var(--card-line); }
+.dash-simple .convo-empty { background: transparent; }
+.dash-simple .checkin-card { background: var(--card); border: 1px solid var(--card-line); box-shadow: var(--card-shadow); color: var(--cocoa); }
+.dash-simple .checkin-card .section-tag { color: var(--text-faint); }
+.dash-simple .dash-settings > summary { background: var(--card); border: 1px solid var(--card-line); box-shadow: none; }
+.dash-simple .dash-settings[open] > summary { background: #fff; }
+/* a brand-new person only sees the essentials */
+.dash-simple.home-new #convos-card, .dash-simple.home-new #checkin-card { display: none !important; }
+.checkin-card, #daily-page .checkin-card { background: var(--card) !important; border: 1px solid var(--card-line); box-shadow: var(--card-shadow); }
+.checkin-card .section-tag { color: var(--text-faint) !important; }
+.checkin-card .checkin-answer, .checkin-card textarea { background: #fff !important; }
+
+/* ---------- Message check + After a fight: warm white cards instead of colour blocks ---------- */
+#message-page .mc-card:not(.mc-result-card) { background: var(--card); border: 1px solid var(--card-line); box-shadow: var(--card-shadow); }
+#message-page .mc-card textarea, #message-page .mc-card select { background: #fff; }
+#sos-page .sos-card, #sos-page .sos-card:nth-of-type(n), #sos-page .sos-card.sos-locked, #sos-page .sos-card.sos-result {
+  background: var(--card); border: 1px solid var(--card-line); box-shadow: var(--card-shadow);
+}
+#sos-page .sos-card:nth-of-type(1) { border-top: 5px solid var(--butter); }
+#sos-page .sos-card:nth-of-type(2) { border-top: 5px solid var(--peach); }
+#sos-page .sos-card:nth-of-type(3), #sos-page .sos-card.sos-result { border-top: 5px solid var(--pink); }
+#sos-page .sos-circle { background: var(--butter); color: var(--cocoa); box-shadow: 0 0 0 14px rgba(249, 217, 138, .38); }
+
+/* ---------- Playbook: calmer ---------- */
+#playbook-page .focus-card, #playbook-page .focus-card:nth-of-type(n), #playbook-page .focus-card ~ .focus-card {
+  background: var(--card); border: 1px solid var(--card-line); box-shadow: var(--card-shadow);
+}
+#playbook-page .focus-card { border-top: 5px solid var(--pink); }
+#playbook-page .focus-card ~ .focus-card { border-top-color: var(--peach); }
+.pb-steps li, .pb-steps li:nth-child(n) { background: var(--card); border: 1px solid var(--card-line); }
+.pb-steps li:nth-child(1) { border-top: 4px solid var(--butter); }
+.pb-steps li:nth-child(2) { border-top: 4px solid var(--peach); }
+.pb-steps li:nth-child(3) { border-top: 4px solid var(--pink); }
+#playbook-page #focus-card .focus-card, #playbook-page .focus-card { background: var(--card) !important; border: 1px solid var(--card-line); border-top: 5px solid var(--pink); box-shadow: var(--card-shadow); }
+#playbook-page .pb-empty, #share-list > p.text-muted, .share-link-box { background: var(--card) !important; border: 1px solid var(--card-line); }

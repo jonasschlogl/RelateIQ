@@ -258,8 +258,12 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (heroMeta) {
       if (me.plan === "free") {
         const left = Math.max(0, (me.usageLimit || 0) - (me.usage?.count || 0));
-        heroMeta.innerHTML = `${planLabel(me.plan)} plan · ${left} of ${me.usageLimit} messages left today · <a href="#dash-settings" id="hero-upgrade">Upgrade</a>`;
-        heroMeta.querySelector("#hero-upgrade")?.addEventListener("click", () => { const d = document.getElementById("dash-settings"); if (d) d.open = true; });
+        // Only mention the daily limit once it starts to matter (half used), so a new person
+        // does not feel a meter running before they have had any value.
+        if (me.usageLimit && left <= Math.floor(me.usageLimit / 2)) {
+          heroMeta.innerHTML = `${left} ${left === 1 ? "message" : "messages"} left today · <a href="#dash-settings" id="hero-upgrade">Upgrade</a>`;
+          heroMeta.querySelector("#hero-upgrade")?.addEventListener("click", () => { const d = document.getElementById("dash-settings"); if (d) d.open = true; });
+        }
       } else {
         heroMeta.textContent = `${planLabel(me.plan)} plan`;
       }

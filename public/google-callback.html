@@ -41,7 +41,7 @@
         try { localStorage.removeItem("relateiq_referral_code"); } catch (e) { /* ignore */ }
         const plan = consumePendingPlan();
         if (plan) startCheckout(plan);
-        else window.location.replace(data.isNew ? "welcome.html" : "chat.html");
+        else window.location.replace(data.isNew ? "welcome.html" : "dashboard.html");
       } catch (e) {
         fail("We couldn't connect. Please try again.");
       }

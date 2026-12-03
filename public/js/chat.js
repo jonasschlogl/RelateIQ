@@ -225,8 +225,22 @@ document.addEventListener("DOMContentLoaded", async () => {
     showComposer(false);
     renderCoachTagBar();
     renderPracticeSetup();
+    // Coming from "Rehearse this conversation": carry the topic over so there is nothing to retype.
+    const scenarioText = (params.get("scenario") || "").slice(0, 300);
+    const scenarioEl = document.getElementById("practice-scenario");
+    if (scenarioText && scenarioEl && !scenarioEl.value) scenarioEl.value = scenarioText;
   } else if (params.get("new") === "1") {
     await startNewChat("coach");
+    // Coming from a situation card (welcome / home): the first words are already in the box,
+    // editable, so the first message is one tap away.
+    const startText = (params.get("start") || "").slice(0, 300);
+    const startInput = document.getElementById("input");
+    if (startText && startInput) {
+      startInput.value = startText;
+      startInput.dispatchEvent(new Event("input", { bubbles: true }));
+      startInput.focus();
+      try { startInput.setSelectionRange(startInput.value.length, startInput.value.length); } catch (e) { /* ignore */ }
+    }
   } else if (requested) {
     await openConversation(requested);
   } else {

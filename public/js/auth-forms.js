@@ -22,7 +22,7 @@ document.addEventListener("DOMContentLoaded", () => {
     track("auth-already-signed-in");
     const plan = consumePendingPlan();
     if (plan) startCheckout(plan);
-    else window.location.replace("chat.html");
+    else window.location.replace("dashboard.html");
     return;
   }
 
@@ -190,7 +190,7 @@ document.addEventListener("DOMContentLoaded", () => {
           codeSubmit.textContent = "Redirecting to checkout…";
           startCheckout(pendingPlan);
         } else {
-          window.location.href = data.isNew ? "welcome.html" : "chat.html";
+          window.location.href = data.isNew ? "welcome.html" : "dashboard.html";
         }
       } catch (err) {
         showError(err.message);
@@ -295,7 +295,7 @@ document.addEventListener("DOMContentLoaded", () => {
           btn.textContent = "Redirecting to checkout…";
           startCheckout(pendingPlan);
         } else {
-          window.location.href = "chat.html";
+          window.location.href = "dashboard.html";
         }
       } catch (err) {
         showError(err.message);
