@@ -34,7 +34,7 @@ source: [YouGov](https://yougov.com/en-us/articles/48492-half-of-18-to-34-aged-a
 
 Psychologists Scott Stanley, Galena Rhoades and Howard Markman described the difference between *sliding* and *deciding* in relationships. Sliding is when things just happen: you start sleeping over more, then you're spending holidays together, without ever choosing it. Deciding is when you consciously make a choice together.
 
-Their work was about couples sliding into living together, but the idea fits situationships perfectly. A situationship is, almost by definition, a relationship nobody has decided on. The guide below is simply a way of turning sliding into deciding, whichever way you decide.
+Their work was about couples [sliding into living together](/blog/how-to-ask-your-partner-to-move-in-together/), but the idea fits situationships perfectly. A situationship is, almost by definition, a relationship nobody has decided on. The guide below is simply a way of turning sliding into deciding, whichever way you decide.
 
 This idea is the one I'd keep. Most situationships aren't anyone's plan. They're a series of small "sure, why not" moments that nobody stopped to question.
 

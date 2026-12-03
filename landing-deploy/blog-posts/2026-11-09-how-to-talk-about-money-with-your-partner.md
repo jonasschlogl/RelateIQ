@@ -125,7 +125,7 @@ My take: if you only agree on one thing in your first money date, make it the no
 
 ### When should couples talk about money?
 
-Early, and then regularly. A first light talk about goals and habits fits once the relationship is getting serious. A fuller conversation about debts, income and plans belongs before moving in together, opening joint accounts or getting married.
+Early, and then regularly. A first light talk about goals and habits fits once the relationship is getting serious. A fuller conversation about debts, income and plans belongs before [moving in together](/blog/how-to-ask-your-partner-to-move-in-together/), opening joint accounts or getting married.
 
 ### Should couples have joint bank accounts?
 
