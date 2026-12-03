@@ -405,10 +405,58 @@
 
   // ---------- daily check-in, inline (same form as the Daily page)
   var ciReady = Promise.resolve(false);
+
+  // ---------- the daily question opens by itself the first time you land here each day
+  var dqOpen = false, dqSaved = false, dqRestore = null;
+  function dqKey() { try { return localStorage.getItem("rai_dq_day") || ""; } catch (e) { return ""; } }
+  function closeDaily() {
+    var m = $("dq-modal");
+    if (!m || !dqOpen) return;
+    dqOpen = false;
+    document.documentElement.classList.remove("dq-lock");
+    document.removeEventListener("keydown", dqKeys);
+    var card = $("checkin-card");
+    if (card && dqRestore && dqRestore.parent) {
+      dqRestore.parent.insertBefore(card, dqRestore.next);
+      card.style.display = dqRestore.inline && !dqSaved && $("checkin-save-btn") ? "block" : "none";
+      var close = card.querySelector(".dq-close"); if (close) close.remove();
+    }
+    m.classList.remove("in");
+    setTimeout(function () { m.remove(); if (dqSaved) location.reload(); }, 220);
+  }
+  function dqKeys(e) { if (e.key === "Escape") closeDaily(); }
+  function openDaily(card, inline) {
+    if (dqOpen || !card) return;
+    dqOpen = true;
+    dqRestore = { parent: card.parentNode, next: card.nextSibling, inline: inline };
+    var m = document.createElement("div");
+    m.id = "dq-modal"; m.className = "dq-modal";
+    m.innerHTML = '<div class="dq-backdrop" data-dq-close></div><div class="dq-sheet" role="dialog" aria-modal="true" aria-label="Your daily question" tabindex="-1"><p class="dq-kicker">' + greeting() + ' ' + R.esc(((ctxRef && ctxRef.me && ctxRef.me.name) || "").trim().split(/\s+/)[0] || "there") + '</p></div>';
+    var sheet = m.querySelector(".dq-sheet");
+    sheet.appendChild(card);
+    card.style.display = "block";
+    var later = document.createElement("button");
+    later.type = "button"; later.className = "dq-close"; later.textContent = "Not now";
+    card.appendChild(later);
+    m.addEventListener("click", function (e) { if (e.target.closest && e.target.closest("[data-dq-close]")) closeDaily(); });
+    later.addEventListener("click", closeDaily);
+    document.body.appendChild(m);
+    document.documentElement.classList.add("dq-lock");
+    document.addEventListener("keydown", dqKeys);
+    requestAnimationFrame(function () { m.classList.add("in"); try { sheet.focus({ preventScroll: true }); } catch (e) { /* ignore */ } });
+  }
+  function maybeDaily(card, inline) {
+    var today = ymd(new Date());
+    if (dqKey() === today) return;
+    try { localStorage.setItem("rai_dq_day", today); } catch (e) { /* ignore */ }
+    if (!$("checkin-save-btn")) return; // already answered or skipped today
+    if (new URLSearchParams(location.search).get("upgraded") === "1") return;
+    setTimeout(function () { openDaily(card, inline); }, 700);
+  }
   function loadCheckin() {
     var card = $("checkin-card");
     if (!card || typeof mountCheckin !== "function") return;
-    ciReady = mountCheckin({ body: $("checkin-body"), streak: $("streak-badge") }).then(function (ok) { return !!ok; }).catch(function () { return false; });
+    ciReady = mountCheckin({ body: $("checkin-body"), streak: $("streak-badge"), onSaved: function () { dqSaved = true; if (dqOpen) setTimeout(closeDaily, 1700); } }).then(function (ok) { return !!ok; }).catch(function () { return false; });
   }
 
   function run(me, convs, checkins, playbook, partners, mem) {
@@ -477,7 +525,9 @@
     // the check-in form only appears when it is useful: after a first conversation, until today's is done
     ciReady.then(function (ok) {
       var card = $("checkin-card");
-      if (card) card.style.display = ok && real.length && !ci.doneToday ? "block" : "none";
+      var inline = !!(ok && real.length && !ci.doneToday);
+      if (card) card.style.display = inline ? "block" : "none";
+      if (ok && card) maybeDaily(card, inline);
     });
     try { renderPulse(ci); } catch (e) { console.error(e); }
 

@@ -207,3 +207,17 @@ html.quiz-pending main.today { visibility: hidden; }
 .us-fresh #patterns, .us-fresh #pulse-card, .us-fresh #playbook, .us-fresh #history, .us-fresh #share,
 .us-fresh #memory-card, .us-fresh .us-stats, .us-fresh .us-tabs a[data-t="memory"], .us-fresh .us-tabs a[data-t="patterns"],
 .us-fresh .us-tabs a[data-t="playbook"], .us-fresh .us-tabs a[data-t="pulse"], .us-fresh .us-tabs a[data-t="history"], .us-fresh .us-tabs a[data-t="share"] { display: none !important; }
+
+/* The daily question: opens once, the first time you land on Today each day */
+html.dq-lock { overflow: hidden; }
+.dq-modal { position: fixed; inset: 0; z-index: 200; display: flex; align-items: center; justify-content: center; padding: 16px; opacity: 0; transition: opacity 0.22s ease; }
+.dq-modal.in { opacity: 1; }
+.dq-backdrop { position: absolute; inset: 0; background: rgba(59, 34, 24, 0.38); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.dq-sheet { position: relative; width: min(560px, 100%); max-height: calc(100vh - 32px); overflow-y: auto; border-radius: 28px; outline: 0; background: #fffaf4; padding: 26px 26px 18px; box-shadow: 0 30px 70px -28px rgba(59, 34, 24, 0.7); transform: translateY(14px) scale(0.98); transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.dq-modal.in .dq-sheet { transform: none; }
+.dq-kicker { margin: 0 0 12px; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sos); }
+.dq-sheet .checkin-card { display: block !important; margin: 0 !important; padding: 0 !important; background: transparent !important; box-shadow: none !important; border: 0 !important; }
+.dq-sheet .checkin-card .dashboard-card-header h2 { font-size: clamp(22px, 3vw, 26px); letter-spacing: -0.03em; }
+.dq-close { display: block; margin: 14px auto 0; background: none; border: 0; padding: 6px 12px; font: inherit; font-size: 14px; font-weight: 600; color: rgba(59, 34, 24, 0.7); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+@media (max-width: 640px) { .dq-modal { align-items: flex-end; padding: 10px; } .dq-sheet { max-height: calc(100vh - 20px); padding: 22px 20px 14px; } }
+@media (prefers-reduced-motion: reduce) { .dq-modal, .dq-sheet { transition: none; } }
