@@ -63,8 +63,6 @@
     } else {
       s.hidden = true;
     }
-    var w = $("hero-wisp");
-    if (w && o.wisp) w.src = "img/wisp-" + o.wisp + ".svg";
   }
 
   // ---------- "you and Sam" under the hero
@@ -147,7 +145,7 @@
     if (planned && now <= planned.ts) {
       chosen = "planned";
       setHero({
-        action: "rehearse-planned", wisp: "flame",
+        action: "rehearse-planned",
         title: "You're talking to " + who + " " + planned.label + ". Rehearse it first?",
         lead: "Ten minutes of practice now makes the real conversation feel much easier.",
         cta: "Rehearse it", href: "chat.html?mode=practice",
@@ -156,7 +154,7 @@
     } else if (planned && now - planned.ts < 3 * DAY) {
       chosen = "followup";
       setHero({
-        action: "followup", wisp: "candle",
+        action: "followup",
         title: "How did the talk with " + who + " go?",
         lead: "Tell your coach what happened. It will help you work out what to do next.",
         cta: "Tell your coach", href: "chat.html?new=1&start=" + encodeURIComponent("I had the talk with " + who + ". "),
@@ -166,7 +164,7 @@
       chosen = "new";
       var plan = state.sit && state.sit !== "fight";
       setHero({
-        action: "start", wisp: "heart",
+        action: "start",
         title: partnerName ? "Ready when you are. Let's start with " + partnerName + "." : "What's going on today?",
         lead: "Pick whatever fits, or just tell your coach in your own words. It stays private.",
         cta: "Start a conversation", href: "chat.html?new=1",
@@ -176,7 +174,7 @@
       chosen = "continue";
       var t = last.title || "your last conversation";
       setHero({
-        action: "continue", wisp: "heart",
+        action: "continue",
         title: "Pick up where you left off",
         lead: "“" + t + "” · " + ago(last.updatedAt),
         cta: "Continue", href: "chat.html?c=" + encodeURIComponent(last.id),
@@ -185,7 +183,7 @@
     } else {
       chosen = "checkin";
       setHero({
-        action: "start", wisp: "heart",
+        action: "start",
         title: "How are things today?",
         lead: "A minute is enough. Say what's on your mind and your coach takes it from there.",
         cta: "Start a conversation", href: "chat.html?new=1",
