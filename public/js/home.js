@@ -1,10 +1,13 @@
 /* Home screen logic: one clear next action, a short "first week" path, a planned-talk reminder,
- * and soft goals on tools that need some history. All rules, no AI. Reads data the app already has. */
+ * what the coach remembers, soft goals on tools that need history, and (after the first
+ * conversation, free plan only) an honest look at what Pro adds. All rules, no AI call.
+ * Reads data the app already has. */
 (function () {
   "use strict";
   var R = window.RAI || { read: function () { return {}; }, write: function () {}, track: function () {}, esc: String };
   var $ = function (id) { return document.getElementById(id); };
   var DAY = 86400000;
+  var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   var STEPS = [
     { key: "coach", title: "Tell your coach what's going on", why: "A minute is enough. It remembers your story from here on.", cta: "Start talking", href: "chat.html?new=1" },
@@ -39,6 +42,10 @@
     if (toSat === 0 && d.getHours() >= 20) toSat = 7; // late Saturday: next one
     return { ts: endOfDay(toSat), label: toSat === 0 ? "today" : "this weekend" };
   }
+  function greeting() {
+    var h = new Date().getHours();
+    return h < 5 ? "Still up," : h < 12 ? "Good morning," : h < 18 ? "Good afternoon," : "Good evening,";
+  }
 
   function setHero(o) {
     if (o.title) $("hero-title").textContent = o.title;
@@ -56,15 +63,78 @@
     } else {
       s.hidden = true;
     }
+    var w = $("hero-wisp");
+    if (w && o.wisp) w.src = "img/wisp-" + o.wisp + ".svg";
   }
 
-  function run(me, convs, checkins, playbook) {
+  // ---------- "you and Sam" under the hero
+  function renderPair(me, partners, state) {
+    var el = $("hero-pair");
+    if (!el) return;
+    var p = Array.isArray(partners) && partners[0] ? partners[0] : null;
+    var name = (p && p.name) || state.partner || "";
+    if (!name) return;
+    var mine = ((me && me.name) || "").trim().charAt(0).toUpperCase() || "Y";
+    $("pair-me").textContent = mine;
+    $("pair-them").textContent = name.trim().charAt(0).toUpperCase();
+    var ctx = (p && p.context) || "";
+    $("pair-text").textContent = "You and " + name + (ctx ? " · " + ctx : "");
+    el.hidden = false;
+  }
+
+  // ---------- what the coach remembers
+  function renderMemory(mem, partners, state, hasConvs) {
+    var card = $("remember-card");
+    if (!card) return;
+    var body = $("rem-body");
+    var p = (Array.isArray(partners) && partners[0] && partners[0].name) || state.partner || "";
+    var items = [];
+    var labels = { facts: "About you", patterns: "Pattern", themes: "Theme", preferences: "You prefer", openThreads: "Still open" };
+    if (mem && mem.sections) {
+      ["facts", "patterns", "themes", "preferences", "openThreads"].forEach(function (k) {
+        (mem.sections[k] || []).slice(0, 2).forEach(function (it) { items.push({ k: labels[k], t: it.text }); });
+      });
+    }
+    items = items.slice(0, 5);
+    if (items.length) {
+      body.innerHTML = '<ul class="rem-list">' + items.map(function (i, n) {
+        return '<li style="--i:' + n + '"><span>' + R.esc(i.k) + "</span>" + R.esc(i.t) + "</li>";
+      }).join("") + '</ul><p class="rem-foot">Your coach builds this from your chats so you never start from zero. <a href="#dash-settings" id="rem-manage">See or delete anything</a>.</p>';
+      var m = $("rem-manage");
+      if (m) m.addEventListener("click", function () { var d = $("dash-settings"); if (d) d.open = true; });
+    } else {
+      body.innerHTML = '<p class="rem-empty">Nothing yet. Tell your coach about ' + R.esc(p || "your partner") +
+        " and what has been going on, and it remembers it here, privately. You can delete anything.</p>" +
+        '<a class="btn btn-primary btn-sm" href="chat.html?new=1">Tell your coach</a>';
+    }
+    card.hidden = !hasConvs;
+  }
+
+  // ---------- first-week ring
+  function ringHtml(done, total) {
+    var C = 2 * Math.PI * 26;
+    var off = C * (1 - done / total);
+    return '<div class="fw-ring" aria-label="' + done + " of " + total + ' done"><svg viewBox="0 0 64 64" width="72" height="72"><circle cx="32" cy="32" r="26" class="fw-ring-bg"/><circle cx="32" cy="32" r="26" class="fw-ring-fg" stroke-dasharray="' + C.toFixed(1) + '" stroke-dashoffset="' + C.toFixed(1) + '" data-off="' + off.toFixed(1) + '"/></svg><b>' + done + "<small>/" + total + "</small></b></div>";
+  }
+  function animateRing(root) {
+    var fg = root.querySelector(".fw-ring-fg");
+    if (!fg) return;
+    var off = fg.getAttribute("data-off");
+    if (reduce) { fg.style.strokeDashoffset = off; return; }
+    requestAnimationFrame(function () { requestAnimationFrame(function () { fg.style.strokeDashoffset = off; }); });
+  }
+
+  function run(me, convs, checkins, playbook, partners, mem) {
     var state = R.read();
     var real = (Array.isArray(convs) ? convs : []).filter(function (c) {
       return !((c.mode || "coach") === "coach" && (!c.title || c.title === "New conversation"));
     });
     var coachN = real.filter(function (c) { return (c.mode || "coach") === "coach"; }).length;
     var practiceN = real.filter(function (c) { return c.mode === "practice"; }).length;
+    var partnerName = (Array.isArray(partners) && partners[0] && partners[0].name) || state.partner || "";
+
+    var greet = $("hero-greet");
+    if (greet) greet.textContent = greeting();
 
     // ---------- hero: one action, chosen by what is going on in this person's life
     var planned = state.planned && state.planned.ts ? state.planned : null;
@@ -73,11 +143,12 @@
     var dash = document.querySelector(".dash-simple");
     if (dash && !real.length) dash.classList.add("home-new");
     var chosen = "";
+    var who = partnerName || "your partner";
     if (planned && now <= planned.ts) {
       chosen = "planned";
       setHero({
-        action: "rehearse-planned",
-        title: "You're talking " + planned.label + ". Rehearse it first?",
+        action: "rehearse-planned", wisp: "flame",
+        title: "You're talking to " + who + " " + planned.label + ". Rehearse it first?",
         lead: "Ten minutes of practice now makes the real conversation feel much easier.",
         cta: "Rehearse it", href: "chat.html?mode=practice",
         secLabel: "Change the plan", secClick: function () { R.write({ planned: null }); location.reload(); },
@@ -85,26 +156,27 @@
     } else if (planned && now - planned.ts < 3 * DAY) {
       chosen = "followup";
       setHero({
-        action: "followup",
-        title: "How did the talk go?",
+        action: "followup", wisp: "candle",
+        title: "How did the talk with " + who + " go?",
         lead: "Tell your coach what happened. It will help you work out what to do next.",
-        cta: "Tell your coach", href: "chat.html?new=1&start=" + encodeURIComponent("I had the talk with my partner. "),
+        cta: "Tell your coach", href: "chat.html?new=1&start=" + encodeURIComponent("I had the talk with " + who + ". "),
         secLabel: "Not yet", secClick: function () { R.write({ planned: null }); location.reload(); },
       });
     } else if (!real.length) {
       chosen = "new";
+      var plan = state.sit && state.sit !== "fight";
       setHero({
-        action: "start",
-        title: "What's going on today?",
+        action: "start", wisp: "heart",
+        title: partnerName ? "Ready when you are. Let's start with " + partnerName + "." : "What's going on today?",
         lead: "Pick whatever fits, or just tell your coach in your own words. It stays private.",
         cta: "Start a conversation", href: "chat.html?new=1",
-        secLabel: "Or choose a situation", secHref: "welcome.html",
+        secLabel: plan ? "See your starting plan" : "Or choose a situation", secHref: "welcome.html",
       });
     } else if (last && now - new Date(last.updatedAt).getTime() < 3 * DAY) {
       chosen = "continue";
       var t = last.title || "your last conversation";
       setHero({
-        action: "continue",
+        action: "continue", wisp: "heart",
         title: "Pick up where you left off",
         lead: "“" + t + "” · " + ago(last.updatedAt),
         cta: "Continue", href: "chat.html?c=" + encodeURIComponent(last.id),
@@ -113,13 +185,14 @@
     } else {
       chosen = "checkin";
       setHero({
-        action: "start",
+        action: "start", wisp: "heart",
         title: "How are things today?",
         lead: "A minute is enough. Say what's on your mind and your coach takes it from there.",
         cta: "Start a conversation", href: "chat.html?new=1",
       });
     }
     $("home-hero").setAttribute("data-state", chosen);
+    renderPair(me, partners, state);
     R.track("home_view", chosen);
     $("home-hero").addEventListener("click", function (e) {
       var a = e.target.closest && e.target.closest("[data-home-action]");
@@ -127,10 +200,10 @@
     });
 
     // ---------- plan a talk (shown only when nothing is planned yet)
-    var plan = $("plan-talk");
-    if (plan) {
-      plan.hidden = !!(planned && now - planned.ts < 3 * DAY) || !real.length;
-      plan.addEventListener("click", function (e) {
+    var planEl = $("plan-talk");
+    if (planEl) {
+      planEl.hidden = !!(planned && now - planned.ts < 3 * DAY) || !real.length;
+      planEl.addEventListener("click", function (e) {
         var b = e.target.closest && e.target.closest("[data-when]");
         if (!b) return;
         R.write({ planned: targetFor(b.getAttribute("data-when")) });
@@ -139,7 +212,7 @@
       });
     }
 
-    // ---------- first week: one step at a time
+    // ---------- first week: one step at a time, with a progress ring
     var playbookN = playbook ? ["active", "worked", "didntHelp", "notTried"].reduce(function (n, k) { return n + (Array.isArray(playbook[k]) ? playbook[k].length : 0); }, 0) : 0;
     var done = {
       coach: coachN >= 1,
@@ -154,17 +227,15 @@
     var cur = STEPS.filter(function (s) { return !done[s.key] && skipped.indexOf(s.key) === -1; })[0];
     var fw = $("first-week");
     if (fw && cur && age <= 14 && doneCount < STEPS.length) {
-      var idx = STEPS.indexOf(cur) + 1;
-      var dots = STEPS.map(function (s) {
-        return '<i class="' + (done[s.key] ? "done" : s === cur ? "now" : "") + '"></i>';
-      }).join("");
       fw.innerHTML =
-        '<div class="fw-top"><span class="fw-label">Your first week</span><span class="fw-dots" aria-label="' + doneCount + ' of ' + STEPS.length + ' done">' + dots + "</span></div>" +
+        ringHtml(doneCount, STEPS.length) +
+        '<div class="fw-main"><span class="fw-label">Your first week</span>' +
         '<h2 class="fw-title">' + R.esc(cur.title) + "</h2>" +
         '<p class="fw-why">' + R.esc(cur.why) + "</p>" +
         '<div class="fw-actions"><a class="btn btn-primary btn-sm" href="' + cur.href + '" data-fw="' + cur.key + '">' + R.esc(cur.cta) + '</a>' +
-        '<button type="button" class="fw-skip" id="fw-skip">Not now</button></div>';
+        '<button type="button" class="fw-skip" id="fw-skip">Not now</button></div></div>';
       fw.hidden = false;
+      animateRing(fw);
       R.track("firstweek_view", cur.key);
       fw.querySelector("[data-fw]").addEventListener("click", function () { R.track("firstweek_step", cur.key); });
       $("fw-skip").addEventListener("click", function () {
@@ -184,6 +255,50 @@
       card.appendChild(tag);
       card.classList.add("is-soft-locked");
     });
+
+    // ---------- what the coach remembers
+    renderMemory(mem, partners, state, real.length > 0);
+
+    // ---------- Pro: only for the free plan, only after the person has had a first real conversation
+    var pro = $("pro-show");
+    if (pro && me && me.plan === "free" && real.length >= 1) {
+      var who2 = pro.querySelector(".pro-who");
+      if (who2) who2.textContent = partnerName || "your partner";
+      var btn = $("pro-trial");
+      if (me.trialEligible === false) btn.textContent = "Upgrade to Pro";
+      pro.hidden = false;
+      R.track("pro_showcase_view", "home");
+      btn.addEventListener("click", function () {
+        R.track("pro_showcase_click", "home");
+        var orig = btn.textContent;
+        btn.disabled = true;
+        btn.textContent = "Redirecting to checkout…";
+        if (typeof startCheckout === "function") {
+          startCheckout("pro").finally(function () { btn.disabled = false; btn.textContent = orig; });
+        }
+      });
+    }
+
+    reveal();
+  }
+
+  // ---------- gentle entrance animation (content is visible without JS)
+  function reveal() {
+    if (reduce || !("IntersectionObserver" in window)) return;
+    var sels = ["#home-hero", "#plan-talk", "#first-week", "#explore-card .modes-grid-core .mode-card", ".after-fight-strip", "#remember-card", "#pro-show", "#convos-card", "#checkin-card"];
+    var els = [];
+    sels.forEach(function (s) { document.querySelectorAll(s).forEach(function (e) { els.push(e); }); });
+    document.body.classList.add("wow-ready");
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
+    }, { threshold: 0.12 });
+    els.forEach(function (e, i) {
+      e.classList.add("reveal");
+      e.style.setProperty("--d", ((i % 4) * 90) + "ms");
+      io.observe(e);
+    });
+    // safety net: never leave anything hidden
+    setTimeout(function () { els.forEach(function (e) { e.classList.add("in"); }); }, 2800);
   }
 
   document.addEventListener("DOMContentLoaded", function () {
@@ -193,8 +308,10 @@
       json(authFetch("/api/conversations")),
       json(authFetch("/api/checkin/history")),
       json(authFetch("/api/playbook")),
+      json(authFetch("/api/partners")),
+      json(authFetch("/api/memory")),
     ]).then(function (r) {
-      try { run(r[0], r[1], r[2], r[3]); } catch (e) { console.error(e); }
+      try { run(r[0], r[1], r[2], r[3], r[4], r[5]); } catch (e) { console.error(e); }
     });
   });
 })();
