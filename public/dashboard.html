@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Today · RelationshipAI</title>
+  <title>Home · RelationshipAI</title>
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
   <link rel="icon" href="/favicon-48.png?v=3" sizes="48x48" type="image/png" />
@@ -14,18 +14,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css?v=68" />
-  <link rel="stylesheet" href="css/app-theme.css?v=25" />
-  <link rel="stylesheet" href="css/journey.css?v=2" />
-  <link rel="stylesheet" href="css/wow.css?v=3" />
-  <link rel="stylesheet" href="css/calm.css?v=1" />
-  <link rel="stylesheet" href="css/aurora.css?v=1" />
-  <link rel="stylesheet" href="css/shell.css?v=2" />
-  <link rel="stylesheet" href="css/places.css?v=3" />
-  <link rel="stylesheet" href="css/brand.css?v=2" />
-  <script>try{if(!localStorage.getItem("rai_quiz_v1"))document.documentElement.classList.add("quiz-pending")}catch(e){}</script>
+  <link rel="stylesheet" href="css/app-theme.css?v=24" />
   <script src="js/i18n.js?v=1"></script>
 </head>
-<body class="page-today">
+<body>
 
   <header class="site-nav site-nav-app">
     <a href="chat.html" class="brand"><img class="brand-mark" src="logo-mark.svg" alt="" width="34" height="34" style="display:inline-block;vertical-align:middle;margin:-5px 10px 0 0" />Relationship<span>AI</span></a>
@@ -34,21 +26,16 @@
       <a href="admin.html" id="nav-admin" style="display:none;">Admin</a>
       <a href="dashboard.html" class="nav-current">Home</a>
       <a href="chat.html" class="nav-primary">Coach Chat</a>
-      <div class="nav-more nav-dd" id="nav-dd-prepare">
-        <button class="nav-more-btn" type="button" aria-haspopup="true" aria-expanded="false">Prepare <svg class="ico nav-more-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="12" height="12"><path d="M6 9l6 6 6-6"/></svg></button>
+      <a href="chat.html?mode=practice" class="nav-primary">Partner Practice</a>
+      <a href="message.html" class="nav-primary">Message check</a>
+      <div class="nav-more" id="nav-more">
+        <button class="nav-more-btn" type="button" aria-haspopup="true" aria-expanded="false">More <svg class="ico nav-more-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="12" height="12"><path d="M6 9l6 6 6-6"/></svg></button>
         <div class="nav-more-menu" role="menu">
-        <a href="chat.html?mode=practice">Partner Practice</a>
-        <a href="message.html">Message check</a>
-        </div>
-      </div>
-      <a href="sos.html" class="nav-primary">After a fight</a>
-      <div class="nav-more nav-dd" id="nav-dd-progress">
-        <button class="nav-more-btn" type="button" aria-haspopup="true" aria-expanded="false">My progress <svg class="ico nav-more-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="12" height="12"><path d="M6 9l6 6 6-6"/></svg></button>
-        <div class="nav-more-menu" role="menu">
+        <a href="sos.html">After a fight</a>
         <a href="playbook.html">Playbook</a>
         <a href="playbook.html#focus-card">Weekly focus and ideas</a>
-        <a href="daily.html">Daily check-in and question</a>
         <a href="insights.html">Insights</a>
+        <a href="daily.html">Daily check-in and question</a>
         <a href="share.html">Share with your partner</a>
         <a href="review.html">Monthly review and your year</a>
         </div>
@@ -56,109 +43,201 @@
     </nav>
   </header>
 
-  <main class="today dash-simple">
-    <p class="today-hello"><span id="hero-greet">Hi</span> <span id="hero-name">there</span><small id="today-date"></small></p>
-
-    <article class="today-card" id="home-hero" data-state="">
-      <div class="tc-orb" aria-hidden="true">
-        <div class="orb" style="--orb:112px">
-          <span class="orb-glow"></span><span class="orb-ripple"></span><span class="orb-ripple r2"></span>
-          <span class="orb-core"><img src="logo-mark.svg" alt="" width="56" height="56" /></span>
-        </div>
-      </div>
-      <div class="tc-body">
-        <span class="tc-kicker" id="tc-kicker">Today</span>
-        <h1 id="hero-title">What&rsquo;s on your mind today?</h1>
-        <p class="tc-lead" id="hero-lead">Tell your coach what happened. It takes a minute, and it stays private.</p>
-        <p class="tc-why" id="tc-why" hidden></p>
-        <div class="tc-actions">
-          <a href="chat.html?new=1" class="btn btn-gradient dash-start" id="hero-primary" data-home-action="start">Start a conversation</a>
-          <a href="#" class="dash-secondary" id="hero-secondary" hidden></a>
-          <button type="button" class="tc-else" id="tc-else" hidden>Something else</button>
-        </div>
-      </div>
-    </article>
-
-    <div class="tc-mem" id="tc-mem" hidden></div>
-
-    <div class="tc-ask">
-      <form class="space-ask" id="space-ask" autocomplete="off">
-        <input id="space-input" type="text" maxlength="280" placeholder="Or tell your coach what&rsquo;s on your mind&hellip;" aria-label="Tell your coach what is on your mind" />
-        <button type="submit" aria-label="Start"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
-      </form>
-      <div class="space-sits" id="space-sits"></div>
-    </div>
-
-    <div class="plan-talk" id="plan-talk" hidden>
-      <span class="plan-talk-q">Planning a hard talk?</span>
-      <span class="plan-talk-chips">
-        <button type="button" class="plan-chip" data-when="today">Tonight</button>
-        <button type="button" class="plan-chip" data-when="tomorrow">Tomorrow</button>
-        <button type="button" class="plan-chip" data-when="weekend">This weekend</button>
-      </span>
-    </div>
-
-
-    <section class="rhythm" id="rhythm" aria-labelledby="rh-h" hidden>
-      <header class="rh-head">
-        <div><span class="pulse-kicker">Your week</span><h2 id="rh-h">A gentle rhythm</h2></div>
-        <span class="rh-range" id="rh-range"></span>
-      </header>
-      <ol class="rh-steps"></ol>
+  <main class="dashboard dash-simple">
+    <section class="dash-hero">
+      <p class="dash-hello">Hi <span id="hero-name">there</span></p>
+      <h1>What&rsquo;s on your mind today?</h1>
+      <p class="dash-lead">Tell your coach what happened. It takes a minute, and it stays private.</p>
+      <a href="chat.html?new=1" class="btn btn-gradient dash-start">Start a conversation</a>
+      <p class="dash-meta" id="hero-meta"></p>
     </section>
-
-    <section class="checkin-card" id="checkin-card" style="display:none;">
+    <section class="dashboard-card" id="explore-card">
       <div class="dashboard-card-header">
-        <h2>Today&rsquo;s check-in</h2>
-        <span class="streak-badge" id="streak-badge" style="display:none;"></span>
+        <h2>Your tools</h2>
       </div>
+      <div class="modes-grid modes-grid-core">
+        <a href="chat.html" class="mode-card mode-card-flagship">
+          <div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg></div>
+          <span class="mode-card-tag">Flagship</span>
+          <h3>Coach Chat</h3>
+          <p>Talk through what's going on and get concrete, grounded advice.</p>
+        </a>
+        <a href="chat.html?mode=practice" class="mode-card mode-card-flagship">
+          <div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+          <span class="mode-card-tag">Flagship</span>
+          <h3>Partner Practice</h3>
+          <p>Rehearse a real conversation with an AI roleplaying as your partner.</p>
+        </a>
+        <a href="message.html" class="mode-card mode-card-flagship">
+          <div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/><path d="M8 9h8M8 13h5"/></svg></div>
+          <span class="mode-card-tag">Start here</span>
+          <h3>Message check</h3>
+          <p>Paste a text before you send it, see how it may land and get versions to send.</p>
+        </a>
+      </div>
+      <details class="modes-more">
+        <summary>More tools <span class="modes-more-count">9</span></summary>
+        <div class="modes-grid modes-grid-more">
+        <a href="sos.html" class="mode-card">
+          <div class="mode-card-top"><div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div><span class="plan-tag tag-free">Free</span></div>
+          <h3>After a fight</h3>
+          <p>Take a breath with a short calming guide, free for everyone. Pro adds a personal message you can send to reach out, plus a gentle check-in the next day.</p>
+        </a>
+        <a href="playbook.html" class="mode-card">
+          <div class="mode-card-top"><div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/><path d="M9 8h7M9 12h5"/></svg></div><span class="plan-tag tag-free">Free</span></div>
+          <h3>Playbook</h3>
+          <p>The coach suggests one small thing to try. You tell us how it went. Over time you see what really works for you.</p>
+        </a>
+        <a href="playbook.html#focus-card" class="mode-card">
+          <div class="mode-card-top"><div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg></div><span class="plan-tag tag-pro">Pro</span></div>
+          <h3>Weekly focus and ideas</h3>
+          <p>One small thing to focus on this week, plus ideas for little gestures and simple dates.</p>
+        </a>
+        <a href="insights.html" class="mode-card">
+          <div class="mode-card-top"><div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div><span class="plan-tag tag-pro">Pro</span></div>
+          <h3>Insights</h3>
+          <p>The patterns the coach notices across your chats, in a short weekly summary.</p>
+        </a>
+        <a href="daily.html" class="mode-card">
+          <div class="mode-card-top"><div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div><span class="plan-tag tag-free">Free</span></div>
+          <h3>Daily check-in and question</h3>
+          <p>One minute a day to notice how things are going. Private, just for you.</p>
+        </a>
+        <a href="share.html" class="mode-card">
+          <div class="mode-card-top"><div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg></div><span class="plan-tag tag-free">Free</span></div>
+          <h3>Share with your partner</h3>
+          <p>Pick what you want to share and send a link. Your partner doesn't need an account.</p>
+        </a>
+        <a href="chat.html" class="mode-card">
+          <div class="mode-card-top"><div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg></div><span class="plan-tag tag-free">Free</span></div>
+          <h3>Therapist summary</h3>
+          <p>Turn a chat into a one-page summary for your therapist. Yours to download or print. Pro adds a full Therapist pack.</p>
+        </a>
+        <a href="chat.html?mode=practice" class="mode-card">
+          <div class="mode-card-top"><div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4h2a2 2 0 012 2v14a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/></svg></div><span class="plan-tag tag-pro">Pro</span></div>
+          <h3>Talk plan and hard mode</h3>
+          <p>Get a short plan before you practice: an opening line, what to avoid, how they may react. Turn up the pushback in hard mode.</p>
+        </a>
+        <a href="review.html" class="mode-card">
+          <div class="mode-card-top"><div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div><span class="plan-tag tag-pro">Pro</span></div>
+          <h3>Monthly review and your year</h3>
+          <p>A calm look back at your month, and a page that shows your year so far.</p>
+        </a>
+        </div>
+      </details>
+    </section>
+    <section class="dashboard-card" id="convos-card">
+      <div class="dashboard-card-header">
+        <h2>Recent conversations</h2>
+        <a href="chat.html?new=1" class="btn btn-primary btn-sm">+ New</a>
+      </div>
+      <div id="conversation-list" class="conversation-list"></div>
+    </section>
+    <section class="dashboard-card checkin-card" id="checkin-card" style="display:none;">
+      <div class="dashboard-card-header">
+        <h2>Daily check-in</h2>
+        <div style="display:flex; align-items:center; gap:10px;">
+          <span class="streak-badge" id="streak-badge" style="display:none;"></span>
+          <span class="section-tag" style="margin:0;">Optional</span>
+        </div>
+      </div>
+      <p class="text-muted" style="margin-bottom:0;">One rating and one question, to help you notice how the relationship is actually going. Completely optional, skip it anytime. Nothing depends on it.</p>
       <div id="checkin-body"></div>
     </section>
+    <details class="dash-settings" id="dash-settings">
+      <summary><span>Account &amp; settings</span><small>Plan, emails, notifications, your data</small></summary>
+      <div class="dash-settings-body">
+    <section class="dashboard-card profile-card has-peek">
+      <img class="peek peek-dash" src="img/peek-flame.svg" alt="" width="84" height="109" />
+      <h1 id="profile-name">…</h1>
+      <p class="text-muted" id="profile-email"></p>
 
-    <section class="pulse-card" id="pulse-card" hidden>
-      <div class="pulse-top">
-        <div>
-          <span class="pulse-kicker">Connection pulse</span>
-          <h2 id="pulse-title">Your pulse</h2>
-          <p id="pulse-sub"></p>
+      <div class="profile-meta">
+        <div><span class="label">Plan</span><span id="profile-plan">…</span></div>
+        <div><span class="label">Member since</span><span id="profile-since">…</span></div>
+      </div>
+
+      <div class="usage-box" id="usage-box" style="display:none;">
+        <span class="label" id="usage-label">Today's AI messages (Free plan)</span>
+        <span id="usage-count">0 / 8</span>
+      </div>
+      <div class="usage-box" id="strong-usage-box" style="display:none;">
+        <span class="label" id="strong-usage-label">Advanced-model messages this month</span>
+        <span id="strong-usage-count">0 / 0</span>
+      </div>
+
+      <div class="billing-actions" id="billing-actions"></div>
+
+      <div class="email-prefs" id="email-prefs">
+        <span class="label">Email me</span>
+        <label class="email-pref-toggle">
+          <input type="checkbox" id="pref-checkin" checked />
+          Daily check-in reminders
+        </label>
+        <label class="email-pref-toggle">
+          <input type="checkbox" id="pref-digest" checked />
+          Weekly insights digest
+        </label>
+      </div>
+
+      <div class="email-prefs" id="push-prefs">
+        <span class="label">Browser notifications</span>
+        <button class="btn btn-ghost btn-sm" id="push-toggle-btn" type="button">Enable notifications</button>
+        <span class="text-muted" id="push-status" style="font-size:12.5px;"></span>
+      </div>
+    </section>
+    <section class="dashboard-card" id="memory-card" style="display:none;">
+      <div class="dashboard-card-header">
+        <h2>What RelationshipAI remembers</h2>
+      </div>
+      <p class="text-muted">Notes your coach keeps between conversations, so you don't have to explain everything again. They are private, only you can see them, and you can remove anything here.</p>
+      <div id="memory-body" class="memory-body"></div>
+    </section>
+    <section class="dashboard-card" id="invite-card">
+      <div class="dashboard-card-header">
+        <h2>Invite a friend or partner</h2>
+      </div>
+      <p class="text-muted">When someone you invite subscribes to a paid plan, you both get a month free.</p>
+      <div class="referral-box">
+        <span id="referral-link-text">Loading your invite link…</span>
+        <button class="btn btn-gradient btn-sm" id="copy-referral-btn" type="button">Copy link</button>
+      </div>
+      <p class="text-muted referral-stats" id="referral-stats" style="display:none;"></p>
+    </section>
+    <section class="dashboard-card" id="privacy-card">
+      <div class="dashboard-card-header">
+        <h2>Privacy &amp; your data</h2>
+      </div>
+      <p class="text-muted">Download everything RelationshipAI has stored about your account (your profile, partner profiles, and full conversation history) as a JSON file. See our <a href="privacy.html">privacy policy</a> for details on what's stored and why.</p>
+      <div class="referral-box">
+        <span>A complete copy of your account data</span>
+        <button class="btn btn-gradient btn-sm" id="export-data-btn" type="button">Download my data</button>
+      </div>
+    </section>
+    <section class="dashboard-card danger-zone" id="delete-card">
+      <div class="dashboard-card-header">
+        <h2>Delete account</h2>
+      </div>
+      <p class="text-muted">Permanently deletes your account, every conversation, partner profile, check-in, and shared link. This can't be undone. Download your data above first if you want to keep a copy.</p>
+      <button class="btn btn-danger btn-sm" id="delete-account-open-btn" type="button">Delete my account</button>
+
+      <div class="danger-zone-confirm" id="delete-account-confirm" style="display:none;">
+        <div class="form-error" id="delete-account-error" style="display:none;"></div>
+        <label for="delete-account-password">Enter your password to confirm (if you log in with an email code, type your email address)</label>
+        <input type="password" id="delete-account-password" autocomplete="off" />
+        <div class="danger-zone-actions">
+          <button class="btn btn-ghost btn-sm" id="delete-account-cancel-btn" type="button">Cancel</button>
+          <button class="btn btn-danger btn-sm" id="delete-account-confirm-btn" type="button">Yes, permanently delete my account</button>
         </div>
-        <div class="pulse-num" id="pulse-num" aria-hidden="true"></div>
-      </div>
-      <svg class="pulse-svg" id="pulse-svg" viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Your connection ratings over time"></svg>
-      <a href="my.html#pulse" class="pulse-more" id="pulse-cta">See your story together</a>
-    </section>
-
-    <section class="pro-show" id="pro-show" hidden>
-      <div class="pro-head">
-        <span class="pro-badge">Pro</span>
-        <h2>Go deeper with the full coach</h2>
-        <p>Free for 7 days. Cancel anytime during the trial and you pay nothing.</p>
-      </div>
-      <div class="pro-cards">
-        <article class="pro-card"><span class="pro-tag">Weekly focus <em>Example</em></span><p class="pro-ex">&ldquo;This week: ask one open question before you offer a solution.&rdquo;</p><small>One small thing to focus on, with why and when, plus ideas for little gestures and simple dates.</small></article>
-        <article class="pro-card"><span class="pro-tag">Insights <em>Example</em></span><p class="pro-ex">&ldquo;You both go quiet after an argument. Naming it first may help.&rdquo;</p><small>The patterns your coach notices across all your chats, in a short weekly summary.</small></article>
-        <article class="pro-card"><span class="pro-tag">Advanced AI</span><p class="pro-ex">Deeper, more nuanced replies.</p><small>Our strongest model for up to 300 messages a month. You choose per chat.</small></article>
-        <article class="pro-card"><span class="pro-tag">Unlimited Practice</span><p class="pro-ex">Rehearse with anyone: <span class="pro-who">your partner</span>, an ex, a parent, a boss.</p><small>Hard mode and a short talk plan before each rehearsal.</small></article>
-      </div>
-      <div class="pro-cta">
-        <button type="button" class="btn btn-gradient btn-lg" id="pro-trial">Start 7-day free trial</button>
-        <span>Cancel anytime during the trial and you pay nothing.</span>
       </div>
     </section>
-
-    <section class="trust-strip" id="trust-strip" aria-label="Privacy and safety">
-      <ul>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="3"/><path d="M8 11V8a4 4 0 018 0v3"/></svg><span><b>Private to you.</b> Your chats and notes are never shown to your partner.</span></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span><b>Never used to train AI.</b> Delete your data any time.</span></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 00-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 000-7.8z"/></svg><span><b>Coaching, not therapy.</b> In a crisis, <a href="https://findahelpline.com" target="_blank" rel="noopener">find a helpline near you</a>.</span></li>
-      </ul>
-    </section>
+        <div class="dash-logout"><button class="btn btn-ghost" id="logout-btn" type="button">Log out</button></div>
+      </div>
+    </details>
   </main>
 
   <script src="js/shared.js?v=24"></script>
-  <script src="js/shell.js?v=1"></script>
-  <script src="js/journey.js?v=1"></script>
   <script src="js/checkin.js?v=1"></script>
-  <script src="js/dnes.js?v=3"></script>
+  <script src="js/dashboard.js?v=26"></script>
 </body>
 </html>

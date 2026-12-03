@@ -14,58 +14,47 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css?v=65" />
-  <link rel="stylesheet" href="css/app-theme.css?v=25" />
-  <link rel="stylesheet" href="css/journey.css?v=2" />
-  <link rel="stylesheet" href="css/wow.css?v=3" />
-  <link rel="stylesheet" href="css/calm.css?v=1" />
-  <link rel="stylesheet" href="css/aurora.css?v=1" />
-  <link rel="stylesheet" href="css/quiz.css?v=2" />
-  <link rel="stylesheet" href="css/brand.css?v=2" />
+  <link rel="stylesheet" href="css/app-theme.css?v=24" />
   <script src="js/i18n.js?v=1"></script>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="62eda2bd-4092-439e-9668-755fa2ca5aea"></script>
 </head>
-<body class="welcome-body wz-body">
-  <div class="wz-bg" aria-hidden="true"><span class="wz-orb o1"></span><span class="wz-orb o2"></span><span class="wz-orb o3"></span></div>
+<body class="welcome-body">
 
-  <header class="wz-top">
-    <a href="dashboard.html" class="brand welcome-brand"><img class="brand-mark" src="logo-mark.svg" alt="" width="30" height="30" />Relationship<span>AI</span></a>
-    <div class="wz-progress" id="wz-progress" role="progressbar" aria-label="Quiz progress" aria-valuemin="1" aria-valuemax="8" aria-valuenow="1"><i id="wz-progress-bar"></i></div>
-    <a class="wz-skip" href="dashboard.html" id="wz-skip" data-umami-event="welcome-skip">Skip the quiz</a>
-  </header>
+  <main class="welcome-page">
+    <a href="dashboard.html" class="brand welcome-brand"><img class="brand-mark" src="logo-mark.svg" alt="" width="36" height="36" />Relationship<span>AI</span></a>
 
-  <main class="wz" id="wz">
+    <h1>Welcome<span id="welcome-name"></span>.</h1>
+    <p class="welcome-lead">What would help most right now? Pick one, you can try the others anytime.</p>
 
-    <section class="wz-step is-active" data-step="q" aria-live="polite">
-      <div id="qz-body"></div>
-    </section>
+    <div class="welcome-options">
+      <a class="welcome-opt" href="chat.html?new=1" data-umami-event="welcome-talk">
+        <span class="welcome-ph"><img src="img/welcome/talk.webp?v=2" alt="" width="700" height="1050" /></span>
+        <span class="welcome-txt"><b>Talk something through</b><small>Tell your coach what happened. You get calm, concrete advice.</small></span>
+      </a>
+      <a class="welcome-opt" href="chat.html?mode=practice" data-umami-event="welcome-practice">
+        <span class="welcome-ph"><img src="img/welcome/practice.webp?v=2" alt="" width="1200" height="800" /></span>
+        <span class="welcome-txt"><b>Prepare for a hard talk</b><small>Rehearse it first. The AI plays your partner, then gives you feedback.</small></span>
+      </a>
+      <a class="welcome-opt" href="message.html" data-umami-event="welcome-message">
+        <span class="welcome-ph"><img src="img/welcome/message.webp?v=2" alt="" width="700" height="1050" /></span>
+        <span class="welcome-txt"><b>Check a message</b><small>Paste a text before you send it and see how it may land.</small></span>
+      </a>
+    </div>
 
-    <section class="wz-step wz-build" data-step="build" aria-live="polite">
-      <div class="wz-orb-wrap" aria-hidden="true"><div class="orb is-thinking"><span class="orb-glow"></span><span class="orb-ripple"></span><span class="orb-core"><img src="logo-mark.svg" alt="" width="60" height="60"></span></div></div>
-      <h1 tabindex="-1">Putting your plan together</h1>
-      <ul class="wz-checks" id="wz-checks">
-        <li>Choosing your first steps</li>
-        <li>Setting up your private space</li>
-        <li>Getting your coach ready</li>
-      </ul>
-    </section>
-
-    <section class="wz-step wz-plan" data-step="plan" aria-labelledby="wz-hp">
-      <span class="wz-badge">Your starting plan</span>
-      <h1 id="wz-hp" tabindex="-1"></h1>
-      <p class="wz-lead" id="wz-plan-lead"></p>
-      <ol class="wz-plan-list" id="wz-plan-list"></ol>
-      <div class="wz-actions">
-        <a class="btn btn-gradient btn-lg" id="wz-go" href="chat.html?new=1">Start step 1</a>
-        <a class="wz-link" href="dashboard.html" id="wz-around" data-umami-event="welcome-around">Show me around instead</a>
-      </div>
-      <p class="wz-note">Free to start. No card needed.</p>
-    </section>
-
+    <a class="welcome-skip" href="dashboard.html" data-umami-event="welcome-skip">Just look around</a>
+    <p class="welcome-note">Private to you. Not a replacement for therapy.</p>
   </main>
 
   <script src="js/shared.js?v=24"></script>
-  <script src="js/journey.js?v=1"></script>
-  <script src="js/onboarding.js?v=2"></script>
+  <script>
+    requireAuth();
+    try {
+      var u = getUser();
+      var first = u && u.name ? String(u.name).trim().split(/\s+/)[0] : "";
+      var local = u && u.email ? String(u.email).split("@")[0].toLowerCase() : "";
+      if (first && first.toLowerCase() !== local) document.getElementById("welcome-name").textContent = ", " + first;
+    } catch (e) {}
+  </script>
   <script>
     /* count a finished sign-up once per browser session (Umami: "register-success") */
     window.addEventListener("load", function () {
