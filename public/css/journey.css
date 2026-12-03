@@ -6,9 +6,9 @@
    cards are warm white, pastel only as small accents.
    ========================================================================== */
 :root {
-  --card: #fffef8;
-  --card-line: rgba(51, 51, 51, 0.09);
-  --card-shadow: 0 1px 0 rgba(51, 51, 51, 0.03), 0 22px 44px -34px rgba(51, 51, 51, 0.4);
+  --card: #fffaf4;
+  --card-line: rgba(59, 34, 24, 0.09);
+  --card-shadow: 0 1px 0 rgba(59, 34, 24, 0.03), 0 22px 44px -34px rgba(59, 34, 24, 0.4);
 }
 
 /* ---------- navigation: two dropdown groups ---------- */
@@ -43,13 +43,13 @@
 
 /* ---------- Home hero: a calm card, one big action ---------- */
 .dash-hero { background: var(--card); border: 1px solid var(--card-line); box-shadow: var(--card-shadow); }
-.dash-hero::after { background: radial-gradient(circle at 30% 30%, rgba(51, 51, 51, 0.42), rgba(51, 51, 51, 0) 70%); width: 340px; height: 340px; right: -90px; top: -110px; }
+.dash-hero::after { background: radial-gradient(circle at 30% 30%, rgba(245, 143, 171, 0.42), rgba(245, 143, 171, 0) 70%); width: 340px; height: 340px; right: -90px; top: -110px; }
 .dash-hero h1 { max-width: 620px; }
 .dash-lead { position: relative; max-width: 560px; margin: 0 0 22px; font-size: 17px; color: var(--text-muted); }
 .dash-actions { position: relative; display: flex; align-items: center; flex-wrap: wrap; gap: 14px 22px; }
 .dash-secondary { color: var(--cocoa); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; font-size: 15px; }
 .dash-secondary[hidden] { display: none; }
-.dash-hero[data-state="planned"] { background: linear-gradient(135deg, #fffef8 0%, #fde7ee 100%); }
+.dash-hero[data-state="planned"] { background: linear-gradient(135deg, #fffaf4 0%, #fde7ee 100%); }
 .dash-meta:empty { display: none; }
 
 /* ---------- plan a talk ---------- */
