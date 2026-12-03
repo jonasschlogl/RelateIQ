@@ -68,3 +68,16 @@
   .chat-topbar .sos-btn.sos-mini::after { content: "SOS"; font-size: 12px; }
 }
 @media (max-width: 420px) { .site-nav-app .brand { font-size: 18px; } }
+
+/* sub-page tab bars (Patterns / Monthly review / Therapist pack): wrap on phones instead of scrolling sideways */
+@media (max-width: 640px) {
+  .pb-tabs { flex-wrap: wrap !important; justify-content: center; overflow: visible !important; gap: 8px !important; }
+  .pb-tabs a { white-space: normal; text-align: center; padding: 9px 14px; font-size: 14px; }
+}
+/* message check: breathing room between the form and the three steps */
+.mc-steps { margin-top: 18px; }
+/* very narrow phones: keep the logo mark, drop the wordmark so it never sits under the SOS button */
+@media (max-width: 360px) {
+  .site-nav-app .brand { font-size: 0; }
+  .site-nav-app .brand img { margin: 0 !important; }
+}

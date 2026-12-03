@@ -32,7 +32,7 @@ function renderYear() {
   const d = yearData;
   if (!d.recap) {
     el.innerHTML = `<section class="dashboard-card rv-card yr-card">
-      <p class="rv-month">${d.year} so far</p>
+      <p class="rv-month">${d.year || new Date().getFullYear()} so far</p>
       <h2 class="rv-headline">Your year, in one page</h2>
       <p class="text-muted">${d.ready ? "I'll bring your months together: what changed, what worked, and what to carry forward." : "Once you've had a few more weeks of chats and check-ins, I can write your year so far."}</p>
       <div class="yr-actions"><button type="button" class="btn btn-gradient" id="yr-make" ${d.ready ? "" : "disabled"}>Write my year so far</button><span class="text-muted" id="yr-msg"></span></div>
@@ -52,7 +52,7 @@ function renderYear() {
         .join("")}</div>`
     : "";
   const score = st.averageScore != null ? `<div class="rv-score"><span class="rv-score-num">${st.averageScore}</span><span class="rv-score-of">/10 average connection</span>${st.firstAvg != null ? `<span class="rv-score-sub">${st.firstAvg} early in the year, ${st.lastAvg} lately</span>` : ""}</div>` : "";
-  let html = `<p class="rv-month">${d.year} so far</p>`;
+  let html = `<p class="rv-month">${d.year || new Date().getFullYear()} so far</p>`;
   if (r.headline) html += `<h2 class="rv-headline">${escapeHtml(r.headline)}</h2>`;
   html += `<div class="rv-chips">${chips.map((c) => `<span class="rv-chip">${escapeHtml(c)}</span>`).join("")}</div>${score}${bars}`;
   if (r.chapters && r.chapters.length) html += `<h3 class="rv-h">The chapters</h3>` + r.chapters.map((c) => `<div class="rv-theme"><strong>${escapeHtml(c.title)}</strong><p>${escapeHtml(c.description)}</p></div>`).join("");

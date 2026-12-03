@@ -1,7 +1,10 @@
 /* Three places: Today, Coach (chat additions), Us. Loaded after shell.css. */
 
 /* ====================== TODAY ====================== */
-main.today { max-width: 780px; margin: 0 auto; padding: 18px 18px 70px; }
+main.today { max-width: 780px; margin: 0 auto; padding: 18px 18px 70px; display: flex; flex-direction: column; align-items: stretch; gap: 20px; }
+/* the old calm skin zeroes every child margin (.dash-simple > *), so spacing comes from the gap above */
+main.today > .today-hello { padding: 0 6px; margin: 0 0 -8px !important; }
+main.today > .plan-talk { margin: -6px 0 0 !important; }
 .today-hello { margin: 10px 6px 14px; font-weight: 700; font-size: 15.5px; color: var(--ink); display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
 .today-hello small { font-weight: 500; color: var(--text-muted); font-size: 13.5px; }
 .today-banner { margin: 0 0 14px; }
@@ -221,3 +224,11 @@ html.dq-lock { overflow: hidden; }
 .dq-close { display: block; margin: 14px auto 0; background: none; border: 0; padding: 6px 12px; font: inherit; font-size: 14px; font-weight: 600; color: rgba(59, 34, 24, 0.7); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 @media (max-width: 640px) { .dq-modal { align-items: flex-end; padding: 10px; } .dq-sheet { max-height: calc(100vh - 20px); padding: 22px 20px 14px; } }
 @media (prefers-reduced-motion: reduce) { .dq-modal, .dq-sheet { transition: none; } }
+
+
+/* Us: the memory card matches the other sections (same padding, radius and heading size) */
+.us .dashboard-card#memory-card { padding: 26px 26px 24px; border-radius: 32px; background: var(--glass); border: 1px solid var(--glass-line); box-shadow: var(--shadow-glass); backdrop-filter: var(--blur); -webkit-backdrop-filter: var(--blur); }
+.us #memory-card .dashboard-card-header { margin-bottom: 8px; }
+.us #memory-card .dashboard-card-header h2 { margin: 0; font-size: clamp(22px, 3vw, 28px); letter-spacing: -0.03em; }
+.us #memory-card > p.text-muted { font-size: 15px; line-height: 1.5; margin: 0 0 14px; }
+.us-tile b span { display: inline; margin: 0; padding: 0; font: inherit; color: inherit; }

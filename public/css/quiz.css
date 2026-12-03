@@ -45,6 +45,6 @@
   .qz-opt { padding: 16px 16px; }
   .qz-actions { flex-direction: column; gap: 12px; }
   .qz-actions .btn { width: 100%; justify-content: center; }
-  .wz-top { grid-template-columns: auto 1fr auto !important; gap: 10px !important; padding: 14px 76px 14px 14px !important; }
+  .wz-top { grid-template-columns: auto 1fr auto !important; gap: 10px !important; padding: 14px 98px 14px 14px !important; }
   .wz-skip { font-size: 13px; }
 }
