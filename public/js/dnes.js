@@ -71,6 +71,7 @@
     var out = [];
     var who = c.partnerName || "your partner";
     var Who = cap(who);
+    var withW = c.solo ? "" : " with " + who;
     var now = Date.now();
 
     if (c.planned && now <= c.planned.ts) {
@@ -139,7 +140,7 @@
         title: "Look back on your week" + (c.partnerName ? " with " + c.partnerName : "") + "?",
         lead: "Five minutes to see what worked, what didn't, and what to carry into Monday.",
         why: "Part of your weekly rhythm.",
-        cta: "Look back", href: startHref("Let's look back on this week with " + who + ". What went well, and what should I do differently? "),
+        cta: "Look back", href: startHref("Let's look back on this week" + withW + ". What went well, and what should I do differently? "),
         mark: "review",
       });
     }
@@ -147,9 +148,9 @@
       out.push({
         id: "plan", kicker: "New week",
         title: "Choose one small thing for this week.",
-        lead: "One thing to try with " + who + ". Your coach will help you pick it and check in later.",
+        lead: (c.solo ? "One small thing to work on." : "One thing to try with " + who + ".") + " Your coach will help you pick it and check in later.",
         why: "Part of your weekly rhythm.",
-        cta: "Plan my week", href: startHref("Help me choose one small thing to focus on with " + who + " this week. "),
+        cta: "Plan my week", href: startHref("Help me choose one small thing to focus on" + withW + " this week. "),
         mark: "plan",
       });
     }
@@ -197,16 +198,16 @@
       out.push({
         id: "plan", kicker: "This week",
         title: "Choose one small thing for this week.",
-        lead: "One thing to try with " + who + ". Your coach will help you pick it.",
+        lead: (c.solo ? "One small thing to work on." : "One thing to try with " + who + ".") + " Your coach will help you pick it.",
         why: "Part of your weekly rhythm.",
-        cta: "Plan my week", href: startHref("Help me choose one small thing to focus on with " + who + " this week. "),
+        cta: "Plan my week", href: startHref("Help me choose one small thing to focus on" + withW + " this week. "),
         mark: "plan",
       });
     }
 
     out.push({
       id: "talk", kicker: "Today",
-      title: c.real.length ? "How are things between you and " + who + "?" : "What's on your mind?",
+      title: c.real.length ? (c.solo ? "How are you doing today?" : "How are things between you and " + who + "?") : "What's on your mind?",
       lead: "A minute is enough. Say what's on your mind and your coach takes it from there.",
       why: "",
       cta: "Start a conversation", href: "chat.html?new=1",
@@ -272,7 +273,7 @@
   }
 
   // ---------- quick ask + situations (the shortest path to a conversation)
-  function renderAsk(partnerName) {
+  function renderAsk(partnerName, solo) {
     var form = $("space-ask");
     if (form) {
       form.addEventListener("submit", function (e) {
@@ -285,7 +286,12 @@
     var sits = $("space-sits");
     if (sits) {
       var w = partnerName || "my partner";
-      var list = [
+      var list = solo ? [
+        ["I miss my ex", startHref("I can't stop thinking about my ex. ")],
+        ["Dating feels confusing", startHref("Dating feels confusing right now. ")],
+        ["Same pattern again", startHref("I keep repeating the same pattern in relationships. ")],
+        ["A message I might regret", "message.html"],
+      ] : [
         ["Gone quiet", startHref(cap(w) + " has gone quiet. ")],
         ["Same argument again", startHref("We keep having the same argument. ")],
         ["Something hard to say", startHref("I need to say something hard to " + w + ". ")],
@@ -301,6 +307,7 @@
     var host = $("rhythm");
     if (!host) return;
     var who = c.partnerName || "your partner";
+    var withW = c.solo ? "" : " with " + who;
     var today = new Date(); today.setHours(12, 0, 0, 0);
     var dow = today.getDay();
     var monday = new Date(today); monday.setDate(monday.getDate() - ((dow + 6) % 7));
@@ -321,14 +328,14 @@
     }
     var html = "";
     html += step("rh-plan", planDone ? "is-done" : early ? "is-now" : "", "Start of the week", "Plan",
-      "<p>" + (planDone ? "One small thing chosen. Ask your coach how it's going anytime." : "Choose one small thing to try with " + R.esc(who) + ".") + "</p>",
-      planDone ? "" : '<a class="rh-link" href="' + startHref("Help me choose one small thing to focus on with " + who + " this week. ") + '" data-rh="plan">Plan my week</a>');
+      "<p>" + (planDone ? "One small thing chosen. Ask your coach how it's going anytime." : (c.solo ? "Choose one small thing to work on." : "Choose one small thing to try with " + R.esc(who) + ".")) + "</p>",
+      planDone ? "" : '<a class="rh-link" href="' + startHref("Help me choose one small thing to focus on" + withW + " this week. ") + '" data-rh="plan">Plan my week</a>');
     html += step("rh-daily", c.ci.doneToday ? "is-done" : "", "Every day", "Check in",
       '<div class="rh-dots" aria-label="' + count + ' of 7 days checked in">' + dots + "</div><p>" + (c.ci.doneToday ? (c.ci.streak > 1 ? "<b>" + c.ci.streak + "-day streak.</b> See you tomorrow." : "Done for today. Nice work noticing.") : c.ci.streak > 0 ? "Your " + c.ci.streak + "-day streak is waiting." : "One rating and one question, once a day.") + "</p>",
       c.ci.doneToday ? "" : '<a class="rh-link" href="#checkin-card" data-rh="daily">Check in</a>');
     html += step("rh-review", revDone ? "is-done" : sunday ? "is-now" : "", "End of the week", "Look back",
       "<p>" + (revDone ? "Looked back. Carry one thing into Monday." : "Five minutes to see what worked and what to carry into Monday.") + "</p>",
-      revDone ? "" : '<a class="rh-link' + (sunday ? "" : " is-soft") + '" href="' + startHref("Let's look back on this week with " + who + ". What went well, and what should I do differently? ") + '" data-rh="review">Look back</a>');
+      revDone ? "" : '<a class="rh-link' + (sunday ? "" : " is-soft") + '" href="' + startHref("Let's look back on this week" + withW + ". What went well, and what should I do differently? ") + '" data-rh="review">Look back</a>');
     host.querySelector(".rh-steps").innerHTML = html;
     var range = $("rh-range");
     if (range) {
@@ -354,7 +361,7 @@
   // ---------- connection pulse: the daily ratings as one calm line
   function renderPulse(ci) {
     var card = $("pulse-card");
-    if (!card) return;
+    if (!card || !ci.entries.length) return;
     var list = ci.entries.filter(function (e) { return isFinite(Number(e.score)); }).slice(-21);
     var svg = $("pulse-svg");
     var W = 600, H = 120, padX = 14, padY = 16;
@@ -397,12 +404,11 @@
   }
 
   // ---------- daily check-in, inline (same form as the Daily page)
+  var ciReady = Promise.resolve(false);
   function loadCheckin() {
     var card = $("checkin-card");
     if (!card || typeof mountCheckin !== "function") return;
-    mountCheckin({ body: $("checkin-body"), streak: $("streak-badge") })
-      .then(function (ok) { card.style.display = ok ? "block" : "none"; })
-      .catch(function () { card.style.display = "none"; });
+    ciReady = mountCheckin({ body: $("checkin-body"), streak: $("streak-badge") }).then(function (ok) { return !!ok; }).catch(function () { return false; });
   }
 
   function run(me, convs, checkins, playbook, partners, mem) {
@@ -421,6 +427,8 @@
       coachN: real.filter(function (x) { return (x.mode || "coach") === "coach"; }).length,
       practiceN: real.filter(function (x) { return x.mode === "practice"; }).length,
       planned: state.planned && state.planned.ts ? state.planned : null,
+      profile: me && me.profile ? me.profile : null,
+      solo: !!(me && me.profile && (me.profile.status === "single" || me.profile.status === "separated")),
       age: me && me.createdAt ? (now - new Date(me.createdAt).getTime()) / DAY : 0,
     };
     ctxRef = c;
@@ -450,12 +458,12 @@
     });
 
     renderRemember(mem, partners, state, real.length > 0);
-    renderAsk(partnerName);
+    renderAsk(partnerName, c.solo);
 
     // plan a talk (only when nothing is planned yet)
     var planEl = $("plan-talk");
     if (planEl) {
-      planEl.hidden = !!(c.planned && now - c.planned.ts < 3 * DAY) || !real.length;
+      planEl.hidden = !!(c.planned && now - c.planned.ts < 3 * DAY) || !real.length || c.solo;
       planEl.addEventListener("click", function (e) {
         var b = e.target.closest && e.target.closest("[data-when]");
         if (!b) return;
@@ -466,6 +474,11 @@
     }
 
     if (real.length) { try { renderRhythm(c); } catch (e) { console.error(e); } }
+    // the check-in form only appears when it is useful: after a first conversation, until today's is done
+    ciReady.then(function (ok) {
+      var card = $("checkin-card");
+      if (card) card.style.display = ok && real.length && !ci.doneToday ? "block" : "none";
+    });
     try { renderPulse(ci); } catch (e) { console.error(e); }
 
     // Pro: only for the free plan, only after a first real conversation
@@ -500,7 +513,20 @@
     setTimeout(function () { els.forEach(function (e) { e.classList.add("in"); }); }, 2800);
   }
 
+  // The optional quiz opens right after sign-in, once. Answering or skipping (here or on another device) ends it.
+  function quizGate(me) {
+    var flag = "";
+    try { flag = localStorage.getItem("rai_quiz_v1") || ""; } catch (e) { /* ignore */ }
+    if (me && me.profile && me.profile.state) {
+      try { localStorage.setItem("rai_quiz_v1", me.profile.state === "done" ? "done" : "skip"); } catch (e) { /* ignore */ }
+      return false;
+    }
+    if (flag || !me || new URLSearchParams(location.search).get("upgraded") === "1") return false;
+    return true;
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
+    setTimeout(function () { document.documentElement.classList.remove("quiz-pending"); }, 3500);
     if (typeof requireAuth === "function") requireAuth();
     if (typeof authFetch !== "function" || !$("home-hero")) return;
     if (new URLSearchParams(location.search).get("upgraded") === "1") {
@@ -521,6 +547,8 @@
       json(authFetch("/api/memory")),
     ]).then(function (r) {
       var me = r[0];
+      if (quizGate(me)) { location.replace("welcome.html?from=login"); return; }
+      document.documentElement.classList.remove("quiz-pending");
       if (me) {
         var hn = $("hero-name");
         if (hn) hn.textContent = (me.name || "").trim().split(/\s+/)[0] || "there";

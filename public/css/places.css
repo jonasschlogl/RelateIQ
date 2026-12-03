@@ -190,3 +190,20 @@ main.today { max-width: 780px; margin: 0 auto; padding: 18px 18px 70px; }
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 19V5M5 12l7-7 7 7'/%3E%3C/svg%3E"), linear-gradient(135deg, var(--coral-a), var(--coral-b)) !important;
   background-repeat: no-repeat !important; background-position: center !important; background-size: 22px, cover !important; background-color: transparent !important;
 }
+
+/* until we know whether the quiz opens, show nothing (no flash of Today) */
+html.quiz-pending main.today { visibility: hidden; }
+
+/* Us: About you + a calm empty state for people who have not talked yet */
+.us-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.us-chips span { padding: 8px 14px; border-radius: 999px; background: #fff; border: 1px solid rgba(224, 87, 122, 0.16); font-size: 14px; color: var(--ink); }
+.us-about-foot { margin: 14px 0 0; font-size: 13px; color: var(--text-muted); }
+.us-link { background: none; border: 0; padding: 0; font: inherit; font-weight: 700; color: var(--sos); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.us-about-cta { margin-top: 14px; }
+.us-fresh-note { text-align: center; padding: 34px 26px; }
+.us-fresh-note[hidden] { display: none; }
+.us-fresh-note h2 { margin: 0 0 8px; font-size: clamp(22px, 3vw, 28px); letter-spacing: -0.03em; }
+.us-fresh-note p { margin: 0 auto 18px; max-width: 440px; color: var(--text-muted); font-size: 15.5px; line-height: 1.5; }
+.us-fresh #patterns, .us-fresh #pulse-card, .us-fresh #playbook, .us-fresh #history, .us-fresh #share,
+.us-fresh #memory-card, .us-fresh .us-stats, .us-fresh .us-tabs a[data-t="memory"], .us-fresh .us-tabs a[data-t="patterns"],
+.us-fresh .us-tabs a[data-t="playbook"], .us-fresh .us-tabs a[data-t="pulse"], .us-fresh .us-tabs a[data-t="history"], .us-fresh .us-tabs a[data-t="share"] { display: none !important; }

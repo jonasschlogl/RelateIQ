@@ -114,6 +114,46 @@
     host.innerHTML = html;
   }
 
+  var LABEL = {
+    status: { together: "In a relationship", married: "Married or engaged", complicated: "It\u2019s complicated", separated: "Recently separated", single: "Single" },
+    length: { dating: "Just started dating", under1: "Together under a year", "1to5": "Together 1 to 5 years", over5: "Together over 5 years" },
+    shape: { cohabit: "Live together", distance: "Long distance", kids: "Have children", change: "Big life change lately" },
+    style: { withdraw: "Goes quiet when tense", pursue: "Wants to talk right away", fix: "Tries to fix it right away", avoid: "Avoids the topic", depends: "Reacts differently by day" },
+    goal: { understand: "Wants to understand what is going on", stop: "Wants the same fights to stop", say: "Wants to know what to say", decide: "Thinking through a decision", closer: "Wants to feel close again", heal: "Wants to heal and move forward", dating: "Wants to feel clear about dating" },
+    gender: { woman: "Woman", man: "Man", nonbinary: "Non-binary" },
+    pronouns: { she: "she/her", he: "he/him", they: "they/them" },
+  };
+  function aboutChips(p) {
+    var out = [];
+    if (p.status && LABEL.status[p.status]) out.push(LABEL.status[p.status]);
+    if (p.partnerName) out.push("With " + p.partnerName + (LABEL.pronouns[p.partnerPronouns] ? " (" + LABEL.pronouns[p.partnerPronouns] + ")" : ""));
+    if (p.length && LABEL.length[p.length]) out.push(LABEL.length[p.length]);
+    (p.shape || []).forEach(function (k) { if (LABEL.shape[k]) out.push(LABEL.shape[k]); });
+    var me = [LABEL.gender[p.gender], p.age].filter(Boolean).join(", ");
+    if (me) out.push(me);
+    if (p.style && LABEL.style[p.style]) out.push(LABEL.style[p.style]);
+    if (p.goal && LABEL.goal[p.goal]) out.push(LABEL.goal[p.goal]);
+    return out;
+  }
+  function renderAbout(profile) {
+    var host = $("us-about");
+    var chips = profile ? aboutChips(profile) : [];
+    if (!chips.length) {
+      host.innerHTML = '<p class="us-empty">Tell your coach a little about you and your situation, so the advice fits from the very first message. One minute, and every question can be skipped.</p><a class="btn btn-gradient btn-sm us-about-cta" href="welcome.html?edit=1">Answer a few questions</a>';
+      $("about-edit").hidden = true;
+      return;
+    }
+    $("about-edit").hidden = false;
+    host.innerHTML = '<div class="us-chips" data-no-i18n>' + chips.map(function (c) { return "<span>" + R.esc(c) + "</span>"; }).join("") + '</div><p class="us-about-foot">Your coach uses this quietly. Nothing here is ever shown to your partner. <button type="button" class="us-link" id="about-clear">Delete my answers</button></p>';
+    $("about-clear").addEventListener("click", function () {
+      if (!window.confirm("Delete all your answers? Your coach will no longer use them.")) return;
+      authFetch("/api/me/profile", { method: "POST", body: JSON.stringify({ clear: true }) }).then(function () {
+        try { localStorage.setItem("rai_quiz_v1", "skip"); } catch (e) { /* ignore */ }
+        renderAbout(null);
+      }).catch(function () { /* ignore */ });
+    });
+  }
+
   function softLocks(coachN) {
     document.querySelectorAll("[data-need]").forEach(function (card) {
       var need = Number(card.getAttribute("data-need"));
@@ -156,6 +196,12 @@
       var coachN = real.filter(function (c) { return (c.mode || "coach") === "coach"; }).length;
       var name = "";
       try { name = renderHero(r[0], r[4], r[5], real.length, r[2]); } catch (e) { console.error(e); }
+      try { renderAbout(r[0] && r[0].profile); } catch (e) { console.error(e); }
+      var memTotal = 0;
+      if (r[5] && r[5].sections) Object.keys(r[5].sections).forEach(function (k) { memTotal += (r[5].sections[k] || []).length; });
+      var fresh = !real.length && !memTotal;
+      $("us-page").classList.toggle("us-fresh", fresh);
+      $("us-fresh").hidden = !fresh;
       try { renderPatterns(r[5], name); } catch (e) { console.error(e); }
       try { renderPulse(r[2]); } catch (e) { console.error(e); }
       try { renderPlaybook(r[3]); } catch (e) { console.error(e); }

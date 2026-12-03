@@ -932,6 +932,97 @@ function quizProfileBlock(user) {
   return `\n\nBefore signing up, this person took short self-reflection quizzes on our website. Their results, as a gentle starting hint about how they tend to feel and react (self-reported in two minutes, not a diagnosis):\n${lines.join("\n")}\nUse it quietly to pitch your advice at the right level from the first message (for example, offer calming and checking-the-facts tools to someone who overthinks, or direct and clear wording to someone who avoids). Never announce or recite the result, never label them with it, and drop it as soon as what they tell you says otherwise.`;
 }
 
+// ---------------------------------------------------------------------------
+// Life profile: what the person chose to tell us in the optional first-run quiz.
+// Self-reported, every field optional, allowlisted values only (free text is just the
+// partner's first name). Used to tailor coaching; the person can edit or delete it.
+// Partner gender is deliberately NOT collected, only how the user refers to their partner.
+// ---------------------------------------------------------------------------
+const LIFE_ENUMS = {
+  status: ["together", "married", "complicated", "separated", "single"],
+  partnerPronouns: ["she", "he", "they", "name"],
+  length: ["dating", "under1", "1to5", "over5"],
+  gender: ["woman", "man", "nonbinary", "private"],
+  age: ["18-24", "25-34", "35-44", "45-54", "55+"],
+  style: ["withdraw", "pursue", "fix", "avoid", "depends"],
+  goal: ["understand", "stop", "say", "decide", "closer", "heal", "dating"],
+  sit: ["quiet", "argument", "hardtalk", "message", "fight", "other", "ex", "dating", "pattern"],
+  state: ["done", "skipped", "partial"],
+};
+const LIFE_SHAPE = ["cohabit", "distance", "kids", "change"];
+
+function sanitizeLifeProfile(body, current) {
+  const b = body && typeof body === "object" ? body : {};
+  const next = current && typeof current === "object" ? { ...current } : {};
+  for (const [key, allowed] of Object.entries(LIFE_ENUMS)) {
+    if (!(key in b)) continue;
+    const v = b[key];
+    if (v === null || v === "") delete next[key];
+    else if (typeof v === "string" && allowed.includes(v)) next[key] = v;
+  }
+  if ("shape" in b) {
+    const arr = Array.isArray(b.shape) ? [...new Set(b.shape.filter((x) => LIFE_SHAPE.includes(x)))] : [];
+    if (arr.length) next.shape = arr;
+    else delete next.shape;
+  }
+  if ("partnerName" in b) {
+    const n = typeof b.partnerName === "string" ? b.partnerName.replace(/[^\p{L}\p{M}0-9 '’.\-]/gu, "").replace(/\s+/g, " ").trim().slice(0, 40) : "";
+    if (n) next.partnerName = n;
+    else delete next.partnerName;
+  }
+  next.at = new Date().toISOString();
+  return next;
+}
+
+function lifeProfileBlock(user) {
+  const p = user && user.lifeProfile;
+  if (!p || typeof p !== "object") return "";
+  const L = [];
+  const status = {
+    together: "They are in a relationship.",
+    married: "They are married or engaged.",
+    complicated: "They describe their relationship status as complicated.",
+    separated: "They have recently separated from a partner.",
+    single: "They are single.",
+  }[p.status];
+  if (status) L.push(status);
+  if (p.partnerName) L.push(`Their partner is called ${p.partnerName}.`);
+  const pron = {
+    she: "They refer to their partner as she/her.",
+    he: "They refer to their partner as he/him.",
+    they: "They refer to their partner as they/them.",
+    name: "They would rather you use their partner's name than pronouns.",
+  }[p.partnerPronouns];
+  if (pron) L.push(pron);
+  const len = { dating: "just started dating", under1: "under a year", "1to5": "one to five years", over5: "over five years" }[p.length];
+  if (len) L.push(`Time together: ${len}.`);
+  const shape = (p.shape || []).map((k) => ({ cohabit: "they live together", distance: "it is a long-distance relationship", kids: "they have children together", change: "they are going through a big life change right now" }[k])).filter(Boolean);
+  if (shape.length) L.push(`Their situation: ${shape.join("; ")}.`);
+  const gender = { woman: "a woman", man: "a man", nonbinary: "non-binary" }[p.gender];
+  if (gender) L.push(`They describe themselves as ${gender}.`);
+  if (p.age) L.push(`Age range: ${p.age}.`);
+  const style = {
+    withdraw: "go quiet and pull back",
+    pursue: "get upset quickly and want to talk it through right away",
+    fix: "try to fix it immediately",
+    avoid: "avoid the topic",
+    depends: "react differently depending on the day",
+  }[p.style];
+  if (style) L.push(`When things get tense they say they usually ${style}.`);
+  const goal = {
+    understand: "understand what is really going on",
+    stop: "stop the same fights from repeating",
+    say: "know what to say",
+    decide: "think clearly about a decision",
+    closer: "feel closer again",
+    heal: "heal after a breakup",
+    dating: "understand dating and what they want",
+  }[p.goal];
+  if (goal) L.push(`What would help them most: ${goal}.`);
+  if (!L.length) return "";
+  return `\n\nWHAT THE USER CHOSE TO TELL US ABOUT THEMSELVES (optional, self-reported, possibly incomplete or out of date). ${L.join(" ")}\nUse this quietly so the advice fits their real situation. Anything they say in the conversation overrides it. Never recite this back as a list, never mention a quiz or a profile, and never assume traits from gender or age: use gender only for correct grammar in gendered languages and for relevance. If their partner's pronouns are not given above, still do not guess them.`;
+}
+
 function buildCoachSystemPrompt(user, partner, recentCheckinContext, playbookContext, pastChatsContext) {
   const styleKey = user?.attachmentStyle;
   const style = styleKey ? ATTACHMENT_STYLES[styleKey] : null;
@@ -947,6 +1038,8 @@ function buildCoachSystemPrompt(user, partner, recentCheckinContext, playbookCon
   // hint about their pattern, never a diagnosis. Replaced by real conversation.
   const quizBlock = quizProfileBlock(user);
   if (quizBlock) prompt += quizBlock;
+  const lifeBlock = lifeProfileBlock(user);
+  if (lifeBlock) prompt += lifeBlock;
   if (memory) {
     prompt += `\n\nWhat RelationshipAI has noticed across this user's past Coach Chat conversations, as recurring themes/patterns (not a transcript (a standing summary, refreshed periodically):\n${memory}\nUse this quietly to keep continuity) so they don't have to re-explain context they've already given, and so you can gently notice if the same pattern is resurfacing, but never quote it back verbatim, recite it as a diagnosis, or make them feel monitored. The same limits as for earlier conversations apply: it is background, never today's fact, and one old mention is not a pattern or an ongoing emergency. It counts toward knowing enough: whatever it already tells you about their relationship, their history, their patterns, what they tried and how they like to be helped, you do not ask again. Ask only about what is missing, and use it to judge whether you are in the understanding stage or ready to give real guidance. If today's conversation doesn't match it, trust what they're telling you now over this summary.\n\nIf the note above includes a line starting "Open thread:" or "Most recent suggestion:", that's something in motion (often a concrete thing you told this user to try) and they haven't confirmed how it went. A real coach remembers that and checks in, but only once and only when it fits: if this is a new conversation or very early in one, and what the user brings up now touches the same thing, ask about it briefly, like picking up a thread ("did you end up bringing that up with her?"), after you have answered what they just wrote. If their message is about something else, or they have already addressed it, leave it alone. Never make the check-in the whole reply, and never ask about it twice in the same conversation.`;
   }
@@ -1986,6 +2079,7 @@ function publicUser(user) {
     usage: user.usage,
     usageLimit: FREE_DAILY_LIMIT,
     attachmentStyle: user.attachmentStyle || null,
+    profile: user.lifeProfile || null,
     hasBilling: !!user.stripeCustomerId,
     subscriptionStatus: user.subscriptionStatus || null,
     trialEligible: !user.trialUsedAt && !user.stripeSubscriptionId,
@@ -3494,6 +3588,7 @@ app.get("/api/me/export", authMiddleware, (req, res) => {
       plan: user.plan,
       createdAt: user.createdAt,
       attachmentStyle: user.attachmentStyle || null,
+      lifeProfile: user.lifeProfile || null,
     },
     relationshipMemory: user.relationshipMemory || null,
     relationshipMemoryUpdatedAt: user.relationshipMemoryAt || null,
@@ -3703,12 +3798,35 @@ app.post("/api/me/onboarding-context", authMiddleware, (req, res) => {
   }
 });
 
+// The optional first-run quiz (and "edit my answers" in the Us page). Partial updates are fine:
+// every call merges allowlisted fields; null clears one field; {clear:true} deletes everything.
+app.post("/api/me/profile", authMiddleware, (req, res) => {
+  try {
+    const b = req.body || {};
+    const user = req.user;
+    if (b.clear === true) {
+      delete user.lifeProfile;
+      saveUser(user);
+      track("profile_cleared", user.id);
+      return res.json({ ok: true, profile: null });
+    }
+    user.lifeProfile = sanitizeLifeProfile(b, user.lifeProfile);
+    saveUser(user);
+    if (b.state === "done") track("profile_saved", user.id, { status: user.lifeProfile.status || "none" });
+    res.json({ ok: true, profile: user.lifeProfile });
+  } catch (err) {
+    console.error("Life profile error:", err);
+    res.status(500).json({ error: "Something went wrong." });
+  }
+});
+
 // Anonymous event beacon from public pages and paywall prompts. Whitelisted names only.
 const PUBLIC_EVENTS = new Set(["try_view", "try_cta_click", "paywall_view", "pricing_view", "register_view",
   // in-app journey (home, first week, next steps): see public/js/journey.js and home.js
   "home_view", "home_action", "plan_talk", "firstweek_view", "firstweek_step", "firstweek_skip", "next_step_click", "second_feature", "unlock_card_view",
   "onboard_step", "onboard_done", "onboard_start", "pro_showcase_view", "pro_showcase_click", "space_ask", "space_situation",
-  "plan_week", "week_review", "rhythm_click", "today_else", "sos_click", "tools_menu_open", "tool_menu_click", "tool_card_view", "tool_card_click", "tool_card_dismiss"]);
+  "plan_week", "week_review", "rhythm_click", "today_else", "sos_click", "tools_menu_open", "tool_menu_click", "tool_card_view", "tool_card_click", "tool_card_dismiss",
+  "quiz_open", "quiz_skip_step", "quiz_skip_all", "quiz_done", "quiz_edit"]);
 app.post("/api/events", (req, res) => {
   const b = req.body || {};
   const name = String(b.name || "");
