@@ -122,6 +122,35 @@
     requestAnimationFrame(function () { requestAnimationFrame(function () { fg.style.strokeDashoffset = off; }); });
   }
 
+  // ---------- daily ritual: last 7 days + streak, with a soft "relight" state (never guilt)
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function ymd(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
+  function renderWeek(checkins) {
+    var host = $("week-strip");
+    if (!host) return;
+    var entries = checkins && Array.isArray(checkins.entries) ? checkins.entries : [];
+    var days = {};
+    entries.forEach(function (e) { if (e && e.date) days[String(e.date).slice(0, 10)] = true; });
+    var today = new Date(); today.setHours(12, 0, 0, 0);
+    var doneToday = !!days[ymd(today)];
+    var streak = 0, cur = new Date(today);
+    if (!doneToday) cur.setDate(cur.getDate() - 1);
+    while (days[ymd(cur)]) { streak++; cur.setDate(cur.getDate() - 1); }
+    var dots = "";
+    var names = ["S", "M", "T", "W", "T", "F", "S"];
+    for (var i = 6; i >= 0; i--) {
+      var d = new Date(today); d.setDate(d.getDate() - i);
+      var on = !!days[ymd(d)];
+      dots += '<span class="ws-day' + (on ? " on" : "") + (i === 0 ? " today" : "") + '"><i>' + (on ? "&#10003;" : "") + "</i><em>" + names[d.getDay()] + "</em></span>";
+    }
+    var msg;
+    if (doneToday) msg = streak > 1 ? "<b>" + streak + "-day streak.</b> Nice. See you tomorrow." : "<b>Done for today.</b> Nice work noticing.";
+    else if (streak > 0) msg = "<b>Your " + streak + "-day streak is waiting.</b> One minute keeps it going.";
+    else msg = "<b>Start a streak.</b> One rating and one question, once a day.";
+    host.innerHTML = '<div class="ws-days" aria-hidden="true">' + dots + '</div><p class="ws-msg">' + msg + "</p>";
+    host.hidden = false;
+  }
+
   function run(me, convs, checkins, playbook, partners, mem) {
     var state = R.read();
     var real = (Array.isArray(convs) ? convs : []).filter(function (c) {
@@ -130,6 +159,8 @@
     var coachN = real.filter(function (c) { return (c.mode || "coach") === "coach"; }).length;
     var practiceN = real.filter(function (c) { return c.mode === "practice"; }).length;
     var partnerName = (Array.isArray(partners) && partners[0] && partners[0].name) || state.partner || "";
+
+    try { renderWeek(checkins); } catch (e) { /* optional */ }
 
     var greet = $("hero-greet");
     if (greet) greet.textContent = greeting();
