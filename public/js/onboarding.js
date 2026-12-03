@@ -371,6 +371,7 @@
   // ---------- start: fill in saved answers first (so editing shows what you said before)
   function start() {
     R.track(EDIT ? "quiz_edit" : "quiz_open", "welcome");
+    if (!EDIT) { try { authFetch("/api/me/profile", { method: "POST", keepalive: true, body: JSON.stringify({ offered: true }) }).catch(function () { /* optional */ }); } catch (e) { /* optional */ } }
     if (EDIT) { $("#wz-skip").textContent = "Cancel"; }
     var brand = $(".welcome-brand");
     if (EDIT && brand) brand.setAttribute("href", "my.html#about");

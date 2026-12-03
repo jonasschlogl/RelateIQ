@@ -514,6 +514,8 @@
   }
 
   // The optional quiz opens right after sign-in, once. Answering or skipping (here or on another device) ends it.
+  // The quiz opens by itself only the first time a NEW account lands here (server decides: quizEligible).
+  // Everyone else (existing users, people who saw it, skipped or answered it) never gets it pushed again.
   function quizGate(me) {
     var flag = "";
     try { flag = localStorage.getItem("rai_quiz_v1") || ""; } catch (e) { /* ignore */ }
@@ -521,8 +523,12 @@
       try { localStorage.setItem("rai_quiz_v1", me.profile.state === "done" ? "done" : "skip"); } catch (e) { /* ignore */ }
       return false;
     }
-    if (flag || !me || new URLSearchParams(location.search).get("upgraded") === "1") return false;
-    return true;
+    if (!me || new URLSearchParams(location.search).get("upgraded") === "1") return false;
+    if (me.quizEligible !== true) {
+      if (me.quizEligible === false) { try { localStorage.setItem("rai_quiz_v1", flag || "skip"); } catch (e) { /* ignore */ } }
+      return false;
+    }
+    return !flag;
   }
 
   document.addEventListener("DOMContentLoaded", function () {

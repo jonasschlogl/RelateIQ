@@ -2080,6 +2080,9 @@ function publicUser(user) {
     usageLimit: FREE_DAILY_LIMIT,
     attachmentStyle: user.attachmentStyle || null,
     profile: user.lifeProfile || null,
+    // The onboarding quiz opens by itself only for a new account that has not been offered it yet
+    // (and never for people who registered before it existed).
+    quizEligible: !user.lifeProfile && !user.quizOfferedAt && !!user.createdAt && Date.now() - new Date(user.createdAt).getTime() < 3 * 86400000,
     hasBilling: !!user.stripeCustomerId,
     subscriptionStatus: user.subscriptionStatus || null,
     trialEligible: !user.trialUsedAt && !user.stripeSubscriptionId,
@@ -3804,6 +3807,11 @@ app.post("/api/me/profile", authMiddleware, (req, res) => {
   try {
     const b = req.body || {};
     const user = req.user;
+    if (b.offered === true) {
+      // the quiz was shown: never open it by itself again
+      if (!user.quizOfferedAt) { user.quizOfferedAt = new Date().toISOString(); saveUser(user); }
+      return res.json({ ok: true });
+    }
     if (b.clear === true) {
       delete user.lifeProfile;
       saveUser(user);
