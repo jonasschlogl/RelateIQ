@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Us · RelationshipAI</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-48.png?v=3" sizes="48x48" type="image/png" />
+  <link rel="icon" href="/favicon-32.png?v=3" sizes="32x32" type="image/png" />
+  <link rel="icon" href="/favicon-16.png?v=3" sizes="16x16" type="image/png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=68" />
+  <link rel="stylesheet" href="css/app-theme.css?v=25" />
+  <link rel="stylesheet" href="css/journey.css?v=2" />
+  <link rel="stylesheet" href="css/wow.css?v=3" />
+  <link rel="stylesheet" href="css/calm.css?v=1" />
+  <link rel="stylesheet" href="css/aurora.css?v=1" />
+  <link rel="stylesheet" href="css/shell.css?v=1" />
+  <link rel="stylesheet" href="css/places.css?v=1" />
+  <script src="js/i18n.js?v=1"></script>
+</head>
+<body class="page-us">
+
+  <header class="site-nav site-nav-app">
+    <a href="chat.html" class="brand"><img class="brand-mark" src="logo-mark.svg" alt="" width="34" height="34" style="display:inline-block;vertical-align:middle;margin:-5px 10px 0 0" />Relationship<span>AI</span></a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Menu">☰</button>
+    <nav class="nav-links" id="nav-menu">
+      <a href="admin.html" id="nav-admin" style="display:none;">Admin</a>
+      <a href="dashboard.html" class="nav-current">Home</a>
+      <a href="chat.html" class="nav-primary">Coach Chat</a>
+      <div class="nav-more nav-dd" id="nav-dd-prepare">
+        <button class="nav-more-btn" type="button" aria-haspopup="true" aria-expanded="false">Prepare <svg class="ico nav-more-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="12" height="12"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="nav-more-menu" role="menu">
+        <a href="chat.html?mode=practice">Partner Practice</a>
+        <a href="message.html">Message check</a>
+        </div>
+      </div>
+      <a href="sos.html" class="nav-primary">After a fight</a>
+      <div class="nav-more nav-dd" id="nav-dd-progress">
+        <button class="nav-more-btn" type="button" aria-haspopup="true" aria-expanded="false">My progress <svg class="ico nav-more-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="12" height="12"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="nav-more-menu" role="menu">
+        <a href="playbook.html">Playbook</a>
+        <a href="playbook.html#focus-card">Weekly focus and ideas</a>
+        <a href="daily.html">Daily check-in and question</a>
+        <a href="insights.html">Insights</a>
+        <a href="share.html">Share with your partner</a>
+        <a href="review.html">Monthly review and your year</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="us" id="us-page">
+    <section class="us-hero" id="us-top">
+      <div class="us-pair" aria-hidden="true">
+        <span class="us-av" id="us-me">Y</span>
+        <div class="orb" style="--orb:92px">
+          <span class="orb-glow"></span><span class="orb-ripple"></span>
+          <span class="orb-core"><img src="logo-mark.svg" alt="" width="46" height="46" /></span>
+        </div>
+        <span class="us-av them" id="us-them" hidden>S</span>
+      </div>
+      <p class="us-kicker">Your relationship, in one place</p>
+      <h1 id="us-title">You</h1>
+      <p class="us-sub" id="us-sub">Private to you. Your partner never sees this unless you share it.</p>
+      <div class="us-stats" id="us-stats"></div>
+    </section>
+
+    <nav class="us-tabs" id="us-tabs" aria-label="Sections">
+      <a href="#memory" data-t="memory">What I remember</a>
+      <a href="#patterns" data-t="patterns">Patterns</a>
+      <a href="#pulse" data-t="pulse">Pulse</a>
+      <a href="#playbook" data-t="playbook">Playbook</a>
+      <a href="#history" data-t="history">History</a>
+      <a href="#share" data-t="share">Share</a>
+      <a href="#account" data-t="account">Account</a>
+    </nav>
+
+    <span class="us-anchor" id="memory"></span>
+    <section class="dashboard-card" id="memory-card" style="display:none;">
+      <div class="dashboard-card-header">
+        <h2>What RelationshipAI remembers</h2>
+      </div>
+      <p class="text-muted">Notes your coach keeps between conversations, so you don't have to explain everything again. They are private, only you can see them, and you can remove anything here.</p>
+      <div id="memory-body" class="memory-body"></div>
+    </section>
+
+    <section class="us-sec" id="patterns">
+      <header class="us-sec-head"><div><span class="pulse-kicker">Understand us</span><h2>Patterns I&rsquo;ve noticed</h2></div></header>
+      <div class="us-patterns" id="us-patterns"></div>
+      <div class="us-tiles">
+        <a class="us-tile" href="insights.html" data-need="3" id="tile-insights"><b>Insights</b><span>The patterns across all your conversations.</span></a>
+        <a class="us-tile" href="review.html" data-need="3" id="tile-review"><b>Monthly review<em>Pro</em></b><span>A calm look at your month and your year.</span></a>
+      </div>
+    </section>
+
+    <span class="us-anchor" id="pulse"></span>
+    <section class="pulse-card" id="pulse-card" hidden>
+      <div class="pulse-top">
+        <div>
+          <span class="pulse-kicker">Connection pulse</span>
+          <h2 id="pulse-title">Your pulse</h2>
+          <p id="pulse-sub"></p>
+        </div>
+        <div class="pulse-num" id="pulse-num" aria-hidden="true"></div>
+      </div>
+      <svg class="pulse-svg" id="pulse-svg" viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Your connection ratings over time"></svg>
+      <a href="dashboard.html#checkin-card" class="btn btn-primary btn-sm" id="pulse-cta">Check in today</a>
+    </section>
+
+    <section class="us-sec" id="playbook">
+      <header class="us-sec-head"><div><span class="pulse-kicker">What works for us</span><h2>Playbook</h2></div><a class="us-more" href="playbook.html">Open Playbook</a></header>
+      <div id="us-playbook" class="us-playbook"></div>
+      <div class="us-tiles">
+        <a class="us-tile" href="playbook.html#focus-card"><b>Weekly focus and ideas<em>Pro</em></b><span>One small thing to try this week, with the reason why.</span></a>
+      </div>
+    </section>
+
+    <section class="us-sec" id="history">
+      <header class="us-sec-head"><div><span class="pulse-kicker">Every conversation</span><h2>History</h2></div><a href="chat.html?new=1" class="btn btn-primary btn-sm">+ New</a></header>
+      <div id="conversation-list" class="conversation-list"></div>
+    </section>
+
+    <section class="us-sec" id="share">
+      <header class="us-sec-head"><div><span class="pulse-kicker">Bring someone in</span><h2>Share</h2></div></header>
+      <div class="us-tiles">
+        <a class="us-tile" href="share.html"><b>Share with <span id="us-share-name">your partner</span></b><span>Choose exactly what they see. Your notes stay private unless you share them.</span></a>
+        <a class="us-tile" href="pack.html" data-need="1"><b>Therapist pack<em>Pro</em></b><span>A calm summary of your conversations to bring to a therapist.</span></a>
+      </div>
+    </section>
+
+    <span class="us-anchor" id="account"></span>
+    <section class="us-sec us-account" id="dash-settings">
+      <header class="us-sec-head"><div><span class="pulse-kicker">Just for you</span><h2>Account &amp; settings</h2></div></header>
+    <section class="dashboard-card profile-card ">
+      <h1 id="profile-name">…</h1>
+      <p class="text-muted" id="profile-email"></p>
+
+      <div class="profile-meta">
+        <div><span class="label">Plan</span><span id="profile-plan">…</span></div>
+        <div><span class="label">Member since</span><span id="profile-since">…</span></div>
+      </div>
+
+      <div class="usage-box" id="usage-box" style="display:none;">
+        <span class="label" id="usage-label">Today's AI messages (Free plan)</span>
+        <span id="usage-count">0 / 8</span>
+      </div>
+      <div class="usage-box" id="strong-usage-box" style="display:none;">
+        <span class="label" id="strong-usage-label">Advanced-model messages this month</span>
+        <span id="strong-usage-count">0 / 0</span>
+      </div>
+
+      <div class="billing-actions" id="billing-actions"></div>
+
+      <div class="email-prefs" id="email-prefs">
+        <span class="label">Email me</span>
+        <label class="email-pref-toggle">
+          <input type="checkbox" id="pref-checkin" checked />
+          Daily check-in reminders
+        </label>
+        <label class="email-pref-toggle">
+          <input type="checkbox" id="pref-digest" checked />
+          Weekly insights digest
+        </label>
+      </div>
+
+      <div class="email-prefs" id="push-prefs">
+        <span class="label">Browser notifications</span>
+        <button class="btn btn-ghost btn-sm" id="push-toggle-btn" type="button">Enable notifications</button>
+        <span class="text-muted" id="push-status" style="font-size:12.5px;"></span>
+      </div>
+    </section>
+
+    <section class="dashboard-card" id="invite-card">
+      <div class="dashboard-card-header">
+        <h2>Invite a friend or partner</h2>
+      </div>
+      <p class="text-muted">When someone you invite subscribes to a paid plan, you both get a month free.</p>
+      <div class="referral-box">
+        <span id="referral-link-text">Loading your invite link…</span>
+        <button class="btn btn-gradient btn-sm" id="copy-referral-btn" type="button">Copy link</button>
+      </div>
+      <p class="text-muted referral-stats" id="referral-stats" style="display:none;"></p>
+    </section>
+    <section class="dashboard-card" id="privacy-card">
+      <div class="dashboard-card-header">
+        <h2>Privacy &amp; your data</h2>
+      </div>
+      <p class="text-muted">Download everything RelationshipAI has stored about your account (your profile, partner profiles, and full conversation history) as a JSON file. See our <a href="privacy.html">privacy policy</a> for details on what's stored and why.</p>
+      <div class="referral-box">
+        <span>A complete copy of your account data</span>
+        <button class="btn btn-gradient btn-sm" id="export-data-btn" type="button">Download my data</button>
+      </div>
+    </section>
+    <section class="dashboard-card danger-zone" id="delete-card">
+      <div class="dashboard-card-header">
+        <h2>Delete account</h2>
+      </div>
+      <p class="text-muted">Permanently deletes your account, every conversation, partner profile, check-in, and shared link. This can't be undone. Download your data above first if you want to keep a copy.</p>
+      <button class="btn btn-danger btn-sm" id="delete-account-open-btn" type="button">Delete my account</button>
+
+      <div class="danger-zone-confirm" id="delete-account-confirm" style="display:none;">
+        <div class="form-error" id="delete-account-error" style="display:none;"></div>
+        <label for="delete-account-password">Enter your password to confirm (if you log in with an email code, type your email address)</label>
+        <input type="password" id="delete-account-password" autocomplete="off" />
+        <div class="danger-zone-actions">
+          <button class="btn btn-ghost btn-sm" id="delete-account-cancel-btn" type="button">Cancel</button>
+          <button class="btn btn-danger btn-sm" id="delete-account-confirm-btn" type="button">Yes, permanently delete my account</button>
+        </div>
+      </div>
+    </section>
+      <div class="dash-logout"><button class="btn btn-ghost" id="logout-btn" type="button">Log out</button></div>
+    </section>
+  </main>
+
+  <script src="js/shared.js?v=24"></script>
+  <script src="js/shell.js?v=1"></script>
+  <script src="js/journey.js?v=1"></script>
+  <script src="js/dashboard.js?v=27"></script>
+  <script src="js/my.js?v=1"></script>
+</body>
+</html>
