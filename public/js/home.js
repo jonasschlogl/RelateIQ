@@ -122,6 +122,57 @@
     requestAnimationFrame(function () { requestAnimationFrame(function () { fg.style.strokeDashoffset = off; }); });
   }
 
+  // ---------- connection pulse: the daily ratings as one calm line (the "flourishing" view)
+  function renderPulse(checkins) {
+    var card = $("pulse-card");
+    if (!card) return;
+    var list = checkins && Array.isArray(checkins.entries) ? checkins.entries.filter(function (e) { return e && e.date && isFinite(Number(e.score)); }) : [];
+    list.sort(function (a, b) { return String(a.date) < String(b.date) ? -1 : 1; });
+    list = list.slice(-21);
+    var svg = $("pulse-svg");
+    var W = 600, H = 120, padX = 14, padY = 16;
+    if (list.length < 2) {
+      $("pulse-title").textContent = "Watch your connection over time";
+      $("pulse-sub").textContent = list.length ? "One more check-in and your line appears here." : "A one-minute check-in each day draws a line only you can see.";
+      $("pulse-num").textContent = "";
+      var dash = "";
+      for (var d = 0; d < 7; d++) dash += '<circle cx="' + (padX + d * ((W - 2 * padX) / 6)) + '" cy="' + (H / 2 + Math.sin(d) * 10) + '" r="4" class="pulse-dot-empty"/>';
+      svg.innerHTML = '<line x1="' + padX + '" y1="' + H / 2 + '" x2="' + (W - padX) + '" y2="' + H / 2 + '" class="pulse-guide"/>' + dash;
+      $("pulse-cta").textContent = list.length ? "Add today" : "Do your first check-in";
+      card.hidden = false;
+      return;
+    }
+    var scores = list.map(function (e) { return Number(e.score); });
+    var n = scores.length;
+    var recent = scores.slice(-Math.min(7, n));
+    var before = scores.slice(0, Math.max(0, n - recent.length));
+    var avg = function (a) { return a.reduce(function (x, y) { return x + y; }, 0) / a.length; };
+    var ra = avg(recent), delta = before.length ? ra - avg(before) : 0;
+    $("pulse-title").textContent = delta >= 0.5 ? "You're feeling more connected" : delta <= -0.5 ? "A little less connected lately" : "Holding steady";
+    $("pulse-sub").textContent = delta <= -0.5
+      ? "That is useful to notice. A short talk with your coach can help you work out why."
+      : "Average " + ra.toFixed(1) + " over your last " + recent.length + " check-ins. Only you can see this.";
+    $("pulse-num").innerHTML = ra.toFixed(1) + "<small>/10</small>";
+    var min = 1, max = 10;
+    var pts = scores.map(function (v, i) {
+      return [padX + (n === 1 ? 0 : i * ((W - 2 * padX) / (n - 1))), padY + (1 - (v - min) / (max - min)) * (H - 2 * padY)];
+    });
+    var path = pts.map(function (p, i) {
+      if (i === 0) return "M" + p[0].toFixed(1) + " " + p[1].toFixed(1);
+      var q = pts[i - 1], cx = (q[0] + p[0]) / 2;
+      return "C" + cx.toFixed(1) + " " + q[1].toFixed(1) + " " + cx.toFixed(1) + " " + p[1].toFixed(1) + " " + p[0].toFixed(1) + " " + p[1].toFixed(1);
+    }).join(" ");
+    var last = pts[pts.length - 1];
+    svg.innerHTML =
+      '<defs><linearGradient id="pg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ee8070" stop-opacity=".35"/><stop offset="1" stop-color="#ee8070" stop-opacity="0"/></linearGradient></defs>' +
+      '<path d="' + path + " L" + last[0].toFixed(1) + " " + H + " L" + pts[0][0].toFixed(1) + " " + H + ' Z" fill="url(#pg)"/>' +
+      '<path d="' + path + '" class="pulse-line"/>' +
+      '<circle cx="' + last[0].toFixed(1) + '" cy="' + last[1].toFixed(1) + '" r="6" class="pulse-dot"/>';
+    var todayKey = ymd(new Date());
+    $("pulse-cta").textContent = String(list[list.length - 1].date).slice(0, 10) === todayKey ? "Add a note" : "Check in today";
+    card.hidden = false;
+  }
+
   // ---------- daily ritual: last 7 days + streak, with a soft "relight" state (never guilt)
   function pad(n) { return (n < 10 ? "0" : "") + n; }
   function ymd(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
@@ -151,6 +202,79 @@
     host.hidden = false;
   }
 
+  // ---------- "your space": you, your partner, and what the coach knows, floating around the orb
+  function short(t, n) { t = String(t || "").replace(/\s+/g, " ").trim(); return t.length > n ? t.slice(0, n - 1).replace(/\s+\S*$/, "") + "\u2026" : t; }
+  function startHref(text) { return "chat.html?new=1&start=" + encodeURIComponent(text); }
+  function renderSpace(me, partners, mem, state) {
+    var stage = $("space-chips");
+    if (!stage) return;
+    var p = Array.isArray(partners) && partners[0] ? partners[0] : null;
+    var name = (p && p.name) || state.partner || "";
+    var mine = ((me && me.name) || "").trim().charAt(0).toUpperCase() || "Y";
+    $("sp-me").querySelector("b").textContent = mine;
+    if (name) {
+      var them = $("sp-them");
+      them.querySelector("b").textContent = name.trim().charAt(0).toUpperCase();
+      $("sp-them-name").textContent = short(name, 14);
+      them.hidden = false;
+    }
+    var labels = { facts: "About you", patterns: "Pattern", themes: "Theme", preferences: "You prefer", openThreads: "Still open" };
+    var items = [];
+    if (mem && mem.sections) {
+      ["openThreads", "patterns", "facts", "themes", "preferences"].forEach(function (k) {
+        (mem.sections[k] || []).slice(0, 2).forEach(function (it) {
+          if (it && it.text) items.push({ k: labels[k], t: it.text, href: startHref("Let's talk about this: " + short(it.text, 120) + " ") });
+        });
+      });
+    }
+    items = items.slice(0, 6);
+    var who = name || "my partner";
+    var invites = [
+      name ? { k: "Tell me", t: "What is " + name + " like when things are good?", href: startHref("When things are good, " + name + " is ") }
+           : { k: "Tell me", t: "Who is this about?", href: startHref("I want to talk about my partner. ") },
+      { k: "Tell me", t: "What keeps you up at night?", href: startHref("What keeps me up at night is ") },
+      { k: "Tell me", t: "What do you want to change?", href: startHref("I want one thing to change between " + (name ? "me and " + name : "us") + ": ") },
+      { k: "Tell me", t: "What happened last?", href: startHref("The last thing that happened between " + (name ? "me and " + name : "us") + " was ") },
+    ];
+    var chips = items.slice();
+    var want = Math.max(4, Math.min(6, items.length + 2));
+    for (var i = 0; chips.length < want && i < invites.length; i++) chips.push(Object.assign({ invite: true }, invites[i]));
+    stage.innerHTML = chips.map(function (c, n) {
+      var d = (n * 0.9 % 4).toFixed(1);
+      return '<a class="sp-chip s' + (n + 1) + (c.invite ? " is-invite" : "") + '" style="--d:-' + d + 's" href="' + R.esc(c.href) + '"><small>' + R.esc(c.k) + "</small>" + R.esc(short(c.t, 78)) + "</a>";
+    }).join("");
+    var cap = $("space-cap");
+    if (cap) {
+      cap.innerHTML = items.length
+        ? 'Private to you. This is what your coach remembers. <a href="#dash-settings" id="space-manage">See or delete anything</a>.'
+        : "Private to you. Your coach remembers what you tell it, so you never start from zero.";
+      var m = $("space-manage");
+      if (m) m.addEventListener("click", function () { var dd = $("dash-settings"); if (dd) dd.open = true; });
+    }
+    var sits = $("space-sits");
+    if (sits) {
+      var w = name || "my partner";
+      var list = [
+        ["Gone quiet", startHref(w.charAt(0).toUpperCase() + w.slice(1) + " has gone quiet. ")],
+        ["Same argument again", startHref("We keep having the same argument. ")],
+        ["Something hard to say", startHref("I need to say something hard to " + w + ". ")],
+        ["A message I might regret", "message.html"],
+        ["We just had a fight", "sos.html"],
+      ];
+      sits.innerHTML = list.map(function (x) { return '<a href="' + R.esc(x[1]) + '" data-sit="' + R.esc(x[0]) + '">' + R.esc(x[0]) + "</a>"; }).join("");
+      sits.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("[data-sit]"); if (a) R.track("space_situation", a.getAttribute("data-sit")); });
+    }
+    var form = $("space-ask");
+    if (form) {
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        var v = ($("space-input").value || "").trim();
+        R.track("space_ask", v ? "text" : "empty");
+        location.href = v ? startHref(v + " ") : "chat.html?new=1";
+      });
+    }
+  }
+
   function run(me, convs, checkins, playbook, partners, mem) {
     var state = R.read();
     var real = (Array.isArray(convs) ? convs : []).filter(function (c) {
@@ -161,6 +285,7 @@
     var partnerName = (Array.isArray(partners) && partners[0] && partners[0].name) || state.partner || "";
 
     try { renderWeek(checkins); } catch (e) { /* optional */ }
+    try { renderPulse(checkins); } catch (e) { console.error(e); }
 
     var greet = $("hero-greet");
     if (greet) greet.textContent = greeting();
@@ -222,6 +347,7 @@
     }
     $("home-hero").setAttribute("data-state", chosen);
     renderPair(me, partners, state);
+    try { renderSpace(me, partners, mem, state); } catch (e) { console.error(e); }
     R.track("home_view", chosen);
     $("home-hero").addEventListener("click", function (e) {
       var a = e.target.closest && e.target.closest("[data-home-action]");

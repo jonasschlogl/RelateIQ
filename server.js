@@ -3707,7 +3707,7 @@ app.post("/api/me/onboarding-context", authMiddleware, (req, res) => {
 const PUBLIC_EVENTS = new Set(["try_view", "try_cta_click", "paywall_view", "pricing_view", "register_view",
   // in-app journey (home, first week, next steps): see public/js/journey.js and home.js
   "home_view", "home_action", "plan_talk", "firstweek_view", "firstweek_step", "firstweek_skip", "next_step_click", "second_feature", "unlock_card_view",
-  "onboard_step", "onboard_done", "onboard_start", "pro_showcase_view", "pro_showcase_click"]);
+  "onboard_step", "onboard_done", "onboard_start", "pro_showcase_view", "pro_showcase_click", "space_ask", "space_situation"]);
 app.post("/api/events", (req, res) => {
   const b = req.body || {};
   const name = String(b.name || "");
