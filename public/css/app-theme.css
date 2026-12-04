@@ -196,7 +196,12 @@ input[type="checkbox"], input[type="radio"], input[type="range"] { accent-color:
 .sidebar-section-label, .history-group-label { color: var(--text-faint); letter-spacing: 0.14em; }
 .sidebar-tools .mode-tab, .sidebar-link { border-radius: 999px; padding: 11px 14px; color: var(--text-muted); font-weight: 500; transition: background 0.25s, color 0.25s; }
 .sidebar-tools .mode-tab:hover, .sidebar-link:hover { background: rgba(255, 243, 226, 0.09); color: var(--cream); }
-.sidebar-tools .mode-tab.active { background: rgba(255, 243, 226, 0.14); color: var(--cream); font-weight: 700; }
+.sidebar-tools .mode-tab.active { background: rgba(255, 243, 226, 0.14); color: var(--cream); font-weight: 500; }
+/* The menu (New chat, Tools) stays put. The conversation list shrinks and an expanded "More" scrolls on its own, so the whole sidebar does not move. */
+.sidebar-history { flex: 1 1 0; min-height: 0; }
+.sidebar-more[open] { max-height: max(130px, calc(100vh - 510px)); overflow-y: auto; }
+/* Every row in the Tools list (Coach Chat, Prepare a talk, Partner Practice, Message check) shares one size and weight. */
+.sidebar-tools .mode-tab, .sidebar-tools .sidebar-link { display: flex; align-items: center; min-height: 42px; box-sizing: border-box; font-size: 13.5px; line-height: 20.25px; font-weight: 500; }
 .history-search { border-radius: 999px; background: rgba(255, 243, 226, 0.08); border: 0; padding: 11px 16px; color: var(--cream); }
 .chat-item { border-radius: 14px; color: var(--text-muted); }
 .chat-item:hover { background: rgba(255, 243, 226, 0.08); color: var(--cream); }
