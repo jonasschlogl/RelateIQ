@@ -1,0 +1,73 @@
+/* Prepare a talk. Uses the same colors, fonts and card shapes as Message check. */
+#prep-page { max-width: 760px; }
+#prep-page .prep-card { padding: 26px; border-radius: 30px; display: flex; flex-direction: column; gap: 14px; margin: 0 0 14px; }
+#prep-page .prep-label { font: 500 22px/1.2 var(--font-display); color: var(--cocoa); letter-spacing: -.01em; margin: 0; }
+#prep-page .prep-label .text-muted { font: 500 14px var(--font-body); color: rgba(59, 34, 24, .72); }
+#prep-page .prep-card textarea, #prep-page .prep-card select {
+  width: 100%; background: #fff; border: 2px solid transparent; border-radius: 18px; padding: 14px 16px;
+  font: 400 16px/1.5 var(--font-body); color: var(--cocoa);
+}
+#prep-page .prep-card textarea:focus, #prep-page .prep-card select:focus { border-color: var(--cocoa); outline: 0; }
+#prep-page .prep-card textarea::placeholder { color: rgba(59, 34, 24, .5); }
+#prep-page .prep-note { color: var(--cocoa); opacity: .9; margin: 0; }
+#prep-page .prep-note a { color: var(--cocoa); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+#prep-page .prep-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 4px; }
+#prep-page .prep-card .btn-gradient { background: var(--cocoa); color: var(--butter); padding: 15px 30px; font-size: 16px; box-shadow: 0 14px 26px -14px rgba(59, 34, 24, .8); }
+#prep-page .prep-card .btn-gradient:hover:not(:disabled) { background: #4d2f22; }
+#prep-page .form-error { background: #fff; border-radius: 14px; padding: 10px 14px; }
+#prep-page .form-error a { color: var(--cocoa); font-weight: 700; text-decoration: underline; }
+#prep-page .prep-h { font: 500 26px/1.15 var(--font-display); color: var(--cocoa); margin: 0; }
+#prep-page .pb-lock { background: var(--cocoa); color: var(--butter); }
+
+/* Step indicator */
+#prep-page .prep-steps { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; }
+#prep-page .prep-step { font-size: 13px; font-weight: 700; padding: 6px 14px; border-radius: 100px; background: rgba(255, 255, 255, .55); color: rgba(59, 34, 24, .7); }
+#prep-page .prep-step.is-on { background: var(--cocoa); color: var(--butter); }
+#prep-page .prep-step.is-done { background: var(--butter); color: var(--cocoa); }
+
+/* Plan blocks */
+#prep-page .prep-block { border-radius: 24px; padding: 20px 24px; margin: 0 0 14px; background: #fff; color: var(--cocoa); box-shadow: 0 14px 28px -18px rgba(59, 34, 24, .45); }
+#prep-page .prep-block small { display: block; font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; opacity: .65; }
+#prep-page .prep-block p { margin: 8px 0 0; font-size: 16.5px; line-height: 1.55; color: var(--cocoa); }
+#prep-page .prep-read { background: var(--cocoa); color: var(--cream); box-shadow: none; }
+#prep-page .prep-read p { color: var(--cream); font-size: 17.5px; }
+#prep-page .prep-read .prep-goal { color: var(--butter); font-size: 15.5px; }
+#prep-page .prep-open { background: var(--butter); border-left: 8px solid var(--pink); }
+#prep-page .prep-open-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+#prep-page .prep-open .btn-ghost { background: var(--cocoa); color: var(--butter); border: 0; padding: 8px 18px; font-size: 13.5px; }
+#prep-page .prep-quote { font: 500 21px/1.4 var(--font-display); letter-spacing: -.005em; }
+#prep-page .prep-react { background: #e9e4f5; box-shadow: none; }
+#prep-page .prep-reaction { margin-top: 12px; padding-top: 12px; border-top: 1px solid rgba(59, 34, 24, .15); }
+#prep-page .prep-reaction:first-of-type { border-top: 0; padding-top: 0; }
+#prep-page .prep-they { font-style: italic; }
+#prep-page .prep-avoid { background: var(--peach); box-shadow: none; }
+#prep-page .prep-list { margin: 10px 0 0; padding-left: 20px; display: grid; gap: 8px; line-height: 1.45; }
+#prep-page .prep-heated { font-size: 15px; }
+
+#prep-page .prep-next { margin-top: 6px; }
+#prep-page .prep-next .btn-ghost { background: rgba(255, 255, 255, .55); color: var(--cocoa); border: 0; }
+
+/* Earlier talks */
+#prep-page .prep-history { margin-top: 22px; }
+#prep-page .prep-talk { padding: 12px 0; border-top: 1px solid rgba(59, 34, 24, .12); }
+#prep-page .prep-talk:first-of-type { border-top: 0; }
+#prep-page .prep-talk-open { display: block; width: 100%; text-align: left; background: none; border: 0; padding: 0; cursor: pointer; color: var(--cocoa); font: inherit; }
+#prep-page .prep-talk-title { display: block; font-weight: 700; font-size: 16px; }
+#prep-page .prep-talk-meta { display: block; font-size: 13.5px; opacity: .7; margin-top: 2px; }
+#prep-page .prep-outcome { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 10px; }
+#prep-page .prep-outcome-q { font-size: 14px; font-weight: 700; margin-right: 4px; }
+#prep-page .prep-outcome .pb-choice { background: var(--butter); font-size: 13.5px; padding: 6px 14px; }
+
+@media (max-width: 560px) {
+  #prep-page .prep-card { padding: 20px 16px; border-radius: 24px; }
+  #prep-page .prep-block { padding: 18px 18px; }
+  #prep-page .prep-label { font-size: 19px; }
+  #prep-page .prep-card .btn-gradient { width: 100%; }
+}
+
+/* Home: second button next to "Start a conversation" */
+.dash-start-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.dash-start-row .dash-start { margin: 0; }
+.dash-start-row a.dash-start-alt { background: rgba(255, 255, 255, .6); color: var(--cocoa); border: 0; box-shadow: none; padding: 18px 32px; font-size: 17px; }
+.dash-start-row a.dash-start-alt:hover { background: #fff; }
+@media (max-width: 560px) { .dash-start-row a.dash-start-alt { width: 100%; } }
