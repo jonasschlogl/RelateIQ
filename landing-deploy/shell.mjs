@@ -129,8 +129,8 @@ export function checker(kind, where) {
     </div>
   </div>
   <div class="tw-in-foot">
-    <div class="tw-in-foot-t"><b>See how they&rsquo;ll likely reply</b><span>The full check adds their likely reply and a tip. Free account, no card.</span></div>
-    <a class="tw-in-cta" href="https://app.relationshipaiadvice.com/register.html?src=try-${esc(where)}" data-umami-event="try-${esc(where)}-foot">Create a free account <span aria-hidden="true">&rarr;</span></a>
+    <div class="tw-in-foot-t"><b>Know what they&rsquo;ll say before you hit send</b><span>See their likely reply and a tip on what to change. 2 full checks a day, free, no card.</span></div>
+    <a class="tw-in-cta" href="https://app.relationshipaiadvice.com/register.html?src=try-${esc(where)}" data-umami-event="try-${esc(where)}-foot">Get my free checks <span aria-hidden="true">&rarr;</span></a>
   </div>
   <script defer src="/js/try.js?v=7"></script>
 </div>`;
