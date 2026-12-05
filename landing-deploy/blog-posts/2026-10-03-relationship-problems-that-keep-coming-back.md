@@ -44,7 +44,7 @@ source: The Gottman Institute; Pew Research Center (see sources below)
 
 It looks like a fight about the dishes. Most of the time it's about fairness, and about feeling like your effort gets noticed. That's not a small thing: in a 2007 Pew Research Center survey, 62% of American adults said sharing household chores was very important for a successful marriage, up from 47% in 1990.
 
-In a lot of households one person does the planning as well as the doing: remembering the appointments, noticing the empty fridge, keeping the whole week in their head. That work is invisible, and invisible work is where resentment grows.
+In a lot of households one person does the planning as well as the doing: remembering the appointments, noticing the empty fridge, keeping the whole week in their head. That work is invisible, and invisible work is where resentment grows. Researchers call it [the mental load](/blog/mental-load-in-a-relationship/), and it rarely gets fixed by splitting the visible chores alone.
 
 > **Example: the birthday present**
 > Every year, Tessa buys the birthday present for her partner's mom. She remembers the date, asks what she'd like, orders it and writes the card. This year she forgets, and her partner says, "Why didn't you get something for my mom?" The argument that follows isn't about the present. It's about years of carrying a job nobody agreed she'd do.
