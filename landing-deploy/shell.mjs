@@ -63,7 +63,7 @@ export function page({ title, description, path: p, type = "website", body, json
   <link rel="stylesheet" href="/css/mobile-sheet.css?v=6" />
   <link rel="stylesheet" href="/css/mobile-acc.css?v=4" />
   <link rel="stylesheet" href="/css/blog-pages.css?v=12" />
-  <link rel="stylesheet" href="/css/try.css?v=16" />
+  <link rel="stylesheet" href="/css/try.css?v=17" />
   <meta name="theme-color" content="#3b2218" />${head ? "\n" + head : ""}
   <script defer src="https://cloud.umami.is/script.js" data-website-id="62eda2bd-4092-439e-9668-755fa2ca5aea"></script>
 ${jsonld ? `  <script type="application/ld+json">${JSON.stringify(jsonld)}</script>\n` : ""}</head>
@@ -129,8 +129,8 @@ export function checker(kind, where) {
     </div>
   </div>
   <div class="tw-in-foot">
-    <div class="tw-in-foot-t"><b>Checking one text is just the start</b><ul><li><i aria-hidden="true">&#x1F4AC;</i>Talk it through with a coach who remembers your situation</li><li><i aria-hidden="true">&#x1F3AD;</i>Rehearse the hard conversation before you have it</li><li><i aria-hidden="true">&#x2709;&#xFE0F;</i>See their likely reply before you hit send</li></ul></div>
-    <a class="tw-in-cta" href="https://app.relationshipaiadvice.com/register.html?src=try-${esc(where)}" data-umami-event="try-${esc(where)}-foot">Start free <span aria-hidden="true">&rarr;</span></a>
+    <div class="tw-in-foot-t"><b>Checking one text is just the start</b><ul><li>Talk it through with a coach who remembers your situation</li><li>Rehearse the hard conversation before you have it</li><li>See their likely reply before you hit send</li></ul></div>
+    <div class="tw-in-act"><a class="btn btn-gradient tw-in-cta" href="https://app.relationshipaiadvice.com/register.html?src=try-${esc(where)}" data-umami-event="try-${esc(where)}-foot">Try it free</a><small>No card needed</small></div>
   </div>
   <script defer src="/js/try.js?v=7"></script>
 </div>`;

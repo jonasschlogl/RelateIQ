@@ -109,17 +109,17 @@ body.hx .tw-in .tw-scr { height: 520px; border-radius: 22px; padding: 14px 12px 
 .tw-in .tw-b { font-size: 14.5px; }
 .tw-in .tw-b .t { font-size: 15px; }
 .tw-in .tw-bar textarea { font-size: 15px; }
-body.hx .tw-in .tw-in-foot { display: flex; align-items: center; gap: 16px; margin: 16px 0 4px; padding: 16px 16px 16px 20px; border-radius: 22px; background: #3b2218; color: #fff3e2; box-shadow: 0 16px 34px -22px rgba(59,34,24,.8); }
+body.hx .tw-in .tw-in-foot { display: flex; align-items: center; gap: 24px; margin: 16px 0 4px; padding: 22px 24px; border-radius: 22px; background: #fffaf2; color: #3b2218; box-shadow: 0 18px 40px -24px rgba(59,34,24,.6); }
 .tw-in .tw-in-foot-t { flex: 1; min-width: 0; }
-.tw-in .tw-in-foot-t b { display: block; font-family: "Fraunces", Georgia, serif; font-weight: 600; font-size: 20px; line-height: 1.15; letter-spacing: -.01em; color: #f9e2ae; }
-body.hx #try-card .tw-in-foot-t ul, .article-body #try-card .tw-in-foot-t ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 7px; }
-body.hx #try-card .tw-in-foot-t li, .article-body #try-card .tw-in-foot-t li { display: flex; align-items: flex-start; gap: 10px; margin: 0; font-size: 14.5px; line-height: 1.4; color: #fff3e2; }
-.tw-in .tw-in-foot-t li i { flex: none; font-style: normal; font-size: 15px; line-height: 1.35; }
-body.hx #try-card .tw-in-foot-t li, body.spg .article-body #try-card .tw-in-foot-t li { color: #fff3e2 !important; }
-body.hx .tw-in a.tw-in-cta { flex: none; display: inline-flex; align-items: center; gap: 8px; padding: 13px 20px; border-radius: 999px; background: #f7d99a; color: #3b2218; font-weight: 700; font-size: 15px; text-decoration: none; white-space: nowrap; box-shadow: 0 4px 0 #b78d74; transition: transform .15s, box-shadow .15s; }
-body.hx .tw-in a.tw-in-cta:hover { transform: translateY(-2px); box-shadow: 0 6px 0 #b78d74; }
-body.hx .tw-in a.tw-in-cta:active { transform: translateY(2px); box-shadow: 0 2px 0 #b78d74; }
-@media (max-width: 640px) { body.hx .tw-in .tw-in-foot { flex-direction: column; align-items: stretch; padding: 18px 16px 16px; } .tw-in .tw-in-foot-t b { text-align: center; } body.hx .tw-in a.tw-in-cta { justify-content: center; } }
+.tw-in .tw-in-foot-t b { display: block; font-family: "Fraunces", Georgia, serif; font-weight: 520; font-size: clamp(21px, 2.4vw, 25px); line-height: 1.12; letter-spacing: -.02em; color: #3b2218; }
+body.hx #try-card .tw-in-foot-t ul, .article-body #try-card .tw-in-foot-t ul { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+body.hx #try-card .tw-in-foot-t li, body.spg .article-body #try-card .tw-in-foot-t li { position: relative; margin: 0; padding: 0 0 0 28px; font-size: 15px; line-height: 1.45; color: #5b3a2c !important; }
+body.hx #try-card .tw-in-foot-t li::before { content: ""; position: absolute; left: 0; top: 2px; width: 18px; height: 18px; border-radius: 50%; background: #f58fab url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233b2218' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center / 12px no-repeat; }
+.tw-in .tw-in-act { flex: none; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+body.hx #try-card a.tw-in-cta, body.hx #try-card a.tw-in-cta:visited { display: inline-flex; align-items: center; padding: 13px 26px; border-radius: 999px; background: #3b2218 !important; color: #fff3e2 !important; font-weight: 700; font-size: 16px; white-space: nowrap; text-decoration: none; box-shadow: none; border: 0; }
+body.hx #try-card a.tw-in-cta:hover { background: #8a4a30 !important; }
+body.hx .tw-in .tw-in-act small { font-size: 13px; color: #7a5646; }
+@media (max-width: 640px) { body.hx .tw-in .tw-in-foot { flex-direction: column; align-items: stretch; gap: 18px; padding: 20px 18px; } body.hx .tw-in a.tw-in-cta { justify-content: center; text-align: center; } .tw-in .tw-in-act { align-items: stretch; text-align: center; } }
 .article-body #try-card.tw-in p, .article-body #try-card.tw-in button { margin-top: 0; }
 @media (max-width: 640px) {
   body.hx #try-card.tw-in { padding: 20px 16px 16px; border-radius: 24px; margin: 24px -4px 30px; }
