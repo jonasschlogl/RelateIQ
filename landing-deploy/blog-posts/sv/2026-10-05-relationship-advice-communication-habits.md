@@ -193,8 +193,6 @@ De här vanorna är till för vanliga konflikter mellan två personer som båda 
 
 De här vanorna spelar störst roll i de samtal som par undviker. Läs våra guider om [hur du pratar om pengar med din partner](/blog/how-to-talk-about-money-with-your-partner/), [kärleksspråk](/blog/love-languages/) och, när grälen slutar vara sunda, [tecken på en giftig relation](/blog/signs-of-a-toxic-relationship/).
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Bretaña, I., Alonso-Arbiol, I., Recio, P., & Molero, F. (2022). Avoidant attachment, withdrawal-aggression conflict pattern, and relationship satisfaction: A mediational dyadic model. *Frontiers in Psychology*, 12, 794942. [Fulltext](https://www.frontiersin.org/articles/10.3389/fpsyg.2021.794942/full)

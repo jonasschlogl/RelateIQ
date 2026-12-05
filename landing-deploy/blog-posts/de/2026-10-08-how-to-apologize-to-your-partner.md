@@ -64,8 +64,6 @@ Wenn sich dein Partner oder deine Partnerin entschuldigt, musst du nicht sofort 
 
 Wenn Entschuldigungen immer wieder ins Leere laufen oder das Muster mit Respektlosigkeit oder Angst zu tun hat, kann eine Paartherapeutin oder ein Paartherapeut helfen. Wenn du vor einem schwierigen Gespräch üben möchtest, was du sagst: RelationshipAI ist ein KI-Beziehungscoach, der dir helfen kann, eine Entschuldigung in Worte zu fassen und sie zu üben. Er ist keine Therapie, aber er kann dir den Anfang erleichtern.
 
-*Dieser Artikel enthält allgemeine Informationen und ist keine Therapie und keine medizinische Beratung.*
-
 ## Quellen
 
 - Ohio State University News: [Die 6 Elemente einer wirksamen Entschuldigung, laut Wissenschaft](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/)

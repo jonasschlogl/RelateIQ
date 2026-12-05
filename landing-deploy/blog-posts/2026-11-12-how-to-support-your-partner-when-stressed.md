@@ -169,8 +169,6 @@ Stress can explain a bad mood. It never excuses threats, intimidation or violenc
 
 In the US, you can reach the National Domestic Violence Hotline at 1-800-799-7233, by texting START to 88788 or at [thehotline.org](https://www.thehotline.org/), and the 988 Suicide & Crisis Lifeline by calling or texting 988. Outside the US, contact a local helpline.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Bolger, N., Zuckerman, A., & Kessler, R. C. (2000). Invisible support and adjustment to stress. *Journal of Personality and Social Psychology*, 79(6), 953. [Harvard Medical School record](https://hcp.hms.harvard.edu/publication/invisible-support-and-adjustment-stress)

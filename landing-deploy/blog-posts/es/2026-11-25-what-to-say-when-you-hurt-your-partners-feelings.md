@@ -172,8 +172,6 @@ Fíjate en las ganas de explicarte y date una sola tarea: que se sienta comprend
 
 Esta guía es para los daños normales de una relación en la que los dos os sentís seguros. Si te culpan de todo, te dicen que «haces daño» a tu pareja cada vez que tienes una necesidad propia o sientes miedo, es otra situación. Habla con alguien de confianza o contacta con una línea de ayuda o un servicio de apoyo local contra la violencia de pareja. Nuestra guía sobre las [señales de una relación tóxica](/blog/signs-of-a-toxic-relationship/) puede ayudarte.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Leary, M. R., Springer, C., Negel, L., Ansell, E., & Evans, K. (1998). The causes, phenomenology, and consequences of hurt feelings. *Journal of Personality and Social Psychology*, 74(5), 1225-1237. [Registro de Penn State](https://pure.psu.edu/en/publications/the-causes-phenomenology-and-consequences-of-hurt-feelings/)

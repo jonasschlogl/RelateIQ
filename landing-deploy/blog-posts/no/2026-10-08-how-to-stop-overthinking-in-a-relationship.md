@@ -64,8 +64,6 @@ Hvis overtenkingen er konstant, påvirker søvnen eller jobben din, eller kommer
 
 Mellom timer eller samtaler kan verktøy hjelpe også. RelationshipAI er en KI-coach for forhold du kan snakke med når tankene raser, for å sortere det du vet fra det du innbiller deg, og for å planlegge hva du skal si. Det er ikke terapi, men det kan være en roligere andrestemme klokka 23.
 
-*Denne artikkelen er generell informasjon, ikke terapi eller medisinsk rådgivning.*
-
 ## Kilder
 
 - Gottman Institute: [Fysiologisk selvberoligelse](https://www.gottman.com/blog/weekend-homework-assignment-physiological-self-soothing/)

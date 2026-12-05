@@ -148,8 +148,6 @@ Als het wordt gebruikt om te controleren: checken, beperken wie je partner ziet,
 
 Jaloezie is een van de meest gebruikte rechtvaardigingen voor controlerend en gewelddadig gedrag. Als een partner je telefoon in de gaten houdt, je isoleert van vrienden, je bedreigt of je bang maakt, neem dan contact op met een lokale hulplijn of hulpdienst voor huiselijk geweld. Onze gidsen over [signalen van een toxische relatie](/blog/signs-of-a-toxic-relationship/) en [gaslighting](/blog/gaslighting-in-a-relationship/) kunnen je helpen het patroon helder te zien.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Rydell, R. J., & Bringle, R. G. (2007). Differentiating reactive and suspicious jealousy. *Social Behavior and Personality*, 35(8), 1099-1114. [DOI](https://doi.org/10.2224/sbp.2007.35.8.1099)

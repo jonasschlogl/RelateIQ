@@ -128,8 +128,6 @@ Gaslighting often comes alongside other forms of control. If your partner isolat
 
 In the US, you can reach the National Domestic Violence Hotline at 1-800-799-7233, by texting START to 88788 or at [thehotline.org](https://www.thehotline.org/), and the 988 Suicide & Crisis Lifeline by calling or texting 988. Outside the US, contact a local helpline.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Klein, W., Li, S., & Wood, S. (2023). A qualitative analysis of gaslighting in romantic relationships. *Personal Relationships*, 30(4), 1316-1340. Summary by the author for the [Society for Personality and Social Psychology](https://spsp.org/news/character-and-context-blog/klein-gaslighting-relationships)

@@ -201,8 +201,6 @@ Suficient cât să fiți amândoi calmi, adesea în jur de douăzeci de minute d
 
 Dacă rana e mai adâncă decât o ceartă, ghidurile noastre despre [cum să reconstruiești încrederea după o infidelitate](/blog/how-to-rebuild-trust-after-cheating/) și despre [problemele de încredere în relație](/blog/trust-issues-in-a-relationship/) acoperă drumul mai lung înapoi. Iar dacă îți tot ceri scuze pentru lucruri care nu sunt vina ta, citește despre [gaslighting în relație](/blog/gaslighting-in-a-relationship/).
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Lewicki, R. J., Polin, B., & Lount, R. B. (2016). An exploration of the structure of effective apologies. *Negotiation and Conflict Management Research*, 9(2), 177-196. Rezumat de la [Ohio State University News](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/)

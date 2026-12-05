@@ -133,8 +133,6 @@ Depinde dacă lucrurile se îmbunătățesc încet, dacă e dispus să încerce 
 
 Distanța emoțională nu e același lucru cu cruzimea. Dacă un partener folosește tăcerea ca să te pedepsească, te controlează sau te face să-ți fie frică, e o situație diferită. Contactează un serviciu local de sprijin sau o linie de asistență.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Frye-Cox, N. E., & Hesse, C. R. (2013). Alexithymia and marital quality: The mediating roles of loneliness and intimate communication. *Journal of Family Psychology*, 27(2), 203-211. Rezumat pe [ScienceDaily](https://sciencedaily.com/releases/2012/11/121112171321.htm)

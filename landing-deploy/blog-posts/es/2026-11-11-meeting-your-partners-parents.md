@@ -163,8 +163,6 @@ Apréndete sus nombres antes, salúdalos con calidez, interésate por sus aficio
 
 Dale tiempo. Los primeros encuentros suelen ser algo rígidos, y muchos padres se abren poco a poco. Sé educado y constante, y acordad con tu pareja cómo lo vais a gestionar en equipo. Si vais a verlos a menudo, nuestra guía sobre [las fiestas con la familia de tu pareja](/blog/holidays-with-your-partners-family/) trata las visitas largas.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Sinclair, H. C., Hood, K. B., & Wright, B. L. (2014). Revisiting the Romeo and Juliet effect: Reexamining the links between social network opinions and romantic relationship outcomes. *Social Psychology*. [Leer el estudio](https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000181)

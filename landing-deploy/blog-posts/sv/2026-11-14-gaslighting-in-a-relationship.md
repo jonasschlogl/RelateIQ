@@ -125,8 +125,6 @@ För anteckningar, umgås med människor som känner dig väl, återvänd till a
 
 Gaslighting kommer ofta tillsammans med andra former av kontroll. Om din partner isolerar dig, övervakar dig, kontrollerar pengarna, hotar dig eller gör dig rädd, kontakta en lokal stödlinje eller stödverksamhet för våld i nära relationer. Du behöver inte vara säker på att det är "övergrepp" för att be om råd.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Klein, W., Li, S., & Wood, S. (2023). A qualitative analysis of gaslighting in romantic relationships. *Personal Relationships*, 30(4), 1316-1340. Författarens sammanfattning för [Society for Personality and Social Psychology](https://spsp.org/news/character-and-context-blog/klein-gaslighting-relationships)

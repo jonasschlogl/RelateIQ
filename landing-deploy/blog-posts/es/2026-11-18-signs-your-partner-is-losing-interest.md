@@ -148,8 +148,6 @@ Un poco de las dos cosas: dale espacio para respirar, pero no te quedes en silen
 
 Sí. Si ha perdido el interés por muchas cosas, no solo por ti, y se le ve apagado o bajo la mayoría de los días, la depresión puede formar parte de ello. Anímale a hablar con un médico o un psicólogo.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Huston, T. L., Caughlin, J. P., Houts, R. M., Smith, S. E., & George, L. J. (2001). The connubial crucible: Newlywed years as predictors of marital delight, distress, and divorce. *Journal of Personality and Social Psychology*, 80(2), 237-252. Resumen en [Psychology Today](https://www.psychologytoday.com/us/articles/200001/will-your-marriage-last)

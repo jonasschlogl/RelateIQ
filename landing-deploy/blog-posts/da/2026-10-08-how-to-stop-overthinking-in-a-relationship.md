@@ -64,8 +64,6 @@ Hvis overtænkningen er konstant, påvirker din søvn eller dit arbejde eller ko
 
 Mellem sessioner eller samtaler kan værktøjer også hjælpe. RelationshipAI er en AI-parforholdscoach, du kan tale med, når tankerne kører rundt, for at skille det, du ved, fra det, du forestiller dig, og planlægge, hvad du vil sige. Den er ikke terapi, men den kan være en roligere stemme klokken 23.
 
-*Denne artikel er generel information, ikke terapi eller medicinsk rådgivning.*
-
 ## Kilder
 
 - Gottman Institute: [Fysiologisk selvberoligelse](https://www.gottman.com/blog/weekend-homework-assignment-physiological-self-soothing/)

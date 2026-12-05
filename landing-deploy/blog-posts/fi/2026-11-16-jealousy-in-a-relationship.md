@@ -148,8 +148,6 @@ Kun sitä käytetään kontrolloimiseen: tarkistelu, sen rajoittaminen, keitä k
 
 Mustasukkaisuus on yksi yleisimmistä perusteluista kontrolloivalle ja väkivaltaiselle käytökselle. Jos kumppani valvoo puhelintasi, eristää sinut ystävistä, uhkailee sinua tai saa sinut pelkäämään, ota yhteyttä paikalliseen lähisuhdeväkivallan auttavaan puhelimeen tai tukipalveluun. Oppaamme [myrkyllisen parisuhteen merkeistä](/blog/signs-of-a-toxic-relationship/) ja [gaslightingista](/blog/gaslighting-in-a-relationship/) voivat auttaa näkemään kaavan selvästi.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Rydell, R. J., & Bringle, R. G. (2007). Differentiating reactive and suspicious jealousy. *Social Behavior and Personality*, 35(8), 1099-1114. [DOI](https://doi.org/10.2224/sbp.2007.35.8.1099)

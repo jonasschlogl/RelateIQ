@@ -62,8 +62,6 @@ Et par forbehold er værd at kende:
 
 Hvis du vil have hjælp til at finde ud af, hvad du skal sige i en bestemt situation, er RelationshipAI en AI-parforholdscoach bygget på disse idéer. Den kan hjælpe dig med at skrive en besked, øve en svær samtale eller forstå et mønster. Den er ikke terapi og kan ikke diagnosticere dig, men den kan være et godt sted at tænke højt.
 
-*Denne artikel er generel information, ikke terapi eller medicinsk rådgivning.*
-
 ## Kilder
 
 - Open textbook, Lifespan Human Development (Baylor University Libraries): [Tilknytning i voksenlivet](https://openbooks.library.baylor.edu/lifespanhumandevelopment/?p=875)

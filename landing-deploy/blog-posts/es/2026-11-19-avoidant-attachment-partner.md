@@ -161,8 +161,6 @@ Sí, pero hace falta conciencia por ambas partes. Sin ella, la persona ansiosa p
 
 Necesitar espacio no es lo mismo que controlar o castigar. Si tu pareja usa el silencio para hacerte daño, controla lo que haces o te da miedo, busca ayuda en una línea de atención o un servicio de apoyo de tu país.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Overall, N. C., Simpson, J. A., & Struthers, H. (2013). Buffering attachment-related avoidance: Softening emotional and behavioral defenses during conflict discussions. *Journal of Personality and Social Psychology*, 104(5), 854-871. [University of Minnesota record](https://experts.umn.edu/en/publications/buffering-attachment-related-avoidance-softening-emotional-and-be/)

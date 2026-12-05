@@ -165,8 +165,6 @@ Allt det här förutsätter två personer som känner sig trygga med varandra. O
 
 Om förtroendet har brutits, börja med [att bygga upp förtroendet efter otrohet](/blog/how-to-rebuild-trust-after-cheating/) eller [tillitsproblem i ett förhållande](/blog/trust-issues-in-a-relationship/). Om du inte är säker på att det är tryggt att försöka rädda relationen, läs först [tecken på ett toxiskt förhållande](/blog/signs-of-a-toxic-relationship/).
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Christensen, A., Atkins, D. C., Baucom, B., & Yi, J. (2010). Marital status and satisfaction five years following a randomized clinical trial comparing traditional versus integrative behavioral couple therapy. *Journal of Consulting and Clinical Psychology*, 78(2), 225-235. Sammanfattning på [ScienceDaily](https://www.sciencedaily.com/releases/2010/04/100419151119.htm)

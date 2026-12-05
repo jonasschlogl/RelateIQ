@@ -134,8 +134,6 @@ Prezintă-l ca pe un proiect comun, nu ca pe o plângere. "Mi-ar plăcea să ne 
 
 E normal să îți dorești mai multă apropiere. Dar nimeni nu ar trebui presat să aibă intimitate. Dacă partenerul te presează, te controlează sau te sperie, nu e vorba despre scânteie. Te rugăm să contactezi o linie de ajutor sau un serviciu de sprijin din zona ta.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - O'Leary, K. D., Acevedo, B. P., Aron, A., Huddy, L., & Mashek, D. (2012). Is long-term love more than a rare phenomenon? If so, what are its correlates? *Social Psychological and Personality Science*, 3(2), 241-249. [Stony Brook University](https://researchconnect.stonybrook.edu/en/publications/is-long-term-love-more-than-a-rare-phenomenon-if-so-what-are-its-/)

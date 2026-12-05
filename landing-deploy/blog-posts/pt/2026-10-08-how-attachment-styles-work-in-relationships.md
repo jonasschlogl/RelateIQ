@@ -62,8 +62,6 @@ Convém conhecer algumas ressalvas:
 
 Se queres ajuda para perceber o que dizer numa situação concreta, o RelationshipAI é um coach de relações com IA criado em torno destas ideias. Pode ajudar-te a escrever uma mensagem, a ensaiar uma conversa difícil ou a perceber um padrão. Não é terapia e não te pode diagnosticar, mas pode ser um bom lugar para pensares em voz alta.
 
-*Este artigo é informação geral, não é terapia nem aconselhamento médico.*
-
 ## Fontes
 
 - Manual aberto, Lifespan Human Development (Baylor University Libraries): [Vinculação na idade adulta](https://openbooks.library.baylor.edu/lifespanhumandevelopment/?p=875)

@@ -137,8 +137,6 @@ Nu există o regulă, dar dacă trec luni fără claritate și tu vrei mai mult,
 
 Păstrează discuția calmă și scurtă, spune ce vrei în loc să ceri ce ar trebui să simtă celălalt și lasă-i loc să răspundă. Dacă sinceritatea sperie pe cineva, e o informație utilă.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Langlais, M. R., Podberesky, A., Toohey, L., et al. (2024). Defining and describing situationships: An exploratory investigation. *Sexuality & Culture*. Rezumat în [Psychology Today](https://psychologytoday.com/za/blog/experimentations/202403/are-you-in-a-situationship)

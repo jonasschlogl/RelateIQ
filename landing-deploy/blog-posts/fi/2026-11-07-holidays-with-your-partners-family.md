@@ -154,8 +154,6 @@ Kyllä, joskus. Vuoden tauko tai vierailun lyhentäminen voi olla terve valinta,
 
 Jos joku perheenjäsen on kaltoinkohteleva, uhkaava tai saa sinut tuntemaan olosi turvattomaksi, et ole velkaa läsnäoloasi kenellekään. Turvallisuutesi tulee ensin. Jos kumppanisi painostaa sinua hyväksymään vahingollista käytöstä, puhu jollekulle, johon luotat, tai ota yhteyttä paikalliseen tukipalveluun.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Bryant, C. M., et al. (2001). The influence of in-laws on change in marital success. *Journal of Marriage and Family*, 63(3), 614-626. [Tiivistelmä](https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/83548945)

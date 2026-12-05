@@ -137,8 +137,6 @@ Sääntöä ei ole, mutta jos kuukaudet kuluvat ilman selvyyttä ja haluat enemm
 
 Pidä se rauhallisena ja lyhyenä, sano mitä haluat sen sijaan, että vaatisit, mitä hänen pitäisi tuntea, ja anna hänelle tilaa vastata. Jos rehellisyys säikäyttää jonkun, se on hyödyllistä tietoa.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Langlais, M. R., Podberesky, A., Toohey, L., et al. (2024). Defining and describing situationships: An exploratory investigation. *Sexuality & Culture*. Tiivistelmä: [Psychology Today](https://psychologytoday.com/za/blog/experimentations/202403/are-you-in-a-situationship)

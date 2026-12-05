@@ -130,8 +130,6 @@ Many people say the time apart, but research suggests the move to the same city 
 
 When you both want it and can make it work practically. Feeling fairly sure you'll live in the same place one day is linked to happier long-distance relationships.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Kelmer, G., Rhoades, G. K., Stanley, S., & Markman, H. J. (2013). Relationship quality, commitment, and stability in long-distance relationships. *Family Process*, 52(2), 257-270. [PubMed](https://pubmed.ncbi.nlm.nih.gov/23763685/)

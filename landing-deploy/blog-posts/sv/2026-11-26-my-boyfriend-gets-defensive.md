@@ -189,8 +189,6 @@ Om du ska ta upp det i ett meddelande, kör det genom Message check först. Den 
 
 Om det leder till skrik, hot, skrämsel eller något annat som gör att du känner dig otrygg när du tar upp saker, är det inte att gå i försvar, och det är inget du kan lösa med bättre ord. Prata med någon du litar på eller kontakta en stödlinje. I Sverige kan du ringa Kvinnofridslinjen på 020-50 50 50, dygnet runt och gratis. Om du är i fara, ring 112.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Carrère, S., & Gottman, J. M. (1999). Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. *Family Process*, 38(3), 293-301. Sammanfattning från [University of Washington](https://washington.edu/news/1999/09/27/first-three-minutes-of-discussion-about-on-going-area-of-marital-conflict-are-predictive-of-divorce-for-newlyweds)

@@ -143,8 +143,6 @@ Nu neapărat. Certurile frecvente care rămân respectuoase și sunt reparate su
 
 Dacă ți-e frică de partener, dacă ești controlat, amenințat sau rănit, contactează o linie de ajutor sau un serviciu local de sprijin pentru victimele violenței domestice. Dacă ești în pericol imediat, sună la numărul de urgență. Dacă telefonul sau calculatorul tău ar putea fi monitorizat, folosește dispozitivul unui prieten sau un calculator sigur.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Johnson, M. P. (2008). *A Typology of Domestic Violence: Intimate Terrorism, Violent Resistance, and Situational Couple Violence*. Northeastern University Press. [Rezumat (US Office of Justice Programs)](https://ojp.gov/ncjrs/virtual-library/abstracts/typology-domestic-violence-intimate-terrorism-violent-resistance)

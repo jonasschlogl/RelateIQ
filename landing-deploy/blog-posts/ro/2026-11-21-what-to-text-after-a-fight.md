@@ -146,8 +146,6 @@ Trimite un mesaj calm în care spui că ești acolo când e gata, apoi așteapt�
 
 Certurile fac parte și din relațiile sănătoase. Dar dacă mesajele de după o ceartă conțin amenințări, insulte, cereri să dai socoteală unde ești sau mesaje care te sperie, nu mai e un conflict obișnuit. Vorbește cu cineva în care ai încredere sau contactează o linie de asistență sau un serviciu local de sprijin pentru victimele violenței în relații. Ghidul nostru despre [semnele unei relații toxice](/blog/signs-of-a-toxic-relationship/) te poate ajuta să vezi tiparul limpede.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Ruppel, E. K., Cherney, M. R., Quinn, S. F., & Richards, R. J. (2021). Effects of mediated communication on conflict behavior, resolution, and affect in romantic couples. *Journal of Social and Personal Relationships*, 38(12), 3633-3645. [DOI](https://doi.org/10.1177/02654075211040806)

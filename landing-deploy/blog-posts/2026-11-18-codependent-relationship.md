@@ -144,8 +144,6 @@ If you feel unable to leave, are being threatened or hurt, or your partner contr
 
 In the US, you can reach the National Domestic Violence Hotline at 1-800-799-7233, by texting START to 88788 or at [thehotline.org](https://www.thehotline.org/), and the 988 Suicide & Crisis Lifeline by calling or texting 988. Outside the US, contact a local helpline.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Fritz, H. L., & Helgeson, V. S. (1998). Distinctions of unmitigated communion from communion: Self-neglect and overinvolvement with others. *Journal of Personality and Social Psychology*, 75(1), 121-140. [Carnegie Mellon University publication list](https://www.cmu.edu/dietrich/psychology/gender-relationships-health/publications/articles/unmitigated-communion.html)

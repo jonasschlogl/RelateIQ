@@ -120,8 +120,6 @@ Niet per se. Veel angstige mensen zitten in goede relaties. Maar als je partner 
 
 Als het je slaap, werk of dagelijks leven raakt, als het al maanden duurt, of als je hetzelfde patroon in elke relatie ziet.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - LaFreniere, L. S., & Newman, M. G. (2020). Exposing worry's deceit: Percentage of untrue worries in generalized anxiety disorder treatment. *Behavior Therapy*, 51(3), 413-423. [Volledige tekst op PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/)

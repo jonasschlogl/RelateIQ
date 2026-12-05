@@ -120,8 +120,6 @@ En als deze ruzie steeds dezelfde lijkt, legt ons artikel over [waarom stellen s
 
 Als jij degene bent die steeds zegt "je geeft niet om me", kan het helpen concreter te zijn over hoe zorg er voor jou uitziet. "Als ik over mijn dag vertel, wil ik dat je eerst een vraag stelt voordat je advies geeft" is veel makkelijker om mee aan de slag te gaan dan "je luistert nooit". Misschien weet hij echt niet wat je vraagt, en het hem vertellen is de lat niet lager leggen, het is hem een kaart geven.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Jolink, T. A., Chang, Y.-P., & Algoe, S. B. (2022). Perceived partner responsiveness forecasts behavioral intimacy as measured by affectionate touch. *Personality and Social Psychology Bulletin*, 48(2), 203-221. [Volledige tekst op PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8801651/)

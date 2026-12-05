@@ -124,8 +124,6 @@ Kosketus, katsekontakti, hymy, kun hän tulee sisään, lähellä istuminen ja y
 
 Kysy häneltä suoraan ja huomaa, mistä hän kiittää sinua tai mitä hän pyytää useammin. Oppaamme [rakkauden kielistä](/blog/love-languages/) kertoo, mitä tutkimus sanoo asiasta, ja oppaassamme siitä, [miten pitää kipinä yllä](/blog/how-to-keep-the-spark-alive/), on lisää arjen ideoita.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Debrot, A., Schoebi, D., Perrez, M., & Horn, A. B. (2013). Touch as an interpersonal emotion regulation process in couples' daily lives: The mediating role of psychological intimacy. *Personality and Social Psychology Bulletin*, 39(10), 1373-1385. [Koko teksti (PDF)](https://people.unil.ch/anikdebrot/files/2017/09/Debrot-Schoebi-et-al.-2013-Touch-as-an-Interpersonal-Emotion.pdf)

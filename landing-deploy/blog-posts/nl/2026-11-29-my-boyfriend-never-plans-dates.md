@@ -125,8 +125,6 @@ Wil je dit gesprek oefenen voordat je het voert?
 
 Als je het duidelijk hebt gevraagd, hij ja heeft gezegd en er na een paar weken niets is veranderd, is het terecht om het patroon te benoemen: "We hebben het hierover gehad, en ik ben nog steeds de enige die plant. Daardoor voelt het alsof ik meer om onze tijd geef dan jij. Klopt dat?" Het is een echte vraag, geen val, en zijn antwoord zegt veel. Als het gesprek steeds terugkomt, legt ons artikel over [waarom stellen steeds dezelfde ruzie hebben](/blog/relationship-problems-that-keep-coming-back/) uit wat er meestal onder zit.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Daminger, A. (2019). The cognitive dimension of household labor. *American Sociological Review*, 84(4), 609-633. [Samenvatting van Harvard Kennedy School](https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor)

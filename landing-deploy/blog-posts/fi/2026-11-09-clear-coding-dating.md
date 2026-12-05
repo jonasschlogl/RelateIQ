@@ -128,8 +128,6 @@ Se voi karkottaa ne, jotka haluavat eri asiaa kuin sinä, ja se säästää mole
 
 Pidä se lyhyenä, sano mitä sinä haluat sen sijaan, mitä toisen pitäisi tuntea, ja jätä tilaa hänen vastaukselleen. Esimerkiksi: "Nautin tästä ja haluaisin nähdä, mihin tämä johtaa parisuhteena. Miltä sinusta tuntuu?" Jos hän sen jälkeen hiljenee tai vetäytyy, oppaamme [välttelevästi kiintyvästä kumppanista](/blog/avoidant-attachment-partner/) voi auttaa sinua tunnistamaan kuvion.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Tinder (2025): [Year in Swipe 2025 press release (UK)](https://filecache.mediaroom.com/mr5mr_tinder_uk/180600/download/Year%20In%20Swipe%202025%20-%20UK%20Press%20Release.pdf), Opiniumin kysely 4 000 aktiivisesti deittailevalle 18–25-vuotiaalle Yhdysvalloissa, Isossa-Britanniassa, Kanadassa ja Australiassa, loka–marraskuu 2025

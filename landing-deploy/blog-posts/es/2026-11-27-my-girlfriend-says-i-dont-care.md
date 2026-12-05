@@ -120,8 +120,6 @@ Y si esta discusión se siente como la misma de siempre, nuestro artículo sobre
 
 Si eres quien dice una y otra vez "no te importa", puede ayudar ser más concreta sobre qué significa para ti que te cuiden. "Cuando te cuento mi día, quiero que me hagas una pregunta antes de darme consejos" es mucho más fácil de cumplir que "nunca me escuchas". Puede que de verdad no sepa qué le estás pidiendo, y decírselo no es bajar el listón, es darle un mapa.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Jolink, T. A., Chang, Y.-P., & Algoe, S. B. (2022). Perceived partner responsiveness forecasts behavioral intimacy as measured by affectionate touch. *Personality and Social Psychology Bulletin*, 48(2), 203-221. [Texto completo en PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8801651/)

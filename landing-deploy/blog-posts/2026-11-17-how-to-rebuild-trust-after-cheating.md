@@ -120,8 +120,6 @@ Discovering infidelity can bring intense emotions. If anger turns into threats o
 
 In the US, you can reach the National Domestic Violence Hotline at 1-800-799-7233, by texting START to 88788 or at [thehotline.org](https://www.thehotline.org/), and the 988 Suicide & Crisis Lifeline by calling or texting 988. Outside the US, contact a local helpline.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Nickerson, K., Rein, B., Gottman, J., Stone, R., Davies, R., Petrova, M., & Johnson, A. L. (2026). Should I stay or should I go after infidelity: Pathways to relationship preservation after an affair. *Journal of Sex & Marital Therapy*. Summary on [PsyPost](https://www.psypost.org/new-study-shows-romantic-relationships-can-actually-improve-after-the-crisis-of-an-affair/)

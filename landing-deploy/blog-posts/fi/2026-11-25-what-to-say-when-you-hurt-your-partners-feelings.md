@@ -172,8 +172,6 @@ Huomaa halu selittää ja anna itsellesi yksi tehtävä: että hän tuntee tulle
 
 Tämä opas on tarkoitettu tavallisiin loukkaantumisiin suhteessa, jossa te molemmat tunnette olonne turvalliseksi. Jos sinua syytetään kaikesta, sinulle sanotaan, että "satutat" kumppaniasi aina kun sinulla on oma tarve, tai jos pelkäät, kyse on eri tilanteesta. Puhu jollekulle, johon luotat, tai ota yhteyttä paikalliseen auttavaan puhelimeen tai lähisuhdeväkivallan tukipalveluun. Oppaamme [myrkyllisen parisuhteen merkeistä](/blog/signs-of-a-toxic-relationship/) voi auttaa.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Leary, M. R., Springer, C., Negel, L., Ansell, E., & Evans, K. (1998). The causes, phenomenology, and consequences of hurt feelings. *Journal of Personality and Social Psychology*, 74(5), 1225-1237. [Penn State](https://pure.psu.edu/en/publications/the-causes-phenomenology-and-consequences-of-hurt-feelings/)

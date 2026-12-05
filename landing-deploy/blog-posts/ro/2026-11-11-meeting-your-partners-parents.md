@@ -163,8 +163,6 @@ E de ajuns un cadou mic și atent ales: flori, un desert, o sticlă bună cu cev
 
 Dă-i timp. Primele întâlniri sunt adesea rigide, iar mulți părinți se deschid încet. Rămâi politicos și constant și stabiliți împreună cu partenerul cum gestionați asta ca o echipă. Dacă o să-i vedeți des, ghidul nostru despre [sărbătorile cu familia partenerului](/blog/holidays-with-your-partners-family/) acoperă vizitele mai lungi.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Sinclair, H. C., Hood, K. B., & Wright, B. L. (2014). Revisiting the Romeo and Juliet effect: Reexamining the links between social network opinions and romantic relationship outcomes. *Social Psychology*. [Citește studiul](https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000181)

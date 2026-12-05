@@ -239,8 +239,6 @@ Sí. Al principio pueden llevarse bien con facilidad porque ninguno presiona par
 
 ¿Quieres profundizar en un patrón concreto? Lee sobre la [ansiedad en la relación](/blog/relationship-anxiety/), los [celos en la pareja](/blog/jealousy-in-a-relationship/), las [parejas emocionalmente no disponibles](/blog/emotionally-unavailable-partner/) y la [relación codependiente](/blog/codependent-relationship/), en la que cuidar se convierte en perderte a ti mismo.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology*, 52(3), 511-524.

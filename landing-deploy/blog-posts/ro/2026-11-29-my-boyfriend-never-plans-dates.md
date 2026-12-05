@@ -125,8 +125,6 @@ Vrei să exersezi discuția asta înainte s-o ai?
 
 Dacă i-ai cerut clar, a spus da și nimic nu s-a schimbat în câteva săptămâni, e corect să numești tiparul: „Am vorbit despre asta și tot eu sunt singura care plănuiește. Asta mă face să simt că mie îmi pasă mai mult de timpul nostru decât ție. E adevărat?" E o întrebare reală, nu o capcană, iar răspunsul lui spune multe. Dacă discuția tot revine, articolul nostru despre [de ce cuplurile au mereu aceeași ceartă](/blog/relationship-problems-that-keep-coming-back/) explică ce se află de obicei dedesubt.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Daminger, A. (2019). The cognitive dimension of household labor. *American Sociological Review*, 84(4), 609-633. [Rezumat de la Harvard Kennedy School](https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor)

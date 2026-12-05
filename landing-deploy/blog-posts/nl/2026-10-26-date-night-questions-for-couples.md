@@ -146,8 +146,6 @@ Niet iedereen houdt van vragen. Begin met dit of dat, wat bijna geen moeite kost
 
 Zijn jullie van elkaar gescheiden, dan werken alle spelletjes hier ook via videobellen. Meer ideeën in onze [tips voor een relatie op afstand](/blog/long-distance-relationship-tips/). En verandert de avond in een gesprek over iets wat een van jullie dwarszat, dan helpt onze gids over [communicatiegewoontes](/blog/relationship-advice-communication-habits/) om het vriendelijk te houden.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 Mijn mening: als je partner met zijn of haar ogen rolt bij "vragen", laat dan het format los en houd de geest vast. Stel één goede vraag tijdens een wandeling. Nieuwsgierigheid heeft geen kaartspel nodig.
 
 ## Bronnen

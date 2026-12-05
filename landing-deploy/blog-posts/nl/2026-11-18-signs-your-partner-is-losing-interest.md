@@ -148,8 +148,6 @@ Doe van allebei een beetje: geef ruimte om te ademen, maar word niet stil. Zeg v
 
 Ja. Heeft je partner in veel dingen de interesse verloren, niet alleen in jou, en lijkt die de meeste dagen vlak of somber, dan kan een depressie meespelen. Moedig je partner aan om met een huisarts of psycholoog te praten.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Huston, T. L., Caughlin, J. P., Houts, R. M., Smith, S. E., & George, L. J. (2001). The connubial crucible: Newlywed years as predictors of marital delight, distress, and divorce. *Journal of Personality and Social Psychology*, 80(2), 237-252. Samenvatting in [Psychology Today](https://www.psychologytoday.com/us/articles/200001/will-your-marriage-last)

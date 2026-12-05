@@ -96,8 +96,6 @@ Och om det som stör dig är mindre distraktionen och mer hemlighetsmakeriet, en
 
 Om det här kommer upp gång på gång hur du än formulerar dig kan det hjälpa att förstå [varför par har samma bråk om och om igen](/blog/relationship-problems-that-keep-coming-back/). Mobilbråket är ofta den synliga delen av ett tystare bråk om att känna sig vald.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Denes, A., Guest, C., Webber, K. T., Gorin, A. A., & Cornelius, T. (2025). Phone or affection?: Assessing dyadic perceptions of partner phubbing, affection deprivation, and relationship satisfaction. *Journal of Social and Personal Relationships*. [Sammanfattning på PsyPost](https://www.psypost.org/affection-deprivation-may-explain-why-phubbing-harms-relationship-satisfaction/)

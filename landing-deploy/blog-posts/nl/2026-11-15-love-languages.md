@@ -107,8 +107,6 @@ Voor meer ideeën, zie onze gids over [hoe je "ik hou van je" zegt zonder woorde
 
 Mijn kijk: liefdestalen zijn een goede gespreksopener en een slecht regelboek. Gebruik ze om betere vragen te stellen, niet om te bepalen wat je partner nodig mag hebben.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Impett, E. A., Park, H. G., & Muise, A. (2024). Popular psychology through a scientific lens: Evaluating love languages from a relationship science perspective. *Current Directions in Psychological Science*. [DOI](https://doi.org/10.1177/09637214231217663)

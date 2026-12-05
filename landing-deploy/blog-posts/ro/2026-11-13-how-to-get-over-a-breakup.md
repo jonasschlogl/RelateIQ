@@ -135,8 +135,6 @@ Doar dacă motivele pentru care s-a terminat s-au schimbat cu adevărat, nu doar
 
 Dacă fostul partener continuă să te contacteze după ce i-ai cerut să se oprească, te amenință sau apare neinvitat, poate fi hărțuire. Te rugăm să contactezi un serviciu de sprijin din zona ta sau poliția. Iar dacă îți e greu să faci față și ai gânduri să-ți faci rău, contactează acum serviciile de urgență sau o linie de criză.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Eastwick, P. W., Finkel, E. J., Krishnamurti, T., & Loewenstein, G. (2008). Mispredicting distress following romantic breakup: Revealing the time course of the affective forecasting error. *Journal of Experimental Social Psychology*, 44(3), 800-807. [Text integral (PDF)](https://www.cmu.edu/dietrich/sds/docs/loewenstein/MispredictingDistress.pdf)

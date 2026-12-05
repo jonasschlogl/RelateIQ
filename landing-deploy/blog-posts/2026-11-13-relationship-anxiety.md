@@ -123,8 +123,6 @@ Not necessarily. Many anxious people are in good relationships. But if your part
 
 If it affects your sleep, work or daily life, if it's been going on for months, or if you notice the same pattern in every relationship.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - LaFreniere, L. S., & Newman, M. G. (2020). Exposing worry's deceit: Percentage of untrue worries in generalized anxiety disorder treatment. *Behavior Therapy*, 51(3), 413-423. [Full text on PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/)

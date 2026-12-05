@@ -154,8 +154,6 @@ Ja, ibland. Att ta ett år ledigt, eller korta ner besöket, kan vara ett sunt v
 
 Om en familjemedlem är kränkande, hotfull eller får dig att känna dig otrygg är du inte skyldig någon din närvaro. Din säkerhet kommer först. Om din partner pressar dig att acceptera skadligt beteende, prata med någon du litar på eller kontakta en lokal stödverksamhet.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Bryant, C. M., et al. (2001). The influence of in-laws on change in marital success. *Journal of Marriage and Family*, 63(3), 614-626. [Sammanfattning](https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/83548945)

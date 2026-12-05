@@ -147,8 +147,6 @@ Când neîncrederea ta e un răspuns la minciuni, secrete sau inconsecvențe rep
 
 Neîncrederea e folosită uneori pentru a justifica un comportament de control: verificatul telefonului, urmărirea locației, limitarea prieteniilor. Dacă partenerul face asta sau îți e frică de el, contactează o linie de ajutor sau un serviciu local de sprijin pentru victimele violenței domestice.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Rempel, J. K., Holmes, J. G., & Zanna, M. P. (1985). Trust in close relationships. *Journal of Personality and Social Psychology*, 49(1), 95-112.

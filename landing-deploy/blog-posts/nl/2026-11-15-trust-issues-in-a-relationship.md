@@ -147,8 +147,6 @@ Als je wantrouwen een reactie is op herhaalde leugens, geheimzinnigheid of incon
 
 Wantrouwen wordt soms gebruikt om controlerend gedrag te rechtvaardigen: telefoons checken, locaties volgen, vriendschappen beperken. Doet je partner dit, of maakt die je bang, neem dan contact op met een lokale hulplijn of hulpdienst voor huiselijk geweld.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Rempel, J. K., Holmes, J. G., & Zanna, M. P. (1985). Trust in close relationships. *Journal of Personality and Social Psychology*, 49(1), 95-112.

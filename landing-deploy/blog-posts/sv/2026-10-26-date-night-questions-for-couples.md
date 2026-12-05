@@ -146,8 +146,6 @@ Alla älskar inte frågor. Börja med det här eller det där, som nästan inte 
 
 Om ni är isär fungerar alla lekarna här i ett videosamtal. Fler idéer finns i våra [tips för distansförhållanden](/blog/long-distance-relationship-tips/). Och om kvällen blir ett samtal om något som har stört en av er hjälper vår guide om [kommunikationsvanor](/blog/relationship-advice-communication-habits/) er att hålla tonen vänlig.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 Min åsikt: om din partner himlar med ögonen åt "frågor", hoppa över formatet och behåll andan. Ställ en bra fråga på en promenad. Nyfikenhet behöver ingen kortlek.
 
 ## Källor

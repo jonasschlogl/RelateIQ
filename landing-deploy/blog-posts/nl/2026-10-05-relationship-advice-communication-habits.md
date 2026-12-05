@@ -193,8 +193,6 @@ Deze gewoontes zijn bedoeld voor gewone conflicten tussen twee mensen die zich a
 
 Deze gewoontes zijn het belangrijkst in de gesprekken die stellen uit de weg gaan. Bekijk onze gidsen over [hoe je met je partner over geld praat](/blog/how-to-talk-about-money-with-your-partner/), [liefdestalen](/blog/love-languages/) en, als ruziemaken niet meer gezond is, de [signalen van een toxische relatie](/blog/signs-of-a-toxic-relationship/).
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Bretaña, I., Alonso-Arbiol, I., Recio, P., & Molero, F. (2022). Avoidant attachment, withdrawal-aggression conflict pattern, and relationship satisfaction: A mediational dyadic model. *Frontiers in Psychology*, 12, 794942. [Volledige tekst](https://www.frontiersin.org/articles/10.3389/fpsyg.2021.794942/full)

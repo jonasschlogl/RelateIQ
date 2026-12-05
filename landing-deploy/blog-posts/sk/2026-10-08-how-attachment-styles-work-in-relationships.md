@@ -62,8 +62,6 @@ Za zmienku stojí pár výhrad:
 
 Ak potrebuješ pomoc s tým, čo povedať v konkrétnej situácii, RelationshipAI je AI kouč pre vzťahy postavený na týchto myšlienkach. Pomôže ti napísať správu, nacvičiť ťažký rozhovor alebo porozumieť vzorcu. Nie je to terapia a nemôže ťa diagnostikovať, ale môže byť užitočným miestom, kde môžeš premýšľať nahlas.
 
-*Tento článok obsahuje všeobecné informácie, nie terapiu ani lekársku radu.*
-
 ## Zdroje
 
 - Otvorená učebnica Lifespan Human Development (Baylor University Libraries): [Attachment in adulthood](https://openbooks.library.baylor.edu/lifespanhumandevelopment/?p=875)

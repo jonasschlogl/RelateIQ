@@ -62,8 +62,6 @@ Noen forbehold er verdt å kjenne til:
 
 Hvis du vil ha hjelp til å finne ut hva du skal si i en bestemt situasjon, er RelationshipAI en KI-coach for forhold, bygget rundt disse ideene. Den kan hjelpe deg å skrive en melding, øve på en vanskelig samtale eller forstå et mønster. Det er ikke terapi, og den kan ikke diagnostisere deg, men det kan være et godt sted å tenke høyt.
 
-*Denne artikkelen er generell informasjon, ikke terapi eller medisinsk rådgivning.*
-
 ## Kilder
 
 - Åpen lærebok, Lifespan Human Development (Baylor University Libraries): [Tilknytning i voksen alder](https://openbooks.library.baylor.edu/lifespanhumandevelopment/?p=875)

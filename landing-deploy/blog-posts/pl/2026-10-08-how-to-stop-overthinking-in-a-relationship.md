@@ -64,8 +64,6 @@ Jeśli nadmierne myślenie jest stałe, wpływa na twój sen lub pracę albo tow
 
 Między sesjami i rozmowami mogą pomóc też narzędzia. RelationshipAI to coach AI, z którym możesz porozmawiać, gdy twój umysł pędzi, żeby oddzielić to, co wiesz, od tego, co sobie wyobrażasz, i zaplanować, co powiedzieć. To nie terapia, ale o 23:00 może być spokojniejszym drugim głosem.
 
-*Ten artykuł zawiera ogólne informacje, nie jest terapią ani poradą medyczną.*
-
 ## Źródła
 
 - Gottman Institute: [Fizjologiczne samouspokajanie](https://www.gottman.com/blog/weekend-homework-assignment-physiological-self-soothing/)

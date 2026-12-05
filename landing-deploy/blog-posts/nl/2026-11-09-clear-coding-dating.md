@@ -128,8 +128,6 @@ Het kan mensen afschrikken die iets anders willen dan jij, en dat scheelt jullie
 
 Houd het kort, zeg wat jij wilt in plaats van wat de ander zou moeten voelen, en laat ruimte voor het antwoord. Bijvoorbeeld: "Ik vind dit leuk en ik zou graag zien waar het als relatie naartoe gaat. Hoe voel jij je erbij?" Als de ander daarna stil wordt of zich terugtrekt, kan onze gids over een [partner met een vermijdende hechtingsstijl](/blog/avoidant-attachment-partner/) je helpen het patroon te herkennen.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Tinder (2025): [Year in Swipe 2025 press release (UK)](https://filecache.mediaroom.com/mr5mr_tinder_uk/180600/download/Year%20In%20Swipe%202025%20-%20UK%20Press%20Release.pdf), onderzoek van Opinium onder 4.000 actief datende 18- tot 25-jarigen in de VS, het VK, Canada en Australië, oktober tot november 2025

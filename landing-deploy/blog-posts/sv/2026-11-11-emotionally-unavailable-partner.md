@@ -133,8 +133,6 @@ Det beror på om saker långsamt blir bättre, om hen är villig att försöka o
 
 Känslomässigt avstånd är inte samma sak som grymhet. Om en partner använder tystnad för att straffa dig, kontrollerar dig eller gör dig rädd är det en annan situation. Kontakta en lokal stödverksamhet eller stödlinje.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Frye-Cox, N. E., & Hesse, C. R. (2013). Alexithymia and marital quality: The mediating roles of loneliness and intimate communication. *Journal of Family Psychology*, 27(2), 203-211. Sammanfattning på [ScienceDaily](https://sciencedaily.com/releases/2012/11/121112171321.htm)

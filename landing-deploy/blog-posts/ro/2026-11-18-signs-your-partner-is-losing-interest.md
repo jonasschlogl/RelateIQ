@@ -148,8 +148,6 @@ Fă puțin din amândouă: dă-i spațiu să respire, dar nu tăcea. Spune-i bl�
 
 Da. Dacă și-a pierdut interesul pentru multe lucruri, nu doar pentru tine, și pare apatic sau abătut în majoritatea zilelor, depresia poate fi o parte din asta. Încurajează-l să vorbească cu un medic sau un psiholog.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Huston, T. L., Caughlin, J. P., Houts, R. M., Smith, S. E., & George, L. J. (2001). The connubial crucible: Newlywed years as predictors of marital delight, distress, and divorce. *Journal of Personality and Social Psychology*, 80(2), 237-252. Rezumat în [Psychology Today](https://www.psychologytoday.com/us/articles/200001/will-your-marriage-last)

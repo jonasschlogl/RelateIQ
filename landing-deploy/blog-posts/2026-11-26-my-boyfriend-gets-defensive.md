@@ -190,8 +190,6 @@ If you're going to bring it up over text, run it through Message check first. It
 
 If bringing up concerns leads to yelling, threats, intimidation or anything that makes you feel unsafe, that isn't defensiveness, and it isn't something you can fix with better words. Reach out to someone you trust or to a support line. In the US, you can contact the National Domestic Violence Hotline at 1-800-799-7233, text START to 88788 or visit thehotline.org. If you're in crisis, call or text the 988 Suicide & Crisis Lifeline at 988. Outside the US, contact a local helpline.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Carrère, S., & Gottman, J. M. (1999). Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. *Family Process*, 38(3), 293-301. Summary from the [University of Washington](https://washington.edu/news/1999/09/27/first-three-minutes-of-discussion-about-on-going-area-of-marital-conflict-are-predictive-of-divorce-for-newlyweds)

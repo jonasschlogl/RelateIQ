@@ -189,8 +189,6 @@ Si vas a sacar el tema por mensaje, pásalo antes por Message check. Te muestra 
 
 Si sacar un tema termina en gritos, amenazas, intimidación o cualquier cosa que te haga sentir insegura, eso no es ponerse a la defensiva, y no es algo que puedas arreglar con mejores palabras. Habla con alguien de confianza o con una línea de ayuda. En España puedes llamar al 016, gratuito y confidencial. Si estás en peligro, llama al 112 o al número de emergencias de tu país.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Carrère, S., & Gottman, J. M. (1999). Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. *Family Process*, 38(3), 293-301. Resumen de la [Universidad de Washington](https://washington.edu/news/1999/09/27/first-three-minutes-of-discussion-about-on-going-area-of-marital-conflict-are-predictive-of-divorce-for-newlyweds)

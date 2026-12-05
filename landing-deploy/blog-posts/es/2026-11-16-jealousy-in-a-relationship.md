@@ -148,8 +148,6 @@ Cuando se usan para controlar: revisar, limitar a quién ve tu pareja, exigir co
 
 Los celos son una de las justificaciones más comunes del comportamiento controlador y del maltrato. Si tu pareja vigila tu móvil, te aísla de tus amigos, te amenaza o te da miedo, contacta con una línea de ayuda o un servicio de apoyo local contra la violencia de pareja. Nuestras guías sobre las [señales de una relación tóxica](/blog/signs-of-a-toxic-relationship/) y el [gaslighting](/blog/gaslighting-in-a-relationship/) pueden ayudarte a ver el patrón con claridad.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Rydell, R. J., & Bringle, R. G. (2007). Differentiating reactive and suspicious jealousy. *Social Behavior and Personality*, 35(8), 1099-1114. [DOI](https://doi.org/10.2224/sbp.2007.35.8.1099)

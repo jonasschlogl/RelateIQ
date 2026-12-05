@@ -204,8 +204,6 @@ Calm your body first with slow breathing or a few minutes of cyclic sighing, the
 
 Overthinking often grows in uncertain situations. If you're not sure where you stand, our guides on [situationships](/blog/situationship/), [breadcrumbing](/blog/breadcrumbing/) and the [signs your partner is losing interest](/blog/signs-your-partner-is-losing-interest/) can help you tell real warning signs from anxious spirals.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - LaFreniere, L. S., & Newman, M. G. (2020). Exposing worry's deceit: Percentage of untrue worries in generalized anxiety disorder treatment. *Behavior Therapy*, 51(3), 413-423. [Full text on PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/)

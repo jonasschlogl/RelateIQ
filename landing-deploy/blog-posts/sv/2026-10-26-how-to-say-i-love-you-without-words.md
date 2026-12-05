@@ -124,8 +124,6 @@ Beröring, ögonkontakt, ett leende när hen kommer in, att sitta nära och att 
 
 Fråga hen direkt, och lägg märke till vad hen tackar dig för eller ber om oftare. Vår guide om [kärleksspråk](/blog/love-languages/) förklarar vad forskningen säger, och vår guide om hur man [håller gnistan vid liv](/blog/how-to-keep-the-spark-alive/) har fler vardagsidéer.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Debrot, A., Schoebi, D., Perrez, M., & Horn, A. B. (2013). Touch as an interpersonal emotion regulation process in couples' daily lives: The mediating role of psychological intimacy. *Personality and Social Psychology Bulletin*, 39(10), 1373-1385. [Fulltext (PDF)](https://people.unil.ch/anikdebrot/files/2017/09/Debrot-Schoebi-et-al.-2013-Touch-as-an-Interpersonal-Emotion.pdf)

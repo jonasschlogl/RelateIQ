@@ -106,8 +106,6 @@ Nada de esto prueba nada por sí solo. Pero si se cumplen varias cosas, la pregu
 
 Si tu pareja te ha dicho que tus respuestas le generan ansiedad, un pequeño esfuerzo da mucho de sí. No tienes que convertirte en otra persona. Un rápido "hoy voy a tope, pienso en ti" lleva cinco segundos y le ahorra horas de adivinar. Nuestra lista de [qué escribir después de una pelea](/blog/what-to-text-after-a-fight/) tiene más ideas de mensajes cortos que llegan bien.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Holtzman, S., Kushlev, K., Wozny, A., & Godard, R. (2021). Long-distance texting: Text messaging is linked with higher relationship satisfaction in long-distance relationships. *Journal of Social and Personal Relationships*, 38(12), 3543-3565. [Texto completo en PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8669216/)

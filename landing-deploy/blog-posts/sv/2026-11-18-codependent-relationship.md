@@ -139,8 +139,6 @@ De överlappar. Personer med ängslig anknytning kan klamra sig fast vid en part
 
 Om du känner att du inte kan lämna, blir hotad eller skadad, eller om din partner kontrollerar dina pengar, din mobil eller dina vänskaper, kontakta en lokal stödlinje eller stödverksamhet för våld i nära relationer. Du förtjänar stöd för din egen skull, inte bara för den du tar hand om.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Fritz, H. L., & Helgeson, V. S. (1998). Distinctions of unmitigated communion from communion: Self-neglect and overinvolvement with others. *Journal of Personality and Social Psychology*, 75(1), 121-140. [Carnegie Mellon Universitys publikationslista](https://www.cmu.edu/dietrich/psychology/gender-relationships-health/publications/articles/unmitigated-communion.html)

@@ -133,8 +133,6 @@ Nu. Copiii adaugă mult, dar și cuplurile fără copii au programări, facturi,
 ### Ce fac dacă partenerul spune că sunt prea controlatoare ca să las lucrurile din mână?
 Merită ascultat. Uneori cel care duce încărcătura are și standarde foarte precise. Stabiliți ce înseamnă "gata" pentru fiecare zonă și lăsați restul.
 
-*Acest articol oferă informații generale, nu terapie sau consiliere de cuplu.*
-
 ## Surse
 
 - Daminger, A. (2019). The cognitive dimension of household labor. *American Sociological Review*, 84(4), 609-633. [Rezumat de la Harvard Kennedy School](https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor)

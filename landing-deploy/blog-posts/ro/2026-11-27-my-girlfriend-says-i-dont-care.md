@@ -120,8 +120,6 @@ Iar dacă cearta asta pare aceeași de fiecare dată, articolul nostru despre [d
 
 Dacă tu ești cea care spune iar și iar „nu-ți pasă", te poate ajuta să fii mai concretă despre cum arată grija pentru tine. „Când îți povestesc despre ziua mea, vreau să-mi pui o întrebare înainte să-mi dai sfaturi" e mult mai ușor de urmat decât „nu mă asculți niciodată". Poate chiar nu știe ce îi ceri, iar să-i spui nu înseamnă să cobori ștacheta, înseamnă să-i dai o hartă.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Jolink, T. A., Chang, Y.-P., & Algoe, S. B. (2022). Perceived partner responsiveness forecasts behavioral intimacy as measured by affectionate touch. *Personality and Social Psychology Bulletin*, 48(2), 203-221. [Text integral pe PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8801651/)

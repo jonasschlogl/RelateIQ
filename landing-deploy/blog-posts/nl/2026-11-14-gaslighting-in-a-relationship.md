@@ -125,8 +125,6 @@ Maak aantekeningen, breng tijd door met mensen die je goed kennen, pak dingen op
 
 Gaslighting gaat vaak samen met andere vormen van controle. Als je partner je isoleert, je in de gaten houdt, het geld controleert, je bedreigt of je bang maakt, neem dan contact op met een lokale hulplijn of hulpdienst voor huiselijk geweld. Je hoeft niet zeker te weten dat het "misbruik" is om om advies te vragen.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Klein, W., Li, S., & Wood, S. (2023). A qualitative analysis of gaslighting in romantic relationships. *Personal Relationships*, 30(4), 1316-1340. Samenvatting door de auteur voor de [Society for Personality and Social Psychology](https://spsp.org/news/character-and-context-blog/klein-gaslighting-relationships)

@@ -201,8 +201,6 @@ Joissakin suhteissa anteeksipyynnöt ovat osa vahingollista kierrettä: loukkaav
 
 Jos loukkaus on syvempi kuin yksi riita, oppaamme [luottamuksen palauttamisesta pettämisen jälkeen](/blog/how-to-rebuild-trust-after-cheating/) ja [luottamusongelmista parisuhteessa](/blog/trust-issues-in-a-relationship/) käsittelevät pidempää tietä takaisin. Ja jos pyydät jatkuvasti anteeksi asioita, jotka eivät ole sinun syytäsi, lue [gaslightingista parisuhteessa](/blog/gaslighting-in-a-relationship/).
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa tai lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Lewicki, R. J., Polin, B., & Lount, R. B. (2016). An exploration of the structure of effective apologies. *Negotiation and Conflict Management Research*, 9(2), 177-196. Tiivistelmä: [Ohio State University News](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/)

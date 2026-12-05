@@ -162,8 +162,6 @@ Om ett problem handlar om rädsla, kontroll eller att någon blir skadad räcker
 
 Två återkommande problem har egna guider: [svartsjuka i ett förhållande](/blog/jealousy-in-a-relationship/) och känslan av att [din partner tappar intresset](/blog/signs-your-partner-is-losing-interest/).
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Gottman Institute: [Everything turns into an argument (on perpetual problems)](https://www.gottman.com/blog/everything-turns-into-an-argument/)

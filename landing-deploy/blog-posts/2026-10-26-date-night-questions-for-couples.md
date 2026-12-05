@@ -169,8 +169,6 @@ Easy options include a question jar, hot seat, this or that, guess my answer and
 
 Try something new together, as studies link novel shared activities with feeling closer. Change one thing: the place, the activity or the questions. For more ideas, see how to [keep the spark alive](/blog/how-to-keep-the-spark-alive/) and how to show love in your partner's way with [love languages](/blog/love-languages/).
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Wilcox, W. B., & Dew, J. (2012). *The Date Night Opportunity*. National Marriage Project, University of Virginia. Summary from [UVA Today](https://news.virginia.edu/node/133523)

@@ -201,8 +201,6 @@ In sommige relaties zijn excuses onderdeel van een schadelijke cyclus: kwetsend 
 
 Gaat de pijn dieper dan één ruzie, dan beschrijven onze gidsen over [vertrouwen herstellen na vreemdgaan](/blog/how-to-rebuild-trust-after-cheating/) en [vertrouwensproblemen in een relatie](/blog/trust-issues-in-a-relationship/) de langere weg terug. En als je steeds sorry zegt voor dingen die niet jouw schuld zijn, lees dan over [gaslighting in een relatie](/blog/gaslighting-in-a-relationship/).
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Lewicki, R. J., Polin, B., & Lount, R. B. (2016). An exploration of the structure of effective apologies. *Negotiation and Conflict Management Research*, 9(2), 177-196. Samenvatting van [Ohio State University News](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/)

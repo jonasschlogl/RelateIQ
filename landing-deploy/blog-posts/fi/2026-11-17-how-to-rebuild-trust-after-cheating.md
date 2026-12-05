@@ -117,8 +117,6 @@ Monelle parille kyllä. Nimenomaan pettämisestä toipumiseen kehitetyt lähesty
 
 Pettämisen paljastuminen voi herättää hyvin voimakkaita tunteita. Jos viha muuttuu uhkailuksi tai väkivallaksi, tai jos pelkäät kumppaniasi, ota yhteyttä paikalliseen tukipalveluun tai auttavaan puhelimeen. Ja jos sinun on vaikea selviytyä tai sinulla on ajatuksia itsesi vahingoittamisesta, ota heti yhteyttä hätänumeroon tai kriisipuhelimeen.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Nickerson, K., Rein, B., Gottman, J., Stone, R., Davies, R., Petrova, M., & Johnson, A. L. (2026). Should I stay or should I go after infidelity: Pathways to relationship preservation after an affair. *Journal of Sex & Marital Therapy*. Tiivistelmä: [PsyPost](https://www.psypost.org/new-study-shows-romantic-relationships-can-actually-improve-after-the-crisis-of-an-affair/)

@@ -125,8 +125,6 @@ Vill du öva på det här samtalet innan du tar det?
 
 Om du har bett tydligt, han har sagt ja och inget har förändrats efter några veckor, är det rimligt att sätta ord på mönstret: "Vi pratade om det här, och jag är fortfarande den enda som planerar. Det får mig att känna att jag bryr mig mer om vår tid än du gör. Stämmer det?" Det är en ärlig fråga, inte en fälla, och hans svar säger mycket. Om samtalet fortsätter att komma tillbaka förklarar vår artikel om [varför par har samma bråk gång på gång](/blog/relationship-problems-that-keep-coming-back/) vad som brukar ligga under.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Daminger, A. (2019). The cognitive dimension of household labor. *American Sociological Review*, 84(4), 609-633. [Sammanfattning från Harvard Kennedy School](https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor)

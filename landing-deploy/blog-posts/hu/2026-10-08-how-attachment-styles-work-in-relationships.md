@@ -62,8 +62,6 @@ Néhány fenntartást érdemes ismerni:
 
 Ha segítséget szeretnél abban, mit mondj egy konkrét helyzetben, a RelationshipAI egy AI párkapcsolati coach, amelyet ezekre az elgondolásokra építettünk. Segíthet üzenetet írni, nehéz beszélgetést gyakorolni vagy megérteni egy mintát. Nem terápia, és nem tud diagnózist adni, de jó hely lehet a hangos gondolkodáshoz.
 
-*Ez a cikk általános tájékoztatás, nem terápia és nem orvosi tanács.*
-
 ## Források
 
 - Nyílt tankönyv, Lifespan Human Development (Baylor University Libraries): [Kötődés felnőttkorban](https://openbooks.library.baylor.edu/lifespanhumandevelopment/?p=875)

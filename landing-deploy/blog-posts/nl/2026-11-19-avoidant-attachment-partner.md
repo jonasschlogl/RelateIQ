@@ -161,8 +161,6 @@ Ja, maar het vraagt bewustzijn van allebei. Zonder dat gaat de angstige partner 
 
 Ruimte nodig hebben is niet hetzelfde als controle of straf. Gebruikt je partner stilte om je pijn te doen, controleert diegene wat je doet of maakt diegene je bang? Neem dan contact op met een hulplijn of hulpdienst bij jou in de buurt.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Overall, N. C., Simpson, J. A., & Struthers, H. (2013). Buffering attachment-related avoidance: Softening emotional and behavioral defenses during conflict discussions. *Journal of Personality and Social Psychology*, 104(5), 854-871. [University of Minnesota record](https://experts.umn.edu/en/publications/buffering-attachment-related-avoidance-softening-emotional-and-be/)

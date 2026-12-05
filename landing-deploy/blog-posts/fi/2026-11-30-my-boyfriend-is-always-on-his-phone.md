@@ -96,8 +96,6 @@ Ja jos sinua häiritsee vähemmän keskittymättömyys ja enemmän salailu, aina
 
 Jos tämä nousee esiin yhä uudelleen, sanoitpa sen miten tahansa, voi auttaa ymmärtää, [miksi pariskunnat riitelevät samasta asiasta yhä uudelleen](/blog/relationship-problems-that-keep-coming-back/). Puhelinriita on usein näkyvä osa hiljaisempaa riitaa siitä, tunteeko olevansa valittu.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Denes, A., Guest, C., Webber, K. T., Gorin, A. A., & Cornelius, T. (2025). Phone or affection?: Assessing dyadic perceptions of partner phubbing, affection deprivation, and relationship satisfaction. *Journal of Social and Personal Relationships*. [Tiivistelmä PsyPostissa](https://www.psypost.org/affection-deprivation-may-explain-why-phubbing-harms-relationship-satisfaction/)

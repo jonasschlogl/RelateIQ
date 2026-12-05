@@ -203,8 +203,6 @@ Lugna kroppen först med långsam andning eller några minuters cyklisk suckning
 
 Övertänkande växer ofta i osäkra situationer. Om du inte vet var du står kan våra guider om [situationships](/blog/situationship/), [breadcrumbing](/blog/breadcrumbing/) och [tecken på att din partner tappar intresset](/blog/signs-your-partner-is-losing-interest/) hjälpa dig att skilja verkliga varningssignaler från ängsliga spiraler.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - LaFreniere, L. S., & Newman, M. G. (2020). Exposing worry's deceit: Percentage of untrue worries in generalized anxiety disorder treatment. *Behavior Therapy*, 51(3), 413-423. [Fulltext på PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/)

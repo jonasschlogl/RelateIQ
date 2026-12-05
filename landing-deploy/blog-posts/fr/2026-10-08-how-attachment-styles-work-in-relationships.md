@@ -62,8 +62,6 @@ Quelques précautions valent la peine d’être connues :
 
 Si tu veux de l’aide pour trouver quoi dire dans une situation précise, RelationshipAI est un coach relationnel IA construit autour de ces idées. Il peut t’aider à écrire un message, à répéter une conversation difficile ou à comprendre un schéma. Ce n’est pas une thérapie et il ne peut pas poser de diagnostic, mais ce peut être un endroit utile pour réfléchir à voix haute.
 
-*Cet article est une information générale, pas un avis thérapeutique ou médical.*
-
 ## Sources
 
 - Manuel libre, Lifespan Human Development (Baylor University Libraries) : [L’attachement à l’âge adulte](https://openbooks.library.baylor.edu/lifespanhumandevelopment/?p=875)

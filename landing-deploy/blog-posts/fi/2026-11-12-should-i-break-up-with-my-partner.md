@@ -206,8 +206,6 @@ Joskus auttaa jo se, että kirjoittaa kaiken ylös. Voit tehdä sen Coach Chatis
 
 Jotkin tilanteet kannattaa katsoa tarkemmin ennen päätöstä: [love bombing](/blog/love-bombing/), [läheisriippuvainen suhde](/blog/codependent-relationship/) tai [tilannesuhde](/blog/situationship/), josta ei koskaan tullut enempää.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa tai lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Joel, S., MacDonald, G., & Page-Gould, E. (2018). Wanting to stay and wanting to go: Unpacking the content and structure of relationship stay/leave decision processes. *Social Psychological and Personality Science*, 9(6), 631-644. Tiivistelmä: [ScienceDaily](https://www.sciencedaily.com/releases/2017/08/170817122138.htm)

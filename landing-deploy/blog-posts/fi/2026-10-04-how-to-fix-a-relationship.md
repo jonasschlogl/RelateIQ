@@ -153,8 +153,6 @@ Kaikki tämä olettaa, että kaksi ihmistä tuntee olonsa turvalliseksi toistens
 
 Jos luottamus on rikottu, aloita oppaista [luottamuksen palauttaminen pettämisen jälkeen](/blog/how-to-rebuild-trust-after-cheating/) tai [luottamusongelmat parisuhteessa](/blog/trust-issues-in-a-relationship/). Jos et ole varma, onko suhdetta turvallista yrittää korjata, lue ensin [merkit myrkyllisestä parisuhteesta](/blog/signs-of-a-toxic-relationship/).
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa tai lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Christensen, A., Atkins, D. C., Baucom, B., & Yi, J. (2010). Marital status and satisfaction five years following a randomized clinical trial comparing traditional versus integrative behavioral couple therapy. *Journal of Consulting and Clinical Psychology*, 78(2), 225-235. Tiivistelmä: [ScienceDaily](https://www.sciencedaily.com/releases/2010/04/100419151119.htm)

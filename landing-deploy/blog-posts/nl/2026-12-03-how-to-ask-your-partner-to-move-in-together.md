@@ -76,8 +76,6 @@ Wat niet helpt, is aandringen, mokken of er elke week over beginnen. Merk je dat
 
 En als "nog niet" een jaar duurt zonder antwoord, is het eerlijk om het nog eens directer te vragen: "Ik wil nog steeds dat we gaan samenwonen. Is dat iets wat jij ook wilt, ooit?" Een duidelijk antwoord, zelfs een moeilijk, is liever voor jullie allebei dan nog een jaar gissen.
 
-*Dit artikel is algemene informatie, geen therapie of relatietherapie.*
-
 ## Bronnen
 
 - Rhoades, G., & Stanley, S. (2023). Rapport voor het Institute for Family Studies over het moment van samenwonen en scheiding, samengevat door de University of Denver: [New DU study highlights risks of living together before engagement](https://www.du.edu/news/new-du-study-highlights-risks-living-together-engagement), steekproef van ongeveer 1.600 Amerikanen die tussen 2010 en 2019 voor het eerst trouwden

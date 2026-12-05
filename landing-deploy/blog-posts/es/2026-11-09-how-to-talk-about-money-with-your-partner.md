@@ -142,8 +142,6 @@ Porque el dinero casi nunca es solo dinero. Lleva consigo sentimientos sobre la 
 
 Si tu pareja controla tu acceso al dinero, se queda con tus ingresos, te impide trabajar o acumula deudas a tu nombre, eso es violencia económica. Contacta con una línea de ayuda o un servicio de apoyo local contra la violencia de pareja. Nuestra guía sobre las [señales de una relación tóxica](/blog/signs-of-a-toxic-relationship/) explica más sobre el control.
 
-*Este artículo es información general, no terapia ni asesoramiento legal o financiero.*
-
 ## Fuentes
 
 - Dew, J., Britt, S., & Huston, S. (2012). Examining the relationship between financial issues and divorce. *Family Relations*, 61(4), 615-628. Resumen en [EurekAlert](https://www.eurekalert.org/news-releases/719224)

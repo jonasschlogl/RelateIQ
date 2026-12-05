@@ -147,8 +147,6 @@ Kun epäluottamuksesi on vastaus toistuviin valheisiin, salailuun tai epäjohdon
 
 Epäluottamusta käytetään joskus perusteluna kontrolloivalle käytökselle: puhelinten tarkistamiselle, sijainnin seuraamiselle, ystävien rajoittamiselle. Jos kumppanisi tekee näin tai saa sinut pelkäämään, ota yhteyttä paikalliseen lähisuhdeväkivallan auttavaan puhelimeen tai tukipalveluun.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Rempel, J. K., Holmes, J. G., & Zanna, M. P. (1985). Trust in close relationships. *Journal of Personality and Social Psychology*, 49(1), 95-112.

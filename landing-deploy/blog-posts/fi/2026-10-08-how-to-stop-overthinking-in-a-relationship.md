@@ -203,8 +203,6 @@ Rauhoita ensin kehosi hitaalla hengityksellä tai muutaman minuutin syklisellä 
 
 Ylianalysointi kasvaa usein epävarmoissa tilanteissa. Jos et ole varma, missä mennään, oppaamme [situationshipeistä](/blog/situationship/), [breadcrumbingista](/blog/breadcrumbing/) ja [merkeistä siitä, että kumppani menettää kiinnostuksensa](/blog/signs-your-partner-is-losing-interest/) voivat auttaa erottamaan todelliset varoitusmerkit ahdistuneista kierteistä.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - LaFreniere, L. S., & Newman, M. G. (2020). Exposing worry's deceit: Percentage of untrue worries in generalized anxiety disorder treatment. *Behavior Therapy*, 51(3), 413-423. [Koko teksti PubMed Centralissa](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/)

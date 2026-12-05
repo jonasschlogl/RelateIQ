@@ -133,8 +133,6 @@ Nee. Kinderen voegen veel toe, maar stellen zonder kinderen hebben ook afspraken
 ### Wat als mijn partner zegt dat ik te controlerend ben om dingen los te laten?
 Dat is het horen waard. Soms heeft degene die de last draagt ook heel specifieke eisen. Spreek per gebied af wat "klaar" betekent en laat de rest los.
 
-*Dit artikel is algemene informatie, geen therapie of relatietherapie.*
-
 ## Bronnen
 
 - Daminger, A. (2019). The cognitive dimension of household labor. *American Sociological Review*, 84(4), 609-633. [Samenvatting van Harvard Kennedy School](https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor)

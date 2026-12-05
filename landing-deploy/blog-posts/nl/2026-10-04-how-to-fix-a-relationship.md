@@ -153,8 +153,6 @@ Dit alles gaat ervan uit dat twee mensen zich veilig voelen bij elkaar. Ben je b
 
 Is het vertrouwen geschonden, begin dan met [vertrouwen herstellen na vreemdgaan](/blog/how-to-rebuild-trust-after-cheating/) of [vertrouwensproblemen in een relatie](/blog/trust-issues-in-a-relationship/). Weet je niet zeker of het veilig is om de relatie te herstellen, lees dan eerst de [signalen van een toxische relatie](/blog/signs-of-a-toxic-relationship/).
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Christensen, A., Atkins, D. C., Baucom, B., & Yi, J. (2010). Marital status and satisfaction five years following a randomized clinical trial comparing traditional versus integrative behavioral couple therapy. *Journal of Consulting and Clinical Psychology*, 78(2), 225-235. Samenvatting op [ScienceDaily](https://www.sciencedaily.com/releases/2010/04/100419151119.htm)

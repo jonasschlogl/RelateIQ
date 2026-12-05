@@ -122,8 +122,6 @@ Minun näkemykseni: vaikea vastaus on merkki siitä, että kysymys toimi. Jos ku
 
 Yksi syvällinen ilta on ihana. Pieni tapa on se, mikä oikeasti muuttaa suhdetta. Jotkut parit valitsevat yhden kysymyksen joka sunnuntaiaamu tai pitävät listaa puhelimessa pitkiä automatkoja varten. Kevyempiä ja leikkisämpiä kysymyksiä löydät [treffi-illan kysymyksistämme pareille](/blog/date-night-questions-for-couples/). Jos olette kaukana toisistanne, ne toimivat upeasti myös videopuheluissa, katso [etäsuhdevinkkimme](/blog/long-distance-relationship-tips/). Ja jos olet pian tapaamassa perhettä, muutama tason 2 kysymys hänen lapsuudestaan auttaa sinua ennen [kumppanin vanhempien tapaamista](/blog/meeting-your-partners-parents/).
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Kardas, M., Kumar, A., & Epley, N. (2022). Overly shallow? Miscalibrated expectations create a barrier to deeper conversation. *Journal of Personality and Social Psychology*, 122(3), 367-398. Tiivistelmä: [American Psychological Association](https://www.apa.org/news/press/releases/2021/09/deep-conversations-strangers)

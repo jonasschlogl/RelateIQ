@@ -64,8 +64,6 @@ Se il rimuginare è costante, influisce sul sonno o sul lavoro, o si accompagna 
 
 Tra una seduta e l'altra, o tra una conversazione e l'altra, possono aiutare anche gli strumenti. RelationshipAI è un coach AI per la coppia con cui puoi parlare quando la mente corre, per distinguere ciò che sai da ciò che stai immaginando e pensare a cosa dire. Non è terapia, ma può essere una seconda voce più calma alle 23.
 
-*Questo articolo offre informazioni generali, non è terapia né consulenza medica.*
-
 ## Fonti
 
 - Gottman Institute: [Physiological self-soothing](https://www.gottman.com/blog/weekend-homework-assignment-physiological-self-soothing/)

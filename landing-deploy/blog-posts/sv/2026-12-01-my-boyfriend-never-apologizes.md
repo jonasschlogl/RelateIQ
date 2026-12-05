@@ -86,8 +86,6 @@ Du kan sluta med det utan något stort tillkännagivande. Nästa gång, i ställ
 
 Lite envishet då och då är vanligt. Men om din partner aldrig tar ansvar, ofta säger att du är för känslig eller minns fel, och låter dig be om ursäkt för hans beteende, då förtjänar mönstret en närmare titt. Våra guider om [huruvida din relation är destruktiv](/blog/signs-of-a-toxic-relationship/) och [hur du skiljer gaslighting från en vanlig oenighet](/blog/gaslighting-in-a-relationship/) kan hjälpa. Om du någon gång känner dig rädd för din partner, kontakta en stödlinje mot våld i nära relationer där du bor, eller ring 112 vid akut fara.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Davison, B., Struthers, C. W., Li, J. S., & Muise, A. (2026). The association between victims' anxious attachment and transgressors' nonapology on conflict resolution in romantic relationships. *The Journal of Social Psychology*. [Sammanfattning på PsyPost](https://www.psypost.org/when-a-partner-wont-apologize-anxiously-attached-people-may-hold-bigger-grudges/)

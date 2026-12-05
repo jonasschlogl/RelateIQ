@@ -157,8 +157,6 @@ If a family member is abusive, threatening or makes you feel unsafe, you don't o
 
 In the US, you can reach the National Domestic Violence Hotline at 1-800-799-7233, by texting START to 88788 or at [thehotline.org](https://www.thehotline.org/), and the 988 Suicide & Crisis Lifeline by calling or texting 988. Outside the US, contact a local helpline.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Bryant, C. M., et al. (2001). The influence of in-laws on change in marital success. *Journal of Marriage and Family*, 63(3), 614-626. [Abstract](https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/83548945)

@@ -135,8 +135,6 @@ Adesea, da. O ceartă care se încheie cu o reparare sinceră vă poate arăta a
 
 Certurile există în orice relație. Amenințările, intimidarea, spartul lucrurilor sau rănirea fizică nu. Dacă ți-e frică de partener, contactează o linie de ajutor sau un serviciu local de sprijin pentru victimele violenței domestice.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Finkel, E. J., Slotter, E. B., Luchies, L. B., Walton, G. M., & Gross, J. J. (2013). A brief intervention to promote conflict reappraisal preserves marital quality over time. *Psychological Science*, 24(8), 1595-1601. Rezumat de la [Northwestern University](https://news.northwestern.edu/stories/2013/02/21-minutes-to-marital-satisfaction)

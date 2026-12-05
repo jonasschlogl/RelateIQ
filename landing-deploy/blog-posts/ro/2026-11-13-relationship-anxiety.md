@@ -120,8 +120,6 @@ Nu neapărat. Mulți oameni anxioși sunt în relații bune. Dar dacă parteneru
 
 Dacă îți afectează somnul, munca sau viața de zi cu zi, dacă durează de luni de zile sau dacă observi același tipar în fiecare relație.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - LaFreniere, L. S., & Newman, M. G. (2020). Exposing worry's deceit: Percentage of untrue worries in generalized anxiety disorder treatment. *Behavior Therapy*, 51(3), 413-423. [Text integral pe PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/)

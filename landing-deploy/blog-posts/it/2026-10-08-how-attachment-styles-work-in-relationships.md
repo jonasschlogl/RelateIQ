@@ -62,8 +62,6 @@ Vale la pena conoscere alcune avvertenze:
 
 Se ti serve una mano per capire cosa dire in una situazione specifica, RelationshipAI è un coach AI per la coppia costruito attorno a queste idee. Può aiutarti a scrivere un messaggio, a esercitarti in una conversazione difficile o a capire uno schema. Non è terapia e non può farti una diagnosi, ma può essere un buon posto in cui pensare ad alta voce.
 
-*Questo articolo offre informazioni generali, non è terapia né consulenza medica.*
-
 ## Fonti
 
 - Manuale open, Lifespan Human Development (Baylor University Libraries): [Attachment in adulthood](https://openbooks.library.baylor.edu/lifespanhumandevelopment/?p=875)

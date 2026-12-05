@@ -64,8 +64,6 @@ Se pensar demais é constante, afeta o teu sono ou o teu trabalho, ou vem acompa
 
 Entre sessões ou conversas, as ferramentas também podem ajudar. O RelationshipAI é um coach de relações com IA com quem podes falar quando a cabeça não pára, para separares o que sabes do que estás a imaginar e planeares o que dizer. Não é terapia, mas pode ser uma segunda voz mais calma às 23h.
 
-*Este artigo é informação geral, não é terapia nem aconselhamento médico.*
-
 ## Fontes
 
 - Gottman Institute: [Acalmar o corpo](https://www.gottman.com/blog/weekend-homework-assignment-physiological-self-soothing/)

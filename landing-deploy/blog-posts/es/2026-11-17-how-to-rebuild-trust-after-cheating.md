@@ -117,8 +117,6 @@ Para muchas parejas, sí. Los enfoques creados específicamente para superar inf
 
 Descubrir una infidelidad puede traer emociones muy intensas. Si la rabia se convierte en amenazas o violencia, o si tienes miedo de tu pareja, contacta con un servicio de apoyo o una línea de ayuda local. Y si te cuesta sobrellevarlo o tienes pensamientos de hacerte daño, contacta ahora con los servicios de emergencia o una línea de crisis.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Nickerson, K., Rein, B., Gottman, J., Stone, R., Davies, R., Petrova, M., & Johnson, A. L. (2026). Should I stay or should I go after infidelity: Pathways to relationship preservation after an affair. *Journal of Sex & Marital Therapy*. Resumen en [PsyPost](https://www.psypost.org/new-study-shows-romantic-relationships-can-actually-improve-after-the-crisis-of-an-affair/)

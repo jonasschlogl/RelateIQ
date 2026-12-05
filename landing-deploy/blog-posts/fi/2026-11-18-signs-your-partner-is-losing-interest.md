@@ -148,8 +148,6 @@ Tee vähän kumpaakin: anna tilaa hengittää, mutta älä hiljene. Sano lempeä
 
 Kyllä. Jos hän on menettänyt kiinnostuksensa moneen asiaan, ei vain sinuun, ja vaikuttaa latealta tai alakuloiselta useimpina päivinä, masennus voi olla osa sitä. Kannusta häntä puhumaan lääkärin tai terapeutin kanssa.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Huston, T. L., Caughlin, J. P., Houts, R. M., Smith, S. E., & George, L. J. (2001). The connubial crucible: Newlywed years as predictors of marital delight, distress, and divorce. *Journal of Personality and Social Psychology*, 80(2), 237-252. Tiivistelmä: [Psychology Today](https://www.psychologytoday.com/us/articles/200001/will-your-marriage-last)

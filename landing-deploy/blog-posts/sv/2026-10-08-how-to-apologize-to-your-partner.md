@@ -201,8 +201,6 @@ I vissa relationer är ursäkter en del av en skadlig cykel: sårande eller skr�
 
 Om såret går djupare än ett bråk tar våra guider om [att bygga upp förtroendet efter otrohet](/blog/how-to-rebuild-trust-after-cheating/) och [tillitsproblem i ett förhållande](/blog/trust-issues-in-a-relationship/) upp den längre vägen tillbaka. Och om du ständigt ber om ursäkt för saker som inte är ditt fel, läs om [gaslighting i ett förhållande](/blog/gaslighting-in-a-relationship/).
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Lewicki, R. J., Polin, B., & Lount, R. B. (2016). An exploration of the structure of effective apologies. *Negotiation and Conflict Management Research*, 9(2), 177-196. Sammanfattning från [Ohio State University News](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/)

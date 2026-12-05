@@ -176,8 +176,6 @@ This guide is for ordinary hurts in a relationship where both people feel safe. 
 
 In the US, you can reach the National Domestic Violence Hotline at 1-800-799-7233, by texting START to 88788 or at [thehotline.org](https://www.thehotline.org/). Outside the US, contact a local helpline.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Leary, M. R., Springer, C., Negel, L., Ansell, E., & Evans, K. (1998). The causes, phenomenology, and consequences of hurt feelings. *Journal of Personality and Social Psychology*, 74(5), 1225-1237. [Penn State record](https://pure.psu.edu/en/publications/the-causes-phenomenology-and-consequences-of-hurt-feelings/)

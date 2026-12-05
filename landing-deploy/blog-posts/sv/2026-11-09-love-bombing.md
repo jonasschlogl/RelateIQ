@@ -120,8 +120,6 @@ Ofta blir ömheten villkorad: värme när du gör som hen vill, kyla eller kriti
 
 Om en partner kollar din mobil, isolerar dig från vänner, kontrollerar pengar, hotar dig eller gör dig rädd kan det vara kontrollerande beteende, vilket är en form av våld i nära relationer. Det är inte ditt fel. Kontakta en lokal stödlinje eller stödverksamhet för våld i nära relationer. Om din mobil kan vara övervakad, använd en väns mobil eller en säker dator.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Strutzenberg, C. C., Wiersma-Mosley, J. D., Jozkowski, K. N., & Becnel, J. N. (2017). Love-bombing: A narcissistic approach to relationship formation. *Discovery, The Student Journal of Dale Bumpers College of Agricultural, Food and Life Sciences*, 18(1), 81-89. [Läs studien](https://scholarworks.uark.edu/discoverymag/vol18/iss1/14/)

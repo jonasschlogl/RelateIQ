@@ -143,8 +143,6 @@ Inte nödvändigtvis. Täta bråk som förblir respektfulla och repareras är n�
 
 Om du är rädd för din partner, blir kontrollerad, hotad eller skadad, kontakta en lokal stödlinje eller stödverksamhet för våld i nära relationer. Om du är i akut fara, ring larmnumret. Om din mobil eller dator kan vara övervakad, använd en väns enhet eller en säker dator.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Johnson, M. P. (2008). *A Typology of Domestic Violence: Intimate Terrorism, Violent Resistance, and Situational Couple Violence*. Northeastern University Press. [Sammanfattning (US Office of Justice Programs)](https://ojp.gov/ncjrs/virtual-library/abstracts/typology-domestic-violence-intimate-terrorism-violent-resistance)

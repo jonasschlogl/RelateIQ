@@ -166,8 +166,6 @@ Si el estrés dura semanas, afecta al sueño, a la comida o al trabajo, o parece
 
 El estrés puede explicar un mal humor. Nunca justifica las amenazas, la intimidación ni la violencia. Si el estrés de tu pareja se convierte en un comportamiento que te da miedo, contacta con una línea de ayuda o un servicio de apoyo local contra la violencia de pareja.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Bolger, N., Zuckerman, A., & Kessler, R. C. (2000). Invisible support and adjustment to stress. *Journal of Personality and Social Psychology*, 79(6), 953. [Registro de Harvard Medical School](https://hcp.hms.harvard.edu/publication/invisible-support-and-adjustment-stress)

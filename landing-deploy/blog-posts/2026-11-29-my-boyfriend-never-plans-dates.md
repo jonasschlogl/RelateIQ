@@ -126,8 +126,6 @@ Want to rehearse this conversation before you have it?
 
 If you've asked clearly, he agreed, and nothing changed after a few weeks, it's fair to name the pattern: "We talked about this, and I'm still the only one planning. That's making me feel like I care about our time more than you do. Is that true?" It's a real question, not a trap, and his answer tells you a lot. If the conversation keeps coming back around, our article on [why couples keep having the same fight](/blog/relationship-problems-that-keep-coming-back/) explains what usually sits underneath.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Daminger, A. (2019). The cognitive dimension of household labor. *American Sociological Review*, 84(4), 609-633. [Summary from Harvard Kennedy School](https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor)

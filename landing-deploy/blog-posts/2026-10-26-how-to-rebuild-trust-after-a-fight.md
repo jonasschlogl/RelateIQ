@@ -141,8 +141,6 @@ Arguments happen in every relationship. Threats, intimidation, breaking things o
 
 In the US, you can reach the National Domestic Violence Hotline at 1-800-799-7233, by texting START to 88788 or at [thehotline.org](https://www.thehotline.org/), and the 988 Suicide & Crisis Lifeline by calling or texting 988. Outside the US, contact a local helpline.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Finkel, E. J., Slotter, E. B., Luchies, L. B., Walton, G. M., & Gross, J. J. (2013). A brief intervention to promote conflict reappraisal preserves marital quality over time. *Psychological Science*, 24(8), 1595-1601. Summary from [Northwestern University](https://news.northwestern.edu/stories/2013/02/21-minutes-to-marital-satisfaction)

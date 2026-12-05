@@ -120,8 +120,6 @@ Usein hellyydestä tulee ehdollista: lämpöä, kun mukaudut, kylmyyttä tai arv
 
 Jos kumppani tarkistaa puhelimesi, eristää sinut ystävistä, kontrolloi rahaa, uhkailee sinua tai saa sinut pelkäämään, kyse voi olla pakottavasta kontrollista, joka on lähisuhdeväkivallan muoto. Se ei ole sinun vikasi. Ota yhteyttä paikalliseen lähisuhdeväkivallan auttavaan puhelimeen tai tukipalveluun. Jos puhelintasi saatetaan valvoa, käytä ystävän puhelinta tai turvallista tietokonetta.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Strutzenberg, C. C., Wiersma-Mosley, J. D., Jozkowski, K. N., & Becnel, J. N. (2017). Love-bombing: A narcissistic approach to relationship formation. *Discovery, The Student Journal of Dale Bumpers College of Agricultural, Food and Life Sciences*, 18(1), 81-89. [Lue tutkimus](https://scholarworks.uark.edu/discoverymag/vol18/iss1/14/)

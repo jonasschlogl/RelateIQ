@@ -106,8 +106,6 @@ Inget av detta bevisar något i sig. Men om flera stämmer handlar frågan egent
 
 Om din partner har sagt att dina svar gör hen orolig gör en liten ansträngning stor skillnad. Du behöver inte bli en annan människa. Ett snabbt "fullt upp i dag, tänker på dig" tar fem sekunder och tar bort timmar av gissande för hen. Vår lista med [vad du kan skriva efter ett bråk](/blog/what-to-text-after-a-fight/) har fler idéer på korta meddelanden som landar bra.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Holtzman, S., Kushlev, K., Wozny, A., & Godard, R. (2021). Long-distance texting: Text messaging is linked with higher relationship satisfaction in long-distance relationships. *Journal of Social and Personal Relationships*, 38(12), 3543-3565. [Fulltext på PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8669216/)

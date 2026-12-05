@@ -148,8 +148,6 @@ Când e folosită pentru control: verificări, limitarea oamenilor pe care îi v
 
 Gelozia e una dintre cele mai frecvente justificări pentru comportamentul controlator și abuziv. Dacă un partener îți monitorizează telefonul, te izolează de prieteni, te amenință sau îți e frică de el, contactează o linie de ajutor sau un serviciu local de sprijin pentru victimele violenței domestice. Ghidurile noastre despre [semnele unei relații toxice](/blog/signs-of-a-toxic-relationship/) și [gaslighting](/blog/gaslighting-in-a-relationship/) te pot ajuta să vezi tiparul limpede.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Rydell, R. J., & Bringle, R. G. (2007). Differentiating reactive and suspicious jealousy. *Social Behavior and Personality*, 35(8), 1099-1114. [DOI](https://doi.org/10.2224/sbp.2007.35.8.1099)

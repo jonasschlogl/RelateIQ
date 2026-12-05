@@ -124,8 +124,6 @@ Aanraking, oogcontact, een glimlach als je partner binnenkomt, dicht bij elkaar 
 
 Vraag het direct, en let op waar je partner je voor bedankt of vaker om vraagt. Onze gids over [liefdestalen](/blog/love-languages/) legt uit wat onderzoek hierover zegt, en die over [de vonk levend houden](/blog/how-to-keep-the-spark-alive/) heeft meer ideeën voor elke dag.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Debrot, A., Schoebi, D., Perrez, M., & Horn, A. B. (2013). Touch as an interpersonal emotion regulation process in couples' daily lives: The mediating role of psychological intimacy. *Personality and Social Psychology Bulletin*, 39(10), 1373-1385. [Volledige tekst (PDF)](https://people.unil.ch/anikdebrot/files/2017/09/Debrot-Schoebi-et-al.-2013-Touch-as-an-Interpersonal-Emotion.pdf)

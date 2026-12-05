@@ -146,8 +146,6 @@ Envía un mensaje tranquilo diciendo que estás ahí cuando quiera, y espera. Va
 
 Las peleas forman parte de las relaciones sanas. Pero si los mensajes después de una discusión incluyen amenazas, insultos, exigencias de que des explicaciones de dónde estás o mensajes que te dan miedo, eso no es un conflicto normal. Habla con alguien de confianza o contacta con una línea de ayuda o un servicio de apoyo local contra la violencia de pareja. Nuestra guía sobre las [señales de una relación tóxica](/blog/signs-of-a-toxic-relationship/) puede ayudarte a ver el patrón con claridad.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Ruppel, E. K., Cherney, M. R., Quinn, S. F., & Richards, R. J. (2021). Effects of mediated communication on conflict behavior, resolution, and affect in romantic couples. *Journal of Social and Personal Relationships*, 38(12), 3633-3645. [DOI](https://doi.org/10.1177/02654075211040806)

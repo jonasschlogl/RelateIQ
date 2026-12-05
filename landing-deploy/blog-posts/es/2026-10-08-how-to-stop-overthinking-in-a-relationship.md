@@ -203,8 +203,6 @@ Calma primero tu cuerpo con respiración lenta o unos minutos de suspiro cíclic
 
 Pensar demasiado suele crecer en situaciones inciertas. Si no sabes bien en qué punto estás, nuestras guías sobre las [situationships](/blog/situationship/), el [breadcrumbing](/blog/breadcrumbing/) y las [señales de que tu pareja está perdiendo el interés](/blog/signs-your-partner-is-losing-interest/) pueden ayudarte a distinguir las señales de alarma reales de las espirales de ansiedad.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - LaFreniere, L. S., & Newman, M. G. (2020). Exposing worry's deceit: Percentage of untrue worries in generalized anxiety disorder treatment. *Behavior Therapy*, 51(3), 413-423. [Texto completo en PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/)

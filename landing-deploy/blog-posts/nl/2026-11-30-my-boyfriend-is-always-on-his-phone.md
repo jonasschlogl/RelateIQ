@@ -96,8 +96,6 @@ En als wat je dwarszit minder de afleiding is en meer de geheimzinnigheid, een t
 
 Als dit steeds terugkomt, hoe je het ook verwoordt, kan het helpen te begrijpen [waarom stellen steeds dezelfde ruzie hebben](/blog/relationship-problems-that-keep-coming-back/). De telefoonruzie is vaak het zichtbare deel van een stillere ruzie over je gekozen voelen.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Denes, A., Guest, C., Webber, K. T., Gorin, A. A., & Cornelius, T. (2025). Phone or affection?: Assessing dyadic perceptions of partner phubbing, affection deprivation, and relationship satisfaction. *Journal of Social and Personal Relationships*. [Samenvatting op PsyPost](https://www.psypost.org/affection-deprivation-may-explain-why-phubbing-harms-relationship-satisfaction/)

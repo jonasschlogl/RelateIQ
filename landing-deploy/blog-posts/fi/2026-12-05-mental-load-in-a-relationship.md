@@ -133,8 +133,6 @@ Ei. Lapset lisäävät paljon, mutta lapsettomillakin pareilla on ajanvarauksia,
 ### Entä jos kumppanini sanoo, että olen liian kontrolloiva päästääkseni irti?
 Se kannattaa kuulla. Joskus kuorman kantajalla on myös hyvin tarkat vaatimukset. Sopikaa jokaiselle alueelle, mitä "valmis" tarkoittaa, ja päästäkää muusta irti.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä pariterapiaa.*
-
 ## Lähteet
 
 - Daminger, A. (2019). The cognitive dimension of household labor. *American Sociological Review*, 84(4), 609-633. [Harvard Kennedy Schoolin tiivistelmä](https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor)

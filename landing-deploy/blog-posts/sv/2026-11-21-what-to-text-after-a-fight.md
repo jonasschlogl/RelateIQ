@@ -146,8 +146,6 @@ Skicka ett lugnt meddelande om att du finns där när hen är redo, och vänta s
 
 Bråk förekommer i sunda relationer. Men om meddelandena efter ett gräl innehåller hot, förolämpningar, krav på att du ska redovisa var du är eller meddelanden som gör dig rädd, är det inte en vanlig konflikt. Prata med någon du litar på eller kontakta en lokal stödlinje eller stödverksamhet för våld i nära relationer. Vår guide om [tecken på en giftig relation](/blog/signs-of-a-toxic-relationship/) kan hjälpa dig att se mönstret tydligt.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Ruppel, E. K., Cherney, M. R., Quinn, S. F., & Richards, R. J. (2021). Effects of mediated communication on conflict behavior, resolution, and affect in romantic couples. *Journal of Social and Personal Relationships*, 38(12), 3633-3645. [DOI](https://doi.org/10.1177/02654075211040806)

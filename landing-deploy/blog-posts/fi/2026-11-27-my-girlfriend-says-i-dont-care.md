@@ -120,8 +120,6 @@ Ja jos tämä riita tuntuu samalta kerta toisensa jälkeen, artikkelimme siitä,
 
 Jos sinä olet se, joka sanoo yhä uudelleen "sinä et välitä", voi auttaa, kun kerrot tarkemmin, miltä välittäminen sinulle näyttää. "Kun kerron päivästäni, haluan, että kysyt jotain ennen kuin annat neuvoja" on paljon helpompi toteuttaa kuin "sinä et koskaan kuuntele". Hän ei ehkä oikeasti tiedä, mitä pyydät, eikä sen kertominen ole rimasta tinkimistä, vaan kartan antamista.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa tai lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Jolink, T. A., Chang, Y.-P., & Algoe, S. B. (2022). Perceived partner responsiveness forecasts behavioral intimacy as measured by affectionate touch. *Personality and Social Psychology Bulletin*, 48(2), 203-221. [Koko teksti PMC:ssä](https://pmc.ncbi.nlm.nih.gov/articles/PMC8801651/)

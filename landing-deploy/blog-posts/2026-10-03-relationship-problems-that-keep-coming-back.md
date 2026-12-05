@@ -166,8 +166,6 @@ Two recurring problems deserve their own guides: [jealousy in a relationship](/b
 
 In the US, you can reach the National Domestic Violence Hotline at 1-800-799-7233, by texting START to 88788 or at [thehotline.org](https://www.thehotline.org/), and the 988 Suicide & Crisis Lifeline by calling or texting 988. Outside the US, contact a local helpline.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Gottman Institute: [Everything turns into an argument (on perpetual problems)](https://www.gottman.com/blog/everything-turns-into-an-argument/)

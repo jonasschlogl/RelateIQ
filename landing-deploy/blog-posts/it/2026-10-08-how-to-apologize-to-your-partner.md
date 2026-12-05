@@ -64,8 +64,6 @@ Se il tuo partner ti chiede scusa, non devi accettare subito né fingere che tut
 
 Se le scuse non portano mai a niente, o lo schema comprende mancanza di rispetto o paura, un terapeuta di coppia può aiutare. Se vuoi esercitarti su cosa dire prima di una conversazione difficile, RelationshipAI è un coach AI per la coppia che può aiutarti a mettere in parole una scusa e a provarla. Non è terapia, ma può aiutarti a cominciare.
 
-*Questo articolo offre informazioni generali, non è terapia né consulenza medica.*
-
 ## Fonti
 
 - Ohio State University News: [The 6 elements of an effective apology, according to science](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/)

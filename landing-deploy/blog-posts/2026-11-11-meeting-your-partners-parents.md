@@ -193,8 +193,6 @@ Learn their names in advance, greet them warmly, ask about their interests, offe
 
 Give it time. First meetings are often stiff, and many parents warm up slowly. Stay polite and consistent, and agree with your partner how you will handle it as a team. If you will be seeing them often, our guide to [holidays with your partner's family](/blog/holidays-with-your-partners-family/) covers longer visits.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Sinclair, H. C., Hood, K. B., & Wright, B. L. (2014). Revisiting the Romeo and Juliet effect: Reexamining the links between social network opinions and romantic relationship outcomes. *Social Psychology*. [Read the study](https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000181)

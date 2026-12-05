@@ -120,8 +120,6 @@ Ei välttämättä. Monet ahdistuneet ihmiset ovat hyvissä suhteissa. Mutta jos
 
 Jos se vaikuttaa uneesi, työhösi tai arkeesi, jos se on jatkunut kuukausia tai jos huomaat saman kaavan jokaisessa suhteessa.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - LaFreniere, L. S., & Newman, M. G. (2020). Exposing worry's deceit: Percentage of untrue worries in generalized anxiety disorder treatment. *Behavior Therapy*, 51(3), 413-423. [Koko teksti PubMed Centralissa](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/)

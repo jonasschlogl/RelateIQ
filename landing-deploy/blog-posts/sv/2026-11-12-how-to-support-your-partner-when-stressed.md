@@ -166,8 +166,6 @@ Om stressen varar i veckor, påverkar sömn, mat eller jobb, eller om hen verkar
 
 Stress kan förklara ett dåligt humör. Den ursäktar aldrig hot, skrämsel eller våld. Om din partners stress övergår i beteenden som gör dig rädd, kontakta en lokal stödlinje eller stödverksamhet för våld i nära relationer.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Bolger, N., Zuckerman, A., & Kessler, R. C. (2000). Invisible support and adjustment to stress. *Journal of Personality and Social Psychology*, 79(6), 953. [Harvard Medical School](https://hcp.hms.harvard.edu/publication/invisible-support-and-adjustment-stress)

@@ -135,8 +135,6 @@ Vain jos syyt, joiden vuoksi suhde loppui, ovat oikeasti muuttuneet, eikä vain 
 
 Jos exäsi ottaa sinuun yhteyttä senkin jälkeen, kun olet pyytänyt häntä lopettamaan, uhkailee sinua tai ilmestyy kutsumatta, kyse voi olla häirinnästä. Ota yhteyttä paikalliseen tukipalveluun tai poliisiin. Ja jos et meinaa jaksaa ja sinulla on ajatuksia itsesi satuttamisesta, ota nyt yhteyttä hätänumeroon tai kriisipuhelimeen.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa tai lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Eastwick, P. W., Finkel, E. J., Krishnamurti, T., & Loewenstein, G. (2008). Mispredicting distress following romantic breakup: Revealing the time course of the affective forecasting error. *Journal of Experimental Social Psychology*, 44(3), 800-807. [Koko teksti (PDF)](https://www.cmu.edu/dietrich/sds/docs/loewenstein/MispredictingDistress.pdf)

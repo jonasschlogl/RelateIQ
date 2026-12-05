@@ -133,8 +133,6 @@ Da. Ce contează e tiparul general și dacă problemele pot fi discutate și sch
 
 Dacă partenerul te controlează, te amenință sau îți e frică de el, semnalele verzi din alte zone nu compensează asta. Contactează o linie de ajutor sau un serviciu local de sprijin pentru victimele violenței domestice.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Gable, S. L., Reis, H. T., Impett, E. A., & Asher, E. R. (2004). What do you do when things go right? The intrapersonal and interpersonal benefits of sharing positive events. *Journal of Personality and Social Psychology*, 87(2), 228-245. [Rezumat pe PubMed](https://pubmed.ncbi.nlm.nih.gov/15301629/)

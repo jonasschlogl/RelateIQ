@@ -129,8 +129,6 @@ Många säger tiden isär, men forskningen tyder på att flytten till samma stad
 
 När ni båda vill och kan få det att fungera praktiskt. Att vara ganska säker på att ni en dag kommer att bo på samma ställe hänger ihop med lyckligare distansförhållanden.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Kelmer, G., Rhoades, G. K., Stanley, S., & Markman, H. J. (2013). Relationship quality, commitment, and stability in long-distance relationships. *Family Process*, 52(2), 257-270. [PubMed](https://pubmed.ncbi.nlm.nih.gov/23763685/)

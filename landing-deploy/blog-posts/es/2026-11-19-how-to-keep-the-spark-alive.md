@@ -134,8 +134,6 @@ Plantéalo como un proyecto común, no como una queja. "Me encantaría que nos s
 
 Querer más cercanía es normal. Pero nadie debería sentirse presionado a tener intimidad. Si tu pareja te presiona, te controla o te da miedo, eso no tiene que ver con la chispa. Busca una línea de ayuda o un servicio de apoyo de tu zona.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - O'Leary, K. D., Acevedo, B. P., Aron, A., Huddy, L., & Mashek, D. (2012). Is long-term love more than a rare phenomenon? If so, what are its correlates? *Social Psychological and Personality Science*, 3(2), 241-249. [Registro de Stony Brook University](https://researchconnect.stonybrook.edu/en/publications/is-long-term-love-more-than-a-rare-phenomenon-if-so-what-are-its-/)

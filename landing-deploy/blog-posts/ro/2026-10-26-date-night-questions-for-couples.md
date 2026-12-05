@@ -146,8 +146,6 @@ Nu tuturor le plac întrebările. Începeți cu asta sau aia, care aproape că n
 
 Dacă sunteți departe unul de altul, toate jocurile de aici merg și într-un apel video. Mai multe idei găsești în [sfaturile noastre pentru relațiile la distanță](/blog/long-distance-relationship-tips/). Iar dacă seara se transformă într-o discuție despre ceva ce îl deranja pe unul dintre voi, ghidul nostru despre [obiceiurile de comunicare](/blog/relationship-advice-communication-habits/) vă ajută să păstrați un ton blând.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 Părerea mea: dacă partenerul dă ochii peste cap la "întrebări", renunță la format și păstrează ideea. Pune o întrebare bună la o plimbare. Curiozitatea nu are nevoie de un pachet de cărți.
 
 ## Surse

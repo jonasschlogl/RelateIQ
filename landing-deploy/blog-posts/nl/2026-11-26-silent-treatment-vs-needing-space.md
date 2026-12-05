@@ -172,8 +172,6 @@ Af en toe stil worden op een moeilijk moment komt veel voor. Stilte als straf, g
 
 In de VS kun je de National Domestic Violence Hotline bereiken op 1-800-799-7233, door START te sms'en naar 88788 of via [thehotline.org](https://www.thehotline.org/). Ben je in crisis, bel of sms dan naar de 988 Suicide & Crisis Lifeline op 988. Buiten de VS neem je contact op met een lokale hulplijn.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Weinstein, N., Nguyen, T.-v., Adams, M., & Knee, C. R. (2024). Intimate sounds of silence: Its motives and consequences in romantic relationships. *Motivation and Emotion*. [DOI](https://doi.org/10.1007/s11031-024-10078-x)

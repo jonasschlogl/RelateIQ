@@ -135,8 +135,6 @@ Usein kyllä. Riita, joka päättyy aitoon korjaukseen, voi näyttää teille mo
 
 Riitoja on kaikissa suhteissa. Uhkailua, pelottelua, tavaroiden rikkomista tai fyysistä vahingoittamista ei pitäisi olla. Jos pelkäät kumppaniasi, ota yhteyttä paikalliseen lähisuhdeväkivallan auttavaan puhelimeen tai tukipalveluun.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Finkel, E. J., Slotter, E. B., Luchies, L. B., Walton, G. M., & Gross, J. J. (2013). A brief intervention to promote conflict reappraisal preserves marital quality over time. *Psychological Science*, 24(8), 1595-1601. Tiivistelmä: [Northwestern University](https://news.northwestern.edu/stories/2013/02/21-minutes-to-marital-satisfaction)

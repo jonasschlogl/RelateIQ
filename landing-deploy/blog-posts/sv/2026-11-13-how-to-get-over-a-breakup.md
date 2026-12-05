@@ -135,8 +135,6 @@ Bara om orsakerna till att det tog slut verkligen har förändrats, inte bara f�
 
 Om ditt ex fortsätter att kontakta dig efter att du har bett hen sluta, hotar dig eller dyker upp oinbjuden kan det vara trakasserier. Kontakta en lokal stödverksamhet eller polisen. Och om du har svårt att klara dig och har tankar på att skada dig själv, kontakta akutsjukvården eller en kris- och stödlinje nu.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Eastwick, P. W., Finkel, E. J., Krishnamurti, T., & Loewenstein, G. (2008). Mispredicting distress following romantic breakup: Revealing the time course of the affective forecasting error. *Journal of Experimental Social Psychology*, 44(3), 800-807. [Fulltext (PDF)](https://www.cmu.edu/dietrich/sds/docs/loewenstein/MispredictingDistress.pdf)

@@ -213,8 +213,6 @@ If the hurt goes deeper than one argument, our guides on [how to rebuild trust a
 
 In the US, you can reach the National Domestic Violence Hotline at 1-800-799-7233, by texting START to 88788 or at [thehotline.org](https://www.thehotline.org/), and the 988 Suicide & Crisis Lifeline by calling or texting 988. Outside the US, contact a local helpline.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Lewicki, R. J., Polin, B., & Lount, R. B. (2016). An exploration of the structure of effective apologies. *Negotiation and Conflict Management Research*, 9(2), 177-196. Summary from [Ohio State University News](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/)

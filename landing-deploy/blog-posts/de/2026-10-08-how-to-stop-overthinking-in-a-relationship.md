@@ -64,8 +64,6 @@ Wenn das Grübeln ständig da ist, deinen Schlaf oder deine Arbeit beeinträchti
 
 Zwischen Sitzungen oder Gesprächen können auch Tools helfen. RelationshipAI ist ein KI-Beziehungscoach, mit dem du reden kannst, wenn dein Kopf rast: um zu sortieren, was du weißt und was du dir ausmalst, und um zu planen, was du sagen willst. Er ist keine Therapie, aber er kann um 23 Uhr eine ruhigere zweite Stimme sein.
 
-*Dieser Artikel enthält allgemeine Informationen und ist keine Therapie und keine medizinische Beratung.*
-
 ## Quellen
 
 - Gottman Institute: [Physiologische Selbstberuhigung](https://www.gottman.com/blog/weekend-homework-assignment-physiological-self-soothing/)

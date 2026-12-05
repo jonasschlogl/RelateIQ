@@ -141,8 +141,6 @@ Dat hangt ervan af of het langzaam beter wordt, of de ander bereid is het te pro
 
 Emotionele afstand is niet hetzelfde als wreedheid. Als een partner stilte gebruikt om je te straffen, je controleert of je bang maakt, is dat een andere situatie. Neem contact op met een lokale hulpdienst of hulplijn.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Frye-Cox, N. E., & Hesse, C. R. (2013). Alexithymia and marital quality: The mediating roles of loneliness and intimate communication. *Journal of Family Psychology*, 27(2), 203-211. Samenvatting op [ScienceDaily](https://sciencedaily.com/releases/2012/11/121112171321.htm)

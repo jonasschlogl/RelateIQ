@@ -172,8 +172,6 @@ Merk de neiging op om het uit te leggen en geef jezelf één taak: zorgen dat je
 
 Deze gids is bedoeld voor gewone kwetsuren in een relatie waarin jullie je allebei veilig voelen. Krijg je overal de schuld van, hoor je dat je je partner "pijn doet" zodra je zelf iets nodig hebt, of ben je bang, dan is dat een andere situatie. Praat met iemand die je vertrouwt of neem contact op met een lokale hulplijn of hulpdienst voor huiselijk geweld. Onze gids over [signalen van een toxische relatie](/blog/signs-of-a-toxic-relationship/) kan helpen.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Leary, M. R., Springer, C., Negel, L., Ansell, E., & Evans, K. (1998). The causes, phenomenology, and consequences of hurt feelings. *Journal of Personality and Social Psychology*, 74(5), 1225-1237. [Penn State](https://pure.psu.edu/en/publications/the-causes-phenomenology-and-consequences-of-hurt-feelings/)

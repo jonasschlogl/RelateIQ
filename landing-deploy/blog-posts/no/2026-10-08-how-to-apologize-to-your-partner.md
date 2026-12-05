@@ -66,8 +66,6 @@ Hvis partneren din ber om unnskyldning, trenger du ikke ta imot den med en gang 
 
 Hvis unnskyldninger ikke fører noen vei, eller mønsteret handler om mangel på respekt eller frykt, kan en parterapeut hjelpe. Hvis du vil øve på hva du skal si før en vanskelig samtale, er RelationshipAI en KI-coach for forhold som kan hjelpe deg å sette ord på en unnskyldning og øve på den. Det er ikke terapi, men det kan hjelpe deg i gang.
 
-*Denne artikkelen er generell informasjon, ikke terapi eller medisinsk rådgivning.*
-
 ## Kilder
 
 - Ohio State University News: [De 6 elementene i en effektiv unnskyldning, ifølge vitenskapen](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/)

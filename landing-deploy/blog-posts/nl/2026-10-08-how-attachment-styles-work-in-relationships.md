@@ -239,8 +239,6 @@ Ja. In het begin kunnen ze makkelijk met elkaar opschieten omdat geen van beiden
 
 Wil je dieper ingaan op een specifiek patroon? Lees over [relatieangst](/blog/relationship-anxiety/), [jaloezie in een relatie](/blog/jealousy-in-a-relationship/), [emotioneel onbereikbare partners](/blog/emotionally-unavailable-partner/) en de [codependente relatie](/blog/codependent-relationship/), waarin zorgen verandert in jezelf verliezen.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology*, 52(3), 511-524.

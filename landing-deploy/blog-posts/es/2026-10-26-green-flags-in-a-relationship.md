@@ -133,8 +133,6 @@ Sí. Lo que importa es el patrón general, y si los problemas se pueden hablar y
 
 Si tu pareja te controla, te amenaza o te da miedo, las banderas verdes en otros aspectos no lo compensan. Contacta con una línea de ayuda o un servicio de apoyo local contra la violencia de pareja.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Gable, S. L., Reis, H. T., Impett, E. A., & Asher, E. R. (2004). What do you do when things go right? The intrapersonal and interpersonal benefits of sharing positive events. *Journal of Personality and Social Psychology*, 87(2), 228-245. [Resumen en PubMed](https://pubmed.ncbi.nlm.nih.gov/15301629/)

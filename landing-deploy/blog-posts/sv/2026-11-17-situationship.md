@@ -137,8 +137,6 @@ Det finns ingen regel, men om månader går utan klarhet och du vill ha mer är 
 
 Håll det lugnt och kort, säg vad du vill i stället för att kräva vad hen ska känna, och ge hen utrymme att svara. Om ärlighet skrämmer bort någon är det användbar information.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Langlais, M. R., Podberesky, A., Toohey, L., et al. (2024). Defining and describing situationships: An exploratory investigation. *Sexuality & Culture*. Sammanfattning i [Psychology Today](https://psychologytoday.com/za/blog/experimentations/202403/are-you-in-a-situationship)

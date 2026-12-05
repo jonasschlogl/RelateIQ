@@ -130,8 +130,6 @@ It may put off people who want something different from you, and that saves you 
 
 Keep it short, say what you want rather than what they should feel, and leave room for their answer. For example: "I'm enjoying this and I'd like to see where it goes as a relationship. How do you feel?" If they go quiet or pull away after that, our guide to an [avoidant attachment partner](/blog/avoidant-attachment-partner/) may help you read the pattern.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Tinder (2025): [Year in Swipe 2025 press release (UK)](https://filecache.mediaroom.com/mr5mr_tinder_uk/180600/download/Year%20In%20Swipe%202025%20-%20UK%20Press%20Release.pdf), survey of 4,000 actively dating 18 to 25 year olds in the US, UK, Canada and Australia by Opinium, October to November 2025

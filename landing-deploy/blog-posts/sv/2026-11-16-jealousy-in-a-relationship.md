@@ -148,8 +148,6 @@ När den används för att kontrollera: kollande, att begränsa vem din partner 
 
 Svartsjuka är en av de vanligaste ursäkterna för kontrollerande beteende och våld. Om en partner övervakar din mobil, isolerar dig från vänner, hotar dig eller gör dig rädd, kontakta en lokal stödlinje eller stödverksamhet för våld i nära relationer. Våra guider om [tecken på en giftig relation](/blog/signs-of-a-toxic-relationship/) och [gaslighting](/blog/gaslighting-in-a-relationship/) kan hjälpa dig att se mönstret tydligt.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Rydell, R. J., & Bringle, R. G. (2007). Differentiating reactive and suspicious jealousy. *Social Behavior and Personality*, 35(8), 1099-1114. [DOI](https://doi.org/10.2224/sbp.2007.35.8.1099)

@@ -129,8 +129,6 @@ Mulți spun că timpul petrecut departe, dar cercetările sugerează că mutarea
 
 Când amândoi vreți și puteți s-o faceți să funcționeze practic. Să fiți destul de siguri că veți locui cândva în același loc e legat de relații la distanță mai fericite.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Kelmer, G., Rhoades, G. K., Stanley, S., & Markman, H. J. (2013). Relationship quality, commitment, and stability in long-distance relationships. *Family Process*, 52(2), 257-270. [PubMed](https://pubmed.ncbi.nlm.nih.gov/23763685/)

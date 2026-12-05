@@ -139,8 +139,6 @@ Se solapan. Las personas con apego ansioso pueden aferrarse a su pareja para sen
 
 Si sientes que no puedes irte, si te amenazan o te hacen daño, o si tu pareja controla tu dinero, tu móvil o tus amistades, contacta con una línea de ayuda o un servicio de apoyo local contra la violencia de pareja. Mereces apoyo para ti, no solo para la persona a la que cuidas.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Fritz, H. L., & Helgeson, V. S. (1998). Distinctions of unmitigated communion from communion: Self-neglect and overinvolvement with others. *Journal of Personality and Social Psychology*, 75(1), 121-140. [Lista de publicaciones de Carnegie Mellon University](https://www.cmu.edu/dietrich/psychology/gender-relationships-health/publications/articles/unmitigated-communion.html)

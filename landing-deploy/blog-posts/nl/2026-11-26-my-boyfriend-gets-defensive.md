@@ -189,8 +189,6 @@ Als je het via een bericht gaat aankaarten, haal het dan eerst door Message chec
 
 Als iets aankaarten leidt tot schreeuwen, dreigen, intimidatie of iets anders waardoor je je onveilig voelt, is dat geen defensief gedrag, en het is niet iets wat je met betere woorden kunt oplossen. Praat met iemand die je vertrouwt of met een hulplijn. In Nederland kun je gratis bellen met Veilig Thuis op 0800-2000. Ben je in gevaar, bel dan 112.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Carrère, S., & Gottman, J. M. (1999). Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. *Family Process*, 38(3), 293-301. Samenvatting van de [University of Washington](https://washington.edu/news/1999/09/27/first-three-minutes-of-discussion-about-on-going-area-of-marital-conflict-are-predictive-of-divorce-for-newlyweds)

@@ -87,8 +87,6 @@ You can stop that without a big announcement. Next time, instead of "Sorry, I ov
 
 An occasional stubborn streak is common. But if your partner never takes responsibility, regularly tells you that you're too sensitive or remembering things wrong, and leaves you apologizing for his behavior, that pattern deserves a closer look. Our guides on [whether your relationship is toxic](/blog/signs-of-a-toxic-relationship/) and [how to tell gaslighting from a disagreement](/blog/gaslighting-in-a-relationship/) can help. If you ever feel afraid of your partner, contact a local domestic violence helpline. In the US, the National Domestic Violence Hotline is available at 1-800-799-7233.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Davison, B., Struthers, C. W., Li, J. S., & Muise, A. (2026). The association between victims' anxious attachment and transgressors' nonapology on conflict resolution in romantic relationships. *The Journal of Social Psychology*. [Summary on PsyPost](https://www.psypost.org/when-a-partner-wont-apologize-anxiously-attached-people-may-hold-bigger-grudges/)

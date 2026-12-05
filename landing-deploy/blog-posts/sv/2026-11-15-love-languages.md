@@ -107,8 +107,6 @@ För fler idéer, läs vår guide om [hur du säger "jag älskar dig" utan ord](
 
 Min syn: kärleksspråk är en bra samtalsstartare och en dålig regelbok. Använd dem för att ställa bättre frågor, inte för att bestämma vad din partner får behöva.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Impett, E. A., Park, H. G., & Muise, A. (2024). Popular psychology through a scientific lens: Evaluating love languages from a relationship science perspective. *Current Directions in Psychological Science*. [DOI](https://doi.org/10.1177/09637214231217663)

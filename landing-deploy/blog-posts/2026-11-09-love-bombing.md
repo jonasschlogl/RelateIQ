@@ -123,8 +123,6 @@ If a partner checks your phone, cuts you off from friends, controls money, threa
 
 In the US, you can reach the National Domestic Violence Hotline at 1-800-799-7233, by texting START to 88788 or at [thehotline.org](https://www.thehotline.org/), and the 988 Suicide & Crisis Lifeline by calling or texting 988. Outside the US, contact a local helpline.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Strutzenberg, C. C., Wiersma-Mosley, J. D., Jozkowski, K. N., & Becnel, J. N. (2017). Love-bombing: A narcissistic approach to relationship formation. *Discovery, The Student Journal of Dale Bumpers College of Agricultural, Food and Life Sciences*, 18(1), 81-89. [Read the study](https://scholarworks.uark.edu/discoverymag/vol18/iss1/14/)

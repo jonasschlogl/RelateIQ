@@ -76,8 +76,6 @@ Ei auta painostaa, mököttää tai ottaa asiaa esiin joka viikko. Jos huomaat t
 
 Ja jos "ei vielä" venyy vuodeksi ilman vastausta, on reilua kysyä uudelleen suoremmin: "Haluan yhä, että asumme yhdessä. Onko se jotain, mitä sinäkin haluat, joskus?" Selkeä vastaus, vaikeakin, on ystävällisempi teille molemmille kuin uusi vuosi arvailua.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä pariterapiaa.*
-
 ## Lähteet
 
 - Rhoades, G., & Stanley, S. (2023). Raportti Institute for Family Studiesille yhteen muuttamisen ajoituksesta ja eroista, Denverin yliopiston tiivistämänä: [New DU study highlights risks of living together before engagement](https://www.du.edu/news/new-du-study-highlights-risks-living-together-engagement), otos noin 1 600 yhdysvaltalaisesta, jotka menivät ensimmäistä kertaa naimisiin vuosina 2010–2019

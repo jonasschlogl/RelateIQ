@@ -121,8 +121,6 @@ And if this argument feels like the same one on repeat, our article on [why coup
 
 If you're the one who keeps saying "you don't care", it can help to be more specific about what caring looks like to you. "When I tell you about my day, I want you to ask a question before you give advice" is much easier to act on than "you never listen". He may genuinely not know what you're asking for, and telling him isn't a lowering of standards, it's giving him a map.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Jolink, T. A., Chang, Y.-P., & Algoe, S. B. (2022). Perceived partner responsiveness forecasts behavioral intimacy as measured by affectionate touch. *Personality and Social Psychology Bulletin*, 48(2), 203-221. [Full text on PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8801651/)

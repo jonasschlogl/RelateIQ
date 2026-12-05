@@ -130,8 +130,6 @@ Pide una vez lo que quieres, por ejemplo un plan real esta semana. Si sus actos 
 
 Si alguien combina la atención intermitente con amenazas, presión para enviar contenido sexual o intentos de controlarte, ya no es solo breadcrumbing. Habla con alguien de confianza o contacta con un servicio de apoyo local.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Navarro, R., Larrañaga, E., Yubero, S., & Víllora, B. (2020). Ghosting and breadcrumbing: Prevalence and relations with online dating behaviors among young adults. *Escritos de Psicología*, 13, 46-59. [Leer el estudio](https://revistas.uma.es/index.php/espsi/article/download/9960/13115?inline=1)

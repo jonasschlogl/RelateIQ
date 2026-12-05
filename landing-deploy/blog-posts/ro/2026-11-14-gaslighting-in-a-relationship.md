@@ -125,8 +125,6 @@ Ca tipar repetat folosit pentru a controla sau submina pe cineva, da, e o formă
 
 Gaslightingul vine adesea împreună cu alte forme de control. Dacă partenerul te izolează, te monitorizează, controlează banii, te amenință sau îți e frică de el, contactează o linie de ajutor sau un serviciu local de sprijin pentru victimele violenței domestice. Nu trebuie să fii sigur că e "abuz" ca să ceri un sfat.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Klein, W., Li, S., & Wood, S. (2023). A qualitative analysis of gaslighting in romantic relationships. *Personal Relationships*, 30(4), 1316-1340. Rezumatul autorului pentru [Society for Personality and Social Psychology](https://spsp.org/news/character-and-context-blog/klein-gaslighting-relationships)

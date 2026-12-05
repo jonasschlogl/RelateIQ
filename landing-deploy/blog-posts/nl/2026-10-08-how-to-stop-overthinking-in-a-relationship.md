@@ -203,8 +203,6 @@ Kalmeer eerst je lichaam met langzaam ademen of een paar minuten cyclisch zuchte
 
 Overdenken groeit vaak in onzekere situaties. Weet je niet goed waar je staat, dan kunnen onze gidsen over [situationships](/blog/situationship/), [breadcrumbing](/blog/breadcrumbing/) en de [signalen dat je partner zijn interesse verliest](/blog/signs-your-partner-is-losing-interest/) je helpen echte waarschuwingssignalen te onderscheiden van angstige spiralen.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - LaFreniere, L. S., & Newman, M. G. (2020). Exposing worry's deceit: Percentage of untrue worries in generalized anxiety disorder treatment. *Behavior Therapy*, 51(3), 413-423. [Volledige tekst op PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/)

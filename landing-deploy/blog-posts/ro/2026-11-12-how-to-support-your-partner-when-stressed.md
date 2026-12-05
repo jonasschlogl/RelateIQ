@@ -166,8 +166,6 @@ Dacă stresul durează săptămâni, îi afectează somnul, mâncatul sau munca 
 
 Stresul poate explica o stare proastă. Nu scuză niciodată amenințările, intimidarea sau violența. Dacă stresul partenerului se transformă în comportamente care te sperie, contactează o linie de asistență sau un serviciu local de sprijin pentru victimele violenței în relații.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Bolger, N., Zuckerman, A., & Kessler, R. C. (2000). Invisible support and adjustment to stress. *Journal of Personality and Social Psychology*, 79(6), 953. [Harvard Medical School](https://hcp.hms.harvard.edu/publication/invisible-support-and-adjustment-stress)

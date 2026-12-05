@@ -193,8 +193,6 @@ Nämä tavat on tarkoitettu tavallisiin ristiriitoihin kahden ihmisen välillä,
 
 Nämä tavat merkitsevät eniten niissä keskusteluissa, joita parit välttelevät. Katso oppaamme [rahasta puhumisesta kumppanin kanssa](/blog/how-to-talk-about-money-with-your-partner/), [rakkauden kielistä](/blog/love-languages/) ja, kun riitely lakkaa olemasta tervettä, [myrkyllisen parisuhteen merkeistä](/blog/signs-of-a-toxic-relationship/).
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Bretaña, I., Alonso-Arbiol, I., Recio, P., & Molero, F. (2022). Avoidant attachment, withdrawal-aggression conflict pattern, and relationship satisfaction: A mediational dyadic model. *Frontiers in Psychology*, 12, 794942. [Koko teksti](https://www.frontiersin.org/articles/10.3389/fpsyg.2021.794942/full)

@@ -166,8 +166,6 @@ Als de stress weken aanhoudt, invloed heeft op slapen, eten of werk, of je partn
 
 Stress kan een slecht humeur verklaren. Het rechtvaardigt nooit dreigementen, intimidatie of geweld. Als de stress van je partner omslaat in gedrag dat je bang maakt, neem dan contact op met een lokale hulplijn of hulpdienst voor huiselijk geweld.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Bolger, N., Zuckerman, A., & Kessler, R. C. (2000). Invisible support and adjustment to stress. *Journal of Personality and Social Psychology*, 79(6), 953. [Harvard Medical School](https://hcp.hms.harvard.edu/publication/invisible-support-and-adjustment-stress)

@@ -137,8 +137,6 @@ No hay una regla, pero si pasan meses sin claridad y tú quieres más, merece la
 
 Hazlo con calma y de forma breve, di lo que quieres en lugar de exigir lo que la otra persona debería sentir, y dale espacio para responder. Si la sinceridad asusta a alguien, eso es información útil.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Langlais, M. R., Podberesky, A., Toohey, L., et al. (2024). Defining and describing situationships: An exploratory investigation. *Sexuality & Culture*. Resumen en [Psychology Today](https://psychologytoday.com/za/blog/experimentations/202403/are-you-in-a-situationship)

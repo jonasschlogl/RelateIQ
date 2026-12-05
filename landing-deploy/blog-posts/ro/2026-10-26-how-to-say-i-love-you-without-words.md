@@ -124,8 +124,6 @@ Atingerea, contactul vizual, un zâmbet când intră pe ușă, să stați aproap
 
 Întreabă-l direct și observă pentru ce îți mulțumește sau ce îți cere mai des. Ghidul nostru despre [limbajele iubirii](/blog/love-languages/) explică ce spun cercetările, iar cel despre [cum să păstrezi scânteia](/blog/how-to-keep-the-spark-alive/) are mai multe idei de zi cu zi.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Debrot, A., Schoebi, D., Perrez, M., & Horn, A. B. (2013). Touch as an interpersonal emotion regulation process in couples' daily lives: The mediating role of psychological intimacy. *Personality and Social Psychology Bulletin*, 39(10), 1373-1385. [Text integral (PDF)](https://people.unil.ch/anikdebrot/files/2017/09/Debrot-Schoebi-et-al.-2013-Touch-as-an-Interpersonal-Emotion.pdf)

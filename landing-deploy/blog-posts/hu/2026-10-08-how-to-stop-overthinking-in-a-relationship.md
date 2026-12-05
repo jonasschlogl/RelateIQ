@@ -64,8 +64,6 @@ Ha a túlgondolás állandó, hat az alvásodra vagy a munkádra, vagy pánikkal
 
 Az alkalmak vagy beszélgetések között eszközök is segíthetnek. A RelationshipAI egy AI párkapcsolati coach, akivel beszélgethetsz, amikor száguld az agyad, hogy szétválogasd, mit tudsz, és mit képzelsz, és megtervezd, mit mondj. Nem terápia, de este 11-kor lehet egy nyugodtabb második hang.
 
-*Ez a cikk általános tájékoztatás, nem terápia és nem orvosi tanács.*
-
 ## Források
 
 - Gottman Institute: [Fiziológiai önmegnyugtatás](https://www.gottman.com/blog/weekend-homework-assignment-physiological-self-soothing/)

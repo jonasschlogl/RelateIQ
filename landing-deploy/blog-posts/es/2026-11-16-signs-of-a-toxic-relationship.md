@@ -143,8 +143,6 @@ No necesariamente. Las discusiones frecuentes que siguen siendo respetuosas y se
 
 Si tienes miedo de tu pareja, o te controla, te amenaza o te hace daño, contacta con una línea de ayuda o un servicio de apoyo local contra la violencia de pareja. Si estás en peligro inmediato, llama a los servicios de emergencia. Si tu móvil u ordenador pueden estar vigilados, usa el dispositivo de un amigo o un ordenador seguro.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Johnson, M. P. (2008). *A Typology of Domestic Violence: Intimate Terrorism, Violent Resistance, and Situational Couple Violence*. Northeastern University Press. [Resumen (US Office of Justice Programs)](https://ojp.gov/ncjrs/virtual-library/abstracts/typology-domestic-violence-intimate-terrorism-violent-resistance)

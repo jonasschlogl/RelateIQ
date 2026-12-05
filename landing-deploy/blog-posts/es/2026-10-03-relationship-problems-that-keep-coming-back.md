@@ -162,8 +162,6 @@ Si un problema implica miedo, control o que alguien salga herido, va más allá 
 
 Dos problemas que se repiten merecen su propia guía: los [celos en la pareja](/blog/jealousy-in-a-relationship/) y la sensación de que [tu pareja está perdiendo el interés](/blog/signs-your-partner-is-losing-interest/).
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Gottman Institute: [Everything turns into an argument (on perpetual problems)](https://www.gottman.com/blog/everything-turns-into-an-argument/)

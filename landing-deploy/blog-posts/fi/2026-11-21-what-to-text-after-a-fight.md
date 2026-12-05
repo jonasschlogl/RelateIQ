@@ -146,8 +146,6 @@ Lähetä yksi rauhallinen viesti, jossa kerrot olevasi tavoitettavissa, kun hän
 
 Riitoja on terveissäkin suhteissa. Mutta jos riidan jälkeiset viestit sisältävät uhkauksia, loukkauksia, vaatimuksia tehdä selkoa olinpaikastasi tai viestejä, jotka pelottavat sinua, kyse ei ole tavallisesta ristiriidasta. Puhu jollekulle, johon luotat, tai ota yhteyttä paikalliseen auttavaan puhelimeen tai lähisuhdeväkivallan tukipalveluun. Oppaamme [myrkyllisen parisuhteen merkeistä](/blog/signs-of-a-toxic-relationship/) voi auttaa sinua näkemään kaavan selvästi.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Ruppel, E. K., Cherney, M. R., Quinn, S. F., & Richards, R. J. (2021). Effects of mediated communication on conflict behavior, resolution, and affect in romantic couples. *Journal of Social and Personal Relationships*, 38(12), 3633-3645. [DOI](https://doi.org/10.1177/02654075211040806)

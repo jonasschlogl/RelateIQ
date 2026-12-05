@@ -239,8 +239,6 @@ Ja. De kan komma överens lätt i början eftersom ingen pressar på för mer n�
 
 Vill du gå djupare i ett specifikt mönster? Läs om [relationsångest](/blog/relationship-anxiety/), [svartsjuka i förhållandet](/blog/jealousy-in-a-relationship/), [känslomässigt otillgängliga partner](/blog/emotionally-unavailable-partner/) och [medberoende relationer](/blog/codependent-relationship/), där omtanke blir till att förlora sig själv.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology*, 52(3), 511-524.

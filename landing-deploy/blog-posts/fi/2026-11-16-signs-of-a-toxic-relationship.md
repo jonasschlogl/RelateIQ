@@ -143,8 +143,6 @@ Ei välttämättä. Toistuvat riidat, jotka pysyvät kunnioittavina ja joista so
 
 Jos pelkäät kumppaniasi tai sinua kontrolloidaan, uhkaillaan tai satutetaan, ota yhteyttä paikalliseen lähisuhdeväkivallan auttavaan puhelimeen tai tukipalveluun. Jos olet välittömässä vaarassa, soita hätänumeroon. Jos puhelintasi tai tietokonettasi saatetaan valvoa, käytä ystävän laitetta tai turvallista tietokonetta.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Johnson, M. P. (2008). *A Typology of Domestic Violence: Intimate Terrorism, Violent Resistance, and Situational Couple Violence*. Northeastern University Press. [Tiivistelmä (US Office of Justice Programs)](https://ojp.gov/ncjrs/virtual-library/abstracts/typology-domestic-violence-intimate-terrorism-violent-resistance)

@@ -146,8 +146,6 @@ Kaikki eivät rakasta kysymyksiä. Aloittakaa tämä vai tuo -pelillä, joka ei 
 
 Jos olette erillään, kaikki nämä pelit toimivat videopuhelussa. Lisää ideoita löytyy [etäsuhdevinkeistämme](/blog/long-distance-relationship-tips/). Ja jos ilta muuttuu keskusteluksi jostain, mikä on vaivannut toista, oppaamme [viestintätavoista](/blog/relationship-advice-communication-habits/) auttaa pitämään sävyn ystävällisenä.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 Minun näkemykseni: jos kumppanisi pyörittelee silmiään "kysymyksille", jätä muoto pois ja pidä henki. Kysy yksi hyvä kysymys kävelyllä. Uteliaisuus ei tarvitse korttipakkaa.
 
 ## Lähteet

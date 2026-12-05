@@ -141,8 +141,6 @@ There is no fixed number, but a small regular habit works better than a rare mar
 
 Start with the lighter levels, or make it playful with a game like the ones in our [date night questions](/blog/date-night-questions-for-couples/). Some people open up more while doing something side by side, like cooking or driving, than face to face.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Kardas, M., Kumar, A., & Epley, N. (2022). Overly shallow? Miscalibrated expectations create a barrier to deeper conversation. *Journal of Personality and Social Psychology*, 122(3), 367-398. Summary from the [American Psychological Association](https://www.apa.org/news/press/releases/2021/09/deep-conversations-strangers)

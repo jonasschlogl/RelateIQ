@@ -129,8 +129,6 @@ Mucha gente dice que el tiempo separados, pero la investigación sugiere que la 
 
 Cuando los dos lo queráis y podáis hacerlo funcionar en lo práctico. Estar bastante seguros de que algún día viviréis en el mismo lugar se asocia con relaciones a distancia más felices.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Kelmer, G., Rhoades, G. K., Stanley, S., & Markman, H. J. (2013). Relationship quality, commitment, and stability in long-distance relationships. *Family Process*, 52(2), 257-270. [PubMed](https://pubmed.ncbi.nlm.nih.gov/23763685/)

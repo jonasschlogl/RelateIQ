@@ -129,8 +129,6 @@ Veel mensen zeggen de tijd uit elkaar, maar onderzoek suggereert dat de verhuizi
 
 Als jullie het allebei willen en het praktisch kunnen laten werken. Er vrij zeker van zijn dat jullie ooit op dezelfde plek gaan wonen, hangt samen met gelukkigere relaties op afstand.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Kelmer, G., Rhoades, G. K., Stanley, S., & Markman, H. J. (2013). Relationship quality, commitment, and stability in long-distance relationships. *Family Process*, 52(2), 257-270. [PubMed](https://pubmed.ncbi.nlm.nih.gov/23763685/)

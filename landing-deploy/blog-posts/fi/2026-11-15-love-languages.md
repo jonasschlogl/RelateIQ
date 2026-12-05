@@ -107,8 +107,6 @@ Lisää ideoita löydät oppaastamme [miten sanoa "rakastan sinua" ilman sanoja]
 
 Oma näkemykseni: rakkauden kielet ovat hyvä keskustelun avaus ja huono sääntökirja. Käytä niitä parempien kysymysten esittämiseen, älä sen päättämiseen, mitä kumppanisi saa tarvita.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Impett, E. A., Park, H. G., & Muise, A. (2024). Popular psychology through a scientific lens: Evaluating love languages from a relationship science perspective. *Current Directions in Psychological Science*. [DOI](https://doi.org/10.1177/09637214231217663)

@@ -136,8 +136,6 @@ Emotional distance is not the same as cruelty. If a partner uses silence to puni
 
 In the US, you can reach the National Domestic Violence Hotline at 1-800-799-7233, by texting START to 88788 or at [thehotline.org](https://www.thehotline.org/), and the 988 Suicide & Crisis Lifeline by calling or texting 988. Outside the US, contact a local helpline.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Frye-Cox, N. E., & Hesse, C. R. (2013). Alexithymia and marital quality: The mediating roles of loneliness and intimate communication. *Journal of Family Psychology*, 27(2), 203-211. Summary on [ScienceDaily](https://sciencedaily.com/releases/2012/11/121112171321.htm)

@@ -107,8 +107,6 @@ Pentru mai multe idei, vezi ghidul nostru despre [cum să spui "te iubesc" făr�
 
 Părerea mea: limbajele iubirii sunt un început bun de discuție și un regulament prost. Folosește-le ca să pui întrebări mai bune, nu ca să decizi de ce are voie să aibă nevoie partenerul tău.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Impett, E. A., Park, H. G., & Muise, A. (2024). Popular psychology through a scientific lens: Evaluating love languages from a relationship science perspective. *Current Directions in Psychological Science*. [DOI](https://doi.org/10.1177/09637214231217663)

@@ -135,8 +135,6 @@ A menudo, sí. Una pelea que termina con una reparación sincera puede demostrar
 
 En todas las relaciones hay discusiones. Las amenazas, la intimidación, romper cosas o el daño físico no forman parte de ellas. Si tienes miedo de tu pareja, contacta con una línea de ayuda o un servicio de apoyo local contra la violencia de pareja.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Finkel, E. J., Slotter, E. B., Luchies, L. B., Walton, G. M., & Gross, J. J. (2013). A brief intervention to promote conflict reappraisal preserves marital quality over time. *Psychological Science*, 24(8), 1595-1601. Resumen de [Northwestern University](https://news.northwestern.edu/stories/2013/02/21-minutes-to-marital-satisfaction)

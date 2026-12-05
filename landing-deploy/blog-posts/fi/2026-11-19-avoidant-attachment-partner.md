@@ -161,8 +161,6 @@ Kyllä, mutta se vaatii tietoisuutta molemmilta. Ilman sitä ahdistunut kumppani
 
 Tilan tarve ei ole sama asia kuin kontrolli tai rangaistus. Jos kumppani käyttää hiljaisuutta satuttaakseen sinua, kontrolloi tekemisiäsi tai saa sinut pelkäämään, ota yhteyttä paikalliseen auttavaan puhelimeen tai tukipalveluun.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa tai lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Overall, N. C., Simpson, J. A., & Struthers, H. (2013). Buffering attachment-related avoidance: Softening emotional and behavioral defenses during conflict discussions. *Journal of Personality and Social Psychology*, 104(5), 854-871. [University of Minnesota record](https://experts.umn.edu/en/publications/buffering-attachment-related-avoidance-softening-emotional-and-be/)

@@ -151,8 +151,6 @@ Do a bit of both: give space to breathe, but don't go silent. Gently say what yo
 
 Yes. If they've lost interest in many things, not just you, and seem flat or low most days, depression may be part of it. Encourage them to talk to a doctor or counselor.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Huston, T. L., Caughlin, J. P., Houts, R. M., Smith, S. E., & George, L. J. (2001). The connubial crucible: Newlywed years as predictors of marital delight, distress, and divorce. *Journal of Personality and Social Psychology*, 80(2), 237-252. Summary in [Psychology Today](https://www.psychologytoday.com/us/articles/200001/will-your-marriage-last)

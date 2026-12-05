@@ -133,8 +133,6 @@ Kyllä. Merkitystä on kokonaiskuvalla ja sillä, voiko ongelmista puhua ja voik
 
 Jos kumppanisi kontrolloi sinua, uhkailee sinua tai saa sinut pelkäämään, vihreät liput muilla alueilla eivät kumoa sitä. Ota yhteyttä paikalliseen lähisuhdeväkivallan auttavaan puhelimeen tai tukipalveluun.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Gable, S. L., Reis, H. T., Impett, E. A., & Asher, E. R. (2004). What do you do when things go right? The intrapersonal and interpersonal benefits of sharing positive events. *Journal of Personality and Social Psychology*, 87(2), 228-245. [Tiivistelmä PubMedissa](https://pubmed.ncbi.nlm.nih.gov/15301629/)

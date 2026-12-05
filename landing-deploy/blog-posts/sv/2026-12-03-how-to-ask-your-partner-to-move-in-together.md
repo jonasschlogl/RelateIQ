@@ -76,8 +76,6 @@ Det som inte hjälper är att tjata, tjura eller ta upp det varje vecka. Om du m
 
 Och om "inte än" blir ett år utan svar är det rimligt att fråga igen, mer rakt: "Jag vill fortfarande att vi ska bo ihop. Är det något du också vill, någon gång?" Ett tydligt svar, även ett svårt, är snällare mot er båda än ännu ett år av gissningar.
 
-*Den här artikeln är allmän information, inte terapi eller parrådgivning.*
-
 ## Källor
 
 - Rhoades, G., & Stanley, S. (2023). Rapport för Institute for Family Studies om när par flyttar ihop och skilsmässa, sammanfattad av University of Denver: [New DU study highlights risks of living together before engagement](https://www.du.edu/news/new-du-study-highlights-risks-living-together-engagement), urval på ungefär 1 600 amerikaner som gifte sig för första gången mellan 2010 och 2019

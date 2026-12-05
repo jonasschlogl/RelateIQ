@@ -161,8 +161,6 @@ Da, dar e nevoie de conștientizare din ambele părți. Fără ea, partenerul an
 
 Nevoia de spațiu nu este același lucru cu controlul sau pedeapsa. Dacă partenerul folosește tăcerea ca să te rănească, controlează ce faci sau te face să-ți fie frică, apelează la o linie de sprijin sau la un serviciu de ajutor din țara ta.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Overall, N. C., Simpson, J. A., & Struthers, H. (2013). Buffering attachment-related avoidance: Softening emotional and behavioral defenses during conflict discussions. *Journal of Personality and Social Psychology*, 104(5), 854-871. [University of Minnesota record](https://experts.umn.edu/en/publications/buffering-attachment-related-avoidance-softening-emotional-and-be/)

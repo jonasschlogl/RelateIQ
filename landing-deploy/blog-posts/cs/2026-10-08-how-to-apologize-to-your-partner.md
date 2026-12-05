@@ -64,8 +64,6 @@ Když se ti partner omluví, nemusíš ji hned přijmout ani předstírat, že j
 
 Pokud omluvy nikam nevedou, nebo vzorec zahrnuje neúctu či strach, může pomoct párový terapeut. Pokud si chceš před těžkým rozhovorem procvičit, co říct, RelationshipAI je AI kouč pro vztahy, který ti pomůže dát omluvu do slov a nacvičit ji. Není to terapie, ale může ti pomoct začít.
 
-*Tento článek obsahuje obecné informace, nejde o terapii ani lékařskou radu.*
-
 ## Zdroje
 
 - Ohio State University News: [The 6 elements of an effective apology, according to science](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/)

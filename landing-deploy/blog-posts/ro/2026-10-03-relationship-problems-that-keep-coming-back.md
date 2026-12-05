@@ -162,8 +162,6 @@ Dacă o problemă implică frică, control sau faptul că cineva e rănit, depă
 
 Două probleme care revin au propriile ghiduri: [gelozia în relație](/blog/jealousy-in-a-relationship/) și sentimentul că [partenerul își pierde interesul](/blog/signs-your-partner-is-losing-interest/).
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Gottman Institute: [Everything turns into an argument (on perpetual problems)](https://www.gottman.com/blog/everything-turns-into-an-argument/)

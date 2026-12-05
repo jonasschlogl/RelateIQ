@@ -231,8 +231,6 @@ En algunas relaciones, las disculpas forman parte de un ciclo dañino: un compor
 
 Si el daño va más allá de una discusión, nuestras guías sobre [cómo recuperar la confianza después de una infidelidad](/blog/how-to-rebuild-trust-after-cheating/) y [los problemas de confianza en la pareja](/blog/trust-issues-in-a-relationship/) tratan el camino más largo de vuelta. Y si sueles pedir perdón por cosas que no son culpa tuya, lee sobre [el gaslighting en la pareja](/blog/gaslighting-in-a-relationship/).
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Lewicki, R. J., Polin, B., & Lount, R. B. (2016). An exploration of the structure of effective apologies. *Negotiation and Conflict Management Research*, 9(2), 177-196. Resumen de [Ohio State University News](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/)

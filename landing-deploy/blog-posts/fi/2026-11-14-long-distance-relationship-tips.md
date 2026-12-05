@@ -129,8 +129,6 @@ Moni sanoo erossa olon, mutta tutkimuksen mukaan myös muutto samaan kaupunkiin 
 
 Kun te molemmat haluatte sitä ja voitte saada sen toimimaan käytännössä. Melko varma tunne siitä, että asutte joskus samassa paikassa, liittyy onnellisempiin etäsuhteisiin.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Kelmer, G., Rhoades, G. K., Stanley, S., & Markman, H. J. (2013). Relationship quality, commitment, and stability in long-distance relationships. *Family Process*, 52(2), 257-270. [PubMed](https://pubmed.ncbi.nlm.nih.gov/23763685/)

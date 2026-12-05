@@ -86,8 +86,6 @@ Je kunt daarmee stoppen zonder grote aankondiging. Probeer de volgende keer in p
 
 Af en toe een beetje koppigheid is normaal. Maar als je partner nooit verantwoordelijkheid neemt, je vaak vertelt dat je te gevoelig bent of het verkeerd onthoudt, en je excuses laat aanbieden voor zijn gedrag, dan verdient dat patroon een betere blik. Onze gidsen over [of je relatie toxisch is](/blog/signs-of-a-toxic-relationship/) en [hoe je gaslighting onderscheidt van een meningsverschil](/blog/gaslighting-in-a-relationship/) kunnen helpen. Als je ooit bang bent voor je partner, neem dan contact op met een hulplijn voor huiselijk geweld in je land, of bel 112 bij acuut gevaar.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Davison, B., Struthers, C. W., Li, J. S., & Muise, A. (2026). The association between victims' anxious attachment and transgressors' nonapology on conflict resolution in romantic relationships. *The Journal of Social Psychology*. [Samenvatting op PsyPost](https://www.psypost.org/when-a-partner-wont-apologize-anxiously-attached-people-may-hold-bigger-grudges/)

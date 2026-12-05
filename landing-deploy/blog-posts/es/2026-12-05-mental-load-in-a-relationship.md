@@ -133,8 +133,6 @@ No. Los hijos añaden mucho, pero las parejas sin hijos también tienen citas, f
 ### ¿Y si mi pareja dice que soy demasiado controladora para soltar las cosas?
 Vale la pena escucharlo. A veces quien lleva la carga también tiene estándares muy concretos. Acordad qué significa "hecho" en cada área y dejad ir el resto.
 
-*Este artículo es información general, no terapia ni asesoramiento de pareja.*
-
 ## Fuentes
 
 - Daminger, A. (2019). The cognitive dimension of household labor. *American Sociological Review*, 84(4), 609-633. [Resumen de Harvard Kennedy School](https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor)

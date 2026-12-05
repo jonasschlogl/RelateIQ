@@ -120,8 +120,6 @@ Inte nödvändigtvis. Många ängsliga människor är i bra förhållanden. Men 
 
 Om den påverkar din sömn, ditt jobb eller din vardag, om den har pågått i månader, eller om du märker samma mönster i alla förhållanden.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - LaFreniere, L. S., & Newman, M. G. (2020). Exposing worry's deceit: Percentage of untrue worries in generalized anxiety disorder treatment. *Behavior Therapy*, 51(3), 413-423. [Fulltext på PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/)

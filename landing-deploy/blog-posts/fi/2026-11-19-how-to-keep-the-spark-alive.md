@@ -134,8 +134,6 @@ Puhu siitä yhteisenä projektina, ei valituksena. "Haluaisin, että tuntisimme 
 
 On normaalia haluta enemmän läheisyyttä. Mutta ketään ei pidä painostaa intiimiyteen. Jos kumppani painostaa, kontrolloi tai pelottaa sinua, kyse ei ole kipinästä. Ota yhteyttä paikalliseen auttavaan puhelimeen tai tukipalveluun.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa tai lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - O'Leary, K. D., Acevedo, B. P., Aron, A., Huddy, L., & Mashek, D. (2012). Is long-term love more than a rare phenomenon? If so, what are its correlates? *Social Psychological and Personality Science*, 3(2), 241-249. [Stony Brook University](https://researchconnect.stonybrook.edu/en/publications/is-long-term-love-more-than-a-rare-phenomenon-if-so-what-are-its-/)

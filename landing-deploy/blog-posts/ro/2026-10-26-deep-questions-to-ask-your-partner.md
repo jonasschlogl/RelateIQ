@@ -122,8 +122,6 @@ Părerea mea: un răspuns greu e semn că întrebarea a funcționat. Dacă parte
 
 O seară profundă e frumoasă. Un mic obicei e ce schimbă cu adevărat o relație. Unele cupluri aleg o întrebare în fiecare duminică dimineață sau țin o listă în telefon pentru drumurile lungi. Pentru întrebări mai ușoare și mai jucăușe, vezi [întrebările noastre pentru o seară în doi](/blog/date-night-questions-for-couples/). Dacă sunteți departe unul de altul, merg minunat și în apeluri video, vezi [sfaturile noastre pentru relațiile la distanță](/blog/long-distance-relationship-tips/). Iar dacă urmează să cunoști familia, câteva întrebări de nivelul 2 despre copilăria lui te vor ajuta înainte de [cunoașterea părinților partenerului](/blog/meeting-your-partners-parents/).
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Kardas, M., Kumar, A., & Epley, N. (2022). Overly shallow? Miscalibrated expectations create a barrier to deeper conversation. *Journal of Personality and Social Psychology*, 122(3), 367-398. Rezumat de la [American Psychological Association](https://www.apa.org/news/press/releases/2021/09/deep-conversations-strangers)

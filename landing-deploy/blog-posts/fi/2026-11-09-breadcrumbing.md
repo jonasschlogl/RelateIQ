@@ -130,8 +130,6 @@ Pyydä kerran sitä, mitä haluat, esimerkiksi oikeaa suunnitelmaa tälle viikol
 
 Jos joku yhdistää katkonaisen huomion uhkauksiin, painostukseen lähettää seksuaalista sisältöä tai yrityksiin kontrolloida sinua, kyse ei ole enää pelkästä breadcrumbingista. Puhu jollekulle, johon luotat, tai ota yhteyttä paikalliseen tukipalveluun.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Navarro, R., Larrañaga, E., Yubero, S., & Víllora, B. (2020). Ghosting and breadcrumbing: Prevalence and relations with online dating behaviors among young adults. *Escritos de Psicología*, 13, 46-59. [Lue tutkimus](https://revistas.uma.es/index.php/espsi/article/download/9960/13115?inline=1)

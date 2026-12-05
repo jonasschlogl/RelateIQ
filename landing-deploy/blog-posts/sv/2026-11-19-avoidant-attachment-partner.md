@@ -161,8 +161,6 @@ Ja, men det kräver medvetenhet från båda håll. Utan den kan den oroliga part
 
 Att behöva utrymme är inte samma sak som kontroll eller straff. Om en partner använder tystnad för att såra dig, kontrollerar vad du gör eller gör dig rädd, kontakta en stödlinje eller stödtjänst där du bor.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Overall, N. C., Simpson, J. A., & Struthers, H. (2013). Buffering attachment-related avoidance: Softening emotional and behavioral defenses during conflict discussions. *Journal of Personality and Social Psychology*, 104(5), 854-871. [University of Minnesota record](https://experts.umn.edu/en/publications/buffering-attachment-related-avoidance-softening-emotional-and-be/)

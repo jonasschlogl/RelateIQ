@@ -135,8 +135,6 @@ Alleen als de redenen waarom het eindigde echt veranderd zijn, niet alleen omdat
 
 Blijft je ex contact opnemen nadat je hebt gevraagd daarmee te stoppen, bedreigt hij of zij je of duikt je ex onaangekondigd op, dan kan dat intimidatie of stalking zijn. Neem contact op met een hulpdienst bij jou in de buurt of met de politie. En heb je moeite om het vol te houden en denk je erover jezelf iets aan te doen, neem dan nu contact op met de hulpdiensten of een crisislijn.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Eastwick, P. W., Finkel, E. J., Krishnamurti, T., & Loewenstein, G. (2008). Mispredicting distress following romantic breakup: Revealing the time course of the affective forecasting error. *Journal of Experimental Social Psychology*, 44(3), 800-807. [Volledige tekst (PDF)](https://www.cmu.edu/dietrich/sds/docs/loewenstein/MispredictingDistress.pdf)

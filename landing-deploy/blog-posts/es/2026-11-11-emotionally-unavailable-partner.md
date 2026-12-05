@@ -133,8 +133,6 @@ Depende de si las cosas mejoran poco a poco, de si está dispuesta a intentarlo 
 
 La distancia emocional no es lo mismo que la crueldad. Si tu pareja usa el silencio para castigarte, te controla o te da miedo, es una situación distinta. Contacta con un servicio de apoyo o una línea de ayuda local.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Frye-Cox, N. E., & Hesse, C. R. (2013). Alexithymia and marital quality: The mediating roles of loneliness and intimate communication. *Journal of Family Psychology*, 27(2), 203-211. Resumen en [ScienceDaily](https://sciencedaily.com/releases/2012/11/121112171321.htm)

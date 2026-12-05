@@ -193,8 +193,6 @@ Estos hábitos son para los conflictos normales entre dos personas que se siente
 
 Estos hábitos importan sobre todo en las conversaciones que las parejas evitan. Mira nuestras guías sobre [cómo hablar de dinero con tu pareja](/blog/how-to-talk-about-money-with-your-partner/), los [lenguajes del amor](/blog/love-languages/) y, cuando discutir deja de ser sano, las [señales de una relación tóxica](/blog/signs-of-a-toxic-relationship/).
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Bretaña, I., Alonso-Arbiol, I., Recio, P., & Molero, F. (2022). Avoidant attachment, withdrawal-aggression conflict pattern, and relationship satisfaction: A mediational dyadic model. *Frontiers in Psychology*, 12, 794942. [Texto completo](https://www.frontiersin.org/articles/10.3389/fpsyg.2021.794942/full)

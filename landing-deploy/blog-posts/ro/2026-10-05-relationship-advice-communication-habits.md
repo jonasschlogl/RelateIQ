@@ -193,8 +193,6 @@ Aceste obiceiuri sunt pentru conflictele obișnuite dintre doi oameni care se si
 
 Aceste obiceiuri contează cel mai mult în discuțiile pe care cuplurile le evită. Vezi ghidurile noastre despre [cum să vorbești despre bani cu partenerul](/blog/how-to-talk-about-money-with-your-partner/), [limbajele iubirii](/blog/love-languages/) și, când certurile nu mai sunt sănătoase, [semnele unei relații toxice](/blog/signs-of-a-toxic-relationship/).
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Bretaña, I., Alonso-Arbiol, I., Recio, P., & Molero, F. (2022). Avoidant attachment, withdrawal-aggression conflict pattern, and relationship satisfaction: A mediational dyadic model. *Frontiers in Psychology*, 12, 794942. [Text integral](https://www.frontiersin.org/articles/10.3389/fpsyg.2021.794942/full)

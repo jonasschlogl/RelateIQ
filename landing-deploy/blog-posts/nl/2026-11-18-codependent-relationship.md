@@ -139,8 +139,6 @@ Ze overlappen. Mensen met een angstige hechting kunnen zich aan een partner vast
 
 Als je het gevoel hebt dat je niet weg kunt, als je wordt bedreigd of pijn gedaan, of als je partner je geld, je telefoon of je vriendschappen controleert, neem dan contact op met een lokale hulplijn of hulpdienst voor huiselijk geweld. Je verdient steun voor jezelf, niet alleen voor de persoon voor wie je zorgt.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Fritz, H. L., & Helgeson, V. S. (1998). Distinctions of unmitigated communion from communion: Self-neglect and overinvolvement with others. *Journal of Personality and Social Psychology*, 75(1), 121-140. [Publicatielijst Carnegie Mellon University](https://www.cmu.edu/dietrich/psychology/gender-relationships-health/publications/articles/unmitigated-communion.html)

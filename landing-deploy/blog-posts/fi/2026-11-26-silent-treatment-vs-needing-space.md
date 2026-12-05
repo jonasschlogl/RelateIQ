@@ -172,8 +172,6 @@ Satunnainen hiljaisuus vaikeassa hetkessä on tavallista. Hiljaisuus rangaistuks
 
 Jos pelkäät kumppaniasi tai olet kriisissä, ota yhteyttä paikalliseen auttavaan puhelimeen, lähisuhdeväkivallan tukipalveluun tai kriisipuhelimeen. Välittömässä vaarassa soita hätänumeroon.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Weinstein, N., Nguyen, T.-v., Adams, M., & Knee, C. R. (2024). Intimate sounds of silence: Its motives and consequences in romantic relationships. *Motivation and Emotion*. [DOI](https://doi.org/10.1007/s11031-024-10078-x)

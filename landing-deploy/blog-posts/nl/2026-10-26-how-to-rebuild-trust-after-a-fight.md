@@ -135,8 +135,6 @@ Vaak wel. Een ruzie die eindigt met echt herstel kan jullie allebei laten zien d
 
 Ruzies komen in elke relatie voor. Dreigementen, intimidatie, dingen kapotmaken of lichamelijk letsel horen daar niet bij. Ben je bang voor je partner, neem dan contact op met een lokale hulplijn of hulpdienst voor huiselijk geweld.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Finkel, E. J., Slotter, E. B., Luchies, L. B., Walton, G. M., & Gross, J. J. (2013). A brief intervention to promote conflict reappraisal preserves marital quality over time. *Psychological Science*, 24(8), 1595-1601. Samenvatting van [Northwestern University](https://news.northwestern.edu/stories/2013/02/21-minutes-to-marital-satisfaction)

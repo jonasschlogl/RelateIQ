@@ -77,8 +77,6 @@ What doesn't help is pushing, sulking or bringing it up every week. If you notic
 
 And if "not yet" stretches into a year of no answer, it's fair to ask again more directly: "I'd still like us to live together. Is that something you want too, eventually?" A clear answer, even a hard one, is kinder to both of you than another year of guessing.
 
-*This article is general information, not therapy or relationship counseling.*
-
 ## Sources
 
 - Rhoades, G., & Stanley, S. (2023). Report for the Institute for Family Studies on cohabitation timing and divorce, summarized by the University of Denver: [New DU study highlights risks of living together before engagement](https://www.du.edu/news/new-du-study-highlights-risks-living-together-engagement), sample of about 1,600 Americans who first married between 2010 and 2019

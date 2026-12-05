@@ -153,8 +153,6 @@ Todo esto da por hecho que hay dos personas que se sienten seguras la una con la
 
 Si se rompió la confianza, empieza por [cómo recuperar la confianza después de una infidelidad](/blog/how-to-rebuild-trust-after-cheating/) o [problemas de confianza en la pareja](/blog/trust-issues-in-a-relationship/). Si no tienes claro que sea seguro intentar arreglar la relación, lee primero las [señales de una relación tóxica](/blog/signs-of-a-toxic-relationship/).
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Christensen, A., Atkins, D. C., Baucom, B., & Yi, J. (2010). Marital status and satisfaction five years following a randomized clinical trial comparing traditional versus integrative behavioral couple therapy. *Journal of Consulting and Clinical Psychology*, 78(2), 225-235. Resumen en [ScienceDaily](https://www.sciencedaily.com/releases/2010/04/100419151119.htm)

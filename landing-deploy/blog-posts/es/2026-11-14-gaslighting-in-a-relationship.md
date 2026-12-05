@@ -125,8 +125,6 @@ Toma notas, pasa tiempo con personas que te conocen bien, vuelve a actividades q
 
 El gaslighting a menudo va acompañado de otras formas de control. Si tu pareja te aísla, te vigila, controla el dinero, te amenaza o te da miedo, contacta con una línea de ayuda o servicio de apoyo local contra la violencia de pareja. No necesitas estar seguro de que sea "maltrato" para pedir consejo.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Klein, W., Li, S., & Wood, S. (2023). A qualitative analysis of gaslighting in romantic relationships. *Personal Relationships*, 30(4), 1316-1340. Resumen del autor para la [Society for Personality and Social Psychology](https://spsp.org/news/character-and-context-blog/klein-gaslighting-relationships)

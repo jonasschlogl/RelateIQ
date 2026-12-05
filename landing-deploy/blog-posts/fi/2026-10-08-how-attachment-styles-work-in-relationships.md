@@ -239,8 +239,6 @@ Kyllä. He voivat tulla aluksi helposti toimeen, koska kumpikaan ei vaadi lisä�
 
 Haluatko syventyä tiettyyn kaavaan? Lue [parisuhdeahdistuksesta](/blog/relationship-anxiety/), [mustasukkaisuudesta parisuhteessa](/blog/jealousy-in-a-relationship/), [tunnetasolla tavoittamattomista kumppaneista](/blog/emotionally-unavailable-partner/) ja [läheisriippuvaisesta suhteesta](/blog/codependent-relationship/), jossa välittäminen muuttuu itsensä kadottamiseksi.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology*, 52(3), 511-524.

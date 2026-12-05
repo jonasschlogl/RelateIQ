@@ -64,8 +64,6 @@ Jeśli partner cię przeprasza, nie musisz tego przyjąć od razu ani udawać, �
 
 Jeśli przeprosiny wciąż do niczego nie prowadzą albo schemat dotyczy braku szacunku lub strachu, pomóc może terapeuta par. Jeśli chcesz przećwiczyć, co powiedzieć, przed trudną rozmową, RelationshipAI to coach AI, który pomoże ci ubrać przeprosiny w słowa i je przećwiczyć. To nie terapia, ale może pomóc ci zacząć.
 
-*Ten artykuł zawiera ogólne informacje, nie jest terapią ani poradą medyczną.*
-
 ## Źródła
 
 - Ohio State University News: [6 elementów skutecznych przeprosin według nauki](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/)

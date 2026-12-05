@@ -139,8 +139,6 @@ Se suprapun. Oamenii cu atașament anxios se pot agăța de partener ca să se s
 
 Dacă simți că nu poți pleca, ești amenințat sau rănit ori partenerul îți controlează banii, telefonul sau prieteniile, contactează o linie de asistență sau un serviciu local de sprijin pentru victimele violenței în relații. Meriți sprijin pentru tine, nu doar pentru persoana de care ai grijă.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Fritz, H. L., & Helgeson, V. S. (1998). Distinctions of unmitigated communion from communion: Self-neglect and overinvolvement with others. *Journal of Personality and Social Psychology*, 75(1), 121-140. [Lista de publicații Carnegie Mellon University](https://www.cmu.edu/dietrich/psychology/gender-relationships-health/publications/articles/unmitigated-communion.html)

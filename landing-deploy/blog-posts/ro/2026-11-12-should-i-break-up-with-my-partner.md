@@ -206,8 +206,6 @@ Uneori ajută pur și simplu să scrii totul. Poți face asta în Coach Chat sau
 
 Unele situații merită privite mai atent înainte să decizi: [love bombing](/blog/love-bombing/), o [relație de codependență](/blog/codependent-relationship/) sau un [situationship](/blog/situationship/) care n-a devenit niciodată mai mult.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Joel, S., MacDonald, G., & Page-Gould, E. (2018). Wanting to stay and wanting to go: Unpacking the content and structure of relationship stay/leave decision processes. *Social Psychological and Personality Science*, 9(6), 631-644. Rezumat pe [ScienceDaily](https://www.sciencedaily.com/releases/2017/08/170817122138.htm)

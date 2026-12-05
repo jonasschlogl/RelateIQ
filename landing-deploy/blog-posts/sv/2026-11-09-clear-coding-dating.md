@@ -128,8 +128,6 @@ Det kan skrämma bort personer som vill något annat än du, och det sparar tid 
 
 Håll det kort, säg vad du vill i stället för vad den andra borde känna, och lämna utrymme för hens svar. Till exempel: "Jag tycker om det här och skulle vilja se vart det leder som relation. Hur känner du?" Om hen blir tyst eller drar sig undan efter det kan vår guide om en [partner med undvikande anknytning](/blog/avoidant-attachment-partner/) hjälpa dig att förstå mönstret.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Tinder (2025): [Year in Swipe 2025 press release (UK)](https://filecache.mediaroom.com/mr5mr_tinder_uk/180600/download/Year%20In%20Swipe%202025%20-%20UK%20Press%20Release.pdf), Opiniums undersökning av 4 000 aktivt dejtande 18- till 25-åringar i USA, Storbritannien, Kanada och Australien, oktober till november 2025

@@ -120,8 +120,6 @@ No necesariamente. Muchas personas ansiosas están en buenas relaciones. Pero si
 
 Si afecta a tu sueño, tu trabajo o tu día a día, si dura desde hace meses o si notas el mismo patrón en todas tus relaciones.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - LaFreniere, L. S., & Newman, M. G. (2020). Exposing worry's deceit: Percentage of untrue worries in generalized anxiety disorder treatment. *Behavior Therapy*, 51(3), 413-423. [Texto completo en PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/)

@@ -130,8 +130,6 @@ Vraag één keer om wat je wilt, bijvoorbeeld een echt plan deze week. Verandert
 
 Als iemand aan-en-uit-aandacht combineert met dreigementen, druk om seksueel materiaal te sturen of pogingen om je te controleren, is het niet meer alleen breadcrumbing. Praat met iemand die je vertrouwt of neem contact op met een lokale hulpdienst.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Navarro, R., Larrañaga, E., Yubero, S., & Víllora, B. (2020). Ghosting and breadcrumbing: Prevalence and relations with online dating behaviors among young adults. *Escritos de Psicología*, 13, 46-59. [Lees de studie](https://revistas.uma.es/index.php/espsi/article/download/9960/13115?inline=1)

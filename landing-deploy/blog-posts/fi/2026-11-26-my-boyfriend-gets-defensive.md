@@ -189,8 +189,6 @@ Jos aiot ottaa asian puheeksi viestillä, aja se ensin Message checkin läpi. Se
 
 Jos asioiden puheeksi ottamisesta seuraa huutamista, uhkailua, pelottelua tai mitä tahansa, mikä saa sinut tuntemaan olosi turvattomaksi, kyse ei ole puolustautumisesta, eikä sitä voi korjata paremmilla sanoilla. Puhu jollekulle, johon luotat, tai ota yhteyttä tukipuhelimeen. Suomessa Nollalinja palvelee maksutta numerossa 080 005 005 ympäri vuorokauden. Jos olet vaarassa, soita 112.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa tai lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Carrère, S., & Gottman, J. M. (1999). Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. *Family Process*, 38(3), 293-301. Tiivistelmä: [University of Washington](https://washington.edu/news/1999/09/27/first-three-minutes-of-discussion-about-on-going-area-of-marital-conflict-are-predictive-of-divorce-for-newlyweds)

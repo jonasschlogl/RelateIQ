@@ -163,8 +163,6 @@ Opettele heidän nimensä etukäteen, tervehdi lämpimästi, kysele heidän kiin
 
 Anna aikaa. Ensitapaamiset ovat usein jäykkiä, ja monet vanhemmat lämpenevät hitaasti. Pysy kohteliaana ja johdonmukaisena ja sopikaa kumppanisi kanssa, miten hoidatte asian tiiminä. Jos tulette näkemään heitä usein, oppaamme [juhlapyhistä kumppanin perheen kanssa](/blog/holidays-with-your-partners-family/) käsittelee pidempiä vierailuja.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Sinclair, H. C., Hood, K. B., & Wright, B. L. (2014). Revisiting the Romeo and Juliet effect: Reexamining the links between social network opinions and romantic relationship outcomes. *Social Psychology*. [Lue tutkimus](https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000181)

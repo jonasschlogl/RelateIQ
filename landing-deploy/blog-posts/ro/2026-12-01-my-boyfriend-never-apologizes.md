@@ -86,8 +86,6 @@ Poți renunța la asta fără un anunț mare. Data viitoare, în loc de "Scuze, 
 
 Puțină încăpățânare din când în când e obișnuită. Dar dacă partenerul tău nu își asumă niciodată responsabilitatea, îți spune des că ești prea sensibilă sau că îți amintești greșit și te lasă să îți ceri scuze pentru comportamentul lui, tiparul acesta merită privit mai atent. Ghidurile noastre despre [dacă relația ta e toxică](/blog/signs-of-a-toxic-relationship/) și [cum deosebești gaslightingul de o simplă neînțelegere](/blog/gaslighting-in-a-relationship/) te pot ajuta. Dacă vreodată îți este frică de partener, contactează o linie de sprijin pentru victimele violenței domestice din țara ta sau sună la 112 în caz de pericol.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Davison, B., Struthers, C. W., Li, J. S., & Muise, A. (2026). The association between victims' anxious attachment and transgressors' nonapology on conflict resolution in romantic relationships. *The Journal of Social Psychology*. [Rezumat pe PsyPost](https://www.psypost.org/when-a-partner-wont-apologize-anxiously-attached-people-may-hold-bigger-grudges/)

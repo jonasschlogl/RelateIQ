@@ -162,8 +162,6 @@ Jos ongelmaan liittyy pelkoa, kontrollia tai sitä, että joku satutetaan, se me
 
 Kahdelle toistuvalle ongelmalle on omat oppaansa: [mustasukkaisuus parisuhteessa](/blog/jealousy-in-a-relationship/) ja tunne siitä, että [kumppani menettää kiinnostuksensa](/blog/signs-your-partner-is-losing-interest/).
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa tai lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Gottman Institute: [Everything turns into an argument (on perpetual problems)](https://www.gottman.com/blog/everything-turns-into-an-argument/)

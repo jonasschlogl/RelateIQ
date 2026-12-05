@@ -133,8 +133,6 @@ Nej. Barn lägger till mycket, men par utan barn har också tider, räkningar, f
 ### Vad gör jag om min partner säger att jag är för kontrollerande för att släppa saker?
 Det är värt att lyssna på. Ibland har den som bär lasten också väldigt bestämda krav. Kom överens om vad "klart" betyder för varje område och släpp resten.
 
-*Den här artikeln är allmän information, inte terapi eller parrådgivning.*
-
 ## Källor
 
 - Daminger, A. (2019). The cognitive dimension of household labor. *American Sociological Review*, 84(4), 609-633. [Sammanfattning från Harvard Kennedy School](https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor)

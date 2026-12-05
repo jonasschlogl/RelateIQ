@@ -64,8 +64,6 @@ Ak je prehnané premýšľanie neustále, ovplyvňuje spánok či prácu alebo s
 
 Medzi sedeniami či rozhovormi môžu pomôcť aj nástroje. RelationshipAI je AI kouč pre vzťahy, s ktorým sa môžeš porozprávať, keď ti myseľ uteká, oddeliť to, čo vieš, od toho, čo si predstavuješ, a naplánovať, čo povedať. Nie je to terapia, ale môže byť pokojnejším druhým hlasom o 23:00.
 
-*Tento článok obsahuje všeobecné informácie, nie terapiu ani lekársku radu.*
-
 ## Zdroje
 
 - Gottman Institute: [Physiological self-soothing](https://www.gottman.com/blog/weekend-homework-assignment-physiological-self-soothing/)

@@ -206,8 +206,6 @@ A veces ayuda simplemente escribirlo todo. Puedes hacerlo en Coach Chat, o pract
 
 Algunas situaciones merecen una mirada más atenta antes de decidir: el [love bombing](/blog/love-bombing/), una [relación codependiente](/blog/codependent-relationship/) o una [situationship](/blog/situationship/) que nunca llegó a más.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Joel, S., MacDonald, G., & Page-Gould, E. (2018). Wanting to stay and wanting to go: Unpacking the content and structure of relationship stay/leave decision processes. *Social Psychological and Personality Science*, 9(6), 631-644. Resumen en [ScienceDaily](https://www.sciencedaily.com/releases/2017/08/170817122138.htm)

@@ -96,8 +96,6 @@ Iar dacă te deranjează mai puțin distragerea și mai mult secretomania, un te
 
 Dacă subiectul revine iar și iar indiferent cum îl formulezi, poate ajuta să înțelegi [de ce cuplurile au mereu aceeași ceartă](/blog/relationship-problems-that-keep-coming-back/). Cearta despre telefon e adesea partea vizibilă a uneia mai tăcute, despre a te simți aleasă.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Denes, A., Guest, C., Webber, K. T., Gorin, A. A., & Cornelius, T. (2025). Phone or affection?: Assessing dyadic perceptions of partner phubbing, affection deprivation, and relationship satisfaction. *Journal of Social and Personal Relationships*. [Rezumat pe PsyPost](https://www.psypost.org/affection-deprivation-may-explain-why-phubbing-harms-relationship-satisfaction/)

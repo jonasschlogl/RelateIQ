@@ -137,8 +137,6 @@ Er is geen regel, maar gaan er maanden voorbij zonder duidelijkheid en wil jij m
 
 Houd het rustig en kort, zeg wat je wilt in plaats van te eisen wat de ander zou moeten voelen, en geef de ander ruimte om te antwoorden. Als eerlijkheid iemand afschrikt, is dat nuttige informatie.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Langlais, M. R., Podberesky, A., Toohey, L., et al. (2024). Defining and describing situationships: An exploratory investigation. *Sexuality & Culture*. Samenvatting in [Psychology Today](https://psychologytoday.com/za/blog/experimentations/202403/are-you-in-a-situationship)

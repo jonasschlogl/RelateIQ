@@ -130,8 +130,6 @@ Be en gång om det du vill ha, till exempel en riktig plan den här veckan. Om h
 
 Om någon kombinerar av-och-på-uppmärksamhet med hot, press att skicka sexuellt innehåll eller försök att kontrollera dig är det inte längre bara breadcrumbing. Prata med någon du litar på eller kontakta en lokal stödverksamhet.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Navarro, R., Larrañaga, E., Yubero, S., & Víllora, B. (2020). Ghosting and breadcrumbing: Prevalence and relations with online dating behaviors among young adults. *Escritos de Psicología*, 13, 46-59. [Läs studien](https://revistas.uma.es/index.php/espsi/article/download/9960/13115?inline=1)

@@ -172,8 +172,6 @@ Lägg märke till lusten att förklara och ge dig själv en enda uppgift: att he
 
 Den här guiden gäller vanliga sårade känslor i en relation där ni båda känner er trygga. Om du får skulden för allt, får höra att du "sårar" din partner så fort du har ett eget behov, eller om du känner dig rädd, är det en annan situation. Prata med någon du litar på eller kontakta en lokal stödlinje eller stödverksamhet för våld i nära relationer. Vår guide om [tecken på en giftig relation](/blog/signs-of-a-toxic-relationship/) kan hjälpa.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Leary, M. R., Springer, C., Negel, L., Ansell, E., & Evans, K. (1998). The causes, phenomenology, and consequences of hurt feelings. *Journal of Personality and Social Psychology*, 74(5), 1225-1237. [Penn State](https://pure.psu.edu/en/publications/the-causes-phenomenology-and-consequences-of-hurt-feelings/)

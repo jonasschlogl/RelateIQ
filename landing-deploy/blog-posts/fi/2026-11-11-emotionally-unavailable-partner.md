@@ -133,8 +133,6 @@ Se riippuu siitä, paranevatko asiat hitaasti, onko hän valmis yrittämään ja
 
 Tunnetason etäisyys ei ole sama asia kuin julmuus. Jos kumppani käyttää hiljaisuutta rangaistakseen sinua, kontrolloi sinua tai saa sinut pelkäämään, kyse on eri tilanteesta. Ota yhteyttä paikalliseen tukipalveluun tai auttavaan puhelimeen.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Frye-Cox, N. E., & Hesse, C. R. (2013). Alexithymia and marital quality: The mediating roles of loneliness and intimate communication. *Journal of Family Psychology*, 27(2), 203-211. Tiivistelmä: [ScienceDaily](https://sciencedaily.com/releases/2012/11/121112171321.htm)

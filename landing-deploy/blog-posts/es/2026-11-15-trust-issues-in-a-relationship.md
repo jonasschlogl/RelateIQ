@@ -147,8 +147,6 @@ Cuando tu desconfianza es una respuesta a mentiras, secretismo o inconstancia re
 
 A veces la desconfianza se usa para justificar conductas de control: revisar el móvil, rastrear la ubicación, limitar las amistades. Si tu pareja hace esto, o te da miedo, contacta con una línea de ayuda o un servicio de apoyo local contra la violencia de pareja.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Rempel, J. K., Holmes, J. G., & Zanna, M. P. (1985). Trust in close relationships. *Journal of Personality and Social Psychology*, 49(1), 95-112.

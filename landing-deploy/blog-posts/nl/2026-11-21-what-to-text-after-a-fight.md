@@ -146,8 +146,6 @@ Stuur één rustig bericht dat je er bent als hij of zij zover is, en wacht dan.
 
 Ruzies horen ook bij gezonde relaties. Maar als berichten na een ruzie dreigementen, beledigingen, eisen om te verantwoorden waar je bent of berichten bevatten waar je bang van wordt, is dat geen gewoon conflict. Praat met iemand die je vertrouwt of neem contact op met een lokale hulplijn of hulpdienst voor huiselijk geweld. Onze gids over [signalen van een toxische relatie](/blog/signs-of-a-toxic-relationship/) kan je helpen het patroon helder te zien.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Ruppel, E. K., Cherney, M. R., Quinn, S. F., & Richards, R. J. (2021). Effects of mediated communication on conflict behavior, resolution, and affect in romantic couples. *Journal of Social and Personal Relationships*, 38(12), 3633-3645. [DOI](https://doi.org/10.1177/02654075211040806)

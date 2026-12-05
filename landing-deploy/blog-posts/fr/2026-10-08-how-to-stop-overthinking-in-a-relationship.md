@@ -64,8 +64,6 @@ Si trop réfléchir est constant, affecte ton sommeil ou ton travail, ou s’acc
 
 Entre les séances ou les conversations, des outils peuvent aussi aider. RelationshipAI est un coach relationnel IA à qui tu peux parler quand ton esprit s’emballe, pour faire le tri entre ce que tu sais et ce que tu imagines, et préparer ce que tu veux dire. Ce n’est pas une thérapie, mais ça peut être une seconde voix plus calme à 23 h.
 
-*Cet article est une information générale, pas un avis thérapeutique ou médical.*
-
 ## Sources
 
 - Gottman Institute : [L’auto-apaisement physiologique](https://www.gottman.com/blog/weekend-homework-assignment-physiological-self-soothing/)

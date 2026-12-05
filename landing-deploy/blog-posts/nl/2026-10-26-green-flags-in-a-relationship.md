@@ -133,8 +133,6 @@ Ja. Wat telt, is het totale patroon, en of problemen bespreekbaar en veranderbaa
 
 Als je partner je controleert, bedreigt of bang maakt, dan maken groene vlaggen op andere gebieden dat niet goed. Neem contact op met een lokale hulplijn of hulpdienst voor huiselijk geweld.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Gable, S. L., Reis, H. T., Impett, E. A., & Asher, E. R. (2004). What do you do when things go right? The intrapersonal and interpersonal benefits of sharing positive events. *Journal of Personality and Social Psychology*, 87(2), 228-245. [Samenvatting op PubMed](https://pubmed.ncbi.nlm.nih.gov/15301629/)

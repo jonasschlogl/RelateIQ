@@ -147,8 +147,6 @@ Niet per se. Veel ruzies die respectvol blijven en worden bijgelegd, zijn iets a
 
 Ben je bang voor je partner, of word je gecontroleerd, bedreigd of pijn gedaan, neem dan contact op met een lokale hulplijn of hulpdienst voor huiselijk geweld. Ben je in direct gevaar, bel dan het alarmnummer. Kan je telefoon of computer in de gaten worden gehouden, gebruik dan het apparaat van een vriend of een veilige computer.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Johnson, M. P. (2008). *A Typology of Domestic Violence: Intimate Terrorism, Violent Resistance, and Situational Couple Violence*. Northeastern University Press. [Samenvatting (US Office of Justice Programs)](https://ojp.gov/ncjrs/virtual-library/abstracts/typology-domestic-violence-intimate-terrorism-violent-resistance)

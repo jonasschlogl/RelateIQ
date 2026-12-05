@@ -64,8 +64,6 @@ Ha a párod bocsánatot kér, nem kell azonnal elfogadnod, és nem kell úgy ten
 
 Ha a bocsánatkérések nem visznek sehová, vagy a minta tiszteletlenséggel vagy félelemmel jár, egy párterapeuta segíthet. Ha gyakorolni szeretnéd, mit mondj egy nehéz beszélgetés előtt, a RelationshipAI egy AI párkapcsolati coach, amely segít szavakba önteni a bocsánatkérést, és el is gyakorolhatod vele. Nem terápia, de segíthet elindulni.
 
-*Ez a cikk általános tájékoztatás, nem terápia és nem orvosi tanács.*
-
 ## Források
 
 - Ohio State University News: [Egy hatékony bocsánatkérés 6 eleme a tudomány szerint](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/)

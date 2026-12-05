@@ -138,8 +138,6 @@ There's no rule, but if months pass without clarity and you want more, it's wort
 
 Keep it calm and short, say what you want rather than demanding what they should feel, and give them room to answer. If honesty scares someone off, that's useful information.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Langlais, M. R., Podberesky, A., Toohey, L., et al. (2024). Defining and describing situationships: An exploratory investigation. *Sexuality & Culture*. Summary in [Psychology Today](https://psychologytoday.com/za/blog/experimentations/202403/are-you-in-a-situationship)

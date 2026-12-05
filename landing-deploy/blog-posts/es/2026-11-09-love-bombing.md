@@ -120,8 +120,6 @@ A menudo el cariño se vuelve condicional: calidez cuando obedeces, frialdad o c
 
 Si tu pareja revisa tu móvil, te aísla de tus amigos, controla el dinero, te amenaza o te da miedo, puede tratarse de control coercitivo, que es una forma de maltrato. No es culpa tuya. Contacta con una línea de ayuda o un servicio de apoyo local contra la violencia de pareja. Si tu móvil puede estar vigilado, usa el de un amigo o un ordenador seguro.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Strutzenberg, C. C., Wiersma-Mosley, J. D., Jozkowski, K. N., & Becnel, J. N. (2017). Love-bombing: A narcissistic approach to relationship formation. *Discovery, The Student Journal of Dale Bumpers College of Agricultural, Food and Life Sciences*, 18(1), 81-89. [Leer el estudio](https://scholarworks.uark.edu/discoverymag/vol18/iss1/14/)

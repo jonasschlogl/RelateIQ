@@ -163,8 +163,6 @@ Leer hun namen van tevoren, begroet ze hartelijk, vraag naar hun interesses, bie
 
 Geef het tijd. Eerste ontmoetingen zijn vaak stroef, en veel ouders ontdooien langzaam. Blijf beleefd en consequent, en spreek met je partner af hoe jullie er als team mee omgaan. Gaan jullie ze vaak zien, dan gaat onze gids over [de feestdagen met de familie van je partner](/blog/holidays-with-your-partners-family/) over langere bezoeken.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Sinclair, H. C., Hood, K. B., & Wright, B. L. (2014). Revisiting the Romeo and Juliet effect: Reexamining the links between social network opinions and romantic relationship outcomes. *Social Psychology*. [Lees de studie](https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000181)

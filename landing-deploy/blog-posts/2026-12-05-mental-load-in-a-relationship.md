@@ -134,8 +134,6 @@ No. Children add a lot, but couples without kids still have appointments, bills,
 ### What if my partner says I'm too controlling to hand things over?
 That's worth hearing. Sometimes the person carrying the load also holds very specific standards. Agree on what "done" means for each area, and let the rest go.
 
-*This article is general information, not therapy or relationship counseling.*
-
 ## Sources
 
 - Daminger, A. (2019). The cognitive dimension of household labor. *American Sociological Review*, 84(4), 609-633. [Summary from Harvard Kennedy School](https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor)

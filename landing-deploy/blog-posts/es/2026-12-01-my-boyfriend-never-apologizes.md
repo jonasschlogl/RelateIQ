@@ -86,8 +86,6 @@ Puedes cortar con eso sin anunciarlo a lo grande. La próxima vez, en lugar de "
 
 Un poco de terquedad de vez en cuando es habitual. Pero si tu pareja nunca asume ninguna responsabilidad, te dice a menudo que eres demasiado sensible o que recuerdas las cosas mal, y te deja pidiendo perdón por lo que hace él, ese patrón merece una mirada más atenta. Nuestras guías sobre [si tu relación es tóxica](/blog/signs-of-a-toxic-relationship/) y [cómo distinguir la luz de gas de un desacuerdo](/blog/gaslighting-in-a-relationship/) pueden ayudarte. Si alguna vez sientes miedo de tu pareja, contacta con una línea de ayuda contra la violencia de género de tu país o con los servicios de emergencia.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Davison, B., Struthers, C. W., Li, J. S., & Muise, A. (2026). The association between victims' anxious attachment and transgressors' nonapology on conflict resolution in romantic relationships. *The Journal of Social Psychology*. [Resumen en PsyPost](https://www.psypost.org/when-a-partner-wont-apologize-anxiously-attached-people-may-hold-bigger-grudges/)

@@ -133,8 +133,6 @@ Ja. Det som spelar roll är det övergripande mönstret, och om problem går att
 
 Om din partner kontrollerar dig, hotar dig eller gör dig rädd väger gröna flaggor på andra områden inte upp det. Kontakta en lokal stödlinje eller stödverksamhet för våld i nära relationer.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Gable, S. L., Reis, H. T., Impett, E. A., & Asher, E. R. (2004). What do you do when things go right? The intrapersonal and interpersonal benefits of sharing positive events. *Journal of Personality and Social Psychology*, 87(2), 228-245. [Abstrakt på PubMed](https://pubmed.ncbi.nlm.nih.gov/15301629/)

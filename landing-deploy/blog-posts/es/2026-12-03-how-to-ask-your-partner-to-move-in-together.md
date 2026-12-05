@@ -76,8 +76,6 @@ Lo que no ayuda es insistir, enfadarse en silencio o sacar el tema cada semana. 
 
 Y si el "todavía no" se alarga un año sin respuesta, es justo volver a preguntar de forma más directa: "Sigo queriendo que vivamos juntos. ¿Es algo que tú también quieres, en algún momento?". Una respuesta clara, aunque sea difícil, es más amable para los dos que otro año de suposiciones.
 
-*Este artículo es información general, no terapia ni asesoramiento de pareja.*
-
 ## Fuentes
 
 - Rhoades, G., & Stanley, S. (2023). Informe para el Institute for Family Studies sobre el momento de la convivencia y el divorcio, resumido por la Universidad de Denver: [New DU study highlights risks of living together before engagement](https://www.du.edu/news/new-du-study-highlights-risks-living-together-engagement), muestra de unas 1.600 personas estadounidenses que se casaron por primera vez entre 2010 y 2019

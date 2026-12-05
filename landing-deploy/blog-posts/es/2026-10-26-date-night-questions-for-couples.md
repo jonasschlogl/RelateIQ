@@ -146,8 +146,6 @@ No a todo el mundo le encantan las preguntas. Empezad con "esto o aquello", que 
 
 Si estáis lejos, todos estos juegos funcionan en una videollamada. Más ideas en nuestros [consejos para relaciones a distancia](/blog/long-distance-relationship-tips/). Y si la noche se convierte en una conversación sobre algo que le preocupaba a uno de los dos, nuestra guía sobre los [hábitos de comunicación](/blog/relationship-advice-communication-habits/) ayuda a que siga siendo amable.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 Mi opinión: si tu pareja pone los ojos en blanco al oír "preguntas", olvida el formato y quédate con la idea. Haz una buena pregunta durante un paseo. La curiosidad no necesita una baraja de cartas.
 
 ## Fuentes

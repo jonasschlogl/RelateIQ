@@ -139,8 +139,6 @@ Ne menevät osittain päällekkäin. Ahdistuneesti kiintyneet voivat takertua ku
 
 Jos tunnet, ettet pysty lähtemään, sinua uhataan tai satutetaan, tai kumppanisi kontrolloi rahojasi, puhelintasi tai ystävyyssuhteitasi, ota yhteyttä paikalliseen auttavaan puhelimeen tai lähisuhdeväkivallan tukipalveluun. Ansaitset tukea itsellesi, et vain sille, josta huolehdit.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Fritz, H. L., & Helgeson, V. S. (1998). Distinctions of unmitigated communion from communion: Self-neglect and overinvolvement with others. *Journal of Personality and Social Psychology*, 75(1), 121-140. [Carnegie Mellon Universityn julkaisuluettelo](https://www.cmu.edu/dietrich/psychology/gender-relationships-health/publications/articles/unmitigated-communion.html)

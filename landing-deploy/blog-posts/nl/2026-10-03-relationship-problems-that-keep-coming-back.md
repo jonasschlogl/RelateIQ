@@ -162,8 +162,6 @@ Als er bij een probleem angst, controle of pijn bij iemand komt kijken, gaat het
 
 Twee terugkerende problemen hebben hun eigen gids: [jaloezie in een relatie](/blog/jealousy-in-a-relationship/) en het gevoel dat [je partner zijn interesse verliest](/blog/signs-your-partner-is-losing-interest/).
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Gottman Institute: [Everything turns into an argument (on perpetual problems)](https://www.gottman.com/blog/everything-turns-into-an-argument/)

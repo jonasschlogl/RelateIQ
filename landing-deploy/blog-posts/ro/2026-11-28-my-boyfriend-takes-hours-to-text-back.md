@@ -106,8 +106,6 @@ Niciunul dintre aceste lucruri nu dovedește nimic singur. Dar dacă mai multe s
 
 Dacă partenerul ți-a spus că răspunsurile tale îl neliniștesc, un mic efort contează mult. Nu trebuie să devii altă persoană. Un rapid „azi sunt prinsă, mă gândesc la tine" durează cinci secunde și îi scutește de ore de ghicit. Lista noastră cu [ce să-i scrii după o ceartă](/blog/what-to-text-after-a-fight/) are mai multe idei de mesaje scurte care ajung bine.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Holtzman, S., Kushlev, K., Wozny, A., & Godard, R. (2021). Long-distance texting: Text messaging is linked with higher relationship satisfaction in long-distance relationships. *Journal of Social and Personal Relationships*, 38(12), 3543-3565. [Text integral pe PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8669216/)

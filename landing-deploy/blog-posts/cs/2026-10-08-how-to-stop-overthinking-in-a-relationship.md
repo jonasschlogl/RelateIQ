@@ -64,8 +64,6 @@ Pokud je přemílání neustálé, ovlivňuje tvůj spánek či práci nebo při
 
 Mezi sezeními nebo rozhovory mohou pomoct i nástroje. RelationshipAI je AI kouč pro vztahy, se kterým si můžeš promluvit, když ti v hlavě letí myšlenky, oddělit to, co víš, od toho, co si domýšlíš, a naplánovat, co říct. Není to terapie, ale může to být klidnější druhý hlas ve 23 hodin.
 
-*Tento článek obsahuje obecné informace, nejde o terapii ani lékařskou radu.*
-
 ## Zdroje
 
 - Gottman Institute: [Physiological self-soothing](https://www.gottman.com/blog/weekend-homework-assignment-physiological-self-soothing/)

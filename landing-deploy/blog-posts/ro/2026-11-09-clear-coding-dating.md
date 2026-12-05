@@ -128,8 +128,6 @@ Poate îndepărta oamenii care vor altceva decât tine, iar asta vă economiseș
 
 Fii scurt, spune ce vrei tu, nu ce ar trebui să simtă celălalt, și lasă loc pentru răspunsul lui. De exemplu: „Îmi place ce e între noi și aș vrea să văd unde duce asta ca relație. Tu ce simți?” Dacă după asta tace sau se retrage, ghidul nostru despre un [partener cu atașament evitant](/blog/avoidant-attachment-partner/) te poate ajuta să înțelegi tiparul.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Tinder (2025): [Year in Swipe 2025 press release (UK)](https://filecache.mediaroom.com/mr5mr_tinder_uk/180600/download/Year%20In%20Swipe%202025%20-%20UK%20Press%20Release.pdf), sondaj Opinium cu 4.000 de tineri între 18 și 25 de ani care ies activ la întâlniri în SUA, Marea Britanie, Canada și Australia, octombrie-noiembrie 2025

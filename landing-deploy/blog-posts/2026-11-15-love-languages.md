@@ -132,8 +132,6 @@ Ask, and watch. Notice what they thank you for, what they complain is missing an
 
 That is common and workable. Treat it like learning a few phrases in another language: small, regular gestures in their style matter more than big ones. For ideas, see how to [keep the spark alive](/blog/how-to-keep-the-spark-alive/) and our [date night questions](/blog/date-night-questions-for-couples/).
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Impett, E. A., Park, H. G., & Muise, A. (2024). Popular psychology through a scientific lens: Evaluating love languages from a relationship science perspective. *Current Directions in Psychological Science*. [DOI](https://doi.org/10.1177/09637214231217663)

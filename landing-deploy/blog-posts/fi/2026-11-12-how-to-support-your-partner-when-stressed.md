@@ -166,8 +166,6 @@ Jos stressi kestää viikkoja, vaikuttaa uneen, syömiseen tai työhön tai hän
 
 Stressi voi selittää huonon tuulen. Se ei koskaan oikeuta uhkailua, pelottelua tai väkivaltaa. Jos kumppanisi stressi muuttuu käytökseksi, joka saa sinut pelkäämään, ota yhteyttä paikalliseen auttavaan puhelimeen tai lähisuhdeväkivallan tukipalveluun.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Bolger, N., Zuckerman, A., & Kessler, R. C. (2000). Invisible support and adjustment to stress. *Journal of Personality and Social Psychology*, 79(6), 953. [Harvard Medical School](https://hcp.hms.harvard.edu/publication/invisible-support-and-adjustment-stress)

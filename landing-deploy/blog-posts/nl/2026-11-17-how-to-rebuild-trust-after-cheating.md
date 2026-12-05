@@ -117,8 +117,6 @@ Voor veel stellen wel. Benaderingen die speciaal zijn ontwikkeld voor herstel na
 
 Ontrouw ontdekken kan heel heftige emoties oproepen. Slaat woede om in dreigementen of geweld, of ben je bang voor je partner, neem dan contact op met een lokale hulpdienst of hulplijn. En als je het moeilijk vindt om ermee om te gaan of gedachten hebt om jezelf iets aan te doen, neem dan nu contact op met het alarmnummer of een crisislijn.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Nickerson, K., Rein, B., Gottman, J., Stone, R., Davies, R., Petrova, M., & Johnson, A. L. (2026). Should I stay or should I go after infidelity: Pathways to relationship preservation after an affair. *Journal of Sex & Marital Therapy*. Samenvatting op [PsyPost](https://www.psypost.org/new-study-shows-romantic-relationships-can-actually-improve-after-the-crisis-of-an-affair/)

@@ -172,8 +172,6 @@ Observă impulsul de a te explica și dă-ți o singură sarcină: să se simtă
 
 Ghidul acesta e pentru rănile obișnuite dintr-o relație în care amândoi vă simțiți în siguranță. Dacă ești învinovățit pentru tot, ți se spune că îl „rănești” pe partener ori de câte ori ai o nevoie a ta sau îți e frică, e o situație diferită. Vorbește cu cineva în care ai încredere sau contactează o linie de asistență sau un serviciu local de sprijin pentru victimele violenței în relații. Ghidul nostru despre [semnele unei relații toxice](/blog/signs-of-a-toxic-relationship/) te poate ajuta.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Leary, M. R., Springer, C., Negel, L., Ansell, E., & Evans, K. (1998). The causes, phenomenology, and consequences of hurt feelings. *Journal of Personality and Social Psychology*, 74(5), 1225-1237. [Penn State](https://pure.psu.edu/en/publications/the-causes-phenomenology-and-consequences-of-hurt-feelings/)

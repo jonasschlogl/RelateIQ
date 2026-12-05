@@ -203,8 +203,6 @@ Calmează-ți întâi corpul cu respirație lentă sau câteva minute de suspin 
 
 Overthinkingul crește adesea în situații nesigure. Dacă nu știi exact unde te afli, ghidurile noastre despre [situationship](/blog/situationship/), [breadcrumbing](/blog/breadcrumbing/) și [semnele că partenerul își pierde interesul](/blog/signs-your-partner-is-losing-interest/) te pot ajuta să deosebești semnalele de alarmă reale de spiralele anxioase.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - LaFreniere, L. S., & Newman, M. G. (2020). Exposing worry's deceit: Percentage of untrue worries in generalized anxiety disorder treatment. *Behavior Therapy*, 51(3), 413-423. [Text integral pe PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/)

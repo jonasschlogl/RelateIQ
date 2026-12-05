@@ -117,8 +117,6 @@ För många par, ja. Metoder som är byggda specifikt för att hantera otrohet a
 
 Att upptäcka otrohet kan väcka väldigt starka känslor. Om ilska övergår i hot eller våld, eller om du är rädd för din partner, kontakta en lokal stödverksamhet eller stödlinje. Och om du har svårt att hantera det eller har tankar på att skada dig själv, kontakta larmnumret eller en krislinje nu.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Nickerson, K., Rein, B., Gottman, J., Stone, R., Davies, R., Petrova, M., & Johnson, A. L. (2026). Should I stay or should I go after infidelity: Pathways to relationship preservation after an affair. *Journal of Sex & Marital Therapy*. Sammanfattning på [PsyPost](https://www.psypost.org/new-study-shows-romantic-relationships-can-actually-improve-after-the-crisis-of-an-affair/)

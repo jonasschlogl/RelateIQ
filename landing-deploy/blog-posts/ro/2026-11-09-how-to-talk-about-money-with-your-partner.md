@@ -142,8 +142,6 @@ Pentru că banii nu sunt aproape niciodată doar bani. Poartă sentimente despre
 
 Dacă partenerul îți controlează accesul la bani, îți ia veniturile, te împiedică să muncești sau face datorii pe numele tău, aceasta e violență economică. Contactează o linie de asistență sau un serviciu local de sprijin pentru victimele violenței în relații. Ghidul nostru despre [semnele unei relații toxice](/blog/signs-of-a-toxic-relationship/) explică mai multe despre control.
 
-*Acest articol oferă informații generale, nu terapie sau consultanță juridică ori financiară.*
-
 ## Surse
 
 - Dew, J., Britt, S., & Huston, S. (2012). Examining the relationship between financial issues and divorce. *Family Relations*, 61(4), 615-628. Rezumat pe [EurekAlert](https://www.eurekalert.org/news-releases/719224)

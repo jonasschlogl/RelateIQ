@@ -206,8 +206,6 @@ Soms helpt het al om alles op te schrijven. Dat kan in Coach Chat, of je kunt é
 
 Sommige situaties verdienen een nadere blik voordat je beslist: [love bombing](/blog/love-bombing/), een [codependente relatie](/blog/codependent-relationship/) of een [situationship](/blog/situationship/) die nooit meer werd.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Joel, S., MacDonald, G., & Page-Gould, E. (2018). Wanting to stay and wanting to go: Unpacking the content and structure of relationship stay/leave decision processes. *Social Psychological and Personality Science*, 9(6), 631-644. Samenvatting op [ScienceDaily](https://www.sciencedaily.com/releases/2017/08/170817122138.htm)

@@ -130,8 +130,6 @@ Cere o dată ce vrei, de exemplu un plan real săptămâna asta. Dacă faptele n
 
 Dacă cineva combină atenția intermitentă cu amenințări, presiuni să trimiți conținut sexual sau încercări de a te controla, nu mai e doar breadcrumbing. Vorbește cu cineva în care ai încredere sau contactează un serviciu local de sprijin.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Navarro, R., Larrañaga, E., Yubero, S., & Víllora, B. (2020). Ghosting and breadcrumbing: Prevalence and relations with online dating behaviors among young adults. *Escritos de Psicología*, 13, 46-59. [Citește studiul](https://revistas.uma.es/index.php/espsi/article/download/9960/13115?inline=1)

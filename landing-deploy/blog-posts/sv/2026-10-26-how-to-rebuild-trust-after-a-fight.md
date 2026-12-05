@@ -135,8 +135,6 @@ Ofta, ja. Ett gräl som slutar med en äkta reparation kan visa er båda att fö
 
 Gräl förekommer i alla förhållanden. Hot, skrämsel, att slå sönder saker eller fysiskt våld gör det inte. Om du är rädd för din partner, kontakta en lokal stödlinje eller stödverksamhet för våld i nära relationer.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Finkel, E. J., Slotter, E. B., Luchies, L. B., Walton, G. M., & Gross, J. J. (2013). A brief intervention to promote conflict reappraisal preserves marital quality over time. *Psychological Science*, 24(8), 1595-1601. Sammanfattning från [Northwestern University](https://news.northwestern.edu/stories/2013/02/21-minutes-to-marital-satisfaction)

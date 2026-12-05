@@ -189,8 +189,6 @@ Dacă vrei să aduci subiectul printr-un mesaj, trece-l întâi prin Message che
 
 Dacă atunci când aduci ceva în discuție urmează țipete, amenințări, intimidare sau orice te face să te simți în nesiguranță, asta nu e defensivă și nu e ceva ce poți rezolva cu cuvinte mai bune. Vorbește cu cineva în care ai încredere sau cu o linie de sprijin. În România poți suna gratuit la linia pentru victimele violenței domestice 0800 500 333. Dacă ești în pericol, sună la 112.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Carrère, S., & Gottman, J. M. (1999). Predicting divorce among newlyweds from the first three minutes of a marital conflict discussion. *Family Process*, 38(3), 293-301. Rezumat de la [University of Washington](https://washington.edu/news/1999/09/27/first-three-minutes-of-discussion-about-on-going-area-of-marital-conflict-are-predictive-of-divorce-for-newlyweds)

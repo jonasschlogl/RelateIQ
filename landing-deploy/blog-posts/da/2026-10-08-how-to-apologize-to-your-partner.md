@@ -64,8 +64,6 @@ Hvis din partner undskylder, behøver du ikke tage imod det med det samme eller 
 
 Hvis undskyldninger bliver ved med at føre ingen vegne, eller mønstret involverer respektløshed eller frygt, kan en parterapeut hjælpe. Hvis du vil øve, hvad du skal sige, før en svær samtale, er RelationshipAI en AI-parforholdscoach, der kan hjælpe dig med at sætte ord på en undskyldning og øve den. Den er ikke terapi, men den kan hjælpe dig i gang.
 
-*Denne artikel er generel information, ikke terapi eller medicinsk rådgivning.*
-
 ## Kilder
 
 - Ohio State University News: [De 6 elementer i en effektiv undskyldning, ifølge videnskaben](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/)

@@ -122,8 +122,6 @@ Mi opinión: una respuesta difícil es señal de que la pregunta funcionó. Si t
 
 Una noche profunda es preciosa. Una pequeña costumbre es lo que de verdad cambia una relación. Algunas parejas eligen una pregunta cada domingo por la mañana, o guardan una lista en el móvil para los viajes largos. Para preguntas más ligeras y divertidas, mira nuestras [preguntas para una cita en pareja](/blog/date-night-questions-for-couples/). Si estáis lejos, funcionan de maravilla también en videollamadas, mira nuestros [consejos para relaciones a distancia](/blog/long-distance-relationship-tips/). Y si estás a punto de conocer a la familia, unas cuantas preguntas del nivel 2 sobre su infancia te ayudarán antes de [conocer a los padres de tu pareja](/blog/meeting-your-partners-parents/).
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Kardas, M., Kumar, A., & Epley, N. (2022). Overly shallow? Miscalibrated expectations create a barrier to deeper conversation. *Journal of Personality and Social Psychology*, 122(3), 367-398. Resumen de la [American Psychological Association](https://www.apa.org/news/press/releases/2021/09/deep-conversations-strangers)

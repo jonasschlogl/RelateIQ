@@ -125,8 +125,6 @@ Haluatko harjoitella tätä keskustelua ennen kuin käyt sen?
 
 Jos olet pyytänyt selvästi, hän on suostunut eikä mikään ole muuttunut muutamassa viikossa, kuvion nimeäminen on reilua: "Puhuimme tästä, ja olen yhä ainoa, joka suunnittelee. Siitä tulee tunne, että välitän yhteisestä ajastamme enemmän kuin sinä. Onko se totta?" Se on aito kysymys eikä ansa, ja hänen vastauksensa kertoo paljon. Jos keskustelu palaa yhä uudelleen, artikkelimme siitä, [miksi pareilla on aina sama riita](/blog/relationship-problems-that-keep-coming-back/), kertoo, mitä sen alla yleensä on.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa tai lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Daminger, A. (2019). The cognitive dimension of household labor. *American Sociological Review*, 84(4), 609-633. [Tiivistelmä: Harvard Kennedy School](https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor)

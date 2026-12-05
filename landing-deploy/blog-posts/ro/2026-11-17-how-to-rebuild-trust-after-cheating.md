@@ -117,8 +117,6 @@ Pentru multe cupluri, da. Abordările create special pentru refacerea după infi
 
 Descoperirea unei infidelități poate aduce emoții foarte intense. Dacă furia se transformă în amenințări sau violență ori dacă ți-e frică de partener, contactează un serviciu de sprijin sau o linie de ajutor locală. Iar dacă îți vine greu să faci față sau ai gânduri să-ți faci rău, contactează acum serviciile de urgență sau o linie de criză.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Nickerson, K., Rein, B., Gottman, J., Stone, R., Davies, R., Petrova, M., & Johnson, A. L. (2026). Should I stay or should I go after infidelity: Pathways to relationship preservation after an affair. *Journal of Sex & Marital Therapy*. Rezumat pe [PsyPost](https://www.psypost.org/new-study-shows-romantic-relationships-can-actually-improve-after-the-crisis-of-an-affair/)

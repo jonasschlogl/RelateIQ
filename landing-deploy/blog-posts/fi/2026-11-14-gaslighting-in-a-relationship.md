@@ -125,8 +125,6 @@ Pidä muistiinpanoja, vietä aikaa ihmisten kanssa, jotka tuntevat sinut hyvin, 
 
 Gaslightingiin liittyy usein muita kontrollin muotoja. Jos kumppanisi eristää sinut, valvoo sinua, kontrolloi rahaa, uhkailee sinua tai saa sinut pelkäämään, ota yhteyttä paikalliseen lähisuhdeväkivallan auttavaan puhelimeen tai tukipalveluun. Sinun ei tarvitse olla varma, että kyse on "väkivallasta", voidaksesi kysyä neuvoa.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Klein, W., Li, S., & Wood, S. (2023). A qualitative analysis of gaslighting in romantic relationships. *Personal Relationships*, 30(4), 1316-1340. Kirjoittajan tiivistelmä: [Society for Personality and Social Psychology](https://spsp.org/news/character-and-context-blog/klein-gaslighting-relationships)

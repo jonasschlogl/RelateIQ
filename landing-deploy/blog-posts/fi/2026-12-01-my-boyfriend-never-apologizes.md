@@ -86,8 +86,6 @@ Voit lopettaa sen ilman suurta ilmoitusta. Seuraavalla kerralla, sen sijaan ett�
 
 Pieni jääräpäisyys silloin tällöin on tavallista. Mutta jos kumppanisi ei koskaan ota vastuuta, sanoo usein, että olet liian herkkä tai muistat väärin, ja jättää sinut pyytämään anteeksi hänen käytöstään, kaava ansaitsee tarkemman katseen. Oppaamme siitä, [onko suhteesi myrkyllinen](/blog/signs-of-a-toxic-relationship/), ja siitä, [miten erotat kaasuvalotuksen tavallisesta erimielisyydestä](/blog/gaslighting-in-a-relationship/), voivat auttaa. Jos koskaan pelkäät kumppaniasi, ota yhteyttä paikalliseen lähisuhdeväkivallan auttavaan puhelimeen tai soita hätätilanteessa 112.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Davison, B., Struthers, C. W., Li, J. S., & Muise, A. (2026). The association between victims' anxious attachment and transgressors' nonapology on conflict resolution in romantic relationships. *The Journal of Social Psychology*. [Tiivistelmä PsyPostissa](https://www.psypost.org/when-a-partner-wont-apologize-anxiously-attached-people-may-hold-bigger-grudges/)

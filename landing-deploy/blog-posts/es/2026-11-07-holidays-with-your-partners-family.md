@@ -154,8 +154,6 @@ Sí, a veces. Tomarse un año libre, o acortar la visita, puede ser una decisió
 
 Si alguien de la familia es abusivo, amenazante o te hace sentir en peligro, no le debes tu presencia a nadie. Tu seguridad va primero. Si tu pareja te presiona para que aceptes un comportamiento dañino, habla con alguien de confianza o contacta con un servicio de apoyo local.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Bryant, C. M., et al. (2001). The influence of in-laws on change in marital success. *Journal of Marriage and Family*, 63(3), 614-626. [Resumen](https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/83548945)

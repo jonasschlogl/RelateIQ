@@ -142,8 +142,6 @@ För att pengar sällan bara handlar om pengar. De bär känslor om trygghet, fr
 
 Om din partner kontrollerar din tillgång till pengar, tar din inkomst, hindrar dig från att arbeta eller drar på sig skulder i ditt namn, är det ekonomiskt våld. Kontakta en lokal stödlinje eller stödverksamhet för våld i nära relationer. Vår guide om [tecken på en giftig relation](/blog/signs-of-a-toxic-relationship/) förklarar mer om kontroll.
 
-*Den här artikeln är allmän information, inte terapi, juridisk eller ekonomisk rådgivning.*
-
 ## Källor
 
 - Dew, J., Britt, S., & Huston, S. (2012). Examining the relationship between financial issues and divorce. *Family Relations*, 61(4), 615-628. Sammanfattning på [EurekAlert](https://www.eurekalert.org/news-releases/719224)

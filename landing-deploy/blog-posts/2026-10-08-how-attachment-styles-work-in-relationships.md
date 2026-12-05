@@ -238,8 +238,6 @@ Yes. They may get along easily at first because neither pushes for closeness, bu
 
 Want to go deeper on a specific pattern? Read about [relationship anxiety](/blog/relationship-anxiety/), [jealousy in a relationship](/blog/jealousy-in-a-relationship/), [emotionally unavailable partners](/blog/emotionally-unavailable-partner/) and the [codependent relationship](/blog/codependent-relationship/), where caring turns into losing yourself.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology*, 52(3), 511-524.

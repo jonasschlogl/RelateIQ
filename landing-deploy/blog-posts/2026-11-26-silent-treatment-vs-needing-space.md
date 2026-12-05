@@ -174,8 +174,6 @@ Silence used occasionally in a hard moment is common. Silence used as punishment
 
 In the US, you can reach the National Domestic Violence Hotline at 1-800-799-7233, by texting START to 88788 or at [thehotline.org](https://www.thehotline.org/). If you're in crisis, call or text the 988 Suicide & Crisis Lifeline at 988. Outside the US, contact a local helpline.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Weinstein, N., Nguyen, T.-v., Adams, M., & Knee, C. R. (2024). Intimate sounds of silence: Its motives and consequences in romantic relationships. *Motivation and Emotion*. [DOI](https://doi.org/10.1007/s11031-024-10078-x)

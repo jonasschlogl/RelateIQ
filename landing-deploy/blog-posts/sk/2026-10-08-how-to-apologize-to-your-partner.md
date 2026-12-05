@@ -64,8 +64,6 @@ Ak sa ti partner ospravedlní, nemusíš ho prijať okamžite ani predstierať, 
 
 Ak ospravedlnenia nikam nevedú, alebo vzorec zahŕňa neúctu či strach, môže pomôcť párový terapeut. Ak si chceš pred ťažkým rozhovorom nacvičiť, čo povedať, RelationshipAI je AI kouč pre vzťahy, ktorý ti pomôže ospravedlnenie vyjadriť slovami a nacvičiť ho. Nie je to terapia, ale môže ti pomôcť začať.
 
-*Tento článok obsahuje všeobecné informácie, nie terapiu ani lekársku radu.*
-
 ## Zdroje
 
 - Ohio State University News: [The 6 elements of an effective apology, according to science](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/)

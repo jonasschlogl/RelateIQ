@@ -125,8 +125,6 @@ Touch, eye contact, a smile when they walk in, sitting close, and simply listeni
 
 Ask them directly, and notice what they thank you for or ask for more often. Our guide to [love languages](/blog/love-languages/) explains what research says about this, and our guide on how to [keep the spark alive](/blog/how-to-keep-the-spark-alive/) has more everyday ideas.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Debrot, A., Schoebi, D., Perrez, M., & Horn, A. B. (2013). Touch as an interpersonal emotion regulation process in couples' daily lives: The mediating role of psychological intimacy. *Personality and Social Psychology Bulletin*, 39(10), 1373-1385. [Full text (PDF)](https://people.unil.ch/anikdebrot/files/2017/09/Debrot-Schoebi-et-al.-2013-Touch-as-an-Interpersonal-Emotion.pdf)

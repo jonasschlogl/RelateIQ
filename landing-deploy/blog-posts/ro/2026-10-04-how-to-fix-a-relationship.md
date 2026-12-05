@@ -153,8 +153,6 @@ Tot ce scrie aici presupune doi oameni care se simt în siguranță unul cu cel�
 
 Dacă s-a pierdut încrederea, începe cu [cum să reconstruiești încrederea după o infidelitate](/blog/how-to-rebuild-trust-after-cheating/) sau [problemele de încredere în relație](/blog/trust-issues-in-a-relationship/). Dacă nu ești sigur că e sigur să încerci să repari relația, citește mai întâi [semnele unei relații toxice](/blog/signs-of-a-toxic-relationship/).
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Christensen, A., Atkins, D. C., Baucom, B., & Yi, J. (2010). Marital status and satisfaction five years following a randomized clinical trial comparing traditional versus integrative behavioral couple therapy. *Journal of Consulting and Clinical Psychology*, 78(2), 225-235. Rezumat pe [ScienceDaily](https://www.sciencedaily.com/releases/2010/04/100419151119.htm)

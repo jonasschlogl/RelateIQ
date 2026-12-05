@@ -147,8 +147,6 @@ När din misstro är ett svar på upprepade lögner, hemlighetsmakeri eller inko
 
 Misstro används ibland för att rättfärdiga kontrollerande beteende: kolla mobiler, spåra platser, begränsa vänner. Om din partner gör det, eller gör dig rädd, kontakta en lokal stödlinje eller stödverksamhet för våld i nära relationer.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Rempel, J. K., Holmes, J. G., & Zanna, M. P. (1985). Trust in close relationships. *Journal of Personality and Social Psychology*, 49(1), 95-112.

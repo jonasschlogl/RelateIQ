@@ -142,8 +142,6 @@ Omdat geld bijna nooit alleen over geld gaat. Het draagt gevoelens over zekerhei
 
 Als je partner je toegang tot geld controleert, je inkomen afpakt, je verhindert te werken of schulden op jouw naam maakt, is dat financieel misbruik. Neem contact op met een lokale hulplijn of hulpdienst voor huiselijk geweld. Onze gids over [signalen van een toxische relatie](/blog/signs-of-a-toxic-relationship/) legt meer uit over controle.
 
-*Dit artikel is algemene informatie, geen therapie of juridisch of financieel advies.*
-
 ## Bronnen
 
 - Dew, J., Britt, S., & Huston, S. (2012). Examining the relationship between financial issues and divorce. *Family Relations*, 61(4), 615-628. Samenvatting op [EurekAlert](https://www.eurekalert.org/news-releases/719224)

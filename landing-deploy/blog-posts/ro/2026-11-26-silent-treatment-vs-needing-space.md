@@ -172,8 +172,6 @@ Tăcerea folosită ocazional într-un moment greu e ceva obișnuit. Tăcerea fol
 
 În SUA, poți contacta National Domestic Violence Hotline la 1-800-799-7233, trimițând START prin SMS la 88788 sau pe [thehotline.org](https://www.thehotline.org/). Dacă ești în criză, sună sau trimite un mesaj la 988 Suicide & Crisis Lifeline, la 988. În afara SUA, contactează o linie de asistență locală.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Weinstein, N., Nguyen, T.-v., Adams, M., & Knee, C. R. (2024). Intimate sounds of silence: Its motives and consequences in romantic relationships. *Motivation and Emotion*. [DOI](https://doi.org/10.1007/s11031-024-10078-x)

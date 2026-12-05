@@ -62,8 +62,6 @@ Ein paar Einschränkungen sollte man kennen:
 
 Wenn du Hilfe dabei möchtest, herauszufinden, was du in einer bestimmten Situation sagen kannst: RelationshipAI ist ein KI-Beziehungscoach, der auf diesen Ideen aufbaut. Er kann dir helfen, eine Nachricht zu schreiben, ein schwieriges Gespräch zu üben oder ein Muster zu verstehen. Er ist keine Therapie und kann dich nicht diagnostizieren, aber er kann ein guter Ort sein, um laut zu denken.
 
-*Dieser Artikel enthält allgemeine Informationen und ist keine Therapie und keine medizinische Beratung.*
-
 ## Quellen
 
 - Open Textbook, Lifespan Human Development (Baylor University Libraries): [Bindung im Erwachsenenalter](https://openbooks.library.baylor.edu/lifespanhumandevelopment/?p=875)

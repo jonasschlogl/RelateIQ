@@ -239,8 +239,6 @@ Da. La început se pot înțelege ușor, pentru că niciunul nu insistă pentru 
 
 Vrei să aprofundezi un tipar anume? Citește despre [anxietatea în relație](/blog/relationship-anxiety/), [gelozia în relație](/blog/jealousy-in-a-relationship/), [partenerii indisponibili emoțional](/blog/emotionally-unavailable-partner/) și [relația codependentă](/blog/codependent-relationship/), în care grija devine pierderea de sine.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Hazan, C., & Shaver, P. (1987). Romantic love conceptualized as an attachment process. *Journal of Personality and Social Psychology*, 52(3), 511-524.

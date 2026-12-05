@@ -154,8 +154,6 @@ Ja, soms. Een jaar overslaan, of het bezoek inkorten, kan een gezonde keuze zijn
 
 Als een familielid kwetsend of bedreigend is of je een onveilig gevoel geeft, ben je niemand je aanwezigheid verschuldigd. Je veiligheid gaat voor. Zet je partner je onder druk om schadelijk gedrag te accepteren, praat dan met iemand die je vertrouwt of neem contact op met een lokale hulpdienst.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Bryant, C. M., et al. (2001). The influence of in-laws on change in marital success. *Journal of Marriage and Family*, 63(3), 614-626. [Samenvatting](https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/83548945)

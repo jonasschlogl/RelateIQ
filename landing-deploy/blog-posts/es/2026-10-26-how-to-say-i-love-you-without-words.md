@@ -124,8 +124,6 @@ El contacto físico, el contacto visual, una sonrisa cuando entra por la puerta,
 
 Pregúntale directamente, y fíjate en por qué te da las gracias o qué te pide más a menudo. Nuestra guía sobre los [lenguajes del amor](/blog/love-languages/) explica lo que dice la investigación, y la de [cómo mantener la chispa](/blog/how-to-keep-the-spark-alive/) tiene más ideas para el día a día.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Debrot, A., Schoebi, D., Perrez, M., & Horn, A. B. (2013). Touch as an interpersonal emotion regulation process in couples' daily lives: The mediating role of psychological intimacy. *Personality and Social Psychology Bulletin*, 39(10), 1373-1385. [Texto completo (PDF)](https://people.unil.ch/anikdebrot/files/2017/09/Debrot-Schoebi-et-al.-2013-Touch-as-an-Interpersonal-Emotion.pdf)

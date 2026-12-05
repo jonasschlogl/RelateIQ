@@ -62,8 +62,6 @@ Warto znać kilka zastrzeżeń:
 
 Jeśli chcesz pomocy w ustaleniu, co powiedzieć w konkretnej sytuacji, RelationshipAI to coach AI zbudowany wokół tych idei. Może pomóc ci napisać wiadomość, przećwiczyć trudną rozmowę albo zrozumieć schemat. To nie terapia i nie postawi ci diagnozy, ale może być dobrym miejscem, żeby pomyśleć na głos.
 
-*Ten artykuł zawiera ogólne informacje, nie jest terapią ani poradą medyczną.*
-
 ## Źródła
 
 - Otwarty podręcznik Lifespan Human Development (Baylor University Libraries): [Przywiązanie w dorosłości](https://openbooks.library.baylor.edu/lifespanhumandevelopment/?p=875)

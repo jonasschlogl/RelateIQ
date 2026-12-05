@@ -172,8 +172,6 @@ Att någon ibland blir tyst i ett svårt ögonblick är vanligt. Tystnad som anv
 
 I USA kan du nå National Domestic Violence Hotline på 1-800-799-7233, genom att sms:a START till 88788 eller via [thehotline.org](https://www.thehotline.org/). Om du är i kris kan du ringa eller sms:a 988 Suicide & Crisis Lifeline på 988. Utanför USA, kontakta en lokal stödlinje.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Weinstein, N., Nguyen, T.-v., Adams, M., & Knee, C. R. (2024). Intimate sounds of silence: Its motives and consequences in romantic relationships. *Motivation and Emotion*. [DOI](https://doi.org/10.1007/s11031-024-10078-x)

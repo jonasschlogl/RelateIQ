@@ -120,8 +120,6 @@ Adesea afecțiunea devine condiționată: căldură când te conformezi, răceal
 
 Dacă un partener îți verifică telefonul, te izolează de prieteni, controlează banii, te amenință sau îți e frică de el, ar putea fi vorba de control coercitiv, care e o formă de violență domestică. Nu e vina ta. Contactează o linie de ajutor sau un serviciu local de sprijin pentru victimele violenței domestice. Dacă telefonul tău ar putea fi monitorizat, folosește telefonul unui prieten sau un calculator sigur.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Strutzenberg, C. C., Wiersma-Mosley, J. D., Jozkowski, K. N., & Becnel, J. N. (2017). Love-bombing: A narcissistic approach to relationship formation. *Discovery, The Student Journal of Dale Bumpers College of Agricultural, Food and Life Sciences*, 18(1), 81-89. [Citește studiul](https://scholarworks.uark.edu/discoverymag/vol18/iss1/14/)

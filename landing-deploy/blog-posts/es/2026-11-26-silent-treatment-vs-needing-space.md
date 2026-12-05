@@ -172,8 +172,6 @@ Recurrir de vez en cuando al silencio en un momento difícil es habitual. El sil
 
 En Estados Unidos, puedes contactar con la National Domestic Violence Hotline en el 1-800-799-7233, enviando START al 88788 o en [thehotline.org](https://www.thehotline.org/). Si estás en crisis, llama o escribe a 988 Suicide & Crisis Lifeline en el 988. Fuera de Estados Unidos, contacta con una línea de ayuda o un servicio de apoyo local.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Weinstein, N., Nguyen, T.-v., Adams, M., & Knee, C. R. (2024). Intimate sounds of silence: Its motives and consequences in romantic relationships. *Motivation and Emotion*. [DOI](https://doi.org/10.1007/s11031-024-10078-x)

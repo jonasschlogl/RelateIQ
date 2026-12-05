@@ -120,8 +120,6 @@ Vaak wordt genegenheid voorwaardelijk: warmte als je meegaat, kilte of kritiek a
 
 Als een partner je telefoon controleert, je afsnijdt van vrienden, het geld beheert, je bedreigt of je bang maakt, kan dat dwingende controle zijn, een vorm van huiselijk geweld. Het is niet jouw schuld. Neem contact op met een lokale hulplijn of hulpdienst voor huiselijk geweld. Kan je telefoon in de gaten worden gehouden, gebruik dan de telefoon van een vriend of een veilige computer.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Strutzenberg, C. C., Wiersma-Mosley, J. D., Jozkowski, K. N., & Becnel, J. N. (2017). Love-bombing: A narcissistic approach to relationship formation. *Discovery, The Student Journal of Dale Bumpers College of Agricultural, Food and Life Sciences*, 18(1), 81-89. [Lees de studie](https://scholarworks.uark.edu/discoverymag/vol18/iss1/14/)

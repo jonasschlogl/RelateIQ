@@ -154,8 +154,6 @@ Da, uneori. Să luați un an pauză sau să scurtați vizita poate fi o alegere 
 
 Dacă un membru al familiei e abuziv, amenințător sau te face să te simți în pericol, nu-i datorezi nimănui prezența ta. Siguranța ta e pe primul loc. Dacă partenerul te presează să accepți un comportament dăunător, vorbește cu cineva în care ai încredere sau contactează un serviciu local de sprijin.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Bryant, C. M., et al. (2001). The influence of in-laws on change in marital success. *Journal of Marriage and Family*, 63(3), 614-626. [Rezumat](https://acnpsearch.tweb-dev.unibo.it/singlejournalindex/83548945)

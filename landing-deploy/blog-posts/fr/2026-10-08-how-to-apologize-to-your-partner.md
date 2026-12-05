@@ -64,8 +64,6 @@ Si ton/ta partenaire s’excuse, tu n’as pas à accepter tout de suite ni à f
 
 Si les excuses ne mènent nulle part, ou si le schéma implique du manque de respect ou de la peur, un thérapeute de couple peut aider. Si tu veux t’entraîner à ce que tu vas dire avant une conversation difficile, RelationshipAI est un coach relationnel IA qui peut t’aider à mettre des excuses en mots et à les répéter. Ce n’est pas une thérapie, mais ça peut t’aider à te lancer.
 
-*Cet article est une information générale, pas un avis thérapeutique ou médical.*
-
 ## Sources
 
 - Ohio State University News : [Les 6 éléments d’excuses efficaces, selon la science](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/)

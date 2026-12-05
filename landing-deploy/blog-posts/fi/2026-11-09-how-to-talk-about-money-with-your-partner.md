@@ -142,8 +142,6 @@ Koska raha on harvoin vain rahaa. Siihen liittyy tunteita turvallisuudesta, vapa
 
 Jos kumppanisi kontrolloi pääsyäsi rahaan, ottaa tulosi, estää sinua käymästä töissä tai ottaa velkaa nimissäsi, kyse on taloudellisesta väkivallasta. Ota yhteyttä paikalliseen auttavaan puhelimeen tai lähisuhdeväkivallan tukipalveluun. Oppaamme [myrkyllisen parisuhteen merkeistä](/blog/signs-of-a-toxic-relationship/) kertoo lisää kontrolloinnista.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä oikeudellista tai taloudellista neuvontaa.*
-
 ## Lähteet
 
 - Dew, J., Britt, S., & Huston, S. (2012). Examining the relationship between financial issues and divorce. *Family Relations*, 61(4), 615-628. Tiivistelmä: [EurekAlert](https://www.eurekalert.org/news-releases/719224)

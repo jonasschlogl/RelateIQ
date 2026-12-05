@@ -163,8 +163,6 @@ Lär dig deras namn i förväg, hälsa varmt, fråga om deras intressen, erbjud 
 
 Ge det tid. Första mötet är ofta stelt, och många föräldrar tinar upp långsamt. Var fortsatt artig och konsekvent, och kom överens med din partner om hur ni hanterar det som ett lag. Om ni kommer att träffa dem ofta tar vår guide om [högtider med partnerns familj](/blog/holidays-with-your-partners-family/) upp längre besök.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Sinclair, H. C., Hood, K. B., & Wright, B. L. (2014). Revisiting the Romeo and Juliet effect: Reexamining the links between social network opinions and romantic relationship outcomes. *Social Psychology*. [Läs studien](https://econtent.hogrefe.com/doi/10.1027/1864-9335/a000181)

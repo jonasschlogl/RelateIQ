@@ -120,8 +120,6 @@ Och om det här bråket känns som samma bråk om och om igen förklarar vår ar
 
 Om du är den som gång på gång säger "du bryr dig inte" kan det hjälpa att vara mer konkret om hur omtanke ser ut för dig. "När jag berättar om min dag vill jag att du ställer en fråga innan du ger råd" är mycket lättare att agera på än "du lyssnar aldrig". Han kanske verkligen inte vet vad du ber om, och att säga det är inte att sänka ribban, det är att ge honom en karta.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Jolink, T. A., Chang, Y.-P., & Algoe, S. B. (2022). Perceived partner responsiveness forecasts behavioral intimacy as measured by affectionate touch. *Personality and Social Psychology Bulletin*, 48(2), 203-221. [Fulltext på PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8801651/)

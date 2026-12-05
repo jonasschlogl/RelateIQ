@@ -135,8 +135,6 @@ Solo si las razones por las que terminó han cambiado de verdad, no solo porque 
 
 Si tu ex te sigue contactando después de que le hayas pedido que pare, te amenaza o se presenta sin avisar, puede ser acoso. Contacta con un servicio de apoyo de tu zona o con la policía. Y si te cuesta sobrellevarlo y tienes pensamientos de hacerte daño, contacta ahora con los servicios de emergencia o una línea de crisis.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Eastwick, P. W., Finkel, E. J., Krishnamurti, T., & Loewenstein, G. (2008). Mispredicting distress following romantic breakup: Revealing the time course of the affective forecasting error. *Journal of Experimental Social Psychology*, 44(3), 800-807. [Texto completo (PDF)](https://www.cmu.edu/dietrich/sds/docs/loewenstein/MispredictingDistress.pdf)

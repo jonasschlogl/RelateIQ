@@ -107,8 +107,6 @@ None of these is proof of anything on its own. But if several apply, the questio
 
 If your partner has told you your replies make them anxious, a little effort goes a long way. You don't have to become a different person. A quick "slammed today, thinking of you" takes five seconds and removes hours of guessing for them. Our list of [what to text after a fight](/blog/what-to-text-after-a-fight/) has more ideas for short messages that land well.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Holtzman, S., Kushlev, K., Wozny, A., & Godard, R. (2021). Long-distance texting: Text messaging is linked with higher relationship satisfaction in long-distance relationships. *Journal of Social and Personal Relationships*, 38(12), 3543-3565. [Full text on PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8669216/)

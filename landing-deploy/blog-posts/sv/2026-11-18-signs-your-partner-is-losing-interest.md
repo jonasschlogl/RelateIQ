@@ -148,8 +148,6 @@ Gör lite av båda: ge utrymme att andas, men bli inte tyst. Säg försiktigt va
 
 Ja. Om hen har tappat intresset för många saker, inte bara dig, och verkar platt eller låg de flesta dagar kan depression vara en del av det. Uppmuntra hen att prata med en läkare eller kurator.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Huston, T. L., Caughlin, J. P., Houts, R. M., Smith, S. E., & George, L. J. (2001). The connubial crucible: Newlywed years as predictors of marital delight, distress, and divorce. *Journal of Personality and Social Psychology*, 80(2), 237-252. Sammanfattning i [Psychology Today](https://www.psychologytoday.com/us/articles/200001/will-your-marriage-last)

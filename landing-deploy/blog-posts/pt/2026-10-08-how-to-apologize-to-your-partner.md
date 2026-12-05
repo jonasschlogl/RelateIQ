@@ -64,8 +64,6 @@ Se o teu par te pede desculpa, não tens de aceitar logo nem de fingir que está
 
 Se os pedidos de desculpa não levam a lado nenhum, ou se o padrão envolve desrespeito ou medo, um terapeuta de casal pode ajudar. Se queres treinar o que dizer antes de uma conversa difícil, o RelationshipAI é um coach de relações com IA que te pode ajudar a pôr um pedido de desculpa em palavras e a ensaiá-lo. Não é terapia, mas pode ajudar-te a começar.
 
-*Este artigo é informação geral, não é terapia nem aconselhamento médico.*
-
 ## Fontes
 
 - Ohio State University News: [Os 6 elementos de um pedido de desculpa eficaz, segundo a ciência](https://news.osu.edu/the-6-elements-of-an-effective-apology-according-to-science/)

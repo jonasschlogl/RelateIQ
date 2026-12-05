@@ -128,8 +128,6 @@ Puede echar para atrás a quien quiere algo distinto que tú, y eso os ahorra ti
 
 Sé breve, di lo que quieres en lugar de lo que la otra persona debería sentir, y deja espacio para su respuesta. Por ejemplo: «Me está gustando mucho y me gustaría ver adónde va esto como relación. ¿Tú qué sientes?» Si después se queda en silencio o se aleja, nuestra guía sobre una [pareja con apego evitativo](/blog/avoidant-attachment-partner/) puede ayudarte a entender el patrón.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Tinder (2025): [Year in Swipe 2025 press release (UK)](https://filecache.mediaroom.com/mr5mr_tinder_uk/180600/download/Year%20In%20Swipe%202025%20-%20UK%20Press%20Release.pdf), encuesta de Opinium a 4.000 jóvenes de 18 a 25 años con citas activas en EE. UU., Reino Unido, Canadá y Australia, de octubre a noviembre de 2025
