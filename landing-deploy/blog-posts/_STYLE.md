@@ -18,8 +18,8 @@ These rules apply to every new article and every refresh. They override the form
 11. **Real screenshots of the app where it genuinely fits (Jonas, 2 Dec 2026).** E.g. a real Message check result for a realistic text about the topic: run it on the public tool, render the result with the site CSS, compose a wide image (`<post-file-name>-shot.jpg`), caption it as a real result. Never mock up or edit the AI's output.
 12. **Blocks follow the topic, not a checklist (2 Dec 2026).** Rule 5 and 7 set minimums, not a fixed set: do not put stats + read box + tool card + quiz + 2 takes into every post by habit. Pick what this topic needs; skip the `:::read` box when inline links already do the job. Weave internal links into sentences where they fit; never append standalone "If ..., read ..." lines before headings.
 13. **Topic spread (2 Dec 2026).** Before choosing, check for overlap with existing posts (they must not compete for the same search). Rotate perspectives and life stages: men's point of view, married couples, moving in, parents, LGBTQ couples, friends and family, not only "my boyfriend ..." from a woman's view.
-15. **No disclaimer line in articles (Jonas, 5 Dec 2026).** Never add "*This article is general information, not therapy...*" or its translations. The site footer already has a disclaimer.
 14. **Pace (2 Dec 2026).** At most one new article a day. Quality and something no other page has beat volume.
+15. **No disclaimer line in articles (Jonas, 5 Dec 2026).** Never add "*This article is general information, not therapy...*" or its translations. The site footer already has a disclaimer.
 
 Rich block syntax (built by build-blog.mjs):
 ```
