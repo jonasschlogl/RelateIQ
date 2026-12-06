@@ -63,6 +63,7 @@ import {
   saveDoc,
   getDoc,
   getDocByKey,
+  getDocByKindKey,
   listDocs,
   getDueDocsByFollowUp,
   deleteDoc,
@@ -72,6 +73,8 @@ import {
 import * as Mem from "./lib/memory.js";
 import { sendEmail, emailShell, escapeForEmail } from "./lib/email.js";
 import { registerProgramRoutes } from "./lib/program.js";
+import { registerTodayRoutes } from "./lib/today.js";
+import { registerInviteRoutes } from "./lib/invite.js";
 import webpush from "web-push";
 
 dotenv.config();
@@ -2920,6 +2923,31 @@ registerProgramRoutes(app, {
   buildPartnerContextBlock,
   buildPlaybookContext,
   modelFor: budgetedModelForPlan,
+});
+
+// ------------------------------ today + ask your partner ------------------------------
+
+registerTodayRoutes(app, {
+  authMiddleware,
+  getDocByKey,
+  listDocs,
+  listExperiments: listExperimentsForUser,
+  getOpenThreads: (userId) => loadMemoryDoc(userId).mem.openThreads || [],
+  listInvites: (userId) => listDocs(userId, "invite"),
+  todayKey,
+});
+
+registerInviteRoutes(app, {
+  authMiddleware,
+  saveDoc,
+  getDocByKindKey,
+  listDocs,
+  getDoc,
+  deleteDoc,
+  generateId,
+  asStr,
+  track,
+  getUser: getUserById,
 });
 
 // ------------------------------ therapist pack ------------------------------

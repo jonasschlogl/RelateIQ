@@ -15,6 +15,8 @@
     daily: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
     share: '<path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/>',
     review: '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+    know: '<path d="M12 3a6 6 0 00-6 6c0 2.2 1.2 3.2 2 4.3.6.8 1 1.6 1 2.7h6c0-1.1.4-1.9 1-2.7.8-1.1 2-2.1 2-4.3a6 6 0 00-6-6z"/><path d="M9 21h6"/>',
+    ask: '<path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/>',
     admin: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
   };
   var svg = function (k) {
@@ -33,7 +35,9 @@
     ["playbook.html", "playbook", "Playbook"],
     ["playbook.html#focus-card", "focus", "Weekly focus and ideas"],
     ["insights.html", "insights", "Insights"],
+    ["know.html", "know", "What your coach knows"],
     ["daily.html", "daily", "Daily check-in and question"],
+    ["ask.html", "ask", "Ask your partner"],
     ["share.html", "share", "Share with your partner"],
     ["review.html", "review", "Monthly review and your year"],
   ];

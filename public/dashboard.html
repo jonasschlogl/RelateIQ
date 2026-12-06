@@ -17,10 +17,11 @@
   <link rel="stylesheet" href="css/app-theme.css?v=24" />
   <link rel="stylesheet" href="css/app-nav.css?v=1" />
   <link rel="stylesheet" href="css/prep.css?v=1" />
+  <link rel="stylesheet" href="css/today.css?v=1" />
   <script src="js/i18n.js?v=1"></script>
 </head>
 <body>
-  <script src="js/app-nav.js?v=1"></script>
+  <script src="js/app-nav.js?v=2"></script>
 
 
   <main class="dashboard dash-simple">
@@ -31,6 +32,7 @@
       <div class="dash-start-row"><a href="chat.html?new=1" class="btn btn-gradient dash-start">Start a conversation</a><a href="program.html" class="btn btn-ghost dash-start-alt">Your 6-week program</a></div>
       <p class="dash-meta" id="hero-meta"></p>
     </section>
+    <section id="today-card" hidden aria-label="Today"></section>
     <section class="dashboard-card" id="explore-card">
       <div class="dashboard-card-header">
         <h2>Your tools</h2>
@@ -56,7 +58,7 @@
         </a>
       </div>
       <details class="modes-more">
-        <summary>More tools <span class="modes-more-count">9</span></summary>
+        <summary>More tools <span class="modes-more-count">11</span></summary>
         <div class="modes-grid modes-grid-more">
         <a href="sos.html" class="mode-card">
           <div class="mode-card-top"><div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></div><span class="plan-tag tag-free">Free</span></div>
@@ -87,6 +89,16 @@
           <div class="mode-card-top"><div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg></div><span class="plan-tag tag-free">Free</span></div>
           <h3>Share with your partner</h3>
           <p>Pick what you want to share and send a link. Your partner doesn't need an account.</p>
+        </a>
+        <a href="ask.html" class="mode-card">
+          <div class="mode-card-top"><div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></div><span class="plan-tag tag-free">Free</span></div>
+          <h3>Ask your partner</h3>
+          <p>Send one question in a link. They answer in a minute, with no account, and you see what they wrote.</p>
+        </a>
+        <a href="know.html" class="mode-card">
+          <div class="mode-card-top"><div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 00-6 6c0 2.2 1.2 3.2 2 4.3.6.8 1 1.6 1 2.7h6c0-1.1.4-1.9 1-2.7.8-1.1 2-2.1 2-4.3a6 6 0 00-6-6z"/><path d="M9 21h6"/></svg></div><span class="plan-tag tag-free">Free</span></div>
+          <h3>What your coach knows</h3>
+          <p>See your pattern and the notes your coach keeps. Remove anything you don't want kept.</p>
         </a>
         <a href="chat.html" class="mode-card">
           <div class="mode-card-top"><div class="mode-card-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg></div><span class="plan-tag tag-free">Free</span></div>
@@ -218,6 +230,7 @@
 
   <script src="js/shared.js?v=24"></script>
   <script src="js/checkin.js?v=1"></script>
+  <script src="js/today.js?v=1"></script>
   <script src="js/dashboard.js?v=26"></script>
 </body>
 </html>
