@@ -184,6 +184,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   document.querySelectorAll(".mode-tab[data-mode]").forEach((tab) => {
     tab.addEventListener("click", () => {
       const mode = tab.dataset.mode;
+      pushModeUrl(mode);
       if (mode === "practice") {
         setActiveTab("practice");
         currentConversationId = null;
@@ -216,14 +217,28 @@ document.addEventListener("DOMContentLoaded", async () => {
   // which is the common case.
   await Promise.all([loadConversations(), loadPartners()]);
 
+  await renderFromUrl();
+
+  // Switching between Coach Chat and Partner Practice happens in the page, so
+  // the tabs add a history entry (see the tab click handler). Back/forward then
+  // re-render the matching screen instead of leaving the app.
+  window.addEventListener("popstate", () => {
+    renderFromUrl();
+    closeSidebarDrawer();
+  });
+});
+
+async function renderFromUrl() {
   const params = new URLSearchParams(window.location.search);
   const requested = params.get("c");
   if (params.get("mode") === "practice") {
     setActiveTab("practice");
+    currentConversationId = null;
     currentConvCtx = { mode: "practice", partnerName: null };
     showPartnerBanner(false);
     showComposer(false);
     renderCoachTagBar();
+    renderHistory();
     renderPracticeSetup();
   } else if (params.get("new") === "1") {
     await startNewChat("coach");
@@ -235,7 +250,17 @@ document.addEventListener("DOMContentLoaded", async () => {
     if (lastCoach) await openConversation(lastCoach.id);
     else renderEmptyState();
   }
-});
+}
+
+// Adds a history entry when the visible mode changes, so the browser's back
+// button goes from Practice to Coach Chat (like every other page in the app).
+function pushModeUrl(mode) {
+  try {
+    const isPracticeUrl = new URLSearchParams(window.location.search).get("mode") === "practice";
+    if (mode === "practice" && !isPracticeUrl) history.pushState({ mode }, "", "chat.html?mode=practice");
+    else if (mode !== "practice" && isPracticeUrl) history.pushState({ mode }, "", "chat.html");
+  } catch (_) {}
+}
 
 // ---------------------------------------------------------------------------
 // mode / composer visibility helpers
