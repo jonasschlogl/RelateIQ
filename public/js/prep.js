@@ -36,7 +36,7 @@ async function load() {
       partners: Array.isArray(partners) ? partners.map((p) => ({ id: p.id, name: p.name })) : [],
       talks: talksRes.ok && Array.isArray(talks.talks) ? talks.talks : [],
     };
-    renderStart();
+    renderStart({ topic: (new URLSearchParams(window.location.search).get("topic") || "").slice(0, 600) });
   } catch (e) {
     el.innerHTML = '<p class="text-muted" style="text-align:center;">Couldn\'t connect to the server.</p>';
   }

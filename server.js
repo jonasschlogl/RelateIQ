@@ -71,6 +71,7 @@ import {
 } from "./lib/store.js";
 import * as Mem from "./lib/memory.js";
 import { sendEmail, emailShell, escapeForEmail } from "./lib/email.js";
+import { registerProgramRoutes } from "./lib/program.js";
 import webpush from "web-push";
 
 dotenv.config();
@@ -2900,6 +2901,25 @@ app.delete("/api/talks/:id", authMiddleware, (req, res) => {
   if (!d) return;
   deleteDoc(d.id);
   res.json({ ok: true });
+});
+
+// ------------------------------ program (6-week path) ------------------------------
+
+registerProgramRoutes(app, {
+  authMiddleware,
+  saveDoc,
+  getDocByKey,
+  deleteDoc,
+  generateId,
+  aiJson,
+  asStr,
+  asList,
+  isOverDailyLimit,
+  bumpUsage,
+  track,
+  buildPartnerContextBlock,
+  buildPlaybookContext,
+  modelFor: budgetedModelForPlan,
 });
 
 // ------------------------------ therapist pack ------------------------------
