@@ -296,7 +296,8 @@ document.addEventListener("DOMContentLoaded", async () => {
     wireEmailPreferences(me);
 
     if (me.isAdmin) {
-      document.getElementById("nav-admin").style.display = "inline";
+      const adminLink = document.getElementById("nav-admin");
+      if (adminLink) adminLink.style.display = "flex";
     }
   } catch (err) {
     console.error(err);

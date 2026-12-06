@@ -1,0 +1,29 @@
+/* The app menu (js/app-nav.js): the chat's dark left panel on every other app page. */
+:root { --app-side-w: 270px; }
+
+body.app-side { padding-left: var(--app-side-w); }
+
+.app-sidenav { position: fixed; top: 0; left: 0; bottom: 0; width: var(--app-side-w); z-index: 60; height: 100vh; height: 100dvh; overflow-y: auto; }
+.app-sidenav .sidebar-bottom { margin-top: auto; }
+.app-sidenav .sidebar-tools { margin-bottom: 14px; }
+.app-sidenav .btn-block { display: flex; align-items: center; justify-content: center; text-decoration: none; }
+
+/* Current page, same look as the active tab in the chat */
+.sidebar-tools .sidebar-link.active { background: rgba(255, 243, 226, 0.14); color: var(--cream); }
+
+/* Hamburger: only on small screens */
+.app-sidenav-toggle { position: fixed; top: 12px; left: 12px; z-index: 40; background: var(--cocoa); color: var(--cream); border: 0; border-radius: 50%; width: 42px; height: 42px; box-shadow: 0 10px 22px -12px rgba(59, 34, 24, .7); }
+
+@media (max-width: 900px) {
+  :root { --app-side-w: 220px; }
+}
+@media (max-width: 640px) {
+  body.app-side { padding-left: 0; padding-top: 60px; }
+  .app-sidenav { width: 84%; max-width: 320px; }
+}
+@media print {
+  body.app-side { padding-left: 0; padding-top: 0; }
+}
+@media (max-width: 640px) {
+  .app-sidenav:not(.open) { box-shadow: none; }
+}
