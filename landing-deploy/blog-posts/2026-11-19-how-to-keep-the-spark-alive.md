@@ -114,7 +114,7 @@ Pick your lowest area and give it four weeks. One change at a time works better 
 
 ## When the spark isn't the real problem
 
-Sometimes a fading spark is a symptom. Resentment from fights that never get resolved, one partner carrying most of the household load, or a stressful year with a new baby can all drain desire and warmth. Date nights won't fix those. If the same argument keeps coming back, start with our guide to [relationship problems that keep coming back](/blog/relationship-problems-that-keep-coming-back/). If you're worried your partner is pulling away, [signs your partner is losing interest](/blog/signs-your-partner-is-losing-interest/) can help you read what's going on calmly.
+Sometimes a fading spark is a symptom. Resentment from fights that never get resolved, one partner carrying most of the household load, or [a stressful year with a new baby](/blog/relationship-after-baby/) can all drain desire and warmth. Date nights won't fix those. If the same argument keeps coming back, start with our guide to [relationship problems that keep coming back](/blog/relationship-problems-that-keep-coming-back/). If you're worried your partner is pulling away, [signs your partner is losing interest](/blog/signs-your-partner-is-losing-interest/) can help you read what's going on calmly.
 
 It's also fine for a relationship to have quieter seasons. What matters is that you notice, and come back to each other when life allows.
 

@@ -129,7 +129,7 @@ If you haven't [moved in together](/blog/how-to-ask-your-partner-to-move-in-toge
 No. Weaponized incompetence is the social media term for doing a task badly on purpose so you won't be asked again. The mental load is usually not deliberate at all. Often the person carrying less genuinely doesn't see it, and assuming bad intent first makes the conversation harder.
 
 ### Is it only a problem for parents?
-No. Children add a lot, but couples without kids still have appointments, bills, family and plans to keep track of. The study numbers above come from parents. The pattern of one person becoming the household manager shows up in many couples.
+No. Children add a lot (it's one of the main reasons [relationships get harder after a baby](/blog/relationship-after-baby/)), but couples without kids still have appointments, bills, family and plans to keep track of. The study numbers above come from parents. The pattern of one person becoming the household manager shows up in many couples.
 
 ### What if my partner says I'm too controlling to hand things over?
 That's worth hearing. Sometimes the person carrying the load also holds very specific standards. Agree on what "done" means for each area, and let the rest go.
