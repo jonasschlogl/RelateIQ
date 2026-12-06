@@ -246,6 +246,15 @@ async function renderFromUrl() {
     await openConversation(requested);
   } else {
     // Coach Chat opens the latest Coach conversation, never a Practice one.
+    // Reset any Practice screen first (matters when arriving here via Back).
+    setActiveTab("coach");
+    currentConversationId = null;
+    currentConvCtx = { mode: "coach", partnerName: null, aboutPartnerId: null };
+    updatePracticeCap(null);
+    showPartnerBanner(false);
+    showComposer(true);
+    renderCoachTagBar();
+    renderHistory();
     const lastCoach = conversations.find((c) => (c.mode || "coach") !== "practice");
     if (lastCoach) await openConversation(lastCoach.id);
     else renderEmptyState();
