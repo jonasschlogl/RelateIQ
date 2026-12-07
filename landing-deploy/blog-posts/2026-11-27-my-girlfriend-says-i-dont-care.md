@@ -72,7 +72,7 @@ That's the honest explanation for a lot of "you don't care" moments. It's rarely
 
 ## What to say the next time she says it
 
-When the words come out, your instinct will probably be to defend yourself: "That's not fair, I literally just..." Try not to. Your record of good deeds is real, but bringing it up right then tells her you didn't hear what she said.
+When the words come out, your instinct will probably be to defend yourself: "That's not fair, I literally just..." Try not to. Your record of good deeds is real, but bringing it up right then tells her you didn't hear what she said. The same goes for the quieter version, when she [says she's fine but clearly isn't](/blog/my-girlfriend-says-shes-fine/).
 
 Instead, try this in order:
 

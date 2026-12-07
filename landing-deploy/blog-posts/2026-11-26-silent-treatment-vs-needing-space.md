@@ -117,7 +117,7 @@ Want to practice saying "I need a break" calmly?
 
 ## What to say if you're on the receiving end
 
-You can't force someone to talk. You can make it easy for them to come back, and clear what you need.
+You can't force someone to talk. You can make it easy for them to come back, and clear what you need. If what you're getting is a short "I'm fine" rather than silence, our guide on [what to do when your girlfriend says she's fine but isn't](/blog/my-girlfriend-says-shes-fine/) covers that moment.
 
 **The first reach-out**
 
