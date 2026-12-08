@@ -66,15 +66,20 @@
       r=this.track.getBoundingClientRect();var span=this.track.offsetHeight-vh;
       if(span>0){var p=clamp01(-r.top/span),s=this.slices,f=0;
         while(f<this.nf-1&&p>=s[f+1])f++;
-        return {f:f,t:clamp01((p-s[f])/(s[f+1]-s[f]))};}
+        var t=clamp01((p-s[f])/(s[f+1]-s[f]));
+        // grows all the way through the pinned scroll and is at 100% when it ends,
+        // then melts away while the stage leaves the screen for the next section
+        var rise=sstep(0,.94,p),out=clamp01((vh-r.bottom)/vh);
+        return {f:f,t:t,cov:rise*(1-out)};}
     }
-    r=this.el.getBoundingClientRect();return {f:0,t:clamp01((vh-r.top)/(vh+r.height))};
+    r=this.el.getBoundingClientRect();var tt=clamp01((vh-r.top)/(vh+r.height));
+    return {f:0,t:tt,cov:Math.pow(Math.sin(Math.PI*tt),1.25)};
   };
   Box.prototype.draw=function(st){
     if(!this.ready){this.build();if(!this.ready)return;}
     st=st||this.state();
-    var key=st.f+st.t;if(Math.abs(key-this.key)<.0006)return;this.key=key;
-    var bump=Math.pow(Math.sin(Math.PI*st.t),this.track?1:1.25);   // 0 -> 1 -> 0 : grows to the middle, melts away to the end
+    var key=st.f+st.t+st.cov*3;if(Math.abs(key-this.key)<.0006)return;this.key=key;
+    var bump=st.cov;
     var thMin=this.mode==='b'?.43:.47;
     var th=1.12-bump*(1.12-thMin),w=.055;
     var lo=th-w,inv=1/(2*w),F=this.fields[Math.min(st.f,this.fields.length-1)],nz=F.nz,col=F.col,out=this.out,n=nz.length,amax=ALPHA*255;
@@ -99,7 +104,7 @@
     },{rootMargin:'120px 0px'});
     boxes.forEach(function(b){io.observe(b);});
   }else{active=items;}
-  if(reduce){items.forEach(function(it){it.draw({f:0,t:.5});});}
+  if(reduce){items.forEach(function(it){it.draw({f:0,t:.5,cov:1});});}
   else{window.addEventListener('scroll',onScroll,{passive:true});}
   var rt;function rebuildAll(){clearTimeout(rt);rt=setTimeout(function(){items.forEach(function(it){it.build();});onScroll();},180);}
   window.addEventListener('resize',rebuildAll);
