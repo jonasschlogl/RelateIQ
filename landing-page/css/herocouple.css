@@ -1,0 +1,15 @@
+/* Hero (desktop / tablet): the couple grow out of the bottom edge of the first screen, the Oprah quote sits above them. */
+body.hx .hx-hero .hc-couple{display:none !important}
+@media (min-width:761px){
+  body.hx .hx-hero{--hq-r:max(clamp(28px,3.5vw,48px),calc((100% - 1240px)/2));--cp-h:min(52vh,500px)}
+  body.hx .hx-hero h1 .hx-l1{white-space:nowrap}
+  body.hx .hx-hero .hc-couple{display:block !important;position:absolute;right:calc(var(--hq-r) + clamp(10px,2vw,40px));bottom:-1px;z-index:1;height:var(--cp-h);width:auto;pointer-events:none}
+  body.hx .hx-hero .hq-o{top:auto;bottom:calc(var(--cp-h) + clamp(18px,3.4vh,40px));right:var(--hq-r);transform:none;animation:hq-in2 1s cubic-bezier(.2,.8,.2,1) .4s both;width:clamp(300px,31vw,440px)}
+}
+@media (min-width:761px) and (max-height:780px){
+  .hq-o::before{display:none}
+  .hq-o blockquote{font-size:clamp(17px,1.65vw,21px)}
+  .hq-o figcaption{margin-top:12px}
+}
+@keyframes hq-in2{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){body.hx .hx-hero .hq-o{animation:none}}
