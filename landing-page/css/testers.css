@@ -1,21 +1,26 @@
-/* Early testers: masonry of flat colour quote cards, round avatar + handle. No stars, no outlines. */
+/* Early testers: masonry of small flat colour quote cards, round avatar (or initials) + name. Five columns on wide screens. */
 .ts-sec { padding: 110px 0 70px; }
 .ts-sec .hx-head { margin-bottom: 0; }
+.ts-sec > .hx-wrap { width: min(1400px, 100% - 48px); }
 .ts-note { max-width: 56ch; margin: 22px auto 0; text-align: center; font: 500 16px/1.55 "DM Sans", sans-serif; color: #4a2d20; }
-.ts-grid { columns: 3; column-gap: 18px; margin: 60px 0 0; padding: 0; list-style: none; }
-.ts-card { break-inside: avoid; margin: 0 0 18px; padding: 28px 28px 24px; border-radius: 34px; background: #fff3e2; color: #3b2218; }
-.ts-card:nth-child(5n+2) { background: #f9d98a; } .ts-card:nth-child(5n+3) { background: #f8c7a3; }
-.ts-card:nth-child(5n+4) { background: #f4b8c4; } .ts-card:nth-child(5n+5) { background: #f58fab; }
-.ts-rate { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; }
-.ts-stars { font-size: 20px; line-height: 1; letter-spacing: .08em; background: linear-gradient(90deg, #3b2218 calc(var(--r) / 5 * 100%), rgba(59,34,24,.2) 0); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
-.ts-rate b { font: 800 13px/1 "DM Sans", sans-serif; color: #3b2218; }
-.ts-card blockquote { margin: 0; font: 500 clamp(17px, 1.35vw, 19.5px)/1.42 Fraunces, Georgia, serif; letter-spacing: -.008em; color: #3b2218; }
-.ts-by { display: flex; align-items: center; gap: 12px; margin-top: 20px; }
-.ts-by img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; flex: none; background: #fff; }
-.ts-by b { display: block; font: 800 14px/1.2 "DM Sans", sans-serif; letter-spacing: .02em; color: #3b2218; }
-.ts-by span { display: block; margin-top: 3px; font: 500 12.5px/1.2 "DM Sans", sans-serif; color: #5b3a2c; }
+.ts-grid { columns: 5; column-gap: 14px; margin: 54px 0 0; padding: 0; list-style: none; }
+.ts-card { break-inside: avoid; margin: 0 0 14px; padding: 20px 20px 18px; border-radius: 26px; background: #fff3e2; color: #3b2218; }
+/* seven-step colour cycle, so neighbouring columns never line up in stripes */
+.ts-card:nth-child(7n+2) { background: #f9d98a; } .ts-card:nth-child(7n+3) { background: #f8c7a3; }
+.ts-card:nth-child(7n+4) { background: #f4b8c4; } .ts-card:nth-child(7n+5) { background: #f58fab; }
+.ts-card:nth-child(7n+6) { background: #f8c7a3; } .ts-card:nth-child(7n+7) { background: #f9d98a; }
+.ts-rate { display: flex; align-items: center; gap: 8px; margin: 0 0 10px; }
+.ts-stars { font-size: 15px; line-height: 1; letter-spacing: .08em; background: linear-gradient(90deg, #3b2218 calc(var(--r) / 5 * 100%), rgba(59,34,24,.2) 0); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; }
+.ts-rate b { font: 800 11.5px/1 "DM Sans", sans-serif; color: #3b2218; }
+.ts-card blockquote { margin: 0; font: 500 clamp(14.5px, 1.08vw, 16px)/1.4 Fraunces, Georgia, serif; letter-spacing: -.005em; color: #3b2218; }
+.ts-by { display: flex; align-items: center; gap: 10px; margin-top: 16px; }
+.ts-by img { width: 36px; height: 36px; border-radius: 50%; object-fit: cover; flex: none; background: #fff; }
+.ts-by b { display: block; font: 800 12.5px/1.2 "DM Sans", sans-serif; letter-spacing: .02em; color: #3b2218; }
+.ts-by span { display: block; margin-top: 2px; font: 500 11.5px/1.2 "DM Sans", sans-serif; color: #5b3a2c; }
 .ts-more { display: none; }
-@media (max-width: 1000px) { .ts-grid { columns: 2; } }
+@media (max-width: 1280px) { .ts-grid { columns: 4; } }
+@media (max-width: 1000px) { .ts-grid { columns: 3; } }
+@media (max-width: 760px) { .ts-grid { columns: 2; } }
 @media (max-width: 680px) {
   .ts-sec { padding: 80px 0 50px; }
   .ts-grid { columns: 1; margin-top: 40px; }
@@ -25,4 +30,5 @@
   .ts-sec.open .ts-more { display: none; }
 }
 /* Initials in place of a photo */
-.ts-by .ts-ini { width: 44px; height: 44px; margin: 0; border-radius: 50%; flex: none; display: grid; place-items: center; background: #3b2218; color: #fff3e2; font: 700 16px/1 Fraunces, Georgia, serif; letter-spacing: .02em; }
+.ts-by .ts-ini { width: 36px; height: 36px; margin: 0; border-radius: 50%; flex: none; display: grid; place-items: center; background: #3b2218; color: #fff3e2; font: 700 13px/1 Fraunces, Georgia, serif; letter-spacing: .02em; }
+@media (max-width: 680px) { .ts-by img, .ts-by .ts-ini { width: 44px; height: 44px; } .ts-by .ts-ini { font-size: 16px; } .ts-by b { font-size: 14px; } .ts-by span { font-size: 12.5px; } }
