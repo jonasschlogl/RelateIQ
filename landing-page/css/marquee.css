@@ -1,9 +1,9 @@
-/* Running logos under the hero: black logos on the page background, fading at both edges */
-.mq{position:relative;overflow:hidden;padding:30px 0 26px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+/* Running logos at the bottom of the hero: white, straight on the brown texture (no band of their own) */
+.hx-hero > .mq{position:absolute;left:0;right:0;bottom:clamp(26px,5vh,52px);z-index:6;margin:0;padding:0;border-radius:0;overflow:hidden;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
 .mq-track{display:flex;width:max-content;animation:mqRun 80s linear infinite}
 .mq ul{display:flex;align-items:center;flex:none;margin:0;padding:0;list-style:none}
 .mq li{display:flex;align-items:center;margin-right:clamp(44px,5vw,84px)}
-.mq img{display:block;height:var(--h,30px);width:auto}
+.mq img{display:block;height:var(--h,30px);width:auto;filter:brightness(0) invert(1) drop-shadow(0 1px 8px rgba(30,12,6,.45));opacity:.94}
 @keyframes mqRun{to{transform:translateX(-50%)}}
-@media (max-width:760px){.mq{padding:22px 0 20px}.mq-track{animation-duration:56s}.mq li{margin-right:40px}.mq img{height:calc(var(--h,30px) * .78)}}
-@media (prefers-reduced-motion:reduce){.mq{-webkit-mask-image:none;mask-image:none}.mq-track{animation:none;width:auto;flex-wrap:wrap;justify-content:center}.mq ul[aria-hidden],.mq li.dup{display:none}.mq li{margin:10px clamp(24px,3vw,44px)}}
+@media (max-width:760px){.hx-hero > .mq{bottom:0;padding:64px 0 24px;background:linear-gradient(180deg,rgba(59,34,24,0) 0,rgba(59,34,24,.3) 30%,rgba(59,34,24,.8) 62%,rgba(59,34,24,.94) 100%);-webkit-mask-image:none;mask-image:none}.mq-track{animation-duration:56s}.mq li{margin-right:40px}.mq img{height:calc(var(--h,30px) * .72)}}
+@media (prefers-reduced-motion:reduce){.hx-hero > .mq{-webkit-mask-image:none;mask-image:none}.mq-track{animation:none;width:auto;flex-wrap:wrap;justify-content:center}.mq ul[aria-hidden],.mq li.dup{display:none}.mq li{margin:8px clamp(24px,3vw,44px)}}
