@@ -1,5 +1,5 @@
 /* Hero: white tree + couple cut out of the brown texture, growing from the bottom edge of the first screen.
-   Foliage in the dissolve-blob style (pink / peach / butter) swells and the tree lights up while scrolling.
+   Foliage in the dissolve-blob style (pink / peach / butter) swells while scrolling.
    js/herocut.js drives it; reduced motion shows the finished tree. Desktop/tablet only. */
 .hx-hero .hcut{display:none}
 @media (min-width:761px){
@@ -9,17 +9,10 @@
 
   .hc-in{position:absolute;right:0;bottom:0;height:100%;aspect-ratio:958/1148}
   .hc-fol{position:absolute;right:0;bottom:0}
-  .hc-glow{position:absolute;left:-55%;top:-30%;width:210%;height:120%;mix-blend-mode:screen;transform-origin:59% 44%;
-    background:radial-gradient(ellipse 34% 40% at 59% 44%,rgba(255,214,140,.55),rgba(245,143,171,.24) 45%,rgba(245,143,171,0) 72%)}
   /* while the tree blooms the whole hero stays pinned; it scrolls away afterwards */
-  .hc-rim{position:absolute;inset:0;background:url(../img/hero-cut-scene.webp?v=4) center/100% 100% no-repeat;opacity:0;
-    filter:drop-shadow(0 0 9px rgba(255,214,150,.85)) drop-shadow(0 0 26px rgba(250,160,170,.6))}
-  .hc-glow2{position:absolute;left:-6%;top:40%;width:60%;height:70%;mix-blend-mode:screen;opacity:0;transform-origin:50% 55%;
-    background:radial-gradient(ellipse 50% 50% at 50% 50%,rgba(255,200,150,.42),rgba(245,143,171,.2) 50%,rgba(245,143,171,0) 75%)}
   .hc-pin.on{position:relative}
   .hc-pin.on::after{content:"";display:block;height:55vh}
   body.hx .hc-pin.on .hx-hero{position:sticky;top:0}
-  .hcut.hc-js .hc-glow{opacity:0}
 }
 @media (min-width:761px) and (max-width:1100px){
   .hx-hero .hcut{height:min(58vh,497px)}

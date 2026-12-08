@@ -18,3 +18,7 @@
 body.hx main > section.try-sec#try{background:transparent !important;background-image:none !important}
 #try > .lgf{position:absolute;left:0;right:0;z-index:-1;pointer-events:none;display:block;width:100%}
 body.hx #try > .bx[data-seed="11"]{display:none !important}
+/* promise / experts / privacy stage: same kind of field (js/proofflow.js) instead of the old dissolve blobs */
+html:not(.px-pin) #proof .px-stick{position:relative}
+#proof .px-stick > .pfx{position:absolute;left:0;top:0;width:100%;z-index:-1;pointer-events:none;display:block}
+body.hx #proof .bx{display:none !important}
