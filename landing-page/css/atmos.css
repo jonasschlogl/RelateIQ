@@ -1,0 +1,40 @@
+/* Atmosphere: a fixed background whose texture changes as you scroll (js/atmos.js picks the layer).
+   Sections stay transparent, so everything on top is untouched. */
+body.hx.atmos{background:transparent !important}
+body.hx.atmos main,
+body.hx.atmos main > section:not(.hx-hero),
+body.hx.atmos main > section#try, body.hx.atmos main > section#tools, body.hx.atmos main > section#compare,
+body.hx.atmos main > section#trust, body.hx.atmos main > section#approach, body.hx.atmos main > section#pricing,
+body.hx.atmos main > section#faq, body.hx.atmos main > section#join, body.hx.atmos main > section.try-sec,
+body.hx.atmos main > section.hx-tools{background:transparent !important;background-image:none !important}
+.atm{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:#fbf4ea;--sy:0}
+.atm-l{position:absolute;inset:-7%;opacity:0;transition:opacity 1.5s cubic-bezier(.4,0,.2,1);will-change:opacity;contain:strict}
+.atm-l.on{opacity:1}
+/* soft colour blooms that slowly drift */
+.atm-l::before{content:"";position:absolute;inset:0;
+  background:
+   radial-gradient(48% 42% at 14% 18%,var(--b1),transparent 72%),
+   radial-gradient(44% 46% at 88% 30%,var(--b2),transparent 72%),
+   radial-gradient(62% 48% at 38% 100%,var(--b3),transparent 72%);
+  animation:atmDrift 34s ease-in-out infinite alternate}
+/* texture that travels a little with the scroll */
+.atm-l::after{content:"";position:absolute;inset:0;opacity:var(--go,.5);
+  background-image:var(--tex);background-size:var(--ts,320px);
+  background-position:calc(var(--sy) * .035px) calc(var(--sy) * -.14px)}
+@keyframes atmDrift{from{transform:translate3d(-2.5%,-1.5%,0) scale(1)}to{transform:translate3d(2.5%,2%,0) scale(1.08)}}
+
+/* 1 paper: warm cream with a fine grain */
+.atm-paper{--b1:rgba(249,207,174,.5);--b2:rgba(244,184,196,.38);--b3:rgba(247,217,154,.46);--go:.17;--ts:300px;
+ --tex:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .36  0 0 0 0 .22  0 0 0 0 .14  0 0 0 1.5 -.25'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>")}
+/* 2 linen: blush with a woven-cloth feel, like the hero fabric */
+.atm-linen{--b1:rgba(244,184,196,.7);--b2:rgba(249,207,174,.55);--b3:rgba(229,113,138,.26);--go:.2;--ts:260px;
+ --tex:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='260' height='260'><filter id='a' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='fractalNoise' baseFrequency='.9 .035' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .42  0 0 0 0 .2  0 0 0 0 .2  0 0 0 1.6 -.3'/></filter><filter id='b' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='fractalNoise' baseFrequency='.035 .9' numOctaves='2' stitchTiles='stitch' seed='4'/><feColorMatrix values='0 0 0 0 .42  0 0 0 0 .2  0 0 0 0 .2  0 0 0 1.4 -.25'/></filter><rect width='100%25' height='100%25' filter='url(%23a)'/><rect width='100%25' height='100%25' filter='url(%23b)'/></svg>")}
+/* 3 butter: golden glow with a faint paper tooth */
+.atm-butter{--b1:rgba(247,217,154,.85);--b2:rgba(249,207,174,.5);--b3:rgba(255,243,214,.9);--go:.16;--ts:340px;
+ --tex:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='340' height='340'><filter id='n' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='turbulence' baseFrequency='.55' numOctaves='3' stitchTiles='stitch' seed='9'/><feColorMatrix values='0 0 0 0 .5  0 0 0 0 .34  0 0 0 0 .1  0 0 0 1.5 -.45'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>")}
+/* 4 rose: soft rose veil with larger, cloudier mottling */
+.atm-rose{--b1:rgba(229,113,138,.3);--b2:rgba(244,184,196,.75);--b3:rgba(249,207,174,.6);--go:.2;--ts:420px;
+ --tex:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='420' height='420'><filter id='n' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='fractalNoise' baseFrequency='.012 .02' numOctaves='4' stitchTiles='stitch' seed='2'/><feColorMatrix values='0 0 0 0 .62  0 0 0 0 .3  0 0 0 0 .36  0 0 0 .75 -.18'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>")}
+
+@media (max-width:760px){.atm-l{inset:-4%}.atm-l::before{animation-duration:48s}}
+@media (prefers-reduced-motion:reduce){.atm-l{transition:none}.atm-l::before{animation:none}.atm-l::after{background-position:0 0}}
