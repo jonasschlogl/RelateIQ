@@ -1,0 +1,14 @@
+/* Flagship cards: real app screen recordings inside the phone frame */
+.f-ph.v{height:auto;width:278px;margin-bottom:34px;border-radius:44px;padding:9px;background:#3b2218;align-self:end}
+.f-ph.v .f-scr{display:block;height:auto;padding:0;border-radius:35px;background:#fff3e2;overflow:hidden;position:relative;aspect-ratio:390/720}
+.f-ph.v .fv{display:block;width:100%;height:100%;object-fit:cover;background:#fff3e2}
+.f-ph.v .f-notch{top:17px}
+/* deck (no pinned scroll) */
+#tools .page .f-ph.dv{margin:22px auto 0;align-self:center}
+@media (min-width:881px){#tools .page .f-ph.dv{position:absolute;right:70px;top:84px;margin:0;width:270px;z-index:2}}
+/* phones: the frame is cut off by the bottom edge of the card, like on desktop */
+@media (max-width:760px){
+  #tools .page .f-ph.dv{width:min(262px,78%);height:400px;margin:22px auto -22px;border-radius:40px 40px 0 0;padding:9px 9px 0;align-self:center;flex:none;overflow:hidden;margin-top:auto}
+  #tools .page .f-ph.dv .f-scr{border-radius:32px 32px 0 0;height:auto}
+  body.hx #tools .page{min-height:610px}
+}
