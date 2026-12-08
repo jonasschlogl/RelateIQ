@@ -74,7 +74,7 @@
     if(!this.ready){this.build();if(!this.ready)return;}
     st=st||this.state();
     var key=st.f+st.t;if(Math.abs(key-this.key)<.0006)return;this.key=key;
-    var bump=Math.pow(Math.sin(Math.PI*st.t),1.25);              // 0 -> 1 -> 0 inside the slice
+    var bump=Math.pow(Math.sin(Math.PI*st.t),this.track?1:1.25);   // 0 -> 1 -> 0 : grows to the middle, melts away to the end
     var thMin=this.mode==='b'?.43:.47;
     var th=1.12-bump*(1.12-thMin),w=.055;
     var lo=th-w,inv=1/(2*w),F=this.fields[Math.min(st.f,this.fields.length-1)],nz=F.nz,col=F.col,out=this.out,n=nz.length,amax=ALPHA*255;
