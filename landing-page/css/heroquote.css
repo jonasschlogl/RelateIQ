@@ -1,0 +1,15 @@
+/* Hero: one quote on the right of the headline (desktop / tablet). Phones keep their own quote cards. */
+.hq-o{display:none}
+@media (min-width:761px){
+  body.hx .hx-hero .hq-o{display:block;position:absolute;right:var(--hq-r,0);top:50%;transform:translateY(-50%);z-index:2;margin:0;
+    width:clamp(300px,31vw,450px);text-align:left;color:#fff3e2;animation:hq-in 1s cubic-bezier(.2,.8,.2,1) .4s both}
+  .hq-o::before{content:"\201C";display:block;font-family:Fraunces,Georgia,serif;font-size:clamp(84px,8vw,120px);line-height:.7;height:.5em;color:#f58fab;margin:0 0 4px -4px}
+  .hq-o blockquote{margin:0;font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:400;font-size:clamp(21px,2.1vw,31px);line-height:1.28;letter-spacing:-.012em;text-shadow:0 1px 18px rgba(30,12,6,.45)}
+  .hq-o figcaption{display:flex;align-items:center;gap:12px;margin-top:20px;font:600 12.5px/1 Inter,"DM Sans",sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#f9d98a}
+  .hq-o figcaption::before{content:"";width:34px;height:1px;background:#f9d98a}
+  body.hx .hx-hero .hero-grid{--hq-r:0px}
+}
+@media (min-width:761px) and (max-width:1340px){body.hx .hx-hero .hero-grid{--hq-r:clamp(28px,3.5vw,48px)}}
+@media (min-width:761px) and (max-width:960px){.hq-o blockquote{font-size:19px}}
+@keyframes hq-in{from{opacity:0;transform:translateY(-46%)}to{opacity:1;transform:translateY(-50%)}}
+@media (prefers-reduced-motion:reduce){body.hx .hx-hero .hq-o{animation:none}}
