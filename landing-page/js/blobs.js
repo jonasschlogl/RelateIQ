@@ -51,6 +51,7 @@
   };
   Box.prototype.build=function(){
     var el=this.el,cssW=el.clientWidth,cssH=el.clientHeight;if(!cssW||!cssH)return;
+    if(window.innerWidth<=900){this.ready=false;return;}          // phones: static picture from CSS, no canvas
     var k=cssW<761?2.2:2.6;
     var W=Math.max(120,Math.round(cssW/k)),H=Math.max(120,Math.round(cssH/k));
     this.W=W;this.H=H;this.cv.width=W;this.cv.height=H;
