@@ -1,10 +1,28 @@
-/* Hero: white tree + couple cut out of the brown texture, growing from the bottom edge of the first screen. Desktop/tablet only. */
+/* Hero: white tree + couple cut out of the brown texture, growing from the bottom edge of the first screen.
+   Heart leaves (logo pink/gold) grow and the tree lights up while scrolling (same scroll-driven style as the blobs).
+   js/herocut.js drives it; without JS or with reduced motion the finished tree is shown. Desktop/tablet only. */
 .hx-hero .hcut{display:none}
 @media (min-width:761px){
   .hx-hero .hcut{display:block;position:absolute;left:0;right:0;bottom:-1px;height:min(81vh,767px);z-index:0;pointer-events:none;background:url(../img/hero-cut-scene.webp?v=4) right bottom/auto 100% no-repeat}
   body.hx .hx-hero .hero-grid{position:relative;z-index:1}
   body.hx .hx-hero .hq{display:none !important}
+
+  .hc-in{position:absolute;right:0;bottom:0;height:100%;aspect-ratio:958/1148}
+  .hc-lv{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 0 5px rgba(255,214,150,.75))}
+  .hc-lv .lf{transform-box:fill-box;transform-origin:50% 60%}
+  .hc-glow{position:absolute;left:-55%;top:-30%;width:210%;height:120%;mix-blend-mode:screen;transform-origin:59% 44%;
+    background:radial-gradient(ellipse 34% 40% at 59% 44%,rgba(255,214,140,.50),rgba(245,143,171,.22) 45%,rgba(245,143,171,0) 72%)}
+  .hc-ff{position:absolute;inset:0}
+  .hc-ff i{position:absolute;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:#ffe3a3;box-shadow:0 0 10px 3px rgba(255,214,140,.8);opacity:0;animation:hcFf var(--t,5s) ease-in-out var(--d,3s) infinite}
+  /* while the tree blooms the whole hero stays pinned; it scrolls away afterwards */
+  .hc-pin.on{position:relative}
+  .hc-pin.on::after{content:"";display:block;height:55vh}
+  body.hx .hc-pin.on .hx-hero{position:sticky;top:0}
+  .hcut.hc-js .lf{transform:scale(0);opacity:0}
+  .hcut.hc-js .hc-glow,.hcut.hc-js .hc-ff{opacity:0}
 }
 @media (min-width:761px) and (max-width:1100px){
   .hx-hero .hcut{height:min(58vh,497px)}
 }
+@keyframes hcFf{0%{opacity:0;transform:translate(0,0)}25%{opacity:.9}70%{opacity:.5;transform:translate(10px,-26px)}100%{opacity:0;transform:translate(-6px,-48px)}}
+@media (prefers-reduced-motion:reduce){.hc-ff{display:none}}
