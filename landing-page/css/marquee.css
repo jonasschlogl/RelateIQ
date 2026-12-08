@@ -13,7 +13,6 @@
 /* "Inspired by": plain black names under the running band */
 .ins{padding:54px 0 48px;text-align:center}
 .ins-wrap{width:min(1200px,100% - 48px);margin-inline:auto}
-.ins-h{margin:0;font:600 clamp(16px,1.5vw,19px)/1.3 "DM Sans",sans-serif;letter-spacing:.005em;color:#3b2218}
 .ins-list{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px clamp(20px,2.6vw,40px);margin:28px 0 0;padding:0;list-style:none}
 .ins-list li{display:flex;align-items:center;margin:0}
 .ins-list img{display:block;height:var(--h,30px);width:auto;max-width:100%}
