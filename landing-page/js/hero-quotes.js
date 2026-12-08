@@ -11,7 +11,7 @@
     var src = li.querySelector('.hq-by img'), name = li.querySelector('.hq-by b').textContent;
     var b = document.createElement('button');
     b.type = 'button';
-    b.setAttribute('aria-label', 'Show quote by ' + name);
+    b.setAttribute('aria-label', li.getAttribute('data-label') ? 'Show: ' + li.getAttribute('data-label') : 'Show quote by ' + name);
     b.style.setProperty('--c', getComputedStyle(li).getPropertyValue('--c'));
     b.innerHTML = (src ? '<img src="' + src.getAttribute('src') + '" alt="" width="48" height="48">' : '') + '<b></b>';
     b.lastChild.textContent = name;
@@ -27,7 +27,7 @@
     btns.forEach(function (b, j) { b.setAttribute('aria-pressed', j === i ? 'true' : 'false'); });
   }
   function tick() { if (!stopped) show((cur + 1) % items.length); }
-  function start() { if (reduce || stopped || timer) return; timer = setInterval(tick, 7000); }
+  function start() { if (reduce || stopped || timer) return; timer = setInterval(tick, 9000); }
   function pause() { clearInterval(timer); timer = null; }
   ul.addEventListener('mouseenter', pause);
   ul.addEventListener('mouseleave', start);
