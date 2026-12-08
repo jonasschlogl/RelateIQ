@@ -4,7 +4,7 @@
    Without JS the bare tree is shown, with reduced motion the finished foliage. */
 (function(){
   var cut=document.querySelector('.hcut'),pin=document.querySelector('.hc-pin');if(!cut||!pin)return;
-  var cv=cut.querySelector('.hc-fol'),glow=cut.querySelector('.hc-glow'),box=cut.querySelector('.hc-in');
+  var cv=cut.querySelector('.hc-fol'),glow=cut.querySelector('.hc-glow'),glow2=cut.querySelector('.hc-glow2'),rim=cut.querySelector('.hc-rim'),box=cut.querySelector('.hc-in');
   if(!cv||!box||!cv.getContext)return;
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   var ctx=cv.getContext('2d'),PINK=[248,191,204],PEACH=[250,201,172],BUT=[251,220,154],ALPHA=.74;
@@ -73,6 +73,8 @@
     ctx.putImageData(img,0,0);
     var g=sstep(.1,1,p);
     glow.style.opacity=g.toFixed(3);glow.style.transform='scale('+(.88+.12*g).toFixed(3)+')';
+    if(rim)rim.style.opacity=sstep(.12,1,p).toFixed(3);                       // light rim around the tree and the couple
+    if(glow2){var g2=sstep(.3,1,p);glow2.style.opacity=g2.toFixed(3);glow2.style.transform='scale('+(.85+.15*g2).toFixed(3)+')';}
   }
   function progress(){
     var vh=window.innerHeight||800,y=-pin.getBoundingClientRect().top;
@@ -81,7 +83,7 @@
   function onScroll(){if(reduce||!ready)return;progress();if(!tick){tick=true;requestAnimationFrame(draw);}}
 
   cut.classList.add('hc-js');if(!reduce)pin.classList.add('on');
-  glow.style.opacity=reduce?'1':'0';
+  glow.style.opacity=reduce?'1':'0';if(glow2)glow2.style.opacity=reduce?'1':'0';if(rim)rim.style.opacity=reduce?'1':'0';
   var url=(getComputedStyle(cut).backgroundImage||'').replace(/^url\(["']?/,'').replace(/["']?\)$/,'');
   if(!url||url==='none')return;
   var im=new Image();im.onload=function(){maskImg=im;build();if(!reduce)progress();last=-1;draw();};im.src=url;
