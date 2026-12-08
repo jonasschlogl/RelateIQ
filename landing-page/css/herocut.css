@@ -1,10 +1,10 @@
 /* Hero: white tree + couple cut out of the brown texture, growing from the bottom edge of the first screen. Desktop/tablet only. */
 .hx-hero .hcut{display:none}
 @media (min-width:761px){
-  .hx-hero .hcut{display:block;position:absolute;left:0;right:0;bottom:-1px;height:min(78vh,740px);z-index:0;pointer-events:none;background:url(../img/hero-cut-scene.webp?v=3) right bottom/auto 100% no-repeat}
+  .hx-hero .hcut{display:block;position:absolute;left:0;right:0;bottom:-1px;height:min(81vh,767px);z-index:0;pointer-events:none;background:url(../img/hero-cut-scene.webp?v=4) right bottom/auto 100% no-repeat}
   body.hx .hx-hero .hero-grid{position:relative;z-index:1}
   body.hx .hx-hero .hq{display:none !important}
 }
 @media (min-width:761px) and (max-width:1100px){
-  .hx-hero .hcut{height:min(56vh,480px)}
+  .hx-hero .hcut{height:min(58vh,497px)}
 }
