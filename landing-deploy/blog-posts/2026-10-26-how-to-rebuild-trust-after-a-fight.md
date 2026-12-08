@@ -9,7 +9,7 @@ tags: rebuild trust, after an argument
 ---
 A bad fight can leave a strange silence afterwards. You've both said things you didn't quite mean, and now even passing the salt feels careful. The fight is over, but the trust hasn't come back yet.
 
-Most advice on rebuilding trust after a fight talks about apologies, and those matter. But research points to three things that get far less attention: *when* you try to repair, *who* leads the recovery, and a short writing exercise that changed how couples experienced their fights over a whole year. This guide is organized by time: tonight, the next morning, and the week after.
+Most advice on rebuilding trust after a fight talks about apologies, and those matter. But research points to three things that get far less attention: *when* you try to repair, *who* leads the recovery, and a short writing exercise that changed how couples experienced their fights over a whole year. This guide is organized by time: tonight, the next morning, and the week after. (For the fight itself, see our rules on [how to fight fair](/blog/how-to-fight-fair-in-a-relationship/).)
 
 > **The short answer:**
 > To rebuild trust after a fight, calm down first and don't force a late-night fix. The next morning, own your part without excuses and listen to how it landed. Over the following week, keep one small promise, reconnect on purpose, and try a short writing exercise that looks at the fight from outside.
