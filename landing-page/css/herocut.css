@@ -17,3 +17,11 @@
 @media (min-width:761px) and (max-width:1100px){
   .hx-hero .hcut{height:min(58vh,497px)}
 }
+/* hero headline: "Hard conversations just got easier." + one short paragraph under it */
+body.hx .hx-hero h1 .hx-l1{display:block}
+body.hx .hx-hero h1 em{white-space:nowrap}
+body.hx .hx-hero .hx-lead{margin:28px 0 0;max-width:34em;color:#fff3e2;font-size:clamp(16px,1.35vw,20px);line-height:1.5;font-weight:500;text-shadow:0 1px 14px rgba(40,20,12,.45)}
+@media (max-width:760px){body.hx .hx-hero .hx-lead{margin-top:14px;font-size:15.5px;line-height:1.45;max-width:none}}
+/* on 761-1340px wide screens the hero text sat flush against the left edge of the window */
+@media (min-width:761px) and (max-width:1340px){body.hx .hx-hero .hero-grid{box-sizing:border-box;padding-inline:clamp(28px,3.5vw,48px)}}
+@media (min-width:761px){body.hx .hx-hero h1,body.hx .hx-hero .hx-lead{text-align:left}body.hx .hx-hero .hx-lead{margin-left:0;margin-right:0}}
