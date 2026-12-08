@@ -56,15 +56,3 @@ body.hx .hx-hero .hero-grid { position: relative; }
 @media (max-width: 760px) { .hq.js .hq-card blockquote { font-size: 24px; } .hq-nav img { width: 44px; height: 44px; } }
 .hq.js > li.hq-nav { grid-area: 2 / 1; margin: 34px 0 0; padding: 0; border: 0; }
 @media (max-width: 1100px) { .hq.js > li.hq-nav { margin-top: 26px; } }
-
-/* Viral-advice cards in the hero: myth, one-line verdict, link to the research */
-.hq-v { margin: 14px 0 0; order: 3; font: 500 clamp(16px, 1.25vw, 18px)/1.45 "DM Sans", sans-serif; color: #fff3e2; text-shadow: 0 2px 14px rgba(30,12,6,.55); }
-.hq-link { order: 4; align-self: flex-start; margin-top: 16px; font: 800 13px/1 "DM Sans", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--c); text-decoration: none; border-bottom: 2px solid var(--c); padding-bottom: 5px; text-shadow: 0 1px 10px rgba(30,12,6,.6); }
-.hq-link::after { content: " \2192"; }
-.hq-link:hover { color: #fff3e2; border-color: #fff3e2; }
-.hq-link:focus-visible { outline: 2px solid #fff3e2; outline-offset: 4px; }
-.hq-nav button:not(:has(img)) { width: 14px; height: 14px; border-radius: 50%; background: var(--c); opacity: .4; }
-.hq-nav button:not(:has(img)):hover { opacity: .75; }
-.hq-nav button:not(:has(img))[aria-pressed="true"] { opacity: 1; transform: scale(1.25); }
-@media (max-width: 1100px) { .hq.js .hq-link { align-self: center; } }
-@media (max-width: 760px) { .hx-hero .hq.js .hq-link { align-self: flex-start; } .hq-v { font-size: 15.5px; } }
