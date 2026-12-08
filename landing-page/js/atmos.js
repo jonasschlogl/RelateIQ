@@ -1,7 +1,7 @@
 /* Scroll-driven background: crossfades between texture layers depending on the section in view. */
 (function(){
-  var MAP={try:'paper',tools:'linen',proof:'butter',testers:'paper',compare:'rose',trust:'linen',pricing:'butter',faq:'paper',join:'rose'};
-  var NAMES=['paper','linen','butter','rose'];
+  var MAP={try:'blobs',tools:'lines',proof:'blobs',testers:'lines',compare:'blobs',trust:'lines',pricing:'blobs',faq:'lines',join:'blobs'};
+  var NAMES=['blobs','lines'];
   var root=document.createElement('div');root.className='atm';root.setAttribute('aria-hidden','true');
   var layers={};
   NAMES.forEach(function(n){var l=document.createElement('div');l.className='atm-l atm-'+n;root.appendChild(l);layers[n]=l;});
@@ -9,7 +9,7 @@
   document.body.classList.add('atmos');
   var cur='';
   function show(n){if(n===cur||!layers[n])return;cur=n;NAMES.forEach(function(k){layers[k].classList.toggle('on',k===n);});}
-  show('paper');
+  show('blobs');
   var secs=Object.keys(MAP).map(function(id){return document.getElementById(id);}).filter(Boolean);
   if('IntersectionObserver' in window){
     var seen={};
@@ -21,7 +21,7 @@
     secs.forEach(function(s){io.observe(s);});
   }
   var ticking=false;
-  function upd(){ticking=false;root.style.setProperty('--sy',Math.round(window.pageYOffset||0));}
+  function upd(){ticking=false;var y=Math.round(window.pageYOffset||0);root.style.setProperty('--sy',y);root.style.setProperty('--py',Math.round(Math.sin(y/850)*70));}
   window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(upd);}},{passive:true});
   upd();
 })();
