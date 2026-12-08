@@ -1,0 +1,20 @@
+/* "Inspired by" logos under the hero: a contained row of white logos on a deep cocoa blob that swells with the scroll
+   (js/logos.js, same dissolve-blob idea as blobs.js). Replaces the running marquee. */
+.lg{position:relative;z-index:1;padding:clamp(64px,8vw,112px) 20px clamp(48px,6vw,84px);background:#fff}
+.lg-box{position:relative;max-width:1240px;margin:0 auto;padding:30px clamp(18px,3vw,40px)}
+.lg-box::before{content:"";position:absolute;inset:-8px -3%;border-radius:999px;background:#3b2218}     /* no-JS fallback */
+.lg-js .lg-box::before{display:none}
+.lg-cv{position:absolute;left:50%;top:50%;width:120%;height:215%;transform:translate(-50%,-50%);pointer-events:none}
+.lg-row{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:18px clamp(22px,2.8vw,40px);margin:0;padding:0;list-style:none}
+.lg-row li{display:flex;align-items:center}
+.lg-row img{display:block;height:calc(var(--h,30px) * var(--k,.8));width:auto;filter:brightness(0) invert(1);opacity:.94}
+.lg{--k:.76}
+@media (max-width:1300px){.lg{--k:.68}}
+@media (max-width:1100px){.lg{--k:.58}}
+@media (min-width:1000px){.lg-row{flex-wrap:nowrap}}
+@media (max-width:760px){
+  .lg{padding:54px 14px 72px;--k:.6}
+  .lg-box{padding:22px 10px}
+  .lg-cv{width:114%;height:165%}
+  .lg-row{gap:14px 22px}
+}
