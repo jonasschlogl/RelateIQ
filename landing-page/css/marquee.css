@@ -12,8 +12,8 @@
 
 /* "Inspired by": plain black names under the running band */
 .ins{padding:54px 0 48px;text-align:center}
-.ins-wrap{width:min(1200px,100% - 48px);margin-inline:auto}
-.ins-list{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px clamp(20px,2.6vw,40px);margin:28px 0 0;padding:0;list-style:none}
+.ins-wrap{width:min(1320px,100% - 48px);margin-inline:auto}
+.ins-list{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px clamp(18px,2.2vw,32px);margin:28px 0 0;padding:0;list-style:none}
 .ins-list li{display:flex;align-items:center;margin:0}
 .ins-list img{display:block;height:var(--h,30px);width:auto;max-width:100%}
 .ins-fine{margin:26px 0 0;font:500 12px/1.5 "DM Sans",sans-serif;color:#7a5645}
