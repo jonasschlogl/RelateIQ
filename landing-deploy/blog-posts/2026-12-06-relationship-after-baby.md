@@ -100,7 +100,7 @@ Postnatal depression and anxiety affect both mothers and fathers and are treatab
 For many couples, things begin to ease after the first year as sleep improves and routines settle. Research suggests the steepest drop is in the first year, with a smaller decline in the second. It doesn't bounce back on its own, though. Couples who keep small habits of connection recover faster.
 
 ### Is it normal not to want sex after having a baby?
-Yes, for both partners. Exhaustion, hormones, recovery and feeling "touched out" all play a part. Talking about it openly, without pressure or keeping score, matters more than any timeline. If pain or low mood continue, speak to a doctor.
+Yes, for both partners. Exhaustion, hormones, recovery and feeling "touched out" all play a part. [Talking about it openly](/blog/how-to-talk-to-your-partner-about-sex/), without pressure or keeping score, matters more than any timeline. If pain or low mood continue, speak to a doctor.
 
 ### Should we try couples therapy in the first year?
 If you're stuck in the same fight on repeat or feel more like enemies than a team, yes. It's not a sign of failure. Many couples find a few sessions early on easier than trying to fix years of resentment later.
