@@ -20,6 +20,7 @@ These rules apply to every new article and every refresh. They override the form
 13. **Topic spread (2 Dec 2026).** Before choosing, check for overlap with existing posts (they must not compete for the same search). Rotate perspectives and life stages: men's point of view, married couples, moving in, parents, LGBTQ couples, friends and family, not only "my boyfriend ..." from a woman's view.
 14. **Pace (2 Dec 2026).** At most one new article a day. Quality and something no other page has beat volume.
 15. **No disclaimer line in articles (Jonas, 5 Dec 2026).** Never add "*This article is general information, not therapy...*" or its translations. The site footer already has a disclaimer.
+16. **US first page strategy (Jonas, 9 Dec 2026).** Goal: top positions in Google USA. Search Console (28 days, USA) showed narrow situation posts ("my boyfriend is always on his phone", "my girlfriend says I don't care") reach positions 4-15 within days, while broad head terms (relationship anxiety, trust issues, situationship, toxic relationship quiz) sit at 60-90. So: (a) pick specific, long-tail situations people type as a sentence ("my husband...", "my wife...", "how to apologize to your wife"), checked for real demand; (b) prefer narrow variants of broad topics where Search Console already shows impressions; (c) put the exact query in the title, one H2 and a quick answer; (d) link new posts from the strongest related posts. Next topics are listed in _us-plan.md; tick them off there.
 
 Rich block syntax (built by build-blog.mjs):
 ```
