@@ -25,3 +25,7 @@ body.hx .hx-hero .hx-lead{margin:28px 0 0;max-width:34em;color:#fff3e2;font-size
 /* on 761-1340px wide screens the hero text sat flush against the left edge of the window */
 @media (min-width:761px) and (max-width:1340px){body.hx .hx-hero .hero-grid{box-sizing:border-box;padding-inline:clamp(28px,3.5vw,48px)}}
 @media (min-width:761px){body.hx .hx-hero h1,body.hx .hx-hero .hx-lead{text-align:left}body.hx .hx-hero .hx-lead{margin-left:0;margin-right:0}}
+
+body.hx .hx-hero .hx-tag{display:flex;align-items:center;gap:10px;margin:16px 0 0;font:600 clamp(15px,1.25vw,18px)/1.25 var(--font-body,'DM Sans',sans-serif);letter-spacing:.01em;color:rgba(255,243,226,.94);text-shadow:0 1px 12px rgba(40,20,12,.5)}
+body.hx .hx-hero .hx-tag i{width:8px;height:8px;border-radius:50%;background:#f58fab;box-shadow:0 0 0 4px rgba(245,143,171,.25);flex:none}
+body.hx .hx-hero .hx-tag + .hx-mcta{margin-top:24px}

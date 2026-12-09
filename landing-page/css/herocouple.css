@@ -24,3 +24,23 @@ body.hx .hx-hero .hc-couple{display:none !important}
   .hq-o figcaption::before{content:"";width:26px;height:1px;background:#f9d98a}
   html body.hx .hx-hero .hc-couple{display:block !important;position:relative;flex:0 0 auto;z-index:1;height:min(66vw,290px);width:auto;margin:14px auto 0;right:auto;bottom:auto}
 }
+
+@media (max-width:760px){body.hx .hx-hero h1 .hx-l1{white-space:nowrap}}
+@media (max-width:380px){
+  html body.hx .hx-hero .hx-mcta .hx-mcta-note{font-size:12px;gap:4px 7px;flex-wrap:nowrap;white-space:nowrap}
+  html body.hx .hx-hero .hq-o{padding:0 24px}
+  .hq-o blockquote{font-size:17px}
+}
+@media (max-width:760px) and (max-height:760px){
+  html body.hx .hx-hero{padding-top:108px !important}
+  html body.hx .hx-hero .hq-o{margin-top:24px}
+  html body.hx .hx-hero .hc-couple{height:min(56vw,250px);margin-top:10px}
+}
+
+@media (min-width:761px) and (max-width:960px){
+  html body.hx .hx-hero h1 .hx-rot,html body.hx .hx-hero h1 .hx-rot em{justify-self:start !important;text-align:left !important;margin-left:0 !important;padding-left:0 !important}
+  html body.hx .hx-hero .hx-copy{text-align:left !important;align-items:flex-start !important}
+  html body.hx .hx-hero .f-mark{margin-left:0 !important;margin-right:auto !important;align-self:flex-start !important}
+  html body.hx .hx-hero{--cp-h:min(48vh,44vw)}
+  html body.hx .hx-hero .hx-mcta{max-width:clamp(250px,calc(100vw - 480px),420px) !important}
+}
