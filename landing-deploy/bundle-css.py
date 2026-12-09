@@ -4,7 +4,7 @@ Pouzitie (z priecinka RelationshipAI):  python3 landing-deploy/bundle-css.py
 Po kazdej uprave niektoreho z tychto CSS spusti znova a commitni css/bundle.css + index.html."""
 import re, hashlib, os
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'landing-page')
-names = "home premium f-skin start logos try experts hero-quotes testers light mobile mobile-acc mobile-sheet polish motion sections why proof flagvid atmos herocut heroquote herocouple".split()
+names = "home premium f-skin start logos try experts hero-quotes testers light mobile mobile-acc mobile-sheet polish motion sections why proof flagvid atmos herocut heroquote herocouple mobile-flat".split()
 
 def mini(s):
     out = []; i = 0; n = len(s); ws = False

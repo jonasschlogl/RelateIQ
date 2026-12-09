@@ -1,0 +1,54 @@
+/* Phones: the lower sections are plain, flat sections (heading + content) like desktop. No accordions. */
+@media (max-width:760px){
+  body.hx :is(#compare,#trust,#pricing,#faq){padding:52px 0 8px !important;margin:0 !important;background:none !important;border:0 !important;border-radius:0 !important;box-shadow:none !important}
+  body.hx :is(#compare,#trust,#pricing,#faq) .hx-head{display:block !important;margin-bottom:26px !important}
+  body.hx :is(#compare,#trust,#pricing,#faq) .hx-head p{display:block !important;max-width:28em;margin:12px auto 0 !important;font:500 16px/1.5 "DM Sans",sans-serif;color:#573a2b}
+  body.hx #faq .hx-wrap{padding:0 18px !important}
+  body.hx #faq .faq{padding:0 !important;gap:10px !important}
+
+  /* ---- compare: one card per row ---- */
+  body.hx #compare .hx-wrap{padding:0 18px !important;width:100% !important;box-sizing:border-box}
+  body.hx #compare .cmp-open{display:none !important}
+  body.hx #compare :is(.peek-host,.compare-table-wrap){overflow:visible !important;border:0 !important;background:none !important;box-shadow:none !important;border-radius:0 !important;padding:0 !important;margin:0 !important;max-width:none !important}
+  body.hx #compare :is(.peek-host,.compare-table-wrap)::before,body.hx #compare :is(.peek-host,.compare-table-wrap)::after{display:none !important}
+  body.hx #compare .compare-table{display:block !important;width:100% !important;min-width:0 !important;border:0 !important;background:none !important}
+  body.hx #compare .compare-table thead{display:none !important}
+  body.hx #compare .compare-table tbody{display:grid !important;gap:14px}
+  body.hx #compare .compare-table tr{display:block !important;background:#fffaf2;border:2px solid #3b2218;border-radius:22px;overflow:hidden}
+  body.hx #compare .compare-table td{display:flex !important;align-items:center;gap:6px;padding:11px 16px !important;border:0 !important;border-top:1px solid rgba(59,34,24,.14) !important;text-align:left;font:600 14.5px/1.3 "DM Sans",sans-serif;background:none;color:#3b2218}
+  body.hx #compare .compare-table td:first-child{display:block !important;border-top:0 !important;background:#3b2218 !important;color:#fff3e2 !important;font:600 16.5px/1.3 Fraunces,Georgia,serif;padding:13px 16px !important}
+  body.hx #compare .compare-table td::after{order:-1;flex:0 0 104px;font:700 10.5px/1.2 "DM Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8a4a30}
+  body.hx #compare .compare-table td:nth-child(2)::after{content:"RelationshipAI"}
+  body.hx #compare .compare-table td:nth-child(3)::after{content:"AI chatbot"}
+  body.hx #compare .compare-table td:nth-child(4)::after{content:"Therapy"}
+  body.hx #compare .compare-table td.compare-highlight{background:#f58fab !important;font-weight:800}
+  body.hx #compare .compare-table td.compare-highlight::after{color:#3b2218}
+  body.hx #compare .compare-note{margin:18px 6px 0 !important;text-align:center}
+
+  /* ---- pricing: cards stacked ---- */
+  body.hx #pricing .hx-wrap{padding:0 !important;width:100% !important;max-width:none !important}
+  body.hx #pricing .hx-head{padding:0 20px}
+  body.hx #pricing .pricing-grid{display:grid !important;grid-template-columns:minmax(0,1fr) !important;gap:20px !important;overflow:visible !important;padding:10px 18px 0 !important;margin:0 !important;scroll-snap-type:none !important;width:auto !important}
+  body.hx #pricing .pricing-grid>.price-card{flex:none !important;width:auto !important;min-width:0 !important;max-width:none !important;height:auto !important;min-height:0 !important;margin:0 !important;scroll-snap-align:none !important}
+  body.hx #pricing .price-card .hx-btn.block{margin-top:22px}
+  body.hx #pricing .peek-arrows,body.hx #pricing .pg-dots,body.hx #pricing .car-dots,body.hx #pricing .pricing-grid~.dots{display:none !important}
+
+  /* ---- plan table: static heading + one card per feature ---- */
+  body.hx #pricing .plan-compare{margin:26px 18px 0 !important;border:0 !important;background:none !important;border-radius:0 !important}
+  body.hx #pricing .plan-compare>summary{pointer-events:none;cursor:default;padding:0 0 14px !important;background:none !important;justify-content:center;text-align:center;font:500 26px/1.15 Fraunces,Georgia,serif !important;color:#3b2218 !important}
+  body.hx #pricing .plan-compare>summary::after{display:none !important}
+  body.hx #pricing .plan-compare>.plan-compare-wrap{display:block !important;overflow:visible !important;padding:0 !important}
+  body.hx #pricing .plan-compare .cmp-open{display:none !important}
+  body.hx #pricing .plan-table{display:block;min-width:0 !important;width:100%;border:0}
+  body.hx #pricing .plan-table thead{display:none}
+  body.hx #pricing .plan-table tbody{display:grid;gap:10px}
+  body.hx #pricing .plan-table tr{display:grid;grid-template-columns:1fr 1fr;background:#fffaf2;border:1.5px solid #3b2218;border-radius:18px;overflow:hidden}
+  body.hx #pricing .plan-table tbody th{grid-column:1/-1;display:block;padding:10px 14px !important;border:0 !important;background:#f9d98a;font:700 14.5px/1.3 "DM Sans",sans-serif;color:#3b2218}
+  body.hx #pricing .plan-table td{display:block;padding:10px 14px 12px !important;border:0 !important;font:500 14px/1.35 "DM Sans",sans-serif;color:#3b2218}
+  body.hx #pricing .plan-table td::before{display:block;margin-bottom:4px;font:700 10.5px/1 "DM Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#8a4a30}
+  body.hx #pricing .plan-table td:nth-of-type(1)::before{content:"Free"}
+  body.hx #pricing .plan-table td:nth-of-type(2)::before{content:"Pro";color:#d4466d}
+  body.hx #pricing .plan-table td:nth-of-type(2){background:rgba(245,143,171,.2)}
+  body.hx #pricing .pricing-grid,body.hx #compare .compare-table-wrap,body.hx #faq .faq{max-width:600px !important;margin-left:auto !important;margin-right:auto !important}
+  body.hx #pricing .plan-compare{max-width:600px;margin-left:auto !important;margin-right:auto !important}
+}
