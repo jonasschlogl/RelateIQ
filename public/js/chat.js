@@ -1179,6 +1179,13 @@ const CONTEXT_GROUPS = [
 
 function renderEmptyState() {
   const chatDiv = document.getElementById("chat");
+  // Coach Chat with no conversation yet: no welcome screen at all, just the message box.
+  if (currentConvCtx.mode !== "practice") {
+    chatDiv.innerHTML = '<div id="empty-state" class="empty-chat empty-blank"></div>';
+    const inp0 = document.getElementById("input");
+    if (inp0 && window.matchMedia("(min-width: 761px)").matches) inp0.focus();
+    return;
+  }
   const showTip = currentConvCtx.mode !== "practice" && !isDetailTipDismissed();
   const tipHtml = showTip
     ? `<div class="empty-chat-tip" id="empty-chat-tip">
