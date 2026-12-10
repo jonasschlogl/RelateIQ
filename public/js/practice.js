@@ -4,6 +4,13 @@
   var $ = function (id) { return document.getElementById(id); };
   var S = { partners: [], partner: null, level: "realistic", conv: null, busy: false, muted: false, userMsgs: 0, t0: 0, tick: null, rec: null, listening: false, closed: false, speaking: false };
   var SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  var SILENT = "data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQAAAAA=";
+  // Natural voice (paid plans): record -> server transcribes (any language), their answer is read by an
+  // AI voice. The browser's own speech tools are the fallback when that is not available.
+  function serverVoiceAvailable() {
+    var u = null; try { u = getUser(); } catch (e) {}
+    return !!(u && u.plan && u.plan !== "free" && window.MediaRecorder && navigator.mediaDevices && navigator.mediaDevices.getUserMedia);
+  }
   var IDEAS = [
     "Ask for more help at home",
     "Tell them I need some space",
@@ -20,10 +27,23 @@
 
   document.addEventListener("DOMContentLoaded", function () {
     requireAuth();
-    $("pr-voice-note").textContent = SR
-      ? "Voice uses your browser's speech recognition, which may send your audio to the browser maker. You can always type instead."
-      : "Your browser can't listen, so type what you'd say. They will still answer out loud.";
-    if (!SR) $("pr-mic").classList.add("off");
+    S.serverVoice = serverVoiceAvailable(); S.sttOk = true; S.ttsOk = true; S.speakToken = 0;
+    try { S.voice = localStorage.getItem("relateiq_voice") === "m" ? "m" : "f"; } catch (e) { S.voice = "f"; }
+    document.querySelectorAll("#pr-voice button").forEach(function (b) {
+      b.classList.toggle("on", b.dataset.v === S.voice);
+      b.addEventListener("click", function () {
+        S.voice = b.dataset.v;
+        try { localStorage.setItem("relateiq_voice", S.voice); } catch (e) {}
+        document.querySelectorAll("#pr-voice button").forEach(function (x) { x.classList.toggle("on", x === b); });
+      });
+    });
+    $("pr-voice-wrap").classList.toggle("v2-hidden", !S.serverVoice);
+    $("pr-voice-note").textContent = S.serverVoice
+      ? "Your voice is sent to OpenAI to turn it into text, so Slovak, Czech and other languages work. They answer in a natural voice. You can always type instead."
+      : SR
+        ? "Voice uses your browser's speech recognition, which may send your audio to the browser maker. Natural voices in any language come with Pro. You can always type instead."
+        : "Your browser can't listen, so type what you'd say. They will still answer out loud.";
+    if (!SR && !S.serverVoice) $("pr-mic").classList.add("off");
     IDEAS.forEach(function (t) {
       var b = document.createElement("button");
       b.type = "button"; b.textContent = t;
@@ -118,8 +138,16 @@
   }
 
   // ---- call ----
+  function primeAudio() {
+    try {
+      if (!S.audioEl) S.audioEl = new Audio();
+      S.audioEl.src = SILENT;
+      var p = S.audioEl.play(); if (p && p.catch) p.catch(function () {});
+    } catch (e) {}
+  }
   function startCall() {
     if (!S.partner || S.busy) return;
+    primeAudio();
     S.busy = true;
     err("pr-error", ""); err("pr-d-error", "");
     var btns = [$("pr-start"), $("pr-again")];
@@ -205,7 +233,36 @@
     return vs.filter(function (v) { return v.lang && v.lang.toLowerCase().indexOf(lang) === 0; })[0] || null;
   }
   function speak(text) {
-    if (S.muted || !window.speechSynthesis) { setStatus("Your turn"); return; }
+    if (S.muted) { setStatus("Your turn"); return; }
+    if (S.serverVoice && S.ttsOk) { speakServer(text); return; }
+    speakBrowser(text);
+  }
+  function speakServer(text) {
+    var token = ++S.speakToken;
+    setStatus(S.partner.name + " is answering…");
+    authFetch("/api/voice/speak", { method: "POST", body: JSON.stringify({ text: text, voice: S.voice }) })
+      .then(function (r) {
+        if (!r.ok) { var e = new Error("tts"); e.status = r.status; throw e; }
+        return r.blob();
+      })
+      .then(function (blob) {
+        if (token !== S.speakToken || S.muted) return;
+        var a = S.audioEl || (S.audioEl = new Audio());
+        if (S.audioUrl) { try { URL.revokeObjectURL(S.audioUrl); } catch (e) {} }
+        S.audioUrl = URL.createObjectURL(blob);
+        a.onplay = function () { if (token === S.speakToken) { S.speaking = true; setStatus(S.partner.name + " is speaking", "speaking"); } };
+        a.onended = a.onerror = function () { if (token === S.speakToken) { S.speaking = false; setStatus("Your turn"); } };
+        a.src = S.audioUrl;
+        return a.play();
+      })
+      .catch(function (e) {
+        if (token !== S.speakToken) return;
+        if (e && (e.status === 403 || e.status === 404)) S.ttsOk = false;
+        speakBrowser(text);
+      });
+  }
+  function speakBrowser(text) {
+    if (!window.speechSynthesis) { setStatus("Your turn"); return; }
     try {
       speechSynthesis.cancel();
       var u = new SpeechSynthesisUtterance(text);
@@ -216,7 +273,12 @@
       speechSynthesis.speak(u);
     } catch (e) { setStatus("Your turn"); }
   }
-  function stopSpeaking() { try { if (window.speechSynthesis) speechSynthesis.cancel(); } catch (e) {} S.speaking = false; }
+  function stopSpeaking() {
+    S.speakToken++;
+    try { if (S.audioEl) S.audioEl.pause(); } catch (e) {}
+    try { if (window.speechSynthesis) speechSynthesis.cancel(); } catch (e) {}
+    S.speaking = false;
+  }
   function toggleMute() {
     S.muted = !S.muted;
     $("pr-mute").setAttribute("aria-pressed", S.muted ? "true" : "false");
@@ -227,7 +289,76 @@
   // ---- your voice ----
   function toggleMic() {
     if (S.listening) { stopListening(); return; }
-    if (S.busy || S.closed || !SR) return;
+    if (S.busy || S.closed) return;
+    if (S.serverVoice && S.sttOk) { startRecording(); return; }
+    if (!SR) return;
+    toggleMicBrowser();
+  }
+  function startRecording() {
+    stopSpeaking(); err("pr-call-error", "");
+    navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true } }).then(function (stream) {
+      var mimes = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/ogg;codecs=opus"];
+      var mime = ""; for (var i = 0; i < mimes.length; i++) { if (MediaRecorder.isTypeSupported(mimes[i])) { mime = mimes[i]; break; } }
+      var mr = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream);
+      var chunks = [], heard = false, maxRms = 0, last = Date.now(), t0 = Date.now(), ac = null, timer = null;
+      var vadOk = false;
+      try {
+        ac = new (window.AudioContext || window.webkitAudioContext)();
+        if (ac.state === "suspended" && ac.resume) ac.resume();
+        var an = ac.createAnalyser(); an.fftSize = 1024;
+        ac.createMediaStreamSource(stream).connect(an);
+        var buf = new Uint8Array(an.fftSize); vadOk = true;
+        timer = setInterval(function () {
+          an.getByteTimeDomainData(buf);
+          var sum = 0; for (var k = 0; k < buf.length; k++) { var v = (buf[k] - 128) / 128; sum += v * v; }
+          var now = Date.now();
+          var rms = Math.sqrt(sum / buf.length);
+          if (rms > maxRms) maxRms = rms;
+          if (rms > 0.02) { heard = true; last = now; }
+          if ((heard && now - last > 1700) || now - t0 > 60000) stopListening();
+        }, 100);
+      } catch (e) { vadOk = false; }
+      mr.ondataavailable = function (ev) { if (ev.data && ev.data.size) chunks.push(ev.data); };
+      mr.onstop = function () {
+        clearInterval(timer);
+        try { stream.getTracks().forEach(function (t) { t.stop(); }); } catch (e) {}
+        try { if (ac) ac.close(); } catch (e) {}
+        S.listening = false; S.mr = null; $("pr-mic").classList.remove("on");
+        var blob = new Blob(chunks, { type: mr.mimeType || mime || "audio/webm" });
+        if ((vadOk && maxRms < 0.008) || blob.size < 1500) { setStatus("Your turn"); err("pr-call-error", "I couldn't hear anything. Try again or type it."); return; }
+        transcribeBlob(blob);
+      };
+      S.mr = mr; mr.start(); S.listening = true; $("pr-mic").classList.add("on");
+      setStatus("Listening…", "listening");
+    }).catch(function (e) {
+      if (e && (e.name === "NotAllowedError" || e.name === "SecurityError")) {
+        err("pr-call-error", "The microphone is blocked. Allow it in your browser, or type instead.");
+        $("pr-mic").classList.add("off");
+      } else { S.sttOk = false; if (SR) toggleMicBrowser(); else err("pr-call-error", "I couldn't use the microphone. Type instead."); }
+    });
+  }
+  function transcribeBlob(blob) {
+    setStatus("Understanding you…");
+    var fr = new FileReader();
+    fr.onloadend = function () {
+      authFetch("/api/voice/transcribe", { method: "POST", body: JSON.stringify({ audio: String(fr.result || ""), mime: blob.type }) })
+        .then(function (r) { return safeJson(r).then(function (d) { return { ok: r.ok, status: r.status, d: d }; }); })
+        .then(function (x) {
+          if (!x.ok) {
+            if (x.status === 403 || x.status === 404) S.sttOk = false;
+            setStatus("Your turn");
+            err("pr-call-error", (x.d && x.d.error) || "I couldn't understand that. Try again or type it.");
+            return;
+          }
+          var t = (x.d.text || "").trim();
+          if (!t) { setStatus("Your turn"); err("pr-call-error", "I couldn't hear that. Try again or type it."); return; }
+          sendTurn(t);
+        })
+        .catch(function () { setStatus("Your turn"); err("pr-call-error", "That didn't go through. Try again or type it."); });
+    };
+    fr.readAsDataURL(blob);
+  }
+  function toggleMicBrowser() {
     stopSpeaking();
     var rec = new SR();
     rec.lang = navigator.language || "en-US";
@@ -267,10 +398,12 @@
     } catch (e) { S.listening = false; }
   }
   function stopListening() {
+    if (S.mr) { try { if (S.mr.state !== "inactive") S.mr.stop(); } catch (e) {} return; }
     if (S.rec && S.listening) { try { S.rec.stop(); } catch (e) {} }
   }
   function stopAllAudio() {
     stopSpeaking();
+    if (S.mr) { try { var m = S.mr; S.mr = null; m.onstop = null; if (m.state !== "inactive") m.stop(); } catch (e) {} S.listening = false; $("pr-mic").classList.remove("on"); }
     if (S.rec) { try { S.listening = false; S.rec.abort(); } catch (e) {} }
   }
 

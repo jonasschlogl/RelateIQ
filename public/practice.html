@@ -11,10 +11,10 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/app-nav.css?v=2" />
   <link rel="stylesheet" href="css/v2.css?v=2" />
-  <link rel="stylesheet" href="css/practice.css?v=2" />
+  <link rel="stylesheet" href="css/practice.css?v=3" />
 </head>
 <body class="v2" id="pr-body">
-  <script src="js/app-nav.js?v=4"></script>
+  <script src="js/app-nav.js?v=5"></script>
 
   <!-- 1. Setup -->
   <main class="v2-main pr-setup" id="pr-setup">
@@ -45,6 +45,14 @@
           <button type="button" data-v="tough">Hard</button>
         </div>
         <p class="v2-small" id="pr-level-note" style="margin-top:10px">They listen, but they don't make it easy.</p>
+
+        <div id="pr-voice-wrap" class="v2-hidden" style="margin-top:20px">
+          <h2 class="pr-label" style="margin-top:0">Their voice</h2>
+          <div class="v2-seg" id="pr-voice" role="group" aria-label="Their voice">
+            <button type="button" data-v="f" class="on">Woman</button>
+            <button type="button" data-v="m">Man</button>
+          </div>
+        </div>
 
         <div class="v2-card cr pr-how">
           <p class="v2-kicker">How it works</p>
@@ -101,6 +109,6 @@
   </main>
 
   <script src="js/shared.js?v=27"></script>
-  <script src="js/practice.js?v=2"></script>
+  <script src="js/practice.js?v=3"></script>
 </body>
 </html>

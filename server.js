@@ -6,7 +6,7 @@ import path from "path";
 import fs from "fs";
 import crypto from "crypto";
 import { fileURLToPath } from "url";
-import OpenAI from "openai";
+import OpenAI, { toFile } from "openai";
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
 import Stripe from "stripe";
@@ -5241,6 +5241,84 @@ app.delete("/api/conversations/:id", authMiddleware, (req, res) => {
   if (!conv) return res.status(404).json({ error: "Conversation not found." });
   deleteConversation(conv.id);
   res.json({ ok: true });
+});
+
+// ---------------------------------------------------------------------------
+// Natural voice for Partner Practice (paid plans): speech -> text and text ->
+// speech through OpenAI, so Slovak/Czech/etc. are understood and the partner
+// sounds like a person instead of the browser's robot voice. The browser
+// falls back to its own speech tools when these endpoints fail or are not
+// available, so a model name that is not enabled never breaks a rehearsal.
+// ---------------------------------------------------------------------------
+const VOICE_STT_MODEL = process.env.VOICE_STT_MODEL || "gpt-4o-transcribe";
+const VOICE_TTS_MODEL = process.env.VOICE_TTS_MODEL || "gpt-4o-mini-tts";
+const VOICE_TTS_VOICES = { f: process.env.VOICE_TTS_VOICE_F || "coral", m: process.env.VOICE_TTS_VOICE_M || "onyx" };
+const VOICE_DAILY_CAP = Number(process.env.VOICE_DAILY_CAP) || 400; // calls per user per day, each way
+const voiceUse = new Map(); // `${userId}:${kind}:${YYYY-MM-DD}` -> count
+function voiceGate(req, res, kind) {
+  const user = (req.db.users || []).find((u) => u.id === req.user.id);
+  if (!user) {
+    res.status(401).json({ error: "Please sign in again." });
+    return null;
+  }
+  if (user.plan === "free") {
+    res.status(403).json({ error: "Natural voice is part of Pro.", upgradeRequired: true });
+    return null;
+  }
+  const day = new Date().toISOString().slice(0, 10);
+  const key = `${user.id}:${kind}:${day}`;
+  const n = voiceUse.get(key) || 0;
+  if (n >= VOICE_DAILY_CAP) {
+    res.status(429).json({ error: "Voice limit for today reached. You can keep typing." });
+    return null;
+  }
+  voiceUse.set(key, n + 1);
+  if (voiceUse.size > 5000) for (const k of voiceUse.keys()) if (!k.endsWith(day)) voiceUse.delete(k);
+  return user;
+}
+
+app.post("/api/voice/transcribe", authMiddleware, async (req, res) => {
+  if (!voiceGate(req, res, "stt")) return;
+  try {
+    const { audio, mime } = req.body || {};
+    if (typeof audio !== "string" || !audio) return res.status(400).json({ error: "No audio." });
+    const b64 = audio.includes(",") ? audio.slice(audio.indexOf(",") + 1) : audio;
+    const buf = Buffer.from(b64, "base64");
+    if (buf.length < 800) return res.json({ text: "" });
+    if (buf.length > 8 * 1024 * 1024) return res.status(413).json({ error: "That recording is too long." });
+    const type = String(mime || "audio/webm").split(";")[0].trim().toLowerCase();
+    const ext = type.includes("mp4") || type.includes("aac") ? "mp4" : type.includes("ogg") ? "ogg" : type.includes("wav") ? "wav" : type.includes("mpeg") ? "mp3" : "webm";
+    const file = await toFile(buf, `speech.${ext}`, { type });
+    const out = await openai.audio.transcriptions.create({ file, model: VOICE_STT_MODEL });
+    res.json({ text: String((out && out.text) || "").trim() });
+  } catch (err) {
+    console.error("Voice transcribe error:", err.message);
+    res.status(502).json({ error: "Couldn't understand the audio." });
+  }
+});
+
+app.post("/api/voice/speak", authMiddleware, async (req, res) => {
+  if (!voiceGate(req, res, "tts")) return;
+  try {
+    const text = String((req.body && req.body.text) || "").replace(/\s+/g, " ").trim().slice(0, 1500);
+    if (!text) return res.status(400).json({ error: "Nothing to say." });
+    const voice = req.body && req.body.voice === "m" ? VOICE_TTS_VOICES.m : VOICE_TTS_VOICES.f;
+    const base = { model: VOICE_TTS_MODEL, voice, input: text, response_format: "mp3" };
+    const instructions =
+      "Speak like a real person in an emotional conversation with their partner: natural pace, small pauses, warm and human, never like a narrator or an assistant. Let the feeling of the words come through, and keep the same language as the text.";
+    let speech;
+    try {
+      speech = await openai.audio.speech.create(VOICE_TTS_MODEL.includes("gpt-4o") ? { ...base, instructions } : base);
+    } catch (e) {
+      if (!base.model.includes("gpt-4o")) throw e;
+      speech = await openai.audio.speech.create(base);
+    }
+    const out = Buffer.from(await speech.arrayBuffer());
+    res.set({ "Content-Type": "audio/mpeg", "Cache-Control": "no-store" }).send(out);
+  } catch (err) {
+    console.error("Voice speak error:", err.message);
+    res.status(502).json({ error: "Couldn't create the voice." });
+  }
 });
 
 app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => {

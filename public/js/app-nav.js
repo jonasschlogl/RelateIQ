@@ -55,7 +55,6 @@
     '<aside class="v2-side no-print" id="v2-side">' +
     '<a class="v2-brand" href="dashboard.html"><img src="logo-mark.svg" alt="" width="34" height="34" /><span>Relationship<b>AI</b></span></a>' +
     '<nav class="v2-side-nav" aria-label="Main">' + links +
-    '<a class="v2-si" href="sos.html"><svg class="v2-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>After a fight</a>' +
     '<a href="admin.html" id="nav-admin" class="v2-si" style="display:none">' + svg("admin") + "Admin</a></nav>" +
     '<div class="v2-side-foot">' +
     '<a class="v2-garden" href="me.html"><span class="v2-kick">Your garden</span><span id="v2-garden-line">Plant your first flower today.</span></a>' +

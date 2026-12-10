@@ -240,7 +240,7 @@ function weekBlock(p) {
       <div class="pg-tools">
         <a href="prep.html?topic=${topic}">Prepare the talk</a>
         <a href="message.html">Check a message</a>
-        <a href="sos.html">We just had a fight</a>
+        <a href="chat.html?upset=1">We just had a fight</a>
         <a href="chat.html?new=1">Talk it through</a>
       </div>
     </section>`;
