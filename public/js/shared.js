@@ -756,3 +756,21 @@ document.addEventListener("DOMContentLoaded", () => {
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();
+
+
+// After signing in or registering, go back to where the person was headed
+// (for example a partner's invitation link) instead of the default page.
+// Only plain app pages are accepted, never another site.
+function rememberNext(url) {
+  try { localStorage.setItem("relateiq_next", String(url)); } catch (e) {}
+}
+function afterLoginUrl(fallback) {
+  try {
+    const n = localStorage.getItem("relateiq_next");
+    if (n) {
+      localStorage.removeItem("relateiq_next");
+      if (/^[a-z\-]+\.html(\?[A-Za-z0-9=&_\-]*)?$/.test(n)) return n;
+    }
+  } catch (e) {}
+  return fallback;
+}

@@ -10,6 +10,7 @@
     prep: '<path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>',
     me: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/>',
     sos: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M5.6 5.6l3.9 3.9M14.5 14.5l3.9 3.9M18.4 5.6l-3.9 3.9M9.5 14.5l-3.9 3.9"/>',
+    together: '<path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>',
     admin: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>'
   };
   var svg = function (k, size) {
@@ -17,6 +18,7 @@
   };
   var ITEMS = [
     ["home", "dashboard.html", "Home"],
+    ["together", "together.html", "Together"],
     ["coach", "chat.html", "Coach"],
     ["read", "read.html", "Read it"],
     ["prep", "practice.html", "Prepare"],
@@ -24,6 +26,7 @@
   ];
   var SECTION = {
     "dashboard.html": "home",
+    "together.html": "together",
     "chat.html": "coach",
     "read.html": "read", "message.html": "read",
     "practice.html": "prep", "prep.html": "prep",
@@ -36,10 +39,12 @@
   var tabsOnly = !!window.V2_TABS_ONLY;
 
   // ---- bottom tab bar (phones) ----
-  var tabs = ITEMS.map(function (it) {
+  var TAB_KEYS = ["home", "coach", "together", "read", "me"];
+  var tabs = TAB_KEYS.map(function (k) {
+    var it = ITEMS.filter(function (x) { return x[0] === k; })[0];
     var on = it[0] === current;
-    if (it[0] === "read") {
-      return '<a class="v2-tabc' + (on ? " on" : "") + '" href="' + it[1] + '"' + (on ? ' aria-current="page"' : "") + "><i>" + svg("read", 26) + "</i>" + it[2] + "</a>";
+    if (k === "together") {
+      return '<a class="v2-tabc' + (on ? " on" : "") + '" href="' + it[1] + '"' + (on ? ' aria-current="page"' : "") + "><i>" + svg("together", 26) + "</i>" + it[2] + "</a>";
     }
     return '<a class="v2-tab' + (on ? " on" : "") + '" href="' + it[1] + '"' + (on ? ' aria-current="page"' : "") + ">" + svg(it[0]) + it[2] + "</a>";
   }).join("");

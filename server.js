@@ -14,6 +14,7 @@ import {
   loadDb,
   generateId,
   getUserById,
+  getDb,
   getUserByEmail,
   getUserByStripeCustomerId,
   getUserByReferralCode,
@@ -76,6 +77,7 @@ import { registerProgramRoutes } from "./lib/program.js";
 import { registerTodayRoutes } from "./lib/today.js";
 import { registerV2Routes } from "./lib/v2.js";
 import { registerInviteRoutes } from "./lib/invite.js";
+import { registerTogetherRoutes } from "./lib/together.js";
 import webpush from "web-push";
 
 dotenv.config();
@@ -2961,6 +2963,17 @@ registerV2Routes(app, {
   computeCheckinStreak,
   todayKey,
   listExperiments: listExperimentsForUser,
+});
+
+registerTogetherRoutes(app, {
+  jwt,
+  JWT_SECRET,
+  getDb,
+  getUserById,
+  openai,
+  model: STANDARD_MODEL,
+  generateId,
+  track,
 });
 
 registerInviteRoutes(app, {
