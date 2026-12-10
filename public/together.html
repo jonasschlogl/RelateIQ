@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/app-nav.css?v=2" />
   <link rel="stylesheet" href="css/v2.css?v=2" />
-  <link rel="stylesheet" href="css/together.css?v=3" />
+  <link rel="stylesheet" href="css/together.css?v=5" />
 </head>
 <body class="v2" id="tg-body">
   <script src="js/app-nav.js?v=5"></script>
@@ -35,7 +35,7 @@
     <ol class="tg-how">
       <li><b>1</b><span>One person speaks, the other listens.</span></li>
       <li><b>2</b><span>Then you say it back, in your own words.</span></li>
-      <li><b>3</b><span>You finish with one small, fair step.</span></li>
+      <li><b>3</b><span>You agree on one small, fair step. You decide when it is over.</span></li>
     </ol>
     <div class="tg-row"><button type="button" class="v2-btn" id="tg-start">Start a talk</button></div>
     <div class="v2-error v2-hidden" id="tg-home-error" role="alert"></div>
@@ -79,8 +79,14 @@
     <ol class="tg-how">
       <li><b>1</b><span>One person speaks, the other listens.</span></li>
       <li><b>2</b><span>Then you say it back, in your own words.</span></li>
-      <li><b>3</b><span>You finish with one small, fair step.</span></li>
+      <li><b>3</b><span>You agree on one small, fair step. You decide when it is over.</span></li>
     </ol>
+    <div class="v2-card tg-prep">
+      <p class="v2-kicker">Optional &middot; only you see this</p>
+      <p class="v2-small">While you wait: what do you want to say, and what do you need? Writing it down first often makes the talk calmer.</p>
+      <textarea class="v2-field" id="tg-prep-wait" rows="3" maxlength="1000" placeholder="What I want to say, and what I need"></textarea>
+      <div class="tg-row"><button type="button" class="tg-sbtn" id="tg-prep-save">Save my note</button></div>
+    </div>
     <div class="tg-waiting"><span class="v2-spin"></span><span id="tg-wait-note">Waiting for your partner&hellip;</span></div>
     <button type="button" class="tg-link-btn" id="tg-wait-delete">Delete this invitation</button>
   </main>
@@ -94,9 +100,11 @@
     <ol class="tg-how">
       <li><b>1</b><span>One person speaks, the other listens.</span></li>
       <li><b>2</b><span>Then you say it back, in your own words.</span></li>
-      <li><b>3</b><span>You finish with one small, fair step.</span></li>
+      <li><b>3</b><span>You agree on one small, fair step. You decide when it is over.</span></li>
     </ol>
 
+    <label class="tg-prep-label" for="tg-jprep">Optional &middot; only you see this</label>
+    <textarea class="v2-field" id="tg-jprep" rows="3" maxlength="1000" placeholder="What do you want to say, and what do you need? Write it down first."></textarea>
     <div class="tg-acks">
       <label class="tg-ack"><input type="checkbox" id="tg-jack1" /><span>I want to talk about this, and I do not feel afraid of the other person.</span></label>
       <label class="tg-ack"><input type="checkbox" id="tg-jack2" /><span>I understand this is an AI mediator, not therapy, and not for emergencies. <a href="help.html">Get help now</a></span></label>
@@ -128,19 +136,28 @@
     <div class="tg-banner v2-hidden" id="tg-banner"></div>
     <div class="tg-thread" id="tg-thread" aria-live="polite"></div>
     <div class="tg-summary v2-hidden" id="tg-summary"></div>
+    <div class="tg-follow v2-hidden" id="tg-follow"></div>
     <footer class="tg-composer" id="tg-composer">
+      <button type="button" class="tg-link-btn tg-note-toggle" id="tg-note-toggle">Your private note</button>
+      <div class="tg-note v2-hidden" id="tg-note-panel">
+        <textarea class="v2-field" id="tg-note-text" rows="3" maxlength="1000" placeholder="Only you see this. What do you want to say, and what do you need?"></textarea>
+        <div class="tg-row"><button type="button" class="tg-sbtn" id="tg-note-save">Save</button><span class="tg-saved" id="tg-note-saved"></span></div>
+        <p class="v2-small">The mediator uses your note to understand you, but never repeats it to your partner.</p>
+      </div>
       <p class="tg-hint" id="tg-hint"></p>
       <div class="v2-error v2-hidden" id="tg-room-error" role="alert"></div>
       <div class="tg-chips v2-hidden" id="tg-chips"></div>
+      <div class="tg-tools"><button type="button" class="tg-soft v2-hidden" id="tg-soften">Make it softer</button></div>
       <form class="tg-form" id="tg-form" autocomplete="off">
         <textarea class="v2-field" id="tg-say" rows="1" maxlength="1500" placeholder="Say what is going on for you"></textarea>
         <button type="submit" class="tg-send" id="tg-send" aria-label="Send"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       </form>
       <button type="button" class="v2-btn tg-done" id="tg-done" disabled>I'm done, let the mediator answer</button>
+      <button type="button" class="tg-link-btn tg-finish v2-hidden" id="tg-finish">We both feel finished: end the talk and get a summary</button>
     </footer>
   </main>
 
   <script src="js/shared.js?v=28"></script>
-  <script src="js/together.js?v=3"></script>
+  <script src="js/together.js?v=5"></script>
 </body>
 </html>

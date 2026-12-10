@@ -12,7 +12,8 @@
     3: ["What I heard is…", "It sounds like you feel…", "What matters to you is…"],
     4: ["Could we try…", "This week, I would like…", "It would help me if…"],
     5: ["I can…", "What worries me is…", "I could do … if…"],
-    6: ["It would feel fair if…", "That lands as…", "What I can agree to is…"]
+    6: ["It would feel fair if…", "That lands as…", "What I can agree to is…"],
+    7: ["I agree with…", "What is still open for me is…", "I would like to add…", "I think we are ready to…"]
   };
 
   var IDEAS = [
@@ -39,9 +40,14 @@
     if (join) return openJoin(join);
     var id = params.get("t");
     if (id) return openRoom(id);
-    if (params.get("new") === "1") return show("new");
+    if (params.get("new") === "1") return showNew();
     loadHome();
   });
+  function showNew() {
+    show("new");
+    var tp = params.get("topic");
+    if (tp && !$("tg-topic").value) { $("tg-topic").value = tp.slice(0, 300); $("tg-topic").dispatchEvent(new Event("input", { bubbles: true })); }
+  }
 
   function show(which) {
     ["guest", "home", "new", "wait", "join", "room"].forEach(function (v) {
@@ -71,7 +77,7 @@
     params = new URLSearchParams(location.search);
     if (params.get("join")) return openJoin(params.get("join"));
     if (params.get("t")) return openRoom(params.get("t"));
-    if (params.get("new") === "1") return show("new");
+    if (params.get("new") === "1") return showNew();
     loadHome();
   }
 
@@ -112,8 +118,31 @@
     $("tg-say").addEventListener("keydown", function (e) {
       if (e.key === "Enter" && !e.shiftKey && !e.isComposing && !("ontouchstart" in window)) { e.preventDefault(); sendSay(); }
     });
-    $("tg-say").addEventListener("input", function () { renderControls(); sendTyping(); });
+    $("tg-say").addEventListener("input", function () {
+      if (S.softNew != null && $("tg-say").value !== S.softNew) { S.softNew = null; S.softOrig = null; }
+      renderControls(); sendTyping();
+    });
     $("tg-done").addEventListener("click", sendDone);
+    $("tg-soften").addEventListener("click", soften);
+    $("tg-prep-save").addEventListener("click", function () {
+      if (!S.talk) return;
+      var btn = $("tg-prep-save"); btn.disabled = true;
+      api("/" + encodeURIComponent(S.talk.id) + "/prep", "POST", { text: $("tg-prep-wait").value.trim() }).then(function (x) {
+        btn.disabled = false; btn.textContent = x.ok ? "Saved" : "Try again";
+        setTimeout(function () { btn.textContent = "Save my note"; }, 1800);
+      }).catch(function () { btn.disabled = false; });
+    });
+    $("tg-note-toggle").addEventListener("click", function () {
+      var panel = $("tg-note-panel"); var open = panel.classList.toggle("v2-hidden") === false;
+      if (open && S.talk) { $("tg-note-text").value = S.talk.myPrep || ""; $("tg-note-text").focus(); }
+    });
+    $("tg-note-save").addEventListener("click", function () {
+      if (!S.talk) return;
+      var txt = $("tg-note-text").value.trim();
+      api("/" + encodeURIComponent(S.talk.id) + "/prep", "POST", { text: txt }).then(function (x) {
+        if (x.ok) { S.talk.myPrep = txt; $("tg-note-saved").textContent = "Saved"; setTimeout(function () { $("tg-note-saved").textContent = ""; }, 1800); }
+      });
+    });
     $("tg-menu-btn").addEventListener("click", function (e) {
       e.stopPropagation();
       var open = $("tg-menu").classList.toggle("v2-hidden") === false;
@@ -122,9 +151,11 @@
     document.addEventListener("click", function () { $("tg-menu").classList.add("v2-hidden"); });
     $("tg-pause").addEventListener("click", function () { act("pause"); });
     $("tg-resume").addEventListener("click", function () { act("resume"); });
-    $("tg-end").addEventListener("click", function () {
+    var endTalk = function () {
       showAppConfirm("End the talk and get a summary?", { confirmLabel: "End", cancelLabel: "Keep talking" }).then(function (ok) { if (ok) act("end"); });
-    });
+    };
+    $("tg-end").addEventListener("click", endTalk);
+    $("tg-finish").addEventListener("click", endTalk);
   }
 
   // ---- home ----
@@ -138,7 +169,7 @@
       talks.forEach(function (t) {
         var a = document.createElement("a");
         a.className = "tg-item"; a.href = "together.html?t=" + encodeURIComponent(t.id);
-        var label = t.status === "waiting" ? "Waiting for your partner" : t.status === "closed" ? (t.hasSummary ? "Finished, with a summary" : "Finished") : t.status === "paused" ? "Paused" : t.myTurn ? "Your turn" : "In progress";
+        var label = t.needsCheck ? "How did it go? Check in" : t.status === "waiting" ? "Waiting for your partner" : t.status === "closed" ? (t.hasSummary ? "Finished, with a summary" : "Finished") : t.status === "paused" ? "Paused" : t.myTurn ? "Your turn" : "In progress";
         a.innerHTML = '<div class="tg-grow"><b></b><small></small></div>';
         a.querySelector("b").textContent = t.topic;
         a.querySelector("small").textContent = (t.other ? "With " + t.other.name + " · " : "") + label;
@@ -176,7 +207,7 @@
   }
   function doJoin() {
     err("tg-join-error", ""); $("tg-join-btn").disabled = true;
-    api("/join/" + encodeURIComponent(joinCode), "POST", { ack: true }).then(function (x) {
+    api("/join/" + encodeURIComponent(joinCode), "POST", { ack: true, prep: $("tg-jprep").value.trim() }).then(function (x) {
       if (!x.ok) { $("tg-join-btn").disabled = false; err("tg-join-error", x.d.error || "Couldn't join."); return; }
       history.replaceState({}, "", "together.html?t=" + encodeURIComponent(x.d.id));
       openRoom(x.d.id);
@@ -379,10 +410,11 @@
     var bar = $("tg-steps");
     if (bar.children.length !== t.steps.length) { bar.innerHTML = ""; t.steps.forEach(function () { bar.appendChild(document.createElement("i")); }); }
     t.steps.forEach(function (s, i) { bar.children[i].className = i < t.step ? "done" : i === t.step ? "cur" : ""; });
-    var cur = t.steps[t.step];
     var lab = $("tg-step-label"); lab.innerHTML = "";
-    var b = document.createElement("b"); b.textContent = "Step " + (t.step + 1) + " of " + t.steps.length;
-    lab.appendChild(b); lab.appendChild(document.createTextNode(" · " + (cur ? cur.title : "")));
+    var b = document.createElement("b");
+    if (t.openPhase) { b.textContent = "Open talk"; lab.appendChild(b); lab.appendChild(document.createTextNode(" · keep going as long as you like, end it when you both feel finished")); return; }
+    b.textContent = "Step " + (t.step + 1) + " of " + t.steps.length;
+    lab.appendChild(b); lab.appendChild(document.createTextNode(" · " + t.curTitle));
   }
 
   function renderRoom() {
@@ -448,7 +480,69 @@
         sum.appendChild(row);
       }
     } else { sum.classList.add("v2-hidden"); delete sum.dataset.done; $("tg-room").classList.remove("closed"); }
+    renderFollow(t);
     renderControls();
+  }
+
+  var CHECK_LABELS = { worked: "It worked", partly: "Partly", notyet: "Not yet" };
+  function renderFollow(t) {
+    var el = $("tg-follow");
+    if (t.status !== "closed" || !t.followupAt) { el.classList.add("v2-hidden"); el.dataset.key = ""; return; }
+    var key = [t.checkDue, t.myCheck, t.otherCheck].join("|");
+    if (el.dataset.key === key) return;
+    el.dataset.key = key; el.innerHTML = ""; el.classList.remove("v2-hidden");
+    var other = t.other ? t.other.name : "your partner";
+    var card = document.createElement("div"); card.className = "v2-card cr";
+    var h = document.createElement("h3"); var p = document.createElement("p");
+    if (!t.checkDue) {
+      h.textContent = "We will check in";
+      p.textContent = "In a few days you both get a short question: how is the agreement going? That is when it usually shows what needs adjusting.";
+      card.appendChild(h); card.appendChild(p);
+    } else if (!t.myCheck) {
+      h.textContent = "How did it go?";
+      p.textContent = "Did you try what you agreed?";
+      card.appendChild(h); card.appendChild(p);
+      var row = document.createElement("div"); row.className = "tg-share";
+      Object.keys(CHECK_LABELS).forEach(function (k) {
+        var b = document.createElement("button"); b.type = "button"; b.className = "tg-sbtn"; b.textContent = CHECK_LABELS[k];
+        b.addEventListener("click", function () {
+          api("/" + encodeURIComponent(t.id) + "/check", "POST", { value: k }).then(function (x) { if (x.ok) { clearTimeout(S.timer); poll(false); } });
+        });
+        row.appendChild(b);
+      });
+      card.appendChild(row);
+    } else {
+      h.textContent = "Your check-in";
+      p.textContent = "You said: " + CHECK_LABELS[t.myCheck] + ". " + (t.otherCheck ? other + " said: " + CHECK_LABELS[t.otherCheck] + "." : "Waiting for " + other + " to answer.");
+      card.appendChild(h); card.appendChild(p);
+    }
+    if (t.checkDue && t.summary) {
+      var again = document.createElement("a"); again.className = "v2-btn"; again.style.marginTop = "6px";
+      var topic = "Follow-up on our agreement: " + (t.summary.agreement || t.summary.nextStep || "");
+      again.href = "together.html?new=1&topic=" + encodeURIComponent(topic.slice(0, 280));
+      again.textContent = "Talk about it again";
+      again.addEventListener("click", function (e) { e.preventDefault(); go(again.getAttribute("href")); });
+      card.appendChild(again);
+    }
+    el.appendChild(card);
+  }
+
+  function soften() {
+    var t = S.talk; var say = $("tg-say");
+    if (!t) return;
+    if (S.softNew != null && S.softOrig != null && say.value === S.softNew) {
+      say.value = S.softOrig; S.softNew = null; S.softOrig = null;
+      say.dispatchEvent(new Event("input", { bubbles: true })); return;
+    }
+    var orig = say.value.trim(); if (orig.length < 8) return;
+    var btn = $("tg-soften"); btn.disabled = true; btn.textContent = "Rewriting…"; err("tg-room-error", "");
+    api("/" + encodeURIComponent(t.id) + "/soften", "POST", { text: orig }).then(function (x) {
+      btn.disabled = false;
+      if (!x.ok) { err("tg-room-error", x.d.error || "Couldn't rewrite that."); renderControls(); return; }
+      S.softOrig = orig; S.softNew = x.d.text;
+      say.value = x.d.text; say.dispatchEvent(new Event("input", { bubbles: true }));
+      renderControls();
+    }).catch(function () { btn.disabled = false; err("tg-room-error", "Couldn't connect. Try again."); renderControls(); });
   }
 
   function renderChips(show) {
@@ -480,7 +574,7 @@
     var other = t.other ? t.other.name : "your partner";
     if (t.status === "closed") { comp.classList.add("off"); hint.textContent = ""; renderChips(false); return; }
     if (t.status === "paused") { hint.textContent = "Paused."; $("tg-say").disabled = true; $("tg-send").disabled = true; $("tg-done").disabled = true; renderChips(false); return; }
-    var cur = t.steps && t.steps[t.step];
+    var cur = { title: t.curTitle, hint: t.curHint };
     if (t.aiBusy) hint.textContent = "The mediator is answering. One moment.";
     else if (t.myTurn) hint.textContent = (cur ? cur.hint + " " : "") + "Press the button when you are finished.";
     else hint.textContent = (cur ? cur.title + ". " : "") + "Read along while " + other + " writes. Your turn comes next.";
@@ -490,7 +584,11 @@
     $("tg-send").disabled = !can || !say.value.trim();
     var spoke = S.spoke === true;
     $("tg-done").disabled = !(can && spoke);
-    $("tg-done").textContent = t.step >= (t.steps ? t.steps.length : 7) - 1 ? "I'm done, close the talk" : "I'm done, let the mediator answer";
+    $("tg-finish").classList.toggle("v2-hidden", !(t.openPhase && t.status === "active"));
+    var sb = $("tg-soften"); var val = say.value.trim();
+    var undo = S.softNew != null && say.value === S.softNew;
+    sb.classList.toggle("v2-hidden", !(can && (undo || val.length >= 12)));
+    if (!sb.disabled) sb.textContent = undo ? "Undo, keep my own words" : "Make it softer";
     renderChips(can);
   }
 
