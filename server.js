@@ -247,7 +247,15 @@ app.use((req, res, next) => {
   next();
 });
 // Gzip text responses (HTML, CSS, JS, SVG, JSON): the app shipped ~250 kB of uncompressed assets per page.
-app.use(compression());
+app.use(
+  compression({
+    // Streamed chat replies (SSE) must not be buffered by gzip.
+    filter: (req, res) => {
+      if (String(res.getHeader("Content-Type") || "").includes("text/event-stream")) return false;
+      return compression.filter(req, res);
+    },
+  })
+);
 app.use(express.json({ limit: "25mb" }));
 // The public website (relationshipaiadvice.com) is the landing page now, so the
 // app's own root goes straight to the login page. login.html forwards people who
@@ -5101,7 +5109,9 @@ app.post("/api/conversations", authMiddleware, async (req, res) => {
   } else {
     // Fully automatic, same fail-open shape as the partner learning above —
     // see updateRelationshipMemoryIfStale for the staleness/cooldown logic.
-    await ensureMemoryFresh(req.user.id);
+    // Not awaited: refreshing the memory can take seconds and the person
+    // should be able to start typing at once. It finishes in the background.
+    ensureMemoryFresh(req.user.id).catch(() => {});
   }
 
   // Snapshotted at conversation-start time, same as partnerName/partnerTraits/
@@ -5235,6 +5245,12 @@ app.delete("/api/conversations/:id", authMiddleware, (req, res) => {
 
 app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => {
   const { message, attachments: rawAttachments, quality: wantedQuality } = req.body || {};
+  const wantStream = !!(req.body && req.body.stream === true);
+  const sse = (obj) => {
+    try {
+      res.write("data: " + JSON.stringify(obj) + "\n\n");
+    } catch (_) {}
+  };
   const text = message ? String(message).trim() : "";
   const hasText = text.length > 0;
   const hasAttachments = Array.isArray(rawAttachments) && rawAttachments.length > 0;
@@ -5405,55 +5421,88 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
     // every follow-up turn.
     const latestContent = buildModelContent(text, savedAttachments);
 
-    const [completion, generatedTitle] = await Promise.all([
-      openai.chat.completions.create({
-        model: chatModel,
-        messages: [{ role: "system", content: systemPrompt }, ...priorHistory, { role: "user", content: latestContent }],
-        temperature: isPractice ? 0.95 : 0.8,
-        // reasoning_effort removed in the RelateIQ42 rollback (see the
-        // STANDARD_MODEL/PREMIUM_MODEL comment above) — gpt-4o doesn't
-        // support this parameter at all, and sending it errors the whole
-        // call, not just downgrades gracefully. Re-add once the models that
-        // actually support it are confirmed working on Jonas's account.
-      }),
-      // Runs alongside the main reply, not after it, so titling the first
-      // message doesn't add extra latency — see the comment above
-      // generateConversationTitle. Only fired on the first message (and,
-      // for Practice, only when there's no scenario title already); every
-      // other message resolves this to null instantly, no extra API call.
-      needsGeneratedTitle
-        ? (isPractice ? generatePracticeTopic(firstMessageText) : generateConversationTitle(firstMessageText)).catch((err) => {
-            console.error("Conversation title generation error:", err.message);
-            return ""; // fail open — falls back to the truncation-based title below
-          })
-        : Promise.resolve(null),
-    ]);
+    const chatMessages = [{ role: "system", content: systemPrompt }, ...priorHistory, { role: "user", content: latestContent }];
+    const titlePromise = needsGeneratedTitle
+      ? (isPractice ? generatePracticeTopic(firstMessageText) : generateConversationTitle(firstMessageText)).catch((err) => {
+          console.error("Conversation title generation error:", err.message);
+          return ""; // fail open — falls back to the truncation-based title below
+        })
+      : Promise.resolve(null);
 
-    let rawReply = completion.choices[0]?.message?.content?.trim() || "Sorry, I can't respond right now. Please try again.";
-    // Coach Chat only: one rewrite when the draft slipped into stock chatbot
-    // phrasing. Fails open (the original draft is kept) so it can never break a reply.
-    if (!isPractice && rawReply) {
-      const stock = findStockPhrase(rawReply);
-      if (stock) {
-        try {
-          const redo = await openai.chat.completions.create({
-            model: chatModel,
-            messages: [
-              { role: "system", content: systemPrompt },
-              ...priorHistory,
-              { role: "user", content: latestContent },
-              { role: "assistant", content: rawReply },
-              {
-                role: "user",
-                content: `Your draft above reads like a generic chatbot (it contains: "${stock}"). Rewrite it from scratch as a skilled, warm, fair relationship therapist would answer in a chat: show you caught the specific thing I wrote, give your honest read of what is going on between me and my partner including my own part in it, give one or two concrete steps (with exact wording when I need words), and stop. No empty sympathy, no "it seems", no offer of help, no question about how I feel about your idea. Keep the same language. Write only the new reply.`,
-              },
-            ],
-            temperature: 0.7,
-          });
-          const better = redo.choices[0]?.message?.content?.trim();
-          if (better && !findStockPhrase(better)) rawReply = better;
-        } catch (err) {
-          console.error("Coach rewrite pass error:", err.message);
+    let rawReply;
+    let generatedTitle;
+    if (wantStream) {
+      // Streamed: the first words reach the screen in a moment instead of
+      // after the whole answer is written. The stock-phrase rewrite pass is
+      // skipped here (it would double the wait).
+      const stream = await openai.chat.completions.create({
+        model: chatModel,
+        messages: chatMessages,
+        temperature: isPractice ? 0.95 : 0.8,
+        stream: true,
+      });
+      res.status(200);
+      res.setHeader("Content-Type", "text/event-stream; charset=utf-8");
+      res.setHeader("Cache-Control", "no-cache, no-transform");
+      res.setHeader("X-Accel-Buffering", "no");
+      res.setHeader("Connection", "keep-alive");
+      if (typeof res.flushHeaders === "function") res.flushHeaders();
+      sse({ start: true });
+      let acc = "";
+      let sent = 0;
+      for await (const chunk of stream) {
+        const d = chunk.choices && chunk.choices[0] && chunk.choices[0].delta && chunk.choices[0].delta.content;
+        if (!d) continue;
+        acc += d;
+        // Never show a [[try: ...]] tag: stop emitting at the first "[[" (or
+        // a trailing "[" that may turn into one).
+        let safeEnd = acc.indexOf("[[");
+        if (safeEnd === -1) safeEnd = acc.endsWith("[") ? acc.length - 1 : acc.length;
+        if (safeEnd > sent) {
+          sse({ delta: acc.slice(sent, safeEnd) });
+          sent = safeEnd;
+        }
+      }
+      rawReply = acc.trim() || "Sorry, I can't respond right now. Please try again.";
+      generatedTitle = await titlePromise;
+    } else {
+      const [completion, titleResult] = await Promise.all([
+        openai.chat.completions.create({
+          model: chatModel,
+          messages: chatMessages,
+          temperature: isPractice ? 0.95 : 0.8,
+          // reasoning_effort removed in the RelateIQ42 rollback (see the
+          // STANDARD_MODEL/PREMIUM_MODEL comment above) — gpt-4o doesn't
+          // support this parameter at all, and sending it errors the whole
+          // call, not just downgrades gracefully.
+        }),
+        titlePromise,
+      ]);
+      generatedTitle = titleResult;
+      rawReply = completion.choices[0]?.message?.content?.trim() || "Sorry, I can't respond right now. Please try again.";
+      // Coach Chat only: one rewrite when the draft slipped into stock chatbot
+      // phrasing. Fails open (the original draft is kept) so it can never break a reply.
+      if (!isPractice && rawReply) {
+        const stock = findStockPhrase(rawReply);
+        if (stock) {
+          try {
+            const redo = await openai.chat.completions.create({
+              model: chatModel,
+              messages: [
+                ...chatMessages,
+                { role: "assistant", content: rawReply },
+                {
+                  role: "user",
+                  content: `Your draft above reads like a generic chatbot (it contains: "${stock}"). Rewrite it from scratch as a skilled, warm, fair relationship therapist would answer in a chat: show you caught the specific thing I wrote, give your honest read of what is going on between me and my partner including my own part in it, give one or two concrete steps (with exact wording when I need words), and stop. No empty sympathy, no "it seems", no offer of help, no question about how I feel about your idea. Keep the same language. Write only the new reply.`,
+                },
+              ],
+              temperature: 0.7,
+            });
+            const better = redo.choices[0]?.message?.content?.trim();
+            if (better && !findStockPhrase(better)) rawReply = better;
+          } catch (err) {
+            console.error("Coach rewrite pass error:", err.message);
+          }
         }
       }
     }
@@ -5498,7 +5547,7 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
     if (!isPractice) scheduleMemoryUpdate(req.user.id);
 
     const practiceUserCount = freePractice ? (conv.messages || []).filter((m) => m.role === "user").length + 1 : null;
-    res.json({
+    const payload = {
       // Which model actually answered ("advanced" can fall back to "fast"
       // once the monthly strong-model budget is used up) + the fresh meter.
       quality: chatModel === PREMIUM_MODEL ? "advanced" : "fast",
@@ -5516,7 +5565,13 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
       partnerName: conv.partnerName,
       attachments: savedAttachments.map(stripInternalFields).map((a) => (a.url ? { ...a, url: signAttachmentUrl(a.url) } : a)),
       usage: user.usage,
-    });
+    };
+    if (wantStream && res.headersSent) {
+      sse({ done: true, ...payload });
+      res.end();
+    } else {
+      res.json(payload);
+    }
   } catch (err) {
     console.error("OpenAI error:", err.message);
     // The user's message was durably saved above, before the AI call — roll
@@ -5526,7 +5581,12 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
     // was sent, instead of leaving a half-saved message with no reply that
     // would reappear, orphaned, on the next reload).
     removeLastMessageIfMatch(conv.id, userMessage.id);
-    res.status(500).json({ error: "Couldn't get a response from the AI. Please try again." });
+    if (res.headersSent) {
+      sse({ error: "Couldn't get a response from the AI. Please try again." });
+      res.end();
+    } else {
+      res.status(500).json({ error: "Couldn't get a response from the AI. Please try again." });
+    }
   }
 });
 

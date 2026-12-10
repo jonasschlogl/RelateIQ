@@ -312,7 +312,7 @@ function showComposer(visible) {
 // model while the plan's monthly advanced budget lasts. The server enforces
 // the same rules (see canChooseAdvanced / chatModelFor in server.js).
 // ---------------------------------------------------------------------------
-let currentQuality = "advanced"; // the user's pick for the chat on screen
+let currentQuality = "fast"; // the user's pick for the chat on screen
 
 function canChooseAdvancedHere() {
   const u = getUser();
@@ -2002,7 +2002,7 @@ async function startNewChat(mode) {
     currentConvHasUserMessage = false;
     updateExportButtonVisibility();
     setActiveTab("coach");
-    currentQuality = "advanced";
+    currentQuality = "fast";
     showPartnerBanner(false);
     showComposer(true);
     renderCoachTagBar();
@@ -2127,7 +2127,7 @@ async function openConversation(id, preloadedConv) {
     currentConvHasUserMessage = (conv.messages || []).some((m) => m.role === "user");
     updateExportButtonVisibility();
     setActiveTab(currentConvCtx.mode);
-    currentQuality = conv.quality === "fast" ? "fast" : "advanced";
+    currentQuality = conv.quality === "advanced" ? "advanced" : "fast";
     showComposer(true);
     updatePracticeCap(conv.practiceCap || null);
     showPartnerBanner(currentConvCtx.mode === "practice", currentConvCtx.partnerName, currentConvCtx.scenario, {
@@ -2961,9 +2961,55 @@ async function sendMessage() {
   try {
     const res = await authFetch(`/api/conversations/${encodeURIComponent(currentConversationId)}/messages`, {
       method: "POST",
-      body: JSON.stringify({ message, attachments: attachmentsForUpload, editMessageId, quality: effectiveQuality() }),
+      body: JSON.stringify({ message, attachments: attachmentsForUpload, editMessageId, quality: effectiveQuality(), stream: true }),
     });
-    const data = await safeJson(res);
+    let data;
+    let streamed = false;
+    const isStream = res.ok && /text\/event-stream/i.test(res.headers.get("content-type") || "") && res.body && res.body.getReader;
+    if (isStream) {
+      // Words appear as they are written instead of after the whole answer.
+      data = {};
+      const reader = res.body.getReader();
+      const decoder = new TextDecoder();
+      let buf = "";
+      let shown = "";
+      const textEl = thinkingBubble.querySelector(".msg-text");
+      const chatDiv = document.getElementById("chat");
+      const handle = (evt) => {
+        if (evt.delta) {
+          shown += evt.delta;
+          if (!streamed) {
+            streamed = true;
+            thinkingBubble.classList.remove("is-thinking");
+            thinkingBubble.removeAttribute("aria-label");
+          }
+          if (textEl) textEl.innerText = softenDashes(shown.replace(/^\s+/, ""));
+          const nearBottom = chatDiv.scrollHeight - chatDiv.scrollTop - chatDiv.clientHeight < 160;
+          if (nearBottom) chatDiv.scrollTop = chatDiv.scrollHeight;
+        } else if (evt.done) {
+          data = evt;
+        } else if (evt.error) {
+          data = { error: evt.error };
+        }
+      };
+      for (;;) {
+        const { value, done } = await reader.read();
+        if (done) break;
+        buf += decoder.decode(value, { stream: true });
+        let idx;
+        while ((idx = buf.indexOf("\n\n")) !== -1) {
+          const chunk = buf.slice(0, idx);
+          buf = buf.slice(idx + 2);
+          const line = chunk.split("\n").find((l) => l.startsWith("data:"));
+          if (!line) continue;
+          try {
+            handle(JSON.parse(line.slice(5).trim()));
+          } catch (_) {}
+        }
+      }
+    } else {
+      data = await safeJson(res);
+    }
 
     if (!res.ok || !data.reply) {
       rollBackFailedSend();
@@ -3001,7 +3047,8 @@ async function sendMessage() {
     }
 
     thinkingBubble.closest(".message-row")?.remove();
-    appendMessage("assistant", data.reply, true, currentConvCtx, undefined, data.messageId, null, data.suggestion);
+    // Already shown word by word when streamed, so no second typing effect.
+    appendMessage("assistant", data.reply, !streamed, currentConvCtx, undefined, data.messageId, null, data.suggestion);
     refreshEditAffordance();
 
     if (data.usage) {
