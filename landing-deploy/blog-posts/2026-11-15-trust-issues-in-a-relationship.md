@@ -81,7 +81,7 @@ Before working on the loop, it helps to know whether your doubt is about this re
 
 If your partner is mostly reliable and you've felt this way before, the work is likely internal, often related to anxious [attachment](/blog/how-attachment-styles-work-in-relationships/) or [relationship anxiety](/blog/relationship-anxiety/). If your partner has been repeatedly unreliable or dishonest, your distrust may be accurate information, not an issue to "fix" in yourself.
 
-This check is the part I'd spend the most time on. So much of the advice about trust assumes the problem is the current partner. Often it's an old one.
+This check is the part I'd spend the most time on. So much of the advice about trust assumes the problem is the current partner. Often it's an old one. (If you're the partner on the other side of this, see [my boyfriend has trust issues from a previous relationship](/blog/my-boyfriend-has-trust-issues-from-a-previous-relationship/).)
 
 :::tool coach
 About to ask for reassurance again? Talk it through first

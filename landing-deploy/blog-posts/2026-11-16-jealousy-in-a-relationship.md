@@ -117,7 +117,7 @@ For example: "When you're going to be out late, a quick text would really help m
 
 ## If your partner is the jealous one
 
-Be patient with the feeling and firm about the behavior. You can reassure without giving up your privacy or friendships.
+Be patient with the feeling and firm about the behavior. You can reassure without giving up your privacy or friendships. If his jealousy comes from being hurt before, our guide on [when your boyfriend has trust issues from a previous relationship](/blog/my-boyfriend-has-trust-issues-from-a-previous-relationship/) shows where reassurance should stop.
 
 One way to put it: "I understand you feel worried, and I want to help. I'm also not okay with you going through my phone. Can we talk about what would actually help you feel safer?"
 

@@ -5,7 +5,7 @@ Pick the next article from the top of this list unless something better shows up
 ## New articles (narrow variants with existing impressions or clear demand)
 - [ ] how to apologize to your wife / husband (GSC: "how to apologize to your husband" pos 47, "how to.apologize to your wife" pos 49; existing general post at 64)
 - [ ] how to explain relationship anxiety to your partner (GSC pos 70 via relationship-anxiety post)
-- [ ] my boyfriend has trust issues from a previous relationship (GSC pos 52)
+- [x] my boyfriend has trust issues from a previous relationship (GSC pos 52) - done 2026-12-10, my-boyfriend-has-trust-issues-from-a-previous-relationship
 - [ ] signs your husband is losing interest (GSC pos 63; existing post is gender-neutral)
 - [ ] my wife is always angry at me (men's view, married)
 - [ ] my husband doesn't help with anything (married, links to mental load)
