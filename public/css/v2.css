@@ -68,3 +68,5 @@ body.v2.v2-dark { background: var(--cocoa); color: var(--cream); }
 .v2-spin { width: 22px; height: 22px; border-radius: 50%; border: 3px solid rgba(59, 34, 24, .2); border-top-color: var(--cocoa); animation: v2spin .8s linear infinite; }
 @keyframes v2spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .v2-spin { animation-duration: 2s; } }
+
+textarea.v2-field { resize: none; overflow: hidden; }

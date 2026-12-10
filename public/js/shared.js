@@ -605,6 +605,7 @@ async function safeJson(res) {
 // traits when opening the edit form) can call it again to match.
 function autoGrowTextarea(el, maxHeight = 240) {
   if (!el) return () => {};
+  el.dataset.autogrow = "1"; // the global grower below leaves this one alone
   function resize() {
     el.style.height = "auto";
     const next = Math.min(el.scrollHeight, maxHeight);
@@ -709,3 +710,49 @@ document.addEventListener("DOMContentLoaded", () => {
     nav.scrollLeft = Math.max(0, cur.offsetLeft - (nav.clientWidth - cur.offsetWidth) / 2);
   }
 });
+
+
+// Every multi-line text box grows with what is typed, so the whole message or text
+// is always visible (up to 60% of the screen, then it scrolls). Boxes that already use
+// autoGrowTextarea() above, or carry data-no-grow, are left alone.
+(function () {
+  function fit(el) {
+    if (!el || el.dataset.autogrow || el.dataset.noGrow !== undefined) return;
+    if (!el.offsetParent) return; // hidden boxes report 0; they are fitted again on focus
+    var max = el.dataset.growUnlimited !== undefined ? 100000 : Math.round(window.innerHeight * 0.6);
+    el.style.height = "auto";
+    var extra = el.offsetHeight - el.clientHeight;
+    var want = el.scrollHeight + extra;
+    el.style.height = Math.min(want, max) + "px";
+    el.style.overflowY = want > max ? "auto" : "hidden";
+  }
+  function all() { document.querySelectorAll("textarea").forEach(fit); }
+  document.addEventListener("input", function (e) { if (e.target && e.target.tagName === "TEXTAREA") fit(e.target); });
+  document.addEventListener("focusin", function (e) { if (e.target && e.target.tagName === "TEXTAREA") fit(e.target); });
+  window.addEventListener("resize", all);
+  var d = Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, "value");
+  if (d && d.set) {
+    Object.defineProperty(HTMLTextAreaElement.prototype, "value", {
+      configurable: true,
+      get: d.get,
+      set: function (v) { d.set.call(this, v); var t = this; requestAnimationFrame(function () { fit(t); }); }
+    });
+  }
+  function start() {
+    all();
+    if (window.MutationObserver) {
+      new MutationObserver(function (muts) {
+        muts.forEach(function (m) {
+          m.addedNodes.forEach(function (n) {
+            if (n.nodeType !== 1) return;
+            if (n.tagName === "TEXTAREA") fit(n);
+            else if (n.querySelectorAll) n.querySelectorAll("textarea").forEach(fit);
+          });
+          if (m.type === "attributes" && m.target.tagName === "TEXTAREA") fit(m.target);
+          else if (m.type === "attributes" && m.target.querySelectorAll) m.target.querySelectorAll("textarea").forEach(fit);
+        });
+      }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["class", "hidden"] });
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+})();

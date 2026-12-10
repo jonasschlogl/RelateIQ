@@ -10,8 +10,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/app-nav.css?v=2" />
-  <link rel="stylesheet" href="css/v2.css?v=1" />
-  <link rel="stylesheet" href="css/practice.css?v=1" />
+  <link rel="stylesheet" href="css/v2.css?v=2" />
+  <link rel="stylesheet" href="css/practice.css?v=2" />
 </head>
 <body class="v2" id="pr-body">
   <script src="js/app-nav.js?v=4"></script>
@@ -76,7 +76,7 @@
     <div class="v2-error v2-hidden" id="pr-call-error" role="alert"></div>
     <form class="pr-compose" id="pr-compose" autocomplete="off">
       <button type="button" class="pr-mic" id="pr-mic" aria-label="Speak"><svg class="v2-ico" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></button>
-      <input id="pr-input" placeholder="Or type what you'd say" maxlength="1500" />
+      <textarea id="pr-input" rows="1" placeholder="Or type what you'd say" maxlength="1500"></textarea>
       <button type="submit" class="pr-send" id="pr-send" aria-label="Send"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
     </form>
     <button type="button" class="v2-btn gh sm pr-end" id="pr-end">End call and get my debrief</button>
@@ -100,7 +100,7 @@
     </div>
   </main>
 
-  <script src="js/shared.js?v=24"></script>
-  <script src="js/practice.js?v=1"></script>
+  <script src="js/shared.js?v=27"></script>
+  <script src="js/practice.js?v=2"></script>
 </body>
 </html>

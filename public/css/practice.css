@@ -43,10 +43,10 @@ body.v2.pr-live { background: var(--cocoa); color: var(--cream); }
 .pr-log .v2-bub.l { background: rgba(255, 243, 226, .12); border: 0; color: var(--cream); }
 .pr-log .v2-bub.r { background: var(--butter); color: var(--cocoa); }
 .pr-log .v2-bub.interim { opacity: .6; font-style: italic; }
-.pr-compose { display: flex; align-items: center; gap: 8px; background: rgba(255, 243, 226, .1); border-radius: 99px; padding: 6px; }
-.pr-compose input { flex: 1; min-width: 0; height: 46px; border: 0; background: none; color: var(--cream); font: 500 15.5px "DM Sans", sans-serif; padding: 0 8px; }
-.pr-compose input::placeholder { color: rgba(255, 243, 226, .55); }
-.pr-compose input:focus { outline: none; }
+.pr-compose { display: flex; align-items: flex-end; gap: 8px; background: rgba(255, 243, 226, .1); border-radius: 28px; padding: 6px; }
+.pr-compose textarea { flex: 1; min-width: 0; min-height: 50px; border: 0; background: none; color: var(--cream); font: 500 15.5px/1.45 "DM Sans", sans-serif; padding: 14px 8px; resize: none; overflow: hidden; }
+.pr-compose textarea::placeholder { color: rgba(255, 243, 226, .55); }
+.pr-compose textarea:focus { outline: none; }
 .pr-mic, .pr-send { width: 50px; height: 50px; border-radius: 50%; border: 0; display: grid; place-items: center; cursor: pointer; flex: none; }
 .pr-mic { background: var(--pink); color: var(--cocoa); }
 .pr-mic.on { background: #fff; box-shadow: 0 0 0 5px rgba(245, 143, 171, .5); }

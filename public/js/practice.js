@@ -40,6 +40,9 @@
     $("pr-new").addEventListener("submit", addPartner);
     $("pr-start").addEventListener("click", startCall);
     $("pr-compose").addEventListener("submit", function (e) { e.preventDefault(); var v = $("pr-input").value.trim(); if (v) { $("pr-input").value = ""; sendTurn(v); } });
+    $("pr-input").addEventListener("keydown", function (e) {
+      if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); $("pr-compose").requestSubmit(); }
+    });
     $("pr-mic").addEventListener("click", toggleMic);
     $("pr-mute").addEventListener("click", toggleMute);
     $("pr-end").addEventListener("click", endCall);

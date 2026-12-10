@@ -78,3 +78,5 @@ body.v2-coach .chat-disclaimer { font: 500 12px "DM Sans", sans-serif; color: va
   body.v2-coach .chat-disclaimer { margin-bottom: 30px; }
   body.v2-coach .user-msg, body.v2-coach .ai-msg, body.v2-coach .partner-msg { max-width: 92%; }
 }
+
+body.v2-coach .input-area textarea { max-height: 45vh; }

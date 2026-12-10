@@ -208,7 +208,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       sendMessage();
     }
   });
-  resizeComposerInput = autoGrowTextarea(input, 140);
+  resizeComposerInput = autoGrowTextarea(input, Math.round(window.innerHeight * 0.45));
 
   // Loaded here (not just inside the Practice setup screen) because Coach
   // Chat also needs to know how many partner profiles exist, to decide
