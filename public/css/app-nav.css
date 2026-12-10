@@ -1,29 +1,47 @@
-/* The app menu (js/app-nav.js): the chat's dark left panel on every other app page. */
-:root { --app-side-w: 270px; }
-
+/* App menu (js/app-nav.js): cocoa sidebar on desktop, bottom tab bar on phones. */
+:root { --app-side-w: 256px; --v2-cocoa: #3b2218; --v2-cream: #fff3e2; --v2-pink: #f58fab; --v2-butter: #f9d98a; --v2-paper: #fffaf2; --v2-line: rgba(59,34,24,.16); --v2-muted: #6b4a3a; }
 body.app-side { padding-left: var(--app-side-w); }
 
-.app-sidenav { position: fixed; top: 0; left: 0; bottom: 0; width: var(--app-side-w); z-index: 60; height: 100vh; height: 100dvh; overflow-y: auto; }
-.app-sidenav .sidebar-bottom { margin-top: auto; }
-.app-sidenav .sidebar-tools { margin-bottom: 14px; }
-.app-sidenav .btn-block { display: flex; align-items: center; justify-content: center; text-decoration: none; }
+.v2-side { position: fixed; inset: 0 auto 0 0; width: var(--app-side-w); z-index: 60; background: var(--v2-cocoa); color: var(--v2-cream); padding: 28px 18px; display: flex; flex-direction: column; gap: 6px; overflow-y: auto; height: 100vh; height: 100dvh; font-family: "DM Sans", system-ui, sans-serif; }
+.v2-brand { display: flex; align-items: center; gap: 8px; padding: 0 6px 22px; color: var(--v2-cream); text-decoration: none; font: 600 19px "Fraunces", Georgia, serif; letter-spacing: -.01em; }
+.v2-brand b { font-weight: 600; color: var(--v2-pink); }
+.v2-side-nav { display: flex; flex-direction: column; gap: 6px; }
+.v2-si { display: flex; align-items: center; gap: 12px; height: 48px; padding: 0 14px; border-radius: 16px; font: 600 15px "DM Sans", sans-serif; color: rgba(255,243,226,.78); text-decoration: none; background: none; border: 0; transition: background .2s, color .2s; }
+.v2-si:hover { background: rgba(255,243,226,.08); color: var(--v2-cream); }
+.v2-si.on { background: rgba(255,243,226,.12); color: var(--v2-cream); }
+.v2-si.on .v2-ico { stroke: var(--v2-pink); }
+.v2-ico { width: 22px; height: 22px; flex: none; }
+.v2-side-foot { margin-top: auto; display: flex; flex-direction: column; gap: 10px; }
+.v2-garden { display: flex; flex-direction: column; gap: 6px; padding: 16px; border-radius: 22px; background: rgba(255,243,226,.1); color: rgba(255,243,226,.85); text-decoration: none; font: 500 13.5px/1.4 "DM Sans", sans-serif; }
+.v2-kick { font: 700 11px "DM Sans", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--v2-butter); }
+.v2-help { color: #f4b8c4; }
 
-/* Current page, same look as the active tab in the chat */
-.sidebar-tools .sidebar-link.active { background: rgba(255, 243, 226, 0.14); color: var(--cream); }
-
-/* Hamburger: only on small screens */
-.app-sidenav-toggle { position: fixed; top: 12px; left: 12px; z-index: 40; background: var(--cocoa); color: var(--cream); border: 0; border-radius: 50%; width: 42px; height: 42px; box-shadow: 0 10px 22px -12px rgba(59, 34, 24, .7); }
-
+.v2-tabs { display: none; }
 @media (max-width: 900px) {
-  :root { --app-side-w: 220px; }
+  body.app-side { padding-left: 0; }
+  .v2-side { display: none; }
+  body.v2-app { padding-bottom: calc(86px + env(safe-area-inset-bottom)); }
+  .v2-tabs { position: fixed; left: 0; right: 0; bottom: 0; z-index: 70; display: flex; align-items: flex-start; justify-content: space-around; height: calc(78px + env(safe-area-inset-bottom)); padding: 10px 6px env(safe-area-inset-bottom); background: var(--v2-paper); border-top: 1px solid var(--v2-line); font-family: "DM Sans", system-ui, sans-serif; }
+  .v2-tab, .v2-tabc { width: 64px; display: flex; flex-direction: column; align-items: center; gap: 4px; font: 600 11px "DM Sans", sans-serif; color: var(--v2-muted); text-decoration: none; background: none; border: 0; padding: 0; }
+  .v2-tab.on { color: var(--v2-cocoa); }
+  .v2-tab.on .v2-ico { stroke: #d4466d; }
+  .v2-tabc { margin-top: -24px; color: var(--v2-cocoa); font-weight: 700; }
+  .v2-tabc i { width: 56px; height: 56px; border-radius: 50%; background: var(--v2-cocoa); color: var(--v2-butter); display: grid; place-items: center; box-shadow: 0 10px 20px -8px rgba(59,34,24,.6), 0 0 0 5px var(--v2-paper); }
+  .v2-tabc.on i { color: var(--v2-pink); }
 }
-@media (max-width: 640px) {
-  body.app-side { padding-left: 0; padding-top: 60px; }
-  .app-sidenav { width: 84%; max-width: 320px; }
-}
-@media print {
-  body.app-side { padding-left: 0; padding-top: 0; }
-}
-@media (max-width: 640px) {
-  .app-sidenav:not(.open) { box-shadow: none; }
-}
+@media print { body.app-side { padding-left: 0; } .v2-side, .v2-tabs { display: none; } }
+
+/* language menu inside the sidebar / Me page */
+.v2-lang-slot .lang-switch { position: relative; font: 600 13.5px "DM Sans", sans-serif; }
+.v2-lang-slot .lang-switch > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; border-radius: 99px; border: 1.5px solid currentColor; opacity: .8; letter-spacing: .04em; }
+.v2-lang-slot .lang-switch > summary::-webkit-details-marker { display: none; }
+.v2-lang-slot .lang-switch > summary svg { width: 16px; height: 16px; }
+.v2-lang-slot .lang-list { list-style: none; margin: 0; padding: 8px; position: absolute; left: 0; bottom: calc(100% + 8px); z-index: 80; display: grid; grid-template-columns: repeat(2, minmax(120px, 1fr)); gap: 2px; background: #fff; color: var(--v2-cocoa); border-radius: 18px; border: 1px solid var(--v2-line); box-shadow: 0 18px 50px rgba(59,34,24,.25); max-height: min(70vh, 460px); overflow-y: auto; width: max-content; }
+.v2-lang-slot .lang-list a { display: block; padding: 9px 14px; border-radius: 10px; color: var(--v2-cocoa); text-decoration: none; white-space: nowrap; }
+.v2-lang-slot .lang-list a:hover { background: var(--v2-paper); }
+.v2-lang-slot .lang-list a[aria-current="true"] { background: var(--v2-butter); font-weight: 700; }
+.v2-side .v2-lang-slot { color: rgba(255,243,226,.8); padding: 0 4px 2px; }
+
+/* immersive pages (SOS, help card, the practice call) hide the menu */
+body.v2-immersive.app-side { padding-left: 0; padding-bottom: 0; }
+body.v2-immersive .v2-side, body.v2-immersive .v2-tabs { display: none; }

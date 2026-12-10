@@ -119,6 +119,12 @@
 
   function mountSwitcher() {
     if (document.querySelector(".lang-switch")) return;
+    // The redesigned pages have slots for it: a visible one wins; without one they show no switcher.
+    var slots = document.querySelectorAll(".v2-lang-slot");
+    for (var i = 0; i < slots.length; i++) {
+      if (slots[i].offsetParent !== null) { slots[i].appendChild(buildSwitcher()); return; }
+    }
+    if (document.body && document.body.classList.contains("v2-app")) return;
     var sw = buildSwitcher();
     var nav = document.querySelector(".site-nav .nav-links");
     var sidebar = document.querySelector(".sidebar-bottom");

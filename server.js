@@ -74,6 +74,7 @@ import * as Mem from "./lib/memory.js";
 import { sendEmail, emailShell, escapeForEmail } from "./lib/email.js";
 import { registerProgramRoutes } from "./lib/program.js";
 import { registerTodayRoutes } from "./lib/today.js";
+import { registerV2Routes } from "./lib/v2.js";
 import { registerInviteRoutes } from "./lib/invite.js";
 import webpush from "web-push";
 
@@ -2935,6 +2936,23 @@ registerTodayRoutes(app, {
   getOpenThreads: (userId) => loadMemoryDoc(userId).mem.openThreads || [],
   listInvites: (userId) => listDocs(userId, "invite"),
   todayKey,
+});
+
+registerV2Routes(app, {
+  authMiddleware,
+  openai,
+  listDocs,
+  saveDoc,
+  generateId,
+  track,
+  messageCheckUsage,
+  isOverDailyLimit,
+  bumpUsage,
+  standardModel: STANDARD_MODEL,
+  strongModelFor,
+  computeCheckinStreak,
+  todayKey,
+  listExperiments: listExperimentsForUser,
 });
 
 registerInviteRoutes(app, {

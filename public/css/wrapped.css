@@ -1,0 +1,31 @@
+.wr-main { flex-direction: row; gap: 64px; align-items: center; justify-content: center; }
+.wr-copy { flex: 1; max-width: 460px; }
+.wr-back { display: inline-flex; align-items: center; gap: 6px; font: 700 14px "DM Sans", sans-serif; color: var(--muted); text-decoration: none; margin-bottom: 22px; }
+.wr-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 24px; }
+#wr-msg { margin-top: 14px; }
+#wr-empty { margin-top: 24px; }
+.wr-stage { flex: none; }
+.wr-card { width: 390px; height: 694px; position: relative; overflow: hidden; background: var(--cocoa); color: var(--cream); padding: 30px 28px; display: flex; flex-direction: column; border-radius: 32px; box-shadow: 0 30px 70px rgba(59, 34, 24, .28); }
+.wr-card .bl { position: absolute; border-radius: 50%; filter: blur(40px); }
+.wr-card .b1 { width: 260px; height: 260px; right: -90px; top: -60px; background: #f58fab; opacity: .45; }
+.wr-card .b2 { width: 240px; height: 240px; left: -90px; bottom: 60px; background: #f9d98a; opacity: .3; }
+.wr-brand { position: relative; display: flex; align-items: center; gap: 10px; font: 600 20px "Fraunces", Georgia, serif; }
+.wr-brand b { color: var(--pink); font-weight: 600; }
+.wr-top { position: relative; margin-top: 34px; }
+.wr-card .v2-kicker { color: var(--butter); }
+.wr-h { font: 500 40px/1.08 "Fraunces", Georgia, serif; letter-spacing: -.02em; margin: 10px 0 0; }
+.wr-h em { color: var(--pink); }
+.wr-nums { position: relative; display: flex; flex-direction: column; gap: 18px; margin-top: 34px; }
+.big { display: flex; align-items: baseline; gap: 12px; }
+.big b { font: 500 70px/1 "Fraunces", Georgia, serif; letter-spacing: -.03em; }
+.big span { font: 600 16px/1.25 "DM Sans", sans-serif; opacity: .85; }
+.wr-chg { position: relative; margin-top: auto; border-radius: 24px; background: rgba(255, 243, 226, .12); padding: 16px 18px; }
+.wr-chg p:last-child { margin: 6px 0 0; font: 500 18px/1.35 "Fraunces", Georgia, serif; }
+.wr-foot { position: relative; display: flex; justify-content: space-between; gap: 10px; margin-top: 14px; font: 600 12px "DM Sans", sans-serif; opacity: .75; }
+@media (max-width: 900px) {
+  .wr-main { flex-direction: column-reverse; gap: 26px; align-items: stretch; padding-bottom: 110px; }
+  .wr-copy { max-width: none; }
+  .wr-stage { display: flex; justify-content: center; }
+  .wr-card { transform-origin: top center; }
+}
+@media (max-width: 420px) { .wr-stage { margin: 0 -10px; } .wr-card { width: min(390px, calc(100vw - 24px)); height: auto; min-height: 640px; } .wr-h { font-size: 36px; } }

@@ -2,55 +2,92 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>After a fight · RelationshipAI</title>
-  <meta name="robots" content="noindex" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>I'm upset right now · RelationshipAI</title>
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
-  <link rel="icon" href="/favicon-48.png?v=3" sizes="48x48" type="image/png" />
-  <link rel="icon" href="/favicon-32.png?v=3" sizes="32x32" type="image/png" />
-  <link rel="icon" href="/favicon-16.png?v=3" sizes="16x16" type="image/png" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=65" />
-  <link rel="stylesheet" href="css/app-theme.css?v=24" />
-  <link rel="stylesheet" href="css/app-nav.css?v=1" />
-  <script src="js/i18n.js?v=1"></script>
+  <link rel="stylesheet" href="css/app-nav.css?v=2" />
+  <link rel="stylesheet" href="css/v2.css?v=1" />
+  <link rel="stylesheet" href="css/sos.css?v=1" />
 </head>
-<body>
-  <script src="js/app-nav.js?v=2"></script>
+<body class="v2 v2-immersive v2-dark" id="sos-body">
+  <script src="js/app-nav.js?v=3"></script>
+  <main class="v2-main sos-main" id="sos-page">
 
-
-  <main class="tool-page" id="sos-page">
-    <div class="tool-header">
-      <img class="tool-mascot" src="img/wisp-candle.svg" alt="" width="64" height="85" />
-      <span class="section-tag">After a fight</span>
-      <h1>Take a breath first</h1>
-      <p class="text-muted">A minute to settle, then a few words to reach out with. Nothing here is sent to anyone.</p>
-    </div>
-
-    <section class="dashboard-card sos-card" id="sos-breathe">
-      <h2 class="pb-h">1. Settle your body</h2>
-      <div class="sos-circle-wrap"><div class="sos-circle" id="sos-circle"><span id="sos-circle-text">Ready?</span></div></div>
-      <div class="sos-actions"><button type="button" class="btn btn-gradient" id="sos-start">Start, about a minute</button></div>
+    <!-- Step 1: breathe -->
+    <section id="sos-s1" class="sos-section">
+      <div class="v2-topbar">
+        <a class="v2-x" href="dashboard.html" aria-label="Close"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></a>
+        <div class="v2-dots" aria-label="Step 1 of 3"><i class="on"></i><i></i><i></i></div>
+      </div>
+      <div class="sos-step s1">
+        <div class="sos-copy" style="grid-area:copy">
+          <p class="v2-kicker">Step 1 · Breathe</p>
+          <h1 class="v2-h1">Let's slow <em>this</em> down.</h1>
+          <p class="v2-p">Nothing is sent. Nobody sees this. Just follow the circle.</p>
+        </div>
+        <div class="orb" id="orb" style="grid-area:orb" role="img" aria-label="Breathing guide">
+          <i class="o1"></i>
+          <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48.2" fill="none" stroke="rgba(255,243,226,.16)" stroke-width=".7"/><circle id="orb-ring" cx="50" cy="50" r="48.2" fill="none" stroke="#f9d98a" stroke-width=".7" stroke-linecap="round" stroke-dasharray="302.9" stroke-dashoffset="302.9"/></svg>
+          <i class="o2"></i><i class="o3"></i>
+          <span class="lab" aria-live="polite"><b id="orb-text">Ready</b><small id="orb-sub">1:00</small></span>
+        </div>
+        <div class="sos-actions" style="grid-area:actions">
+          <button type="button" class="v2-btn" id="s1-next">I'm a bit calmer <svg class="v2-ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <a class="sos-link" href="help.html">I need help right now</a>
+        </div>
+      </div>
     </section>
 
-    <section class="dashboard-card sos-card">
-      <h2 class="pb-h">2. For the next hour</h2>
-      <ul class="sos-list">
-        <li>Don't keep arguing over text. It rarely goes well in writing.</li>
-        <li>Drink some water and move a little: walk, stairs, step outside.</li>
-        <li>Don't decide anything big about the relationship right now.</li>
-        <li>Wait to send anything until your heart rate has dropped.</li>
-      </ul>
+    <!-- Step 2: get it out -->
+    <section id="sos-s2" class="sos-section v2-hidden">
+      <div class="v2-topbar">
+        <a class="v2-x" href="dashboard.html" aria-label="Close"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></a>
+        <div class="v2-dots" aria-label="Step 2 of 3"><i></i><i class="on"></i><i></i></div>
+      </div>
+      <div class="sos-step two">
+        <div class="sos-col" style="grid-area:copy">
+          <p class="v2-kicker">Step 2 · Get it out</p>
+          <h1 class="v2-h1">Say it all. <em>Nobody</em> will see it.</h1>
+          <p class="v2-p">Write what you'd say with no consequences. This letter is never sent.</p>
+          <div style="display:flex;align-items:center;gap:10px;margin-top:20px;flex-wrap:wrap"><span class="v2-chip"><svg class="v2-ico" viewBox="0 0 24 24" style="width:14px;height:14px"><rect x="5" y="10.5" width="14" height="9.5" rx="3"/><path d="M8.5 10.5V8a3.5 3.5 0 017 0v2.5"/></svg>Stays on this device</span><span class="v2-small">Gone when you leave this page.</span></div>
+        </div>
+        <textarea class="sos-letter" id="sos-letter" style="grid-area:letter" aria-label="Your private letter" placeholder="Start anywhere. For example: I'm angry because…"></textarea>
+        <div class="sos-btns" style="grid-area:actions">
+          <button type="button" class="v2-btn" id="s2-next">Done, I feel lighter</button>
+          <button type="button" class="v2-btn gh sm" id="s2-skip" style="height:48px">Skip this step</button>
+        </div>
+      </div>
     </section>
 
-    <div id="sos-state"></div>
+    <!-- Step 3: wait, then answer -->
+    <section id="sos-s3" class="sos-section v2-hidden">
+      <div class="v2-topbar">
+        <a class="v2-x" href="dashboard.html" aria-label="Close"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></a>
+        <div class="v2-dots" aria-label="Step 3 of 3"><i></i><i></i><i class="on"></i></div>
+      </div>
+      <div class="sos-step even">
+        <div class="sos-col">
+          <p class="v2-kicker">Step 3 · Wait</p>
+          <h1 class="v2-h1">Wait an hour. <em>Then</em> answer.</h1>
+          <div class="v2-card co sos-timer"><div class="t" id="s3-time">60:00</div><div><b>Reply window</b><small id="s3-sub">Start it when you are ready.</small></div></div>
+          <div class="grow">
+            <button type="button" class="v2-btn dk" id="s3-start" style="align-self:flex-start"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M18 8a6 6 0 10-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 01-3.4 0"/></svg><span>Start the hour</span></button>
+            <p class="v2-small" id="s3-note">We'll show a notification when it's up, as long as this page stays open.</p>
+          </div>
+        </div>
+        <div class="sos-col" style="gap:16px">
+          <div class="v2-card b sos-todo" id="s3-todo"><p class="v2-kicker on-col" style="margin-bottom:2px">While you wait</p></div>
+          <div class="v2-card r sos-words" id="s3-words"></div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <script src="js/shared.js?v=24"></script>
-  <script src="js/sos.js?v=2"></script>
+  <script src="js/sos.js?v=3"></script>
 </body>
 </html>

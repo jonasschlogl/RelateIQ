@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Prepare a hard talk · RelationshipAI</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/app-nav.css?v=2" />
+  <link rel="stylesheet" href="css/v2.css?v=1" />
+  <link rel="stylesheet" href="css/practice.css?v=1" />
+</head>
+<body class="v2" id="pr-body">
+  <script src="js/app-nav.js?v=3"></script>
+
+  <!-- 1. Setup -->
+  <main class="v2-main pr-setup" id="pr-setup">
+    <p class="v2-kicker">Before</p>
+    <h1 class="v2-h1">Say it out loud <em>first</em>.</h1>
+    <p class="v2-p" style="max-width:36em">Practice the hard talk with an AI that answers the way they would. Nothing here goes to them.</p>
+
+    <div class="pr-grid">
+      <div class="pr-col">
+        <h2 class="pr-label">1. Who is it with?</h2>
+        <div class="pr-people" id="pr-people"></div>
+        <form class="pr-new v2-hidden" id="pr-new" autocomplete="off">
+          <input class="v2-field" id="pr-new-name" maxlength="60" placeholder="Their first name" />
+          <textarea class="v2-field" id="pr-new-traits" rows="2" maxlength="500" placeholder="How are they in a hard talk? (optional) e.g. goes quiet, gets defensive, jokes it away"></textarea>
+          <button type="submit" class="v2-btn dk sm">Save</button>
+        </form>
+
+        <h2 class="pr-label">2. What do you need to say?</h2>
+        <textarea class="v2-field" id="pr-scenario" rows="3" maxlength="300" placeholder="e.g. I need more help at home and I don't want it to become a fight"></textarea>
+        <div class="pr-ideas" id="pr-ideas"></div>
+      </div>
+
+      <div class="pr-col">
+        <h2 class="pr-label">3. How hard should they be?</h2>
+        <div class="v2-seg" id="pr-level" role="group" aria-label="Difficulty">
+          <button type="button" data-v="supportive">Gentle</button>
+          <button type="button" data-v="realistic" class="on">Realistic</button>
+          <button type="button" data-v="tough">Hard</button>
+        </div>
+        <p class="v2-small" id="pr-level-note" style="margin-top:10px">They listen, but they don't make it easy.</p>
+
+        <div class="v2-card cr pr-how">
+          <p class="v2-kicker">How it works</p>
+          <p class="v2-small">Talk with your voice or type. They answer out loud. When you end the call you get a short debrief: what worked, what to watch, one line to try.</p>
+          <p class="v2-small" id="pr-voice-note"></p>
+        </div>
+
+        <div class="v2-error v2-hidden" id="pr-error" role="alert"></div>
+        <button type="button" class="v2-btn block" id="pr-start" disabled>Start the call <svg class="v2-ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <a class="pr-plain" href="prep.html">Or write a talk plan instead</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- 2. Call -->
+  <main class="pr-call v2-hidden" id="pr-call">
+    <div class="v2-topbar">
+      <button type="button" class="v2-x" id="pr-leave" aria-label="Leave"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+      <span class="v2-chip" id="pr-timer">0:00</span>
+      <button type="button" class="v2-x" id="pr-mute" aria-label="Mute their voice" aria-pressed="false"><svg class="v2-ico" viewBox="0 0 24 24" id="pr-mute-ic"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 010 7M19 5a10 10 0 010 14"/></svg></button>
+    </div>
+    <div class="pr-stage">
+      <div class="pr-avatar" id="pr-avatar"><span id="pr-initial">?</span><i></i><i></i></div>
+      <h1 class="v2-h2" id="pr-name">Them</h1>
+      <p class="pr-status" id="pr-status" aria-live="polite">Say something to begin</p>
+      <div class="pr-bars" id="pr-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="pr-log" id="pr-log" aria-live="polite"></div>
+    <div class="v2-error v2-hidden" id="pr-call-error" role="alert"></div>
+    <form class="pr-compose" id="pr-compose" autocomplete="off">
+      <button type="button" class="pr-mic" id="pr-mic" aria-label="Speak"><svg class="v2-ico" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/></svg></button>
+      <input id="pr-input" placeholder="Or type what you'd say" maxlength="1500" />
+      <button type="submit" class="pr-send" id="pr-send" aria-label="Send"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    </form>
+    <button type="button" class="v2-btn gh sm pr-end" id="pr-end">End call and get my debrief</button>
+  </main>
+
+  <!-- 3. Debrief -->
+  <main class="v2-main v2-narrow pr-debrief v2-hidden" id="pr-debrief">
+    <p class="v2-kicker">Debrief</p>
+    <h1 class="v2-h1" id="pr-d-title">How it <em>went</em></h1>
+    <div class="pr-score" id="pr-score-wrap">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" fill="none" stroke="rgba(59,34,24,.12)" stroke-width="10"/><circle id="pr-ring" cx="60" cy="60" r="52" fill="none" stroke="#f58fab" stroke-width="10" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" transform="rotate(-90 60 60)"/></svg>
+      <div><b id="pr-score">–</b><small>/ 10 ready</small></div>
+    </div>
+    <div class="v2-card b"><p class="v2-kicker on-col">What worked</p><p class="pr-d-text" id="pr-d-well"></p></div>
+    <div class="v2-card r"><p class="v2-kicker on-col">Watch for</p><p class="pr-d-text" id="pr-d-watch"></p></div>
+    <div class="v2-card co"><p class="v2-kicker" style="color:var(--butter)">One line to try</p><p class="pr-d-text pr-d-tip" id="pr-d-tip"></p></div>
+    <div class="v2-error v2-hidden" id="pr-d-error" role="alert"></div>
+    <div class="pr-d-actions">
+      <button type="button" class="v2-btn" id="pr-again">Try again</button>
+      <a class="v2-btn gh" href="chat.html?new=1">Talk it through with my coach</a>
+    </div>
+  </main>
+
+  <script src="js/shared.js?v=24"></script>
+  <script src="js/practice.js?v=1"></script>
+</body>
+</html>

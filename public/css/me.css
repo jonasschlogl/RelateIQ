@@ -1,0 +1,52 @@
+/* Me: garden, check-in, tools */
+.me-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; }
+.me-head .v2-h1 { max-width: 16em; }
+.me-lang { position: relative; flex: none; }
+.me-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 40px; margin-top: 28px; align-items: start; }
+.me-garden { position: relative; border-radius: 32px; background: linear-gradient(180deg, #f9cfae 0%, #fff3e2 82%); overflow: hidden; }
+.me-garden svg { display: block; width: 100%; height: auto; }
+.me-day { position: absolute; top: 14px; right: 14px; background: rgba(255, 255, 255, .6); }
+.me-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+.me-st { border-radius: 22px; padding: 14px 16px; }
+.me-st.b { background: var(--butter); } .me-st.pe { background: var(--peach); } .me-st.r { background: var(--rose); }
+.me-st b { display: block; font: 500 32px/1 "Fraunces", Georgia, serif; }
+.me-st span { display: block; font: 600 12.5px/1.25 "DM Sans", sans-serif; margin-top: 6px; opacity: .78; }
+.me-days { display: flex; justify-content: space-between; gap: 6px; margin-top: 18px; }
+.me-days span { display: flex; flex-direction: column; align-items: center; gap: 6px; font: 700 11px "DM Sans", sans-serif; color: var(--muted); }
+.me-days i { width: 36px; height: 36px; border-radius: 50%; border: 2px solid var(--line); display: grid; place-items: center; }
+.me-days i.on { background: var(--pink); border-color: var(--pink); color: var(--cocoa); }
+.me-days i.td { border-color: var(--cocoa); }
+.me-checkin { margin-top: 20px; padding: 22px 24px; border-radius: 28px; }
+.me-checkin .q { font: 500 20px/1.3 "Fraunces", Georgia, serif; margin: 8px 0 0; color: var(--cream); }
+.me-checkin .score-row { display: flex; align-items: center; gap: 14px; margin-top: 16px; }
+.me-checkin .score-row b { font: 500 26px "Fraunces", Georgia, serif; min-width: 3.2ch; text-align: right; color: var(--butter); }
+.me-checkin input[type=range] { flex: 1; accent-color: var(--pink); height: 28px; }
+.me-checkin .ends { display: flex; justify-content: space-between; font: 600 11px "DM Sans", sans-serif; opacity: .7; margin-top: -2px; }
+.me-checkin textarea { width: 100%; margin-top: 14px; border-radius: 18px; border: 0; background: rgba(255, 243, 226, .12); color: var(--cream); padding: 12px 14px; font: 500 15px/1.45 "DM Sans", sans-serif; resize: none; }
+.me-checkin textarea::placeholder { color: rgba(255, 243, 226, .5); }
+.me-checkin textarea:focus { outline: 2px solid rgba(249, 217, 138, .6); }
+.me-checkin .row { display: flex; gap: 10px; align-items: center; margin-top: 14px; }
+.me-checkin .skip { background: none; border: 0; color: rgba(255, 243, 226, .7); font: 600 14px "DM Sans", sans-serif; text-decoration: underline; cursor: pointer; padding: 8px; }
+.me-checkin .done { font: 600 15px "DM Sans", sans-serif; color: var(--butter); margin: 12px 0 0; }
+.me-checkin .err { color: #ffd4de; font: 600 13.5px "DM Sans", sans-serif; margin-top: 10px; }
+.me-wrap { margin-top: 20px; padding: 20px 24px; border-radius: 28px; display: flex; align-items: center; justify-content: space-between; gap: 16px; text-decoration: none; color: var(--cocoa); }
+.me-wrap b { display: block; font: 500 24px "Fraunces", Georgia, serif; margin-top: 6px; }
+.me-wrap small { display: block; font: 500 13.5px/1.4 "DM Sans", sans-serif; margin-top: 4px; opacity: .8; }
+.me-h { font: 700 13px "DM Sans", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--kick); margin: 0 0 12px; }
+.me-list { display: flex; flex-direction: column; border-radius: 28px; background: #fff; border: 1px solid var(--line); overflow: hidden; }
+.me-list a, .me-list button { display: flex; align-items: center; gap: 14px; padding: 14px 18px; text-decoration: none; color: var(--cocoa); background: none; border: 0; border-top: 1px solid var(--line); text-align: left; font: inherit; cursor: pointer; width: 100%; }
+.me-list > :first-child { border-top: 0; }
+.me-list a:hover, .me-list button:hover { background: var(--cream); }
+.me-list i { width: 40px; height: 40px; border-radius: 14px; background: var(--cream); display: grid; place-items: center; flex: none; }
+.me-list span { display: flex; flex-direction: column; min-width: 0; }
+.me-list b { font: 700 15.5px "DM Sans", sans-serif; }
+.me-list small { font: 500 13px/1.35 "DM Sans", sans-serif; color: var(--muted); margin-top: 2px; }
+@media (max-width: 900px) {
+  .me-main { padding-bottom: 110px; }
+  .me-grid { grid-template-columns: minmax(0, 1fr); gap: 30px; margin-top: 20px; }
+  .me-head .v2-h1 { font-size: 30px; }
+  .me-lang { align-self: flex-start; }
+}
+.me-lang .lang-switch { position: relative; }
+.me-lang .lang-list { bottom: auto !important; top: calc(100% + 8px); right: 0; left: auto !important; }
+@media (min-width: 901px) { .me-lang { display: none; } }

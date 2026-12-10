@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Help right now · RelationshipAI</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/app-nav.css?v=2" />
+  <link rel="stylesheet" href="css/v2.css?v=1" />
+  <link rel="stylesheet" href="css/sos.css?v=1" />
+</head>
+<body class="v2 v2-immersive">
+  <script src="js/app-nav.js?v=3"></script>
+  <main class="v2-main help-main">
+    <div class="v2-topbar">
+      <a class="v2-x" href="javascript:history.length>1?history.back():location.href='dashboard.html'" id="help-back" aria-label="Back"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M19 12H5M11 18l-6-6 6-6"/></svg></a>
+      <span class="v2-chip">Always one tap away</span>
+    </div>
+    <div class="help-grid">
+      <div class="help-left">
+        <p class="v2-kicker">Help right now</p>
+        <h1 class="v2-h1">You don't have to <em>carry</em> this alone.</h1>
+        <p class="v2-p">If you're not safe, or you're thinking of hurting yourself, these people can help today.</p>
+        <label class="v2-sr" for="help-country">Your country</label>
+        <div class="help-select"><select id="help-country"></select><svg class="v2-ico" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></div>
+        <p class="v2-small" style="margin-top:14px">These numbers are fixed and checked by our team. They are never written by the AI.</p>
+        <button type="button" class="v2-btn dk sm help-trust" id="help-trust">Talk to someone I trust</button>
+      </div>
+      <div class="help-right" id="help-cards" aria-live="polite"></div>
+    </div>
+  </main>
+  <script src="js/help-data.js?v=1"></script>
+  <script src="js/help.js?v=1"></script>
+</body>
+</html>
