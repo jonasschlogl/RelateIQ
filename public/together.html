@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/app-nav.css?v=2" />
   <link rel="stylesheet" href="css/v2.css?v=2" />
-  <link rel="stylesheet" href="css/together.css?v=2" />
+  <link rel="stylesheet" href="css/together.css?v=3" />
 </head>
 <body class="v2" id="tg-body">
   <script src="js/app-nav.js?v=5"></script>
@@ -32,6 +32,11 @@
     <p class="v2-kicker">Together</p>
     <h1 class="v2-h1">Talk it through, <em>together</em>.</h1>
     <p class="v2-p">A live talk with your partner and a calm AI mediator. One of you speaks at a time, the mediator says back what it heard, and you end with one small step. It is not therapy, and nobody has to win.</p>
+    <ol class="tg-how">
+      <li><b>1</b><span>One person speaks, the other listens.</span></li>
+      <li><b>2</b><span>Then you say it back, in your own words.</span></li>
+      <li><b>3</b><span>You finish with one small, fair step.</span></li>
+    </ol>
     <div class="tg-row"><button type="button" class="v2-btn" id="tg-start">Start a talk</button></div>
     <div class="v2-error v2-hidden" id="tg-home-error" role="alert"></div>
     <h2 class="tg-label" id="tg-list-label">Your talks</h2>
@@ -62,12 +67,20 @@
     <p class="v2-p" id="tg-wait-topic"></p>
     <div class="v2-card cr tg-invite">
       <input class="v2-field" id="tg-link" readonly aria-label="Invitation link" />
-      <div class="tg-row">
-        <button type="button" class="v2-btn" id="tg-share">Share the link</button>
-        <button type="button" class="v2-btn dk" id="tg-copy">Copy link</button>
+      <div class="tg-share">
+        <a class="tg-sbtn wa" id="tg-wa" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="tg-sbtn" id="tg-sms">Message</a>
+        <a class="tg-sbtn" id="tg-mail">Email</a>
+        <button type="button" class="tg-sbtn" id="tg-share">More&hellip;</button>
+        <button type="button" class="tg-sbtn dk" id="tg-copy">Copy link</button>
       </div>
       <p class="v2-small">Only one person can join. The link stops working once they are in. This page will open the talk as soon as they arrive.</p>
     </div>
+    <ol class="tg-how">
+      <li><b>1</b><span>One person speaks, the other listens.</span></li>
+      <li><b>2</b><span>Then you say it back, in your own words.</span></li>
+      <li><b>3</b><span>You finish with one small, fair step.</span></li>
+    </ol>
     <div class="tg-waiting"><span class="v2-spin"></span><span id="tg-wait-note">Waiting for your partner&hellip;</span></div>
     <button type="button" class="tg-link-btn" id="tg-wait-delete">Delete this invitation</button>
   </main>
@@ -78,6 +91,12 @@
     <h1 class="v2-h1" id="tg-join-title">You are invited to a <em>talk</em>.</h1>
     <div class="v2-card b tg-topic"><p class="v2-kicker on-col">The topic</p><p id="tg-join-topic" class="tg-topic-text"></p></div>
     <p class="v2-p">A calm AI mediator guides it. One of you speaks at a time. You can pause or stop whenever you want.</p>
+    <ol class="tg-how">
+      <li><b>1</b><span>One person speaks, the other listens.</span></li>
+      <li><b>2</b><span>Then you say it back, in your own words.</span></li>
+      <li><b>3</b><span>You finish with one small, fair step.</span></li>
+    </ol>
+
     <div class="tg-acks">
       <label class="tg-ack"><input type="checkbox" id="tg-jack1" /><span>I want to talk about this, and I do not feel afraid of the other person.</span></label>
       <label class="tg-ack"><input type="checkbox" id="tg-jack2" /><span>I understand this is an AI mediator, not therapy, and not for emergencies. <a href="help.html">Get help now</a></span></label>
@@ -102,12 +121,17 @@
         <a href="help.html">I need help now</a>
       </div>
     </header>
+    <div class="tg-stepper" id="tg-stepper">
+      <div class="tg-steps" id="tg-steps"></div>
+      <p class="tg-step-label" id="tg-step-label"></p>
+    </div>
     <div class="tg-banner v2-hidden" id="tg-banner"></div>
     <div class="tg-thread" id="tg-thread" aria-live="polite"></div>
     <div class="tg-summary v2-hidden" id="tg-summary"></div>
     <footer class="tg-composer" id="tg-composer">
       <p class="tg-hint" id="tg-hint"></p>
       <div class="v2-error v2-hidden" id="tg-room-error" role="alert"></div>
+      <div class="tg-chips v2-hidden" id="tg-chips"></div>
       <form class="tg-form" id="tg-form" autocomplete="off">
         <textarea class="v2-field" id="tg-say" rows="1" maxlength="1500" placeholder="Say what is going on for you"></textarea>
         <button type="submit" class="tg-send" id="tg-send" aria-label="Send"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
@@ -117,6 +141,6 @@
   </main>
 
   <script src="js/shared.js?v=28"></script>
-  <script src="js/together.js?v=2"></script>
+  <script src="js/together.js?v=3"></script>
 </body>
 </html>

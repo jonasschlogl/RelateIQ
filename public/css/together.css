@@ -68,3 +68,45 @@ body.v2 #tg-room.closed { height: auto; min-height: 100vh; min-height: 100dvh; }
 #tg-room.closed .tg-summary { max-height: none; overflow: visible; padding-top: 16px; }
 #tg-room.closed .tg-composer { display: none; }
 #tg-room.closed .tg-head { position: sticky; top: 0; background: var(--paper); z-index: 4; padding-top: 6px; }
+
+/* v2: how it works, share buttons, stepper, chips, live bubbles */
+.tg-how { list-style: none; margin: 22px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.tg-how li { background: #fff; border: 1px solid var(--line); border-radius: 20px; padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 8px; font: 500 13.5px/1.4 "DM Sans", sans-serif; }
+.tg-how li b { width: 26px; height: 26px; border-radius: 50%; background: var(--butter); display: grid; place-items: center; font: 700 13px "DM Sans", sans-serif; }
+.tg-how li:nth-child(2) b { background: var(--rose); } .tg-how li:nth-child(3) b { background: var(--peach); }
+@media (max-width: 520px) { .tg-how { grid-template-columns: 1fr; } .tg-how li { flex-direction: row; align-items: center; padding: 12px 14px; } }
+.tg-share { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.tg-sbtn { border: 0; border-radius: 99px; background: var(--butter); color: var(--cocoa); font: 700 14px "DM Sans", sans-serif; padding: 11px 18px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+.tg-sbtn.wa { background: #bfe8c9; } .tg-sbtn.dk { background: var(--cocoa); color: var(--cream); }
+
+.tg-stepper { flex: none; padding-top: 12px; }
+.tg-steps { display: flex; gap: 5px; }
+.tg-steps i { flex: 1; height: 6px; border-radius: 99px; background: rgba(59,34,24,.12); transition: background .4s; }
+.tg-steps i.done { background: var(--cocoa); }
+.tg-steps i.cur { background: var(--pink); animation: tgPulse 1.8s ease-in-out infinite; }
+@keyframes tgPulse { 50% { opacity: .45; } }
+.tg-step-label { margin: 8px 0 0; font: 600 12.5px "DM Sans", sans-serif; color: var(--muted); letter-spacing: .01em; }
+.tg-step-label b { color: var(--cocoa); }
+.tg-stepper.v2-hidden, #tg-room.closed .tg-stepper { display: none; }
+
+.tg-chips { display: flex; gap: 8px; overflow-x: auto; padding: 0 0 10px; margin: 0 -2px; scrollbar-width: none; }
+.tg-chips::-webkit-scrollbar { display: none; }
+.tg-chips button { flex: none; border: 1px solid var(--line); background: #fff; border-radius: 99px; padding: 8px 14px; font: 600 13px "DM Sans", sans-serif; color: var(--cocoa); cursor: pointer; }
+.tg-chips button:hover { border-color: var(--cocoa); }
+
+.tg-msg { animation: tgIn .35s ease both; }
+@keyframes tgIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.tg-msg.ai { display: grid; grid-template-columns: 30px 1fr; column-gap: 12px; align-items: start; }
+.tg-msg.ai > img { width: 30px; height: 30px; border-radius: 10px; background: var(--cream); padding: 4px; grid-row: 1 / span 2; }
+.tg-msg.ai > small, .tg-msg.ai > span { grid-column: 2; }
+.tg-msg.ai > span { white-space: pre-wrap; }
+.tg-msg.draft > span::after { content: ""; display: inline-block; width: 7px; height: 15px; margin-left: 3px; vertical-align: -2px; background: var(--butter); border-radius: 2px; animation: tgBlink 1s steps(2) infinite; }
+@keyframes tgBlink { 50% { opacity: 0; } }
+.tg-dots { display: inline-flex; gap: 4px; align-items: center; height: 20px; }
+.tg-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--butter); animation: tgDot 1.2s infinite ease-in-out; }
+.tg-dots i:nth-child(2) { animation-delay: .15s; } .tg-dots i:nth-child(3) { animation-delay: .3s; }
+@keyframes tgDot { 0%, 60%, 100% { transform: none; opacity: .5; } 30% { transform: translateY(-5px); opacity: 1; } }
+.tg-ty { align-self: flex-start; display: inline-flex; gap: 10px; align-items: center; padding: 8px 14px; border-radius: 99px; background: #fff; border: 1px solid var(--line); font: 600 13px "DM Sans", sans-serif; color: var(--muted); animation: tgIn .3s ease both; }
+.tg-ty .tg-dots i { background: var(--brown, #b78d74); }
+.tg-who span.here::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #4fbf7a; margin-right: 6px; }
+@media (prefers-reduced-motion: reduce) { .tg-msg, .tg-ty, .tg-steps i.cur, .tg-dots i, .tg-msg.draft > span::after { animation: none; } }

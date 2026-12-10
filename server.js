@@ -2972,8 +2972,10 @@ registerTogetherRoutes(app, {
   getUserById,
   openai,
   model: STANDARD_MODEL,
+  strongModel: PREMIUM_MODEL,
   generateId,
   track,
+  sendPush: (userId, payload) => sendPushToUser(userId, payload),
 });
 
 registerInviteRoutes(app, {

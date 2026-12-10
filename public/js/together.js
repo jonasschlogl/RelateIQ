@@ -5,6 +5,15 @@
   var params = new URLSearchParams(location.search);
   var API = "/api/together";
   var S = { talk: null, lastSeq: 0, timer: null, msgs: 0, busyPost: false, askedDone: false };
+  var CHIPS = {
+    0: ["I feel…", "It hurts when…", "What I need is…", "It matters to me because…"],
+    1: ["What I heard is…", "It sounds like you feel…", "What matters to you is…"],
+    2: ["I feel…", "It's hard for me when…", "What I need is…", "It matters to me because…"],
+    3: ["What I heard is…", "It sounds like you feel…", "What matters to you is…"],
+    4: ["Could we try…", "This week, I would like…", "It would help me if…"],
+    5: ["I can…", "What worries me is…", "I could do … if…"],
+    6: ["It would feel fair if…", "That lands as…", "What I can agree to is…"]
+  };
 
   var IDEAS = [
     "Chores and who does what",
@@ -40,6 +49,7 @@
     });
     document.body.classList.toggle("tg-in-room", which === "room");
     if (which !== "room" && which !== "wait") stopPolling();
+    if (which !== "room") resetTitle();
   }
   function err(id, msg, upgrade) {
     var el = $(id); if (!el) return;
@@ -102,7 +112,7 @@
     $("tg-say").addEventListener("keydown", function (e) {
       if (e.key === "Enter" && !e.shiftKey && !e.isComposing && !("ontouchstart" in window)) { e.preventDefault(); sendSay(); }
     });
-    $("tg-say").addEventListener("input", renderControls);
+    $("tg-say").addEventListener("input", function () { renderControls(); sendTyping(); });
     $("tg-done").addEventListener("click", sendDone);
     $("tg-menu-btn").addEventListener("click", function (e) {
       e.stopPropagation();
@@ -174,21 +184,85 @@
   }
 
   // ---- the room ----
-  function stopPolling() { if (S.timer) { clearTimeout(S.timer); S.timer = null; } S.polling = false; }
+  var baseTitle = document.title;
+  function resetTitle() { document.title = baseTitle; }
+  function stopPolling() {
+    if (S.timer) { clearTimeout(S.timer); S.timer = null; }
+    S.polling = false;
+    closeLive();
+  }
+  function closeLive() {
+    S.liveOn = false;
+    if (S.liveAbort) { try { S.liveAbort.abort(); } catch (e) {} S.liveAbort = null; }
+    if (S.liveRetry) { clearTimeout(S.liveRetry); S.liveRetry = null; }
+  }
   function openRoom(id) {
     stopPolling();
-    S = { talk: { id: id }, lastSeq: 0, timer: null, msgs: 0, busyPost: false, polling: true, view: null, id: id };
+    S = { talk: { id: id }, lastSeq: 0, timer: null, msgs: 0, busyPost: false, polling: true, view: null, id: id, live: false, draft: "", lastTyping: 0, typingTimer: null, wasMyTurn: null };
     $("tg-thread").innerHTML = ""; $("tg-summary").innerHTML = ""; $("tg-summary").classList.add("v2-hidden");
+    delete $("tg-summary").dataset.done;
     poll(true);
+    openLive(id);
+  }
+
+  // Live updates: the server keeps a stream open and tells us when something changes, what the mediator
+  // has written so far and when the other person is typing. Plain polling keeps running slowly as a fallback.
+  function openLive(id) {
+    closeLive();
+    S.liveOn = true;
+    var ctrl = typeof AbortController !== "undefined" ? new AbortController() : null;
+    S.liveAbort = ctrl;
+    var retry = function () {
+      S.live = false;
+      if (!S.liveOn || id !== S.id) return;
+      S.liveRetry = setTimeout(function () { if (S.liveOn && id === S.id) openLive(id); }, 3000);
+    };
+    if (!window.fetch || !window.TextDecoder || !ctrl) return;
+    fetch(API + "/" + encodeURIComponent(id) + "/stream", { headers: { Authorization: "Bearer " + getToken(), Accept: "text/event-stream" }, signal: ctrl.signal })
+      .then(function (r) {
+        if (!r.ok || !r.body) throw new Error("no stream");
+        S.live = true;
+        var rd = r.body.getReader(), dec = new TextDecoder(), buf = "";
+        var pump = function () {
+          return rd.read().then(function (c) {
+            if (c.done) throw new Error("closed");
+            buf += dec.decode(c.value, { stream: true });
+            var parts = buf.split("\n\n"); buf = parts.pop();
+            parts.forEach(function (p) {
+              var m = /^data: (.*)$/m.exec(p); if (!m) return;
+              var e; try { e = JSON.parse(m[1]); } catch (x) { return; }
+              onLive(e);
+            });
+            return pump();
+          });
+        };
+        return pump();
+      })
+      .catch(function () { retry(); });
+  }
+  function onLive(e) {
+    if (e.t === "ping") { clearTimeout(S.timer); poll(false); }
+    else if (e.t === "draft") { S.draft = e.text || ""; showDraft(); }
+    else if (e.t === "typing") {
+      if (S.talk && S.talk.other && e.userId === S.talk.other.id) {
+        S.talk.otherTyping = true;
+        clearTimeout(S.typingTimer);
+        S.typingTimer = setTimeout(function () { if (S.talk) { S.talk.otherTyping = false; renderRoom(); } }, 6000);
+        renderRoom();
+      }
+    }
   }
   function schedule() {
     if (!S.polling) return;
-    var wait = document.hidden ? 6000 : 1700;
+    var wait = S.live ? (document.hidden ? 20000 : 9000) : (document.hidden ? 6000 : 1700);
     S.timer = setTimeout(function () { poll(false); }, wait);
   }
   function poll(first) {
     var id = S.id;
+    if (S.inflight) { S.again = true; return; }
+    S.inflight = true;
     api("/" + encodeURIComponent(id) + "?after=" + S.lastSeq).then(function (x) {
+      S.inflight = false;
       if (id !== S.id) return;
       if (!x.ok) {
         if (x.status === 404) { stopPolling(); go("together.html"); return; }
@@ -201,32 +275,114 @@
         schedule(); return;
       }
       if (S.view !== "room") { S.view = "room"; show("room"); S.polling = true; }
+      if (t.draft && t.draft.length > (S.draft || "").length) S.draft = t.draft;
+      if (!t.aiBusy) S.draft = "";
       renderMessages(x.d.messages || [], first);
       renderRoom();
+      notifyTurn(t);
+      if (S.again) { S.again = false; clearTimeout(S.timer); poll(false); return; }
       schedule();
-    }).catch(function () { schedule(); });
+    }).catch(function () { S.inflight = false; schedule(); });
   }
+  function notifyTurn(t) {
+    var mine = !!(t.myTurn && !t.aiBusy);
+    if (S.wasMyTurn === false && mine && document.hidden) {
+      document.title = "● Your turn · Together";
+      try { if (navigator.vibrate) navigator.vibrate([120, 60, 120]); } catch (e) {}
+    }
+    S.wasMyTurn = mine;
+  }
+  document.addEventListener("visibilitychange", function () {
+    if (!document.hidden) { resetTitle(); if (S.polling && S.id) { clearTimeout(S.timer); poll(false); } }
+  });
+
   function showInvite(t) {
     $("tg-wait-topic").textContent = t.topic;
-    $("tg-link").value = location.origin + "/together.html?join=" + (t.code || "");
+    var url = location.origin + "/together.html?join=" + (t.code || "");
+    $("tg-link").value = url;
+    var text = "I would like us to talk this through with a calm AI mediator. Join here: " + url;
+    $("tg-wa").href = "https://wa.me/?text=" + encodeURIComponent(text);
+    $("tg-sms").href = "sms:?&body=" + encodeURIComponent(text);
+    $("tg-mail").href = "mailto:?subject=" + encodeURIComponent("Let's talk, together") + "&body=" + encodeURIComponent(text);
+    if (!navigator.share) $("tg-share").classList.add("v2-hidden");
+  }
+
+  function aiBubble(text, draft) {
+    var d = document.createElement("div");
+    d.className = "tg-msg ai" + (draft ? " draft" : "");
+    var img = document.createElement("img"); img.src = "/logo-mark.svg"; img.alt = ""; img.width = 30; img.height = 30;
+    var sm = document.createElement("small"); sm.textContent = "Mediator";
+    var sp = document.createElement("span"); sp.textContent = text;
+    d.appendChild(img); d.appendChild(sm); d.appendChild(sp);
+    return d;
+  }
+  function nearBottom() { var th = $("tg-thread"); return th.scrollHeight - th.scrollTop - th.clientHeight < 220; }
+  function toBottom() { var th = $("tg-thread"); th.scrollTop = th.scrollHeight; }
+
+  // the mediator's words as they are written (or three dots until the first words come)
+  function showDraft() {
+    var t = S.talk; if (!t || S.view !== "room") return;
+    var th = $("tg-thread");
+    var near = nearBottom();
+    var el = th.querySelector(".draft");
+    if (!el) {
+      el = aiBubble("", true); th.appendChild(el);
+    }
+    var sp = el.querySelector("span");
+    if (S.draft) { if (sp.textContent !== S.draft) sp.textContent = S.draft; }
+    else sp.innerHTML = '<span class="tg-dots"><i></i><i></i><i></i></span>';
+    if (near) toBottom();
+  }
+  function clearDraft() { var el = $("tg-thread").querySelector(".draft"); if (el) el.remove(); }
+  function renderTyping() {
+    var th = $("tg-thread"); var t = S.talk; if (!t) return;
+    var el = th.querySelector(".tg-ty");
+    var on = t.otherTyping && !t.myTurn && !t.aiBusy && t.status === "active";
+    if (on && !el) {
+      var near = nearBottom();
+      el = document.createElement("div"); el.className = "tg-ty";
+      el.innerHTML = '<span class="tg-dots"><i></i><i></i><i></i></span><span></span>';
+      th.appendChild(el); if (near) toBottom();
+    }
+    if (el) { if (!on) el.remove(); else el.lastChild.textContent = (t.other ? t.other.name : "Your partner") + " is writing…"; }
   }
 
   function renderMessages(list, first) {
     if (!list.length) return;
     var th = $("tg-thread");
-    var near = th.scrollHeight - th.scrollTop - th.clientHeight < 200 || first;
-    var typing = th.querySelector(".typing"); if (typing) typing.remove();
+    var near = nearBottom() || first;
+    var ty = th.querySelector(".tg-ty"); if (ty) ty.remove();
+    var hadAi = false;
     list.forEach(function (m) {
       S.lastSeq = Math.max(S.lastSeq, m.seq);
-      if (m.kind === "ai") S.spoke = false; else if (m.mine && m.kind === "say") S.spoke = true;
-      var d = document.createElement("div");
-      var cls = m.kind === "ai" ? "ai" : m.kind === "system" ? "sys" : m.mine ? "mine" : "theirs";
-      d.className = "tg-msg " + cls;
-      if (cls === "ai" || cls === "theirs") { var sm = document.createElement("small"); sm.textContent = m.author; d.appendChild(sm); }
-      d.appendChild(document.createTextNode(m.content));
+      if (m.kind === "ai") { S.spoke = false; hadAi = true; } else if (m.mine && m.kind === "say") S.spoke = true;
+      var d;
+      if (m.kind === "ai") d = aiBubble(m.content, false);
+      else {
+        d = document.createElement("div");
+        d.className = "tg-msg " + (m.kind === "system" ? "sys" : m.mine ? "mine" : "theirs");
+        if (!m.mine && m.kind !== "system") { var sm = document.createElement("small"); sm.textContent = m.author; d.appendChild(sm); }
+        d.appendChild(document.createTextNode(m.content));
+      }
       th.appendChild(d);
     });
-    if (near) th.scrollTop = th.scrollHeight;
+    if (hadAi) { clearDraft(); S.draft = ""; }
+    // keep a running draft bubble at the end
+    var dr = th.querySelector(".draft"); if (dr) th.appendChild(dr);
+    if (near) toBottom();
+  }
+
+  function renderStepper(t) {
+    var box = $("tg-stepper");
+    if (t.status === "closed" || !t.steps || !t.steps.length) { box.classList.add("v2-hidden"); return; }
+    box.classList.remove("v2-hidden");
+    var bar = $("tg-steps");
+    if (bar.children.length !== t.steps.length) { bar.innerHTML = ""; t.steps.forEach(function () { bar.appendChild(document.createElement("i")); }); }
+    t.steps.forEach(function (s, i) { bar.children[i].className = i < t.step ? "done" : i === t.step ? "cur" : ""; });
+    var cur = t.steps[t.step];
+    var lab = $("tg-step-label"); lab.innerHTML = "";
+    var b = document.createElement("b"); b.textContent = "Step " + (t.step + 1) + " of " + t.steps.length;
+    lab.appendChild(b); lab.appendChild(document.createTextNode(" · " + (cur ? cur.title : "")));
   }
 
   function renderRoom() {
@@ -239,16 +395,14 @@
     else if (t.status === "paused") line = "Paused";
     else if (t.aiBusy) line = "The mediator is writing…";
     else if (t.myTurn) { line = "Your turn"; sub.className = "turn"; }
-    else line = other + (t.otherHere ? " is speaking" : "'s turn") + (t.otherHere ? "" : " · not here right now");
+    else { line = other + (t.otherTyping ? " is writing…" : t.otherHere ? " is speaking" : "'s turn · not here right now"); if (t.otherHere) sub.className = "here"; }
     sub.textContent = line;
 
-    // typing indicator
-    var th = $("tg-thread");
-    var typing = th.querySelector(".typing");
-    if (t.aiBusy && !typing) {
-      var d = document.createElement("div"); d.className = "tg-msg typing typing"; d.innerHTML = '<span class="v2-spin"></span><span>The mediator is thinking…</span>';
-      th.appendChild(d); th.scrollTop = th.scrollHeight;
-    } else if (!t.aiBusy && typing) typing.remove();
+    renderStepper(t);
+
+    // mediator working: the growing bubble; otherwise the other person's "writing…"
+    if (t.aiBusy) showDraft(); else { clearDraft(); }
+    renderTyping();
 
     // banner
     var b = $("tg-banner");
@@ -279,9 +433,14 @@
         again.addEventListener("click", function (e) { e.preventDefault(); go("together.html?new=1"); });
         row.appendChild(again);
         if (t.summary) {
+          var txt = "Our talk, in short\nWhat we heard: " + (t.summary.heard || "") + "\nWhat we agreed: " + (t.summary.agreement || "") + "\nOne small step: " + (t.summary.nextStep || "");
+          if (navigator.share) {
+            var sh = document.createElement("button"); sh.type = "button"; sh.className = "v2-btn dk"; sh.textContent = "Share the summary";
+            sh.addEventListener("click", function () { navigator.share({ title: "Our talk", text: txt }).catch(function () {}); });
+            row.appendChild(sh);
+          }
           var cp = document.createElement("button"); cp.type = "button"; cp.className = "v2-btn dk"; cp.textContent = "Copy summary";
           cp.addEventListener("click", function () {
-            var txt = "What we heard: " + (t.summary.heard || "") + "\nWhat we agreed: " + (t.summary.agreement || "") + "\nOne small step: " + (t.summary.nextStep || "");
             if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function () { cp.textContent = "Copied"; });
           });
           row.appendChild(cp);
@@ -292,6 +451,26 @@
     renderControls();
   }
 
+  function renderChips(show) {
+    var box = $("tg-chips");
+    var t = S.talk;
+    var list = show && t ? (CHIPS[t.step] || []) : [];
+    var key = show ? "s" + (t ? t.step : "") : "";
+    if (box.dataset.key === key) return;
+    box.dataset.key = key; box.innerHTML = "";
+    box.classList.toggle("v2-hidden", !list.length);
+    list.forEach(function (txt) {
+      var b = document.createElement("button"); b.type = "button"; b.textContent = txt;
+      b.addEventListener("click", function () {
+        var say = $("tg-say");
+        say.value = (say.value && !/\s$/.test(say.value) ? say.value + " " : say.value) + txt.replace("…", " ");
+        say.focus(); say.dispatchEvent(new Event("input", { bubbles: true }));
+        var p = say.value.length; try { say.setSelectionRange(p, p); } catch (e) {}
+      });
+      box.appendChild(b);
+    });
+  }
+
   function renderControls() {
     var t = S.talk; if (!t) return;
     var comp = $("tg-composer");
@@ -299,17 +478,28 @@
     comp.classList.toggle("off", !(t.status === "active" || t.status === "paused") || t.status === "closed");
     var hint = $("tg-hint");
     var other = t.other ? t.other.name : "your partner";
-    if (t.status === "closed") { comp.classList.add("off"); hint.textContent = ""; return; }
-    if (t.status === "paused") { hint.textContent = "Paused."; $("tg-say").disabled = true; $("tg-send").disabled = true; $("tg-done").disabled = true; return; }
+    if (t.status === "closed") { comp.classList.add("off"); hint.textContent = ""; renderChips(false); return; }
+    if (t.status === "paused") { hint.textContent = "Paused."; $("tg-say").disabled = true; $("tg-send").disabled = true; $("tg-done").disabled = true; renderChips(false); return; }
+    var cur = t.steps && t.steps[t.step];
     if (t.aiBusy) hint.textContent = "The mediator is answering. One moment.";
-    else if (t.myTurn) hint.textContent = "Your turn. Say what is going on for you, as many messages as you need. Press the button when you are finished.";
-    else hint.textContent = "It is " + other + "'s turn. Read along. You will be asked to answer soon.";
+    else if (t.myTurn) hint.textContent = (cur ? cur.hint + " " : "") + "Press the button when you are finished.";
+    else hint.textContent = (cur ? cur.title + ". " : "") + "Read along while " + other + " writes. Your turn comes next.";
     var say = $("tg-say");
     say.disabled = !can;
-    say.placeholder = can ? "Say what is going on for you" : "Wait for your turn";
+    say.placeholder = can ? "Write your message here" : "Wait for your turn";
     $("tg-send").disabled = !can || !say.value.trim();
     var spoke = S.spoke === true;
     $("tg-done").disabled = !(can && spoke);
+    $("tg-done").textContent = t.step >= (t.steps ? t.steps.length : 7) - 1 ? "I'm done, close the talk" : "I'm done, let the mediator answer";
+    renderChips(can);
+  }
+
+  function sendTyping() {
+    var t = S.talk; if (!t || !t.myTurn || t.aiBusy || t.status !== "active") return;
+    if (!$("tg-say").value) return;
+    var n = Date.now(); if (n - S.lastTyping < 3000) return;
+    S.lastTyping = n;
+    api("/" + encodeURIComponent(t.id) + "/typing", "POST").catch(function () {});
   }
 
   function sendSay() {
@@ -329,6 +519,7 @@
     $("tg-done").disabled = true; err("tg-room-error", "");
     api("/" + encodeURIComponent(t.id) + "/done", "POST").then(function (x) {
       if (!x.ok) { err("tg-room-error", x.d.error || "That didn't work."); renderControls(); return; }
+      S.draft = ""; if (S.talk) { S.talk.aiBusy = true; S.talk.myTurn = false; renderRoom(); showDraft(); }
       clearTimeout(S.timer); poll(false);
     }).catch(function () { err("tg-room-error", "Couldn't connect. Try again."); renderControls(); });
   }
