@@ -65,7 +65,7 @@ My take: I think this is the most underrated rule on the list. Most fights escal
 
 Sometimes a fight gets too hot to be useful. Your heart is racing, you're repeating yourself, and you're no longer listening. That's a good moment for a break.
 
-The difference between a break and walking out is a promise to come back. "I'm too wound up to talk well right now. Can we take twenty minutes and pick this up after dinner?" is a break. Leaving the room in silence is withdrawal, and the 2024 study found that withdrawal predicted a higher chance of breaking up. Our article on [the silent treatment vs needing space](/blog/silent-treatment-vs-needing-space/) explains where the line is.
+The difference between a break and walking out is a promise to come back. "I'm too wound up to talk well right now. Can we take twenty minutes and pick this up after dinner?" is a break. Leaving the room in silence is withdrawal, and the 2024 study found that withdrawal predicted a higher chance of breaking up. (It's also one of the most common reasons a husband feels that [his wife is always angry at him](/blog/my-wife-is-always-angry-at-me/).) Our article on [the silent treatment vs needing space](/blog/silent-treatment-vs-needing-space/) explains where the line is.
 
 :::tool practice
 Dreading a hard conversation? Practice it first

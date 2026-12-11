@@ -7,7 +7,7 @@ Pick the next article from the top of this list unless something better shows up
 - [ ] how to explain relationship anxiety to your partner (GSC pos 70 via relationship-anxiety post)
 - [x] my boyfriend has trust issues from a previous relationship (GSC pos 52) - done 2026-12-10, my-boyfriend-has-trust-issues-from-a-previous-relationship
 - [ ] signs your husband is losing interest (GSC pos 63; existing post is gender-neutral)
-- [ ] my wife is always angry at me (men's view, married)
+- [x] my wife is always angry at me (men's view, married) - done 2026-12-11, my-wife-is-always-angry-at-me
 - [ ] my husband doesn't help with anything (married, links to mental load)
 - [ ] how to comfort your partner when they are stressed (GSC pos 68; check overlap with support-when-stressed, maybe a section instead)
 

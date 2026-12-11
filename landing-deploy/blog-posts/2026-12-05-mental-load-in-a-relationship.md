@@ -54,7 +54,7 @@ Adequate income | 42 | 42%
 source: [Pew Research Center](https://www.pewresearch.org/short-reads/2016/11/30/sharing-chores-a-key-to-good-marriage-say-majority-of-married-adults/), 2016
 :::
 
-The mental load is the part of chores that's hardest to see, so fights about it rarely sound like fights about it. They sound like "why didn't you notice?", "you never remember anything" or "I can't do everything myself". To the other person, that can feel like being blamed for something they didn't know existed. That's how a quiet imbalance becomes [the same fight on repeat](/blog/relationship-problems-that-keep-coming-back/).
+The mental load is the part of chores that's hardest to see, so fights about it rarely sound like fights about it. They sound like "why didn't you notice?", "you never remember anything" or "I can't do everything myself". To the other person, that can feel like being blamed for something they didn't know existed. That's how a quiet imbalance becomes [the same fight on repeat](/blog/relationship-problems-that-keep-coming-back/), and sometimes why a husband ends up feeling that [his wife is always angry at him](/blog/my-wife-is-always-angry-at-me/).
 
 My take: I think the real cost is resentment, not the work itself. Most people can carry a lot. What wears them down is carrying it while being told, directly or not, that it isn't really work.
 
