@@ -337,7 +337,7 @@ body:has(.auth-page) { background: #2a1710; }
 .welcome-brand .brand-mark { width: 30px; height: 30px; border-radius: 9px; margin-right: 10px; }
 .welcome-page h1 { font-size: clamp(40px, 7vw, 64px); margin: 0 0 12px; }
 .welcome-lead { font-size: 18px; color: var(--text-muted); max-width: 520px; margin: 0 0 34px; }
-.welcome-options { width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.welcome-options { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .welcome-opt { display: flex; flex-direction: column; text-align: left; border-radius: 30px; overflow: hidden; background: var(--butter); color: var(--cocoa); transition: transform 0.4s cubic-bezier(.2,.8,.2,1), box-shadow 0.3s; }
 .welcome-opt:nth-child(2) { background: var(--pink); }
 .welcome-opt:nth-child(3) { background: var(--peach); }

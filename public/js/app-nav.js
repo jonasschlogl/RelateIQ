@@ -1,5 +1,5 @@
 // The app menu, one place for every page: a cocoa sidebar on desktop, a bottom tab
-// bar on phones. The product is Together (a live talk for two); Coach and Read it are the
+// bar on phones. Same order as the landing cards: Read it, Coach, Together. The product is Together (a live talk for two); Coach and Read it are the
 // two ways in when you are not ready to talk yet. Everything else lives under Me. Chat sets window.V2_TABS_ONLY = true because it has its own
 // sidebar with the conversation history.
 (function () {
@@ -18,9 +18,9 @@
   };
   var ITEMS = [
     ["home", "dashboard.html", "Home"],
-    ["together", "together.html", "Together"],
-    ["coach", "chat.html", "Coach"],
     ["read", "read.html", "Read it"],
+    ["coach", "chat.html", "Coach"],
+    ["together", "together.html", "Together"],
     ["me", "me.html", "Me"]
   ];
   var SECTION = {
@@ -38,7 +38,7 @@
   var tabsOnly = !!window.V2_TABS_ONLY;
 
   // ---- bottom tab bar (phones) ----
-  var TAB_KEYS = ["home", "coach", "together", "read", "me"];
+  var TAB_KEYS = ["home", "read", "coach", "together", "me"];
   var tabs = TAB_KEYS.map(function (k) {
     var it = ITEMS.filter(function (x) { return x[0] === k; })[0];
     var on = it[0] === current;
