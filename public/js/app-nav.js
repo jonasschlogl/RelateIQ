@@ -1,6 +1,6 @@
 // The app menu, one place for every page: a cocoa sidebar on desktop, a bottom tab
-// bar on phones. Five places only: Home, Coach, Read it, Prepare, Me. Everything
-// else lives under Me. Chat sets window.V2_TABS_ONLY = true because it has its own
+// bar on phones. The product is Together (a live talk for two); Coach and Read it are the
+// two ways in when you are not ready to talk yet. Everything else lives under Me. Chat sets window.V2_TABS_ONLY = true because it has its own
 // sidebar with the conversation history.
 (function () {
   var ICO = {
@@ -21,7 +21,6 @@
     ["together", "together.html", "Together"],
     ["coach", "chat.html", "Coach"],
     ["read", "read.html", "Read it"],
-    ["prep", "practice.html", "Prepare"],
     ["me", "me.html", "Me"]
   ];
   var SECTION = {
@@ -29,7 +28,7 @@
     "together.html": "together",
     "chat.html": "coach",
     "read.html": "read", "message.html": "read",
-    "practice.html": "prep", "prep.html": "prep",
+    "practice.html": "coach", "prep.html": "coach",
     "me.html": "me", "wrapped.html": "me", "program.html": "me", "playbook.html": "me", "insights.html": "me",
     "know.html": "me", "daily.html": "me", "ask.html": "me", "share.html": "me", "review.html": "me",
     "summary.html": "me", "pack.html": "me", "invite.html": "me", "admin.html": "me"
@@ -62,7 +61,6 @@
     '<nav class="v2-side-nav" aria-label="Main">' + links +
     '<a href="admin.html" id="nav-admin" class="v2-si" style="display:none">' + svg("admin") + "Admin</a></nav>" +
     '<div class="v2-side-foot">' +
-    '<a class="v2-garden" href="me.html"><span class="v2-kick">Your garden</span><span id="v2-garden-line">Plant your first flower today.</span></a>' +
     '<a class="v2-si v2-help" href="help.html">' + svg("sos") + "Need help now?</a>" +
     '<div class="v2-lang-slot"></div>' +
     "</div></aside>";
@@ -81,14 +79,6 @@
   var t = token();
   if (t) {
     var H = { Authorization: "Bearer " + t };
-    fetch("/api/progress", { headers: H })
-      .then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (p) {
-        var el = document.getElementById("v2-garden-line");
-        if (!p || !el) return;
-        el.textContent = p.streak > 0 ? p.streak + (p.streak === 1 ? " day" : " days") + " in a row. Keep it growing." : "Plant your first flower today.";
-      })
-      .catch(function () {});
     try {
       var u = JSON.parse(localStorage.getItem("relateiq_user") || "null");
       if (u && u.isAdmin) { var a = document.getElementById("nav-admin"); if (a) a.style.display = ""; }

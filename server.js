@@ -14,6 +14,7 @@ import {
   loadDb,
   generateId,
   getUserById,
+  withSharedPlan,
   getDb,
   getUserByEmail,
   getUserByStripeCustomerId,
@@ -78,6 +79,7 @@ import { registerTodayRoutes } from "./lib/today.js";
 import { registerV2Routes } from "./lib/v2.js";
 import { registerInviteRoutes } from "./lib/invite.js";
 import { registerTogetherRoutes } from "./lib/together.js";
+import { registerPlanShareRoutes } from "./lib/planshare.js";
 import webpush from "web-push";
 
 dotenv.config();
@@ -2090,6 +2092,7 @@ function publicUser(user) {
     email: user.email,
     name: user.name,
     plan: user.plan,
+    planShared: user.sharedFrom ? { by: user.sharedFrom.name } : null,
     createdAt: user.createdAt,
     usage: user.usage,
     usageLimit: FREE_DAILY_LIMIT,
@@ -2176,6 +2179,7 @@ function authMiddleware(req, res, next) {
     const db = loadDb();
     const user = db.users.find((u) => u.id === payload.sub);
     if (!user) return res.status(401).json({ error: "Invalid session." });
+    withSharedPlan(user); // a partner's shared paid plan applies for this request only
     req.user = user;
     req.db = db;
     const activeKey = `${user.id}:${todayKey()}`;
@@ -2969,7 +2973,7 @@ registerTogetherRoutes(app, {
   jwt,
   JWT_SECRET,
   getDb,
-  getUserById,
+  getUserById: (id) => withSharedPlan(getUserById(id)),
   openai,
   model: STANDARD_MODEL,
   strongModel: PREMIUM_MODEL,
@@ -2977,6 +2981,8 @@ registerTogetherRoutes(app, {
   track,
   sendPush: (userId, payload) => sendPushToUser(userId, payload),
 });
+
+registerPlanShareRoutes(app, { authMiddleware, getUserById, generateId, track, appUrl: APP_URL });
 
 registerInviteRoutes(app, {
   authMiddleware,

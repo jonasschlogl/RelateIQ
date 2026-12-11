@@ -56,3 +56,17 @@
   .rd-share { padding: 16px; }
   .rd-share-m { width: 64px; height: 64px; border-radius: 20px; font-size: 18px; }
 }
+
+/* whole chats */
+.rd-chat-box { border-radius: 28px; background: #fff; border: 1.5px solid var(--cocoa); padding: 18px 20px; display: flex; flex-direction: column; gap: 14px; }
+.rd-chat-sum { margin: 0; font: 600 16px/1.4 "Fraunces", Georgia, serif; }
+.rd-chat-who, .rd-chat-range { display: flex; flex-direction: column; gap: 8px; }
+.rd-chat-range select { max-width: 260px; height: 44px; padding: 0 14px; }
+.rd-chat-box .v2-btn { align-self: flex-start; }
+.rd-arc { margin-top: 12px; color: var(--cocoa); font-size: 17px; }
+.rd-trim { margin: 8px 0 0; color: var(--muted); }
+.rd-stats { padding: 18px 20px; border-radius: 28px; }
+.rd-stat-grid { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+.rd-stat { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; flex-wrap: wrap; font: 500 14px/1.35 "DM Sans", sans-serif; }
+.rd-stat-l { color: var(--muted); }
+.rd-stat-v b { font-weight: 700; }

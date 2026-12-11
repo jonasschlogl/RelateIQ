@@ -1,4 +1,4 @@
-// Read it for me: screenshots (or pasted text) in, the real picture and replies out.
+// Read it for me: screenshots, a whole exported chat, or pasted text in; the real picture and replies out.
 (function () {
   var $ = function (id) { return document.getElementById(id); };
   var files = []; // { dataUrl }
@@ -6,6 +6,9 @@
   var result = null;
   var replyIdx = 0;
   var textMode = false;
+  var chat = null; // { parsed, you, since, source }
+  var lastStats = null;
+  var pasteTimer = null;
 
   document.addEventListener("DOMContentLoaded", function () {
     requireAuth();
@@ -47,6 +50,15 @@
     });
     $("rd-paste-toggle").addEventListener("click", function (e) { e.stopPropagation(); setTextMode(true); });
     $("rd-text-close").addEventListener("click", function () { setTextMode(false); });
+    $("rd-text").addEventListener("input", function () { clearTimeout(pasteTimer); pasteTimer = setTimeout(checkPasted, 450); });
+    $("rd-chat-clear").addEventListener("click", function () { clearChat(); });
+    $("rd-who").addEventListener("click", function (e) {
+      var b = e.target.closest("[data-who]");
+      if (!b || !chat) return;
+      chat.you = chat.parsed.speakers[+b.dataset.who].name;
+      drawWho();
+    });
+    $("rd-range").addEventListener("change", function () { if (chat) chat.since = sinceFor(+this.value); });
     $("rd-ask").addEventListener("click", function (e) {
       var b = e.target.closest("[data-ask]");
       if (!b) return;
@@ -70,18 +82,118 @@
     if (on) $("rd-text").focus();
   }
 
+  function isChatFile(f) { return /\.(txt|json|zip)$/i.test(f.name || "") || /^(text\/plain|application\/json|application\/zip|application\/x-zip-compressed)$/.test(f.type); }
+
   function addFiles(list) {
     showError("");
-    var arr = Array.prototype.slice.call(list || []).filter(function (f) { return /^image\/(png|jpe?g|webp)$/.test(f.type); });
-    if (!arr.length) { showError("Use a PNG, JPG or WebP screenshot."); return; }
-    arr.slice(0, 5 - files.length).forEach(function (f) {
+    var all = Array.prototype.slice.call(list || []);
+    var chatFile = all.filter(isChatFile)[0];
+    if (chatFile) { readChatFile(chatFile); return; }
+    var arr = all.filter(function (f) { return /^image\/(png|jpe?g|webp)$/.test(f.type); });
+    if (!arr.length) { showError("Use screenshots (PNG, JPG, WebP) or an exported chat (.txt, .zip, .json)."); return; }
+    if (chat) clearChat();
+    arr.slice(0, 8 - files.length).forEach(function (f) {
       shrink(f, function (dataUrl) {
-        if (!dataUrl || files.length >= 5) return;
+        if (!dataUrl || files.length >= 8) return;
         files.push({ dataUrl: dataUrl });
         renderThumbs();
       });
     });
-    if (files.length + arr.length > 5) showError("Up to 5 screenshots at a time.");
+    if (files.length + arr.length > 8) showError("Up to 8 screenshots at a time. For a longer chat, use the exported file.");
+  }
+
+  // ---- whole chats ----
+  async function readChatFile(f) {
+    if (f.size > 90 * 1024 * 1024) { showError("That file is very large, it probably includes photos and videos. Export the chat 'Without media' and try again."); return; }
+    try {
+      var text;
+      if (/\.zip$/i.test(f.name) || /zip/.test(f.type)) text = await unzipChat(await f.arrayBuffer());
+      else text = await f.text();
+      if (!text) { showError("I couldn't find a chat inside that file. In WhatsApp: open the chat, Export chat, Without media."); return; }
+      loadChatText(text, "file");
+    } catch (e) {
+      showError("I couldn't open that file. Try exporting the chat 'Without media', or paste the text instead.");
+    }
+  }
+
+  function loadChatText(text, source) {
+    var parsed = window.ChatParse && ChatParse.parseChat(text);
+    if (!parsed) {
+      if (source === "file") showError("That doesn't look like a chat I can read. WhatsApp, Telegram, Instagram and Messenger exports work. Otherwise paste the text, one message per line.");
+      return false;
+    }
+    files = []; renderThumbs();
+    chat = { parsed: parsed, you: null, since: 0, source: source };
+    if (parsed.speakers.length === 2) { /* still ask, but it is one tap */ }
+    drawChat();
+    return true;
+  }
+
+  function checkPasted() {
+    var t = $("rd-text").value;
+    if (t.length < 200) { if (chat && chat.source === "paste") clearChat(true); return; }
+    if (chat && chat.source === "file") return;
+    var parsed = window.ChatParse && ChatParse.parseChat(t);
+    if (parsed) { if (!chat || chat.source !== "paste") { chat = { parsed: parsed, you: null, since: 0, source: "paste" }; } else { chat.parsed = parsed; if (chat.you && !parsed.speakers.some(function (s) { return s.name === chat.you; })) chat.you = null; } drawChat(); }
+    else if (chat && chat.source === "paste") clearChat(true);
+  }
+
+  function clearChat(keepText) {
+    chat = null;
+    $("rd-chat-box").classList.add("v2-hidden");
+    $("rd-drop").classList.toggle("v2-hidden", textMode);
+    $("rd-text-wrap").classList.toggle("v2-hidden", !textMode);
+    if (!keepText) $("rd-text").value = "";
+  }
+
+  function sinceFor(days) { return days ? Date.now() - days * 86400000 : 0; }
+
+  function fmtDate(ts) { return new Date(ts).toLocaleDateString("en-GB", { month: "short", year: "numeric" }); }
+
+  function drawChat() {
+    var p = chat.parsed;
+    var names = p.speakers.slice(0, 2).map(function (s) { return ChatParse.firstName(s.name); }).join(" and ");
+    var span = p.from && p.to ? ", " + fmtDate(p.from) + (fmtDate(p.from) === fmtDate(p.to) ? "" : " to " + fmtDate(p.to)) : "";
+    $("rd-chat-sum").textContent = p.messages.length.toLocaleString("en-GB") + " messages between " + names + (p.speakers.length > 2 ? " and others" : "") + span + ".";
+    $("rd-range-wrap").classList.toggle("v2-hidden", !p.from);
+    if (!p.from) chat.since = 0;
+    if (chat.source === "file") { $("rd-drop").classList.add("v2-hidden"); $("rd-text-wrap").classList.add("v2-hidden"); }
+    $("rd-chat-box").classList.remove("v2-hidden");
+    drawWho();
+  }
+
+  function drawWho() {
+    var box = $("rd-who");
+    box.innerHTML = "";
+    chat.parsed.speakers.slice(0, 6).forEach(function (sp, i) {
+      var b = el("button", "v2-opt" + (chat.you === sp.name ? " on" : ""), sp.name);
+      b.type = "button"; b.dataset.who = String(i);
+      box.appendChild(b);
+    });
+  }
+
+  // A .zip from the phone's "Export chat": read the first .txt or .json inside, in the browser.
+  async function unzipChat(buf) {
+    var dv = new DataView(buf), u8 = new Uint8Array(buf), eocd = -1;
+    for (var i = u8.length - 22; i >= Math.max(0, u8.length - 65557); i--) { if (dv.getUint32(i, true) === 0x06054b50) { eocd = i; break; } }
+    if (eocd < 0) return "";
+    var count = dv.getUint16(eocd + 10, true), p = dv.getUint32(eocd + 16, true), best = null;
+    for (var n = 0; n < count && dv.getUint32(p, true) === 0x02014b50; n++) {
+      var method = dv.getUint16(p + 10, true), csize = dv.getUint32(p + 20, true), nl = dv.getUint16(p + 28, true), el2 = dv.getUint16(p + 30, true), cl = dv.getUint16(p + 32, true), lo = dv.getUint32(p + 42, true);
+      var name = new TextDecoder().decode(u8.subarray(p + 46, p + 46 + nl));
+      if (/\.(txt|json)$/i.test(name) && !/\/$/.test(name) && !/__MACOSX/.test(name)) {
+        var score = (/chat/i.test(name) ? 2 : 0) + (/\.txt$/i.test(name) ? 1 : 0);
+        if (!best || score > best.score) best = { score: score, method: method, csize: csize, lo: lo };
+      }
+      p += 46 + nl + el2 + cl;
+    }
+    if (!best) return "";
+    var ln = dv.getUint16(best.lo + 26, true), le = dv.getUint16(best.lo + 28, true), start = best.lo + 30 + ln + le;
+    var data = u8.subarray(start, start + best.csize);
+    if (best.method === 0) return new TextDecoder().decode(data);
+    if (best.method !== 8 || typeof DecompressionStream === "undefined") return "";
+    var stream = new Blob([data]).stream().pipeThrough(new DecompressionStream("deflate-raw"));
+    return new TextDecoder().decode(await new Response(stream).arrayBuffer());
   }
 
   // Phone screenshots are huge: scale to 1600px on the long side, JPEG 0.85.
@@ -123,6 +235,7 @@
 
   function reset() {
     files = []; result = null; renderThumbs();
+    clearChat();
     $("rd-text").value = "";
     setTextMode(false);
     showError("");
@@ -132,13 +245,23 @@
   async function run() {
     showError("");
     var text = textMode ? $("rd-text").value.trim() : "";
-    if (!textMode && !files.length) { showError("Add a screenshot first, or paste the text."); return; }
-    if (textMode && text.length < 8) { showError("Paste a few lines of the conversation first."); return; }
+    lastStats = null;
+    if (chat) {
+      if (!chat.you) { showError("Tap which one is you first."); return; }
+      var f = ChatParse.format(chat.parsed, { you: chat.you, since: chat.since });
+      if (f.count < 2) { showError("There are no messages in that time range. Pick a longer one."); return; }
+      text = f.text;
+      lastStats = ChatParse.stats(chat.parsed, chat.you, chat.since);
+    } else {
+      if (!textMode && !files.length) { showError("Add screenshots or a chat file first, or paste the text."); return; }
+      if (textMode && text.length < 8) { showError("Paste a few lines of the conversation first."); return; }
+    }
+    var useImages = !chat && !textMode;
     show("rd-loading");
     try {
       var res = await authFetch("/api/read-it", {
         method: "POST",
-        body: JSON.stringify({ ask: ask, text: text, images: textMode ? [] : files.map(function (f, i) { return { name: "screenshot-" + (i + 1) + ".jpg", dataUrl: f.dataUrl }; }) })
+        body: JSON.stringify({ ask: ask, text: text, images: !useImages ? [] : files.map(function (f, i) { return { name: "screenshot-" + (i + 1) + ".jpg", dataUrl: f.dataUrl }; }) })
       });
       var data = await safeJson(res);
       if (!res.ok) {
@@ -178,6 +301,11 @@
       if (m.tag) { b.appendChild(document.createElement("br")); b.appendChild(el("span", "v2-tag", m.tag)); }
       chat.appendChild(b);
     });
+    var arc = $("rd-arc");
+    arc.textContent = r.arc || "";
+    arc.classList.toggle("v2-hidden", !r.arc);
+    $("rd-trim").classList.toggle("v2-hidden", !r.trimmed);
+    renderStats();
     $("rd-pattern").textContent = r.pattern || "";
     $("rd-pattern-why").textContent = r.patternWhy || "";
     $("rd-need").textContent = r.theyNeed || "";
@@ -185,6 +313,27 @@
     $("rd-part").textContent = r.yourPart || "";
     $("rd-part-why").textContent = r.yourPartWhy || "";
     $("rd-to-send").classList.toggle("v2-hidden", !(r.replies && r.replies.length));
+  }
+
+  function renderStats() {
+    var st = lastStats, card = $("rd-stats");
+    if (!st) { card.classList.add("v2-hidden"); return; }
+    var g = $("rd-stat-grid");
+    g.innerHTML = "";
+    function row(label, a, b) {
+      var r = el("div", "rd-stat");
+      r.appendChild(el("span", "rd-stat-l", label));
+      var v = el("span", "rd-stat-v");
+      v.appendChild(el("b", "", a)); v.appendChild(document.createTextNode(" · ")); v.appendChild(el("b", "", b));
+      r.appendChild(v);
+      g.appendChild(r);
+    }
+    var Y = "You", O = st.otherName;
+    row("Messages", Y + " " + st.messages.you, O + " " + st.messages.other);
+    row("Usually replies in", Y + " " + ChatParse.human(st.reply.you), O + " " + ChatParse.human(st.reply.other));
+    row("Starts the conversation", Y + " " + st.starts.you, O + " " + st.starts.other);
+    if (st.longest) row("Longest silence", ChatParse.human(st.longest.gap), "from " + new Date(st.longest.at).toLocaleDateString("en-GB", { day: "numeric", month: "short" }));
+    card.classList.remove("v2-hidden");
   }
 
   function renderSend() {

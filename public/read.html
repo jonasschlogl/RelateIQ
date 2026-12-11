@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/app-nav.css?v=2" />
   <link rel="stylesheet" href="css/v2.css?v=2" />
-  <link rel="stylesheet" href="css/read.css?v=1" />
+  <link rel="stylesheet" href="css/read.css?v=2" />
   <script src="js/i18n.js?v=1"></script>
 </head>
 <body class="v2">
@@ -23,24 +23,31 @@
     <section id="rd-start">
       <p class="v2-kicker">Read it for me</p>
       <h1 class="v2-h1">Show me the <em>conversation</em>.</h1>
-      <p class="v2-p">Upload a screenshot or paste the text. You get the real picture in seconds.</p>
+      <p class="v2-p">Upload screenshots, a whole exported chat, or paste the text. You get the real picture in seconds.</p>
       <div class="rd-start-grid">
         <div class="rd-left">
-          <div class="rd-drop" id="rd-drop" tabindex="0" role="button" aria-label="Choose screenshots">
+          <div class="rd-drop" id="rd-drop" tabindex="0" role="button" aria-label="Choose screenshots or a chat file">
             <span class="rd-drop-ic"><svg class="v2-ico" viewBox="0 0 24 24" width="34" height="34"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.6"/><path d="M21 15l-5-5L5 21"/></svg></span>
-            <b>Drop a screenshot here</b>
-            <span class="v2-small" style="color:var(--cocoa)">Up to 5 images, in order</span>
+            <b>Drop screenshots or a chat file here</b>
+            <span class="v2-small" style="color:var(--cocoa)">Up to 8 screenshots, or a whole chat (.txt, .zip, .json)</span>
             <div class="rd-thumbs" id="rd-thumbs"></div>
             <div class="rd-drop-actions">
-              <button type="button" class="v2-btn dk sm" id="rd-choose">Choose from photos</button>
+              <button type="button" class="v2-btn dk sm" id="rd-choose">Choose files</button>
               <button type="button" class="v2-btn gh sm" id="rd-paste-toggle">Paste the text instead</button>
             </div>
-            <input type="file" id="rd-file" accept="image/png,image/jpeg,image/webp" multiple class="v2-sr" />
+            <input type="file" id="rd-file" accept="image/png,image/jpeg,image/webp,.txt,.zip,.json,text/plain,application/zip,application/json" multiple class="v2-sr" />
           </div>
           <div class="rd-text v2-hidden" id="rd-text-wrap">
             <label class="v2-sr" for="rd-text">Paste the conversation</label>
-            <textarea data-grow-unlimited class="v2-field" id="rd-text" rows="9" maxlength="6000" placeholder="Paste the conversation here. Put who said what, one message per line."></textarea>
+            <textarea data-grow-unlimited class="v2-field" id="rd-text" rows="9" maxlength="400000" placeholder="Paste the conversation here, as long as you like. A WhatsApp chat works as it is. Otherwise put who said what, one message per line."></textarea>
             <button type="button" class="v2-btn gh sm" id="rd-text-close" style="margin-top:12px">Use screenshots instead</button>
+          </div>
+          <div class="rd-chat-box v2-hidden" id="rd-chat-box">
+            <p class="rd-chat-sum" id="rd-chat-sum"></p>
+            <div class="rd-chat-who"><span class="rd-ask-l">Which one is you?</span><div class="rd-ask-opts" id="rd-who"></div></div>
+            <div class="rd-chat-range" id="rd-range-wrap"><label class="rd-ask-l" for="rd-range">How far back?</label>
+              <select id="rd-range" class="v2-field"><option value="0">Everything</option><option value="90">Last 3 months</option><option value="30">Last month</option><option value="7">Last week</option><option value="2">Last 2 days</option></select></div>
+            <button type="button" class="v2-btn gh sm" id="rd-chat-clear">Remove the chat</button>
           </div>
           <div class="rd-ask">
             <span class="rd-ask-l">What do you want to know?</span>
@@ -60,7 +67,7 @@
           </div>
           <div class="v2-error v2-hidden" id="rd-error" role="alert"></div>
           <button type="button" class="v2-btn rd-go" id="rd-go">Read it <svg class="v2-ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          <p class="v2-small rd-priv">Your screenshots are read once and never saved. Names and messages are never shared.</p>
+          <p class="v2-small rd-priv">Your screenshots or chat are read once and never saved. Names and messages are never shared.</p>
         </div>
       </div>
     </section>
@@ -81,10 +88,13 @@
         </div>
         <span class="v2-chip" id="rd-tension"></span>
       </div>
+      <p class="v2-p rd-arc v2-hidden" id="rd-arc"></p>
+      <p class="v2-small rd-trim v2-hidden" id="rd-trim">Your chat was very long, so I read the beginning and the most recent part.</p>
       <div class="rd-safety v2-hidden" id="rd-safety"><b>If you are not safe, help is one tap away.</b> <a href="help.html">Open the help card</a></div>
       <div class="v2-grid2 rd-pic-grid">
         <div class="v2-card w rd-chat" id="rd-chat"></div>
         <div class="rd-pic-right">
+          <div class="v2-card cr rd-stats v2-hidden" id="rd-stats"><p class="v2-kicker">The numbers</p><div class="rd-stat-grid" id="rd-stat-grid"></div></div>
           <div class="v2-card b"><p class="v2-kicker on-col">The pattern</p><h2 class="v2-h2" id="rd-pattern" style="margin-top:6px"></h2><p class="v2-p" id="rd-pattern-why" style="color:var(--cocoa);margin-top:6px"></p></div>
           <div class="rd-minis">
             <div class="v2-card r rd-mini"><p class="v2-kicker on-col">They likely need</p><b id="rd-need"></b><span id="rd-need-why"></span></div>
@@ -121,6 +131,7 @@
             <span><b>Share this as a card</b><span>Shows the pattern and tension. Hides names and messages.</span></span>
           </div>
           <button type="button" class="v2-btn bt sm" id="rd-share-btn" style="align-self:flex-start"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 001 1h14a1 1 0 001-1v-7"/><path d="M16 6l-4-4-4 4M12 2v13"/></svg>Share card</button>
+          <div class="v2-card cr" style="padding:16px 20px"><p class="v2-kicker">Want to settle it together?</p><p class="v2-p" style="font-size:15px;margin:4px 0 10px;color:var(--cocoa)">Invite your partner to a calm, guided talk with an AI mediator.</p><a class="v2-btn sm" href="together.html?new=1">Start a talk</a></div>
           <button type="button" class="v2-btn gh sm" id="rd-new" style="align-self:flex-start">Read another conversation</button>
         </div>
       </div>
@@ -128,6 +139,7 @@
   </main>
 
   <script src="js/shared.js?v=28"></script>
-  <script src="js/read.js?v=1"></script>
+  <script src="js/chatparse.js?v=1"></script>
+  <script src="js/read.js?v=2"></script>
 </body>
 </html>

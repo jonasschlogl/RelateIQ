@@ -51,3 +51,18 @@
 .vh-tg-text small { font: 500 14.5px/1.4 "DM Sans", sans-serif; color: var(--cocoa); opacity: .8; }
 .vh-tg-arrow { flex: none; }
 @media (max-width: 900px) { .vh-together { padding: 18px; border-radius: 26px; gap: 14px; } .vh-together .vh-ic { width: 48px; height: 48px; } .vh-tg-text b { font-size: 19px; } .vh-tg-arrow { display: none; } }
+
+/* v3: one main action */
+.vh-sub { margin: 30px 0 0 !important; font: 700 13px "DM Sans", sans-serif; letter-spacing: .02em; color: var(--muted); }
+.dashboard.v2-home > .vh-three { margin-top: 12px !important; }
+.vh-today .v2-h2 em { color: var(--pink); font-style: italic; }
+.vh-talks { display: flex; flex-direction: column; gap: 10px; margin-top: 14px !important; }
+.vh-talk { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-radius: 22px; background: #fff; border: 1px solid var(--line); color: var(--cocoa); text-decoration: none; }
+.vh-talk.now { border: 2px solid var(--cocoa); background: var(--butter); }
+.vh-talk-t { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.vh-talk-t b { font: 600 15.5px "DM Sans", sans-serif; }
+.vh-talk-t small { font: 500 13px "DM Sans", sans-serif; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.vh-talk-go { font: 700 13px "DM Sans", sans-serif; text-decoration: underline; }
+.vh-big { min-height: 190px; }
+.dashboard.v2-home > .vh-talks { margin-top: 16px !important; }
+.dashboard.v2-home > .vh-sub { margin-top: 34px !important; }
