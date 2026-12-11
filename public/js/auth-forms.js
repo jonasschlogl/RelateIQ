@@ -1,3 +1,11 @@
+// Landing links such as register.html?next=read.html: remember where to go after sign-in / sign-up.
+(function () {
+  try {
+    var n = new URLSearchParams(location.search).get("next");
+    if (n && /^[a-z\-]+\.html(\?[A-Za-z0-9=&_\-]*)?$/.test(n) && typeof rememberNext === "function") rememberNext(n);
+  } catch (e) {}
+})();
+
 // Handles the login, register, forgot-password, and reset-password forms
 // (login.html / register.html / forgot-password.html / reset-password.html).
 
