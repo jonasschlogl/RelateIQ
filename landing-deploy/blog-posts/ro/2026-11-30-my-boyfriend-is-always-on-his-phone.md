@@ -67,10 +67,6 @@ Alege un moment liniștit, nu în mijlocul scrollatului și nu imediat după ce 
 
 Părerea mea: cel mai util lucru pe care îl poți face e să ceri ceva mai mic decât crezi că ar trebui. "Fără telefoane la cină" merge mai bine decât "stai mai puțin pe telefon", pentru că el chiar poate reuși, iar reușita e cea care schimbă obiceiurile.
 
-:::tool practice
-Vrei să exersezi discuția asta înainte s-o ai?
-:::
-
 ## Un acord despre telefon care să nu pară un regulament
 
 Cuplurile care se descurcă bine cu asta de obicei nu interzic telefoanele. Stabilesc câteva momente protejate. Alegeți unul sau două, nu pe toate:

@@ -67,10 +67,6 @@ Elige un momento tranquilo, no mientras está haciendo scroll ni justo después 
 
 Mi opinión: lo más útil que puedes hacer es que tu petición sea más pequeña de lo que crees que debería ser. "Sin móviles en la cena" funciona mejor que "usa menos el móvil", porque puede cumplirlo de verdad, y cumplir es lo que cambia los hábitos.
 
-:::tool practice
-¿Quieres practicar esta conversación antes de tenerla?
-:::
-
 ## Un acuerdo sobre el móvil que no parezca un reglamento
 
 Las parejas que lo llevan bien normalmente no prohíben los móviles. Acuerdan unos pocos momentos protegidos. Elegid uno o dos, no todos:

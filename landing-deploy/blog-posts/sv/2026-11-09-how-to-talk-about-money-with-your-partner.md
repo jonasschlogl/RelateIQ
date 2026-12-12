@@ -83,10 +83,6 @@ Jag skulle stå emot frestelsen att hoppa över runda 1. Att prata om hur pengar
 
 Olsons studie tyder på att det kan hjälpa par att känna sig mer enade om de slår ihop allt, men det viktigaste är att ni båda verkligen är överens och att ingen av er står utan tillgång till pengar.
 
-:::tool practice
-Vill du öva på pengasamtalet innan du tar det?
-:::
-
 ## Vad du kan säga i 4 knepiga lägen
 
 ### 1. Du har skulder som din partner inte känner till

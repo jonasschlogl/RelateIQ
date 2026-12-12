@@ -104,10 +104,6 @@ Y para quien lo asume: "Vale, ahora es mío. Si lo hago distinto que tú, ¿pode
 
 Mi opinión: aquí es donde fallan la mayoría de los intentos, y no suele ser por pereza. Traspasar un trabajo significa aceptar otro estándar durante un tiempo. Si la compra llega sin tu yogur favorito, dilo una vez y deja que siga siendo suyo. Si lo arreglas tú en silencio, has recuperado el trabajo.
 
-:::tool practice
-¿Quieres sacar el tema sin que acabe en pelea? Ensáyalo primero
-:::
-
 ## Cómo sacar el tema
 
 **Elige un momento tranquilo.** No justo después de la cita olvidada, cuando sonará a castigo.

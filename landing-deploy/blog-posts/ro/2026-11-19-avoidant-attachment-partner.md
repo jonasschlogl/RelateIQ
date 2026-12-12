@@ -113,10 +113,6 @@ S-ar putea să nu poată răspunde pe loc la o întrebare emoțională. Lasă-l 
 
 Dacă tu ești mai anxioasă în relații, un partener evitant îți poate trezi fricile foarte puternic. Păstrează-ți prieteniile, pasiunile și sprijinul. Ghidurile noastre despre [anxietatea în relație](/blog/relationship-anxiety/) și [partenerii indisponibili emoțional](/blog/emotionally-unavailable-partner/) te pot ajuta.
 
-:::tool practice
-Vrei să exersezi cum să ceri apropiere fără presiune?
-:::
-
 ## Evitant nu înseamnă rece
 
 Multe articole îi descriu pe oamenii evitanți ca reci sau incapabili să iubească. E nedrept și de cele mai multe ori fals. Un partener evitant poate fi profund loial, stabil și grijuliu. Doar că arată asta altfel și are nevoie de mai mult spațiu.

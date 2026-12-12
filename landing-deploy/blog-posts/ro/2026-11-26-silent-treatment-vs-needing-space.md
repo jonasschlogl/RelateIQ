@@ -109,10 +109,6 @@ Diferența dintre spațiu și tratamentul tăcerii ține adesea de una sau două
 > **De ce funcționează**
 > Tăcerea fără cuvinte îl lasă pe partener să umple golul, iar o minte anxioasă rareori îl umple cu blândețe. Un moment de revenire transformă o amenințare fără sfârșit într-o așteptare scurtă, pe care o poți duce. Gottman Institute sugerează și să vă înțelegeți dinainte asupra unui semnal, pentru că simplul fapt de a pleca poate fi citit ca o închidere și mai mare.
 
-:::tool practice
-Vrei să exersezi cum să spui calm "am nevoie de o pauză"?
-:::
-
 ## Ce să spui dacă tu ești cel care așteaptă
 
 Nu poți forța pe cineva să vorbească. Poți să-i faci ușoară întoarcerea și să spui clar de ce ai nevoie.
@@ -146,7 +142,7 @@ Cercetările arată spre ceva mai util. Studiile lui Weinstein sugerează că mo
 
 Părerea mea: dacă schimbi un singur lucru, adaugă momentul de revenire. „Revin la opt” înseamnă doar câteva cuvinte și transformă mare parte din ce pare tratamentul tăcerii în spațiu obișnuit.
 
-Dacă vrei ajutor să găsești acele cuvinte pe loc, poți descrie situația în Coach Chat și poți afla de ce ai nevoie de fapt înainte s-o spui. Iar dacă discuția „trebuie să vorbim despre cum taci” ți se pare prea mare, Partner Practice te lasă s-o repeți înainte.
+Dacă vrei ajutor să găsești acele cuvinte pe loc, poți descrie situația în Coach Chat și poți afla de ce ai nevoie de fapt înainte s-o spui.
 
 ## Răspunsuri rapide
 

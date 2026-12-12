@@ -39,11 +39,7 @@ Minun näkemykseni: tämä on mielestäni koko artikkelin tärkein lause. Jos si
 
 ## Mitä sanoa, kun olet kyllästynyt todistelemaan
 
-Jossain vaiheessa lähes kaikki tilanteessasi lähettävät jotain tällaista. Ajoimme tyypillisen version oman [Message check](/message-check/) -työkalumme läpi nähdäksemme, miltä se tuntuu hänen päässään. Tämä on oikea tulos (työkalu on englanniksi):
-
-![Oikea Message check -tulos: viesti "i'm so tired of having to prove i'm not cheating. i'm not your ex" merkitään "could go wrong", ja sille annetaan rauhallisempi ja suorempi versio](/img/blog/2026-12-10-my-boyfriend-has-trust-issues-from-a-previous-relationship-shot.jpg "Oikea Message check -tulos turhautuneelle viestille luottamusongelmista.")
-
-Viesti sanoo "olen niin kyllästynyt todistelemaan, etten petä. en ole sun ex". Työkalun huomio kannattaa panna merkille. "En ole sun ex" tuntuu täysin reilulta sanoa, mutta se vetää hänen exänsä riitaan ja voi osua piikkinä hänen kipuunsa. Uudelleenkirjoitukset säilyttävät pointtisi, että olet uupunut ja haluat lakata olemasta syyllisen asemassa, ilman että keskustelu kääntyy hänestä.
+Jossain vaiheessa lähes kaikki tilanteessasi lähettävät jotain tällaista.
 
 Parempia tapoja sanoa se, mieluiten kasvotusten:
 
@@ -52,10 +48,6 @@ Parempia tapoja sanoa se, mieluiten kasvotusten:
 - "Mikä auttaisi sinua tuntemaan olosi turvallisemmaksi niin, ettei se tarkoita minun tarkkailemistani?"
 
 Viimeinen kysymys on se hyödyllinen. Se siirtää keskustelun "todista se" -asetelmasta kysymykseen "mitä tarvitset", ja se palauttaa osan työstä hänelle.
-
-:::tool practice
-Haluatko sanoa tämän ilman riitaa? Harjoittele keskustelu ensin
-:::
 
 ## Rauhoittelu vai todistelu: missä raja menee
 

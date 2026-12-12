@@ -107,7 +107,7 @@ Min ärliga åsikt: orsak 5 är den folk minst vill överväga, och den som är 
 
 Oavsett orsak får du ha behov. Om det alltid är du som sträcker dig ut kan det glida över i utmattning eller [medberoende](/blog/codependent-relationship/). Behåll vänner du kan vara öppen med, lägg märke till om saker långsamt blir bättre och bestäm vad du behöver på lång sikt. Och om du märker att oron mest är din egen kan vår guide om att [sluta övertänka i relationen](/blog/how-to-stop-overthinking-in-a-relationship/) hjälpa.
 
-Med en partner som stänger av spelar ordvalet stor roll. I Partner Practice kan du prova olika sätt att inleda samtalet med en AI som spelar din partner, så att du hittar de som bjuder in i stället för att pressa.
+Med en partner som stänger av spelar ordvalet stor roll.
 
 Min åsikt: du kan ha tålamod med någons skäl och ändå bestämma att relationen inte ger dig tillräckligt. Att förstå varför är inte samma sak som att gå med på att vänta för evigt.
 

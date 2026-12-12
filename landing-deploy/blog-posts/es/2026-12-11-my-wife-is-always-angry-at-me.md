@@ -45,11 +45,7 @@ En la práctica:
 
 ## Qué decir (y qué no)
 
-Cuando recibes enfado cada día, es natural querer ponerle nombre. Aquí tienes una versión típica, pasada por nuestra herramienta [Message check](/message-check/) para ver cómo le llegaría a ella. Este es el resultado real (la herramienta está en inglés):
-
-![Un resultado real de Message check: el mensaje "why are you always so angry at me? i literally can't do anything right in your eyes" se marca como "could go wrong", con una versión más tranquila y otra más directa](/img/blog/2026-12-11-my-wife-is-always-angry-at-me-shot.jpg "Un resultado real de Message check para un mensaje frustrado a una pareja enfadada.")
-
-El mensaje dice "¿por qué siempre estás tan enfadada conmigo? literalmente no hago nada bien a tus ojos". Fíjate en lo que señaló. "Siempre" y "literalmente no hago nada bien" convierten lo que sientes en una acusación, y la conversación pasa a ser una discusión sobre si eso es verdad. Las versiones reescritas mantienen la parte sincera, que te sientes criticado, y la convierten en una pregunta.
+Cuando recibes enfado cada día, es natural querer ponerle nombre.
 
 Mejores formas de empezar, a ser posible en persona y no en mitad de una pelea:
 
@@ -58,10 +54,6 @@ Mejores formas de empezar, a ser posible en persona y no en mitad de una pelea:
 - "Sé que me callo cuando estás molesta. Es que me agobio, no que no me importe. ¿Probamos a hablarlo cuando estemos los dos más tranquilos?"
 
 Luego escucha sin defenderte, aunque algo te parezca injusto. Ya darás tu versión después. Si te dice que no es nada, nuestro artículo sobre [qué hacer cuando dice que está bien pero no lo está](/blog/my-girlfriend-says-shes-fine/) explica ese momento.
-
-:::tool practice
-¿No sabes cómo reaccionará? Practica la conversación primero
-:::
 
 ## Cuando no se trata de ti
 

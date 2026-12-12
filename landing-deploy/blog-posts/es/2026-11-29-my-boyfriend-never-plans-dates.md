@@ -112,10 +112,6 @@ Algunos sistemas sencillos funcionan mejor que los recordatorios una y otra vez:
 - **Haced una lista compartida.** Cada vez que alguno piense "deberíamos probar esto", se apunta. Planear se convierte en elegir.
 - **Que sea pequeño.** Un paseo planeado hasta una cafetería nueva cuenta. Baja el listón y pasará más a menudo.
 
-:::tool practice
-¿Quieres ensayar esta conversación antes de tenerla?
-:::
-
 > **Ejemplo: el bote de citas**
 > Sam llevaba dos años planeando todas las citas y empezaba a resentirse. En lugar de otro "nunca planeas nada", le propuso que cada uno escribiera diez ideas de citas en papelitos. Cada dos viernes, Theo sacaba uno y se encargaba de todo: reservar, horarios, cómo llegar. Lo primero que salió fue minigolf. "No es algo que yo habría elegido", dijo Sam, "pero no tuve que pensar en nada, y de eso se trataba."
 >

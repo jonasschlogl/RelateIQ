@@ -109,10 +109,6 @@ Skillnaden mellan utrymme och tyst behandling är ofta en eller två meningar. S
 > **Därför fungerar det**
 > Tystnad utan ord lämnar åt din partner att fylla tomrummet, och ett oroligt sinne fyller det sällan vänligt. En tid för att komma tillbaka gör ett hot utan slut till en kort väntan som går att stå ut med. Gottman Institute föreslår också att ni kommer överens om en signal i förväg, eftersom det kan uppfattas som en ännu större avstängning att bara gå därifrån.
 
-:::tool practice
-Vill du öva på att säga "jag behöver en paus" lugnt?
-:::
-
 ## Vad du kan säga om du är den som får tystnaden
 
 Du kan inte tvinga någon att prata. Men du kan göra det lätt för hen att komma tillbaka, och tydligt säga vad du behöver.
@@ -146,7 +142,7 @@ Forskningen pekar mot något mer användbart. Weinsteins studier tyder på att d
 
 Min syn: om du bara ändrar en sak, lägg till tiden för när du kommer tillbaka. "Jag kommer tillbaka klockan åtta" är några få ord, och det gör det mesta av det som känns som tyst behandling till vanligt utrymme.
 
-Om du vill ha hjälp att hitta de orden i stunden kan du beskriva situationen i Coach Chat och reda ut vad du faktiskt behöver innan du säger det. Och om samtalet "vi behöver prata om hur du blir tyst" känns för stort kan du öva på det först i Partner Practice.
+Om du vill ha hjälp att hitta de orden i stunden kan du beskriva situationen i Coach Chat och reda ut vad du faktiskt behöver innan du säger det.
 
 ## Snabba svar
 

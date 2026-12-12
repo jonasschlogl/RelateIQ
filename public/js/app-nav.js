@@ -1,6 +1,6 @@
 // The app menu, one place for every page: a cocoa sidebar on desktop, a bottom tab
 // bar on phones. Order follows the landing: Coach (which also reads an uploaded chat), then Together. The product is Together (a live talk for two); Coach and Read it are the
-// two ways in when you are not ready to talk yet. Everything else lives under Me. Chat sets window.V2_TABS_ONLY = true because it has its own
+// way in when you are not ready to talk yet. Account things live under Me. Chat sets window.V2_TABS_ONLY = true because it has its own
 // sidebar with the conversation history.
 (function () {
   if (window.V2_EMBED) return; // read.html?embed=1 runs inside Coach, without a menu
@@ -8,7 +8,6 @@
     home: '<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>',
     coach: '<path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>',
     read: '<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.6"/><path d="M21 15l-5-5L5 21"/>',
-    prep: '<path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>',
     me: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/>',
     sos: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M5.6 5.6l3.9 3.9M14.5 14.5l3.9 3.9M18.4 5.6l-3.9 3.9M9.5 14.5l-3.9 3.9"/>',
     together: '<path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>',
@@ -26,12 +25,8 @@
   var SECTION = {
     "dashboard.html": "home",
     "together.html": "together",
-    "chat.html": "coach",
-    "read.html": "coach", "message.html": "coach",
-    "practice.html": "coach", "prep.html": "coach",
-    "me.html": "me", "wrapped.html": "me", "program.html": "me", "playbook.html": "me", "insights.html": "me",
-    "know.html": "me", "daily.html": "me", "ask.html": "me", "share.html": "me", "review.html": "me",
-    "summary.html": "me", "pack.html": "me", "invite.html": "me", "admin.html": "me"
+    "chat.html": "coach", "read.html": "coach",
+    "me.html": "me", "know.html": "me", "share.html": "me", "summary.html": "me", "admin.html": "me"
   };
   var page = (location.pathname.split("/").pop() || "").toLowerCase();
   var current = SECTION[page] || "";

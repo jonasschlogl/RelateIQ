@@ -138,8 +138,6 @@ Steun werkt twee kanten op. Je kunt het je partner veel makkelijker maken om te 
 
 Leidt stress tot meer ruzies, dan kunnen een paar [communicatiegewoontes](/blog/relationship-advice-communication-habits/) voorkomen dat kleine ruzies escaleren. Is er iets kwetsends gezegd, dan helpt onze gids over [sorry zeggen tegen je partner](/blog/how-to-apologize-to-your-partner/) je het te herstellen.
 
-Weet je niet wat je moet zeggen, dan kun je het doordenken in Coach Chat, of een appje eerst door Message check halen voordat je het verstuurt.
-
 ## Snelle antwoorden
 
 ### Wat zeg ik tegen mijn partner als hij of zij gestrest is?

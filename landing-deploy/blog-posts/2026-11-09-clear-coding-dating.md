@@ -4,7 +4,6 @@ seo_title: "Clear Coding in Dating: 20 Ready-to-Send Messages"
 date: 2026-11-09
 updated: 2026-11-26
 description: "Clear coding in dating means saying what you want, kindly and early. 20 ready-to-send messages for every stage, from the first chat to \"what are we?\""
-checker: tone
 tags: clear coding, mixed signals
 ---
 Clear coding is the dating trend of simply saying what you want: "I'm looking for something serious", "I'd like to see you again", "I don't think we're a match". Tinder named it one of the defining trends for 2026 and described it as "when intentions finally come with subtitles". In its international survey of 4,000 actively dating 18 to 25 year olds, 64% said emotional honesty is what dating needs most, and 60% wanted clearer communication about intentions.
@@ -68,8 +67,8 @@ This is the stage where people start guessing. Don't.
 11. "I really like spending time with you. I'm not in a rush, but I'm hoping this could turn into something."
 12. *If they've gone quiet:* "Hey, I've noticed we haven't talked much this week. Are you still interested? It's okay if not."
 
-:::tool check
-Worried your message sounds too intense? Check it before you send
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## Stage 4: Defining it
@@ -110,7 +109,7 @@ My take: a kind no is one of the most generous things you can give someone you'v
 
 If clarity scares you, it may be because a "no" feels like proof you're unlovable. It isn't. It's just information about fit. If uncertainty sends your mind into overdrive, our guides on [relationship anxiety](/blog/relationship-anxiety/) and [how to stop overthinking](/blog/how-to-stop-overthinking-in-a-relationship/) can help. And knowing the opposite patterns helps too: someone who gives you just enough attention to keep you hooked may be [breadcrumbing](/blog/breadcrumbing/), and someone who rushes intensely may be [love bombing](/blog/love-bombing/).
 
-Stuck on the wording? Message check shows how a text is likely to come across and suggests a calmer version if it sounds needy or harsh.
+Stuck on the wording?
 
 ## Quick answers
 

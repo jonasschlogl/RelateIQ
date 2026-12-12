@@ -123,10 +123,6 @@ Saat yhä sanoa vasemman sarakkeen asiat tai niiden rehellisen version. Vain my�
 > **Mitä useimmat neuvot eivät kerro**
 > Monet neuvot sanovat, ettei aikomuksella ole väliä, vain vaikutuksella. Tutkimus ei sano ihan niin. Ihmiset vetäytyvät enemmän, kun he uskovat loukkauksen olleen tahallinen, joten aikomuksellasi on oikeasti merkitystä kumppanillesi. Ongelma on ajoitus. Jos aloitat aikomuksesta, se kuulostaa siltä, että "tunteesi ovat väärät". Jos aloitat ymmärtämisestä, sama selitys muuttuu hyväksi uutiseksi: "En halunnut loukata sinua, ja välitän silti siitä, että loukkasin."
 
-:::tool practice
-Haluatko harjoitella, mitä sanot, ennen keskustelua?
-:::
-
 ## Mitä ei kannata sanoa
 
 - **"Olen pahoillani, että sinusta tuntuu siltä."** Se pyytää anteeksi hänen tunteitaan, ei sitä, mitä teit.
@@ -145,8 +141,6 @@ Haluatko harjoitella, mitä sanot, ennen keskustelua?
 Yksi loukkaantuminen on keskustelu. Sama loukkaantuminen yhä uudelleen on kaava, jota kannattaa katsoa yhdessä. Oppaamme [toistuvista parisuhdeongelmista](/blog/relationship-problems-that-keep-coming-back/) voi auttaa teitä näkemään, mitä on pinnan alla, ja [viestintätavoista](/blog/relationship-advice-communication-habits/) kertova opas käsittelee arkea.
 
 Jos saisin pitää tästä oppaasta vain yhden vaiheen, se olisi vaihe 2. Kuulemasi toistaminen tuntuu melkein liian yksinkertaiselta, mutta se muuttaa koko keskustelun lämpötilan.
-
-Kun tiedät, että vaikea keskustelu on tulossa, Partner Practicessa voit harjoitella sitä tekoälyn kanssa, joka esittää kumppaniasi, jotta rauhallinen ja puolustautumaton versio on se, joka tulee ulos, kun sillä on merkitystä.
 
 Minun näkemykseni: jos sama kommentti satuttaa häntä yhä uudelleen, anteeksipyyntö ei ole enää ratkaisu. Tavan muuttaminen on. Se on se osa, joka rakentaa luottamuksen uudelleen.
 

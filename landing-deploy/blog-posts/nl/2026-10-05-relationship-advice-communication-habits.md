@@ -104,10 +104,6 @@ Dit is ook het tegengif voor verdediging, nog een van Gottmans "vier ruiters". V
 
 Bijvoorbeeld: "Voordat ik antwoord, wil ik even checken of ik het goed begrijp. Had je het gevoel dat ik je plannen niet serieus nam?"
 
-:::tool practice
-Wil je een zachte start uitproberen vóór het echte gesprek?
-:::
-
 ## 6. Neem een pauze als je overspoeld raakt
 
 Als je hart bonkt en je gedachten razen, is een productief gesprek bijna onmogelijk. Gottman noemt dit overspoeld raken. In zijn onderzoek ging de hartslag van overspoelde partners boven de 100 slagen per minuut, soms zelfs tot 165. Op dat moment staat het lichaam in vecht-of-vluchtstand en wordt luisteren heel moeilijk.
@@ -159,7 +155,7 @@ Zeg het simpel: "Wacht, heb je het gekregen? Dat is echt groot. Hoe vertelden ze
 
 Probeer niet alle zeven tegelijk. Kies er één, misschien de zachte start, en gebruik die een week. Wil je oefenen voor een echt gesprek, dan kan opschrijven wat je wilt zeggen, of het eerst hardop zeggen, een groter verschil maken dan je verwacht.
 
-Eerlijk gezegd is dit precies waarom Coach Chat bestaat. Je plakt de boze eerste versie erin, krijgt hulp om er een zachte start van te maken en kunt het echte gesprek oefenen in Partner Practice voordat je het voert.
+Eerlijk gezegd is dit precies waarom Coach Chat bestaat.
 
 Mijn eigen keuze zou gewoonte 6 zijn, de pauze met de belofte om terug te komen. Die klinkt het minst indrukwekkend van de zeven, maar het is de gewoonte die voorkomt dat een slechte ruzie een slechte week wordt.
 

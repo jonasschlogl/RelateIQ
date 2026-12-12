@@ -84,8 +84,8 @@ I'd resist the urge to skip round 1. Talking about how money worked in your fami
 
 The Olson study suggests fully merging may help couples feel more united, but what matters most is that both of you genuinely agree, and that neither of you is left without access to money.
 
-:::tool practice
-Want to practice the money talk before you have it?
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## What to say in 4 tricky situations

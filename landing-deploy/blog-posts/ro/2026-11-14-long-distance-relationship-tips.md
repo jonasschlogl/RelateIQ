@@ -74,10 +74,6 @@ Când aveți doar trei zile, fiecare oră pare că trebuie să fie minunată. Pr
 
 Dacă ai tot amânat o discuție grea pentru „când suntem împreună”, vizita devine tensionată înainte să înceapă. Rezolvați subiectele importante la telefon și folosiți vizitele pentru apropiere.
 
-:::tool check
-Nu știi cum va suna un mesaj de la sute de kilometri? Verifică-l mai întâi
-:::
-
 ## Etapa 3: când nu mai sunteți la distanță
 
 E partea pe care cele mai multe ghiduri o sar, iar cercetările spun că e importantă. În studiul lui Stafford și Merolla, cuplurile la distanță erau mai stabile decât cele care locuiau aproape *cât timp erau departe*, dar destul de multe s-au despărțit după ce s-au mutat în același loc. Pauzele mai lungi dintre vizite și idealizarea foarte puternică în perioada de distanță prevesteau această instabilitate.

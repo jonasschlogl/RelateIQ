@@ -113,10 +113,6 @@ Testa: "Du behöver inte svara nu. Kan vi prata om det i morgon kväll?"
 
 Om du själv är mer orolig i relationer kan en undvikande partner väcka dina rädslor starkt. Behåll dina vänskaper, intressen och ditt stöd. Våra guider om [relationsångest](/blog/relationship-anxiety/) och [känslomässigt otillgängliga partners](/blog/emotionally-unavailable-partner/) kan hjälpa.
 
-:::tool practice
-Vill du öva på att be om närhet utan att pressa?
-:::
-
 ## Undvikande betyder inte kall
 
 Många artiklar beskriver undvikande personer som kalla eller oförmögna att älska. Det är orättvist och oftast fel. En undvikande partner kan vara djupt lojal, stabil och omtänksam. Hen visar det bara på ett annat sätt och behöver mer utrymme.

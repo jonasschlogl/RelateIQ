@@ -113,10 +113,6 @@ Prueba: «No tienes que responder ahora. ¿Lo hablamos mañana por la noche?».
 
 Si en las relaciones tiendes a la ansiedad, una pareja evitativa puede despertar tus miedos con mucha fuerza. Mantén tus amistades, tus aficiones y tu red de apoyo. Nuestras guías sobre [la ansiedad en la relación](/blog/relationship-anxiety/) y [las parejas emocionalmente no disponibles](/blog/emotionally-unavailable-partner/) pueden ayudarte.
 
-:::tool practice
-¿Quieres practicar cómo pedir cercanía sin presionar?
-:::
-
 ## Evitativo no significa frío
 
 Muchos artículos presentan a las personas evitativas como frías o incapaces de amar. Es injusto y casi siempre falso. Una pareja evitativa puede ser muy leal, estable y cariñosa. Simplemente lo demuestra de otra manera y necesita más espacio.

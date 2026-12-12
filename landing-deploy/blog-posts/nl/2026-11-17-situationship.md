@@ -77,10 +77,6 @@ Zeg het simpel: "Ik vind het fijn zoals het nu is, en ik zoek op dit moment niet
 
 En spreek de basis af, zoals of jullie ook met anderen daten en wat jullie doen als een van jullie meer begint te willen. Check daarna over een paar maanden opnieuw, want gevoelens veranderen.
 
-:::tool practice
-Klaar voor het "wat zijn we"-gesprek? Oefen het eerst
-:::
-
 ## Route 2: Het benoemen
 
 Kies een rustig moment, niet meteen na een jaloerse spiraal of om één uur 's nachts via een appje. Houd het kort, zeg wat je wilt en geef de ander ruimte om eerlijk te antwoorden.
@@ -117,7 +113,7 @@ Iets als: "Ik vind het echt leuk om tijd met je door te brengen, maar ik zoek nu
 
 Raak je door de onzekerheid in een spiraal, dan kan onze gids over [relatieangst](/blog/relationship-anxiety/) helpen. En ben je met iemand die je dichtbij houdt maar je nooit echt binnenlaat, lees dan over [emotioneel onbereikbare partners](/blog/emotionally-unavailable-partner/).
 
-Het "wat zijn we?"-bericht is het bericht dat mensen tien keer herschrijven. Message check kan je vertellen hoe het waarschijnlijk overkomt, en in Partner Practice kun je oefenen om het in het echt te zeggen.
+Het "wat zijn we?"-bericht is het bericht dat mensen tien keer herschrijven.
 
 ## Snelle antwoorden
 

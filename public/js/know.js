@@ -1,6 +1,4 @@
-// "What your coach knows": the notes the coach keeps (memory), your pattern from
-// the program, what has worked for you (playbook), and the people it knows about.
-// Everything here is read from existing endpoints; "Forget" uses /api/memory.
+// "What your coach knows": the notes the coach keeps (memory), with a way to forget any of them.
 
 const MEMORY_SECTIONS = [
   ["facts", "About your situation"],
@@ -29,51 +27,10 @@ async function getJson(url) {
 
 async function load() {
   const el = document.getElementById("know-state");
-  const [m, prog, partners, pb] = await Promise.all([getJson("/api/memory"), getJson("/api/program"), getJson("/api/partners"), getJson("/api/playbook")]);
-  mem = m;
-  el.innerHTML = [patternCard(prog), '<div id="mem-card"></div>', worksCard(pb), peopleCard(partners)].join("");
+  mem = await getJson("/api/memory");
+  el.innerHTML = '<div id="mem-card"></div>';
   renderMemory();
   el.querySelector("#mem-card")?.addEventListener("click", onMemClick);
-}
-
-function patternCard(data) {
-  const p = data && data.program && data.program.pattern;
-  if (!p || !p.name) {
-    return `<section class="dashboard-card prep-card hub-card-tight"><p class="hub-sub">Your pattern</p><h2 class="prep-label">Not mapped yet</h2><p class="hub-empty">The 6-week program starts by describing the cycle between you two. <a class="hub-link" href="program.html">Start it</a></p></section>`;
-  }
-  const fit = data.program.patternFit;
-  const fitText = fit ? { yes: "You said this fits.", partly: "You said this fits partly.", no: "You said this does not fit." }[fit.fit] : "";
-  const row = (label, text) => (text ? `<p><small>${escapeHtml(label)}</small><br>${escapeHtml(text)}</p>` : "");
-  return `<section class="dashboard-card prep-card hub-pattern"><p class="hub-sub" style="color:var(--butter)">Your pattern</p><h3 data-no-i18n>${escapeHtml(p.name)}</h3>
-    <p data-no-i18n>${escapeHtml(p.summary)}</p>
-    ${row("You", p.you)}${row("They may", p.them)}${row("What sets it off", p.trigger)}${row("Early sign", p.earlySign)}
-    <p>${fitText ? escapeHtml(fitText) + " " : ""}<a class="hub-link" href="program.html">Open your program</a></p></section>`;
-}
-
-function worksCard(pb) {
-  if (!pb) return "";
-  const worked = (pb.worked || []).slice(0, 5);
-  const didnt = (pb.didntHelp || []).slice(0, 5);
-  const list = (arr) => `<ul class="hub-list">${arr.map((e) => `<li class="hub-row"><p data-no-i18n>${escapeHtml(e.text)}</p></li>`).join("")}</ul>`;
-  let body = "";
-  if (worked.length) body += `<p class="hub-sub">Helped</p>${list(worked)}`;
-  if (didnt.length) body += `<p class="hub-sub" style="margin-top:12px">Did not help</p>${list(didnt)}`;
-  if (!body) body = `<p class="hub-empty">Nothing yet. When your coach suggests something small to try, save it to your Playbook and tell it how it went.</p>`;
-  return `<section class="dashboard-card prep-card hub-card-tight"><h2 class="prep-label">What works for you</h2>${body}<p class="prep-note"><a class="hub-link" href="playbook.html">Open your Playbook</a></p></section>`;
-}
-
-function peopleCard(list) {
-  if (!Array.isArray(list)) return "";
-  const body = list.length
-    ? `<ul class="hub-list">${list
-        .map((p) => {
-          const learned = p.learnedProfile ? ` <span class="hub-tag">learned</span>` : "";
-          const line = [p.traits, p.attachmentStyle].filter(Boolean).join(" · ");
-          return `<li class="hub-row"><p><strong data-no-i18n>${escapeHtml(p.name)}</strong>${learned}${line ? `<br><span class="text-muted" data-no-i18n>${escapeHtml(line)}</span>` : ""}</p></li>`;
-        })
-        .join("")}</ul>`
-    : `<p class="hub-empty">No one yet. Add your partner in Partner Practice and the coach can play and understand them better.</p>`;
-  return `<section class="dashboard-card prep-card hub-card-tight"><h2 class="prep-label">People it knows about</h2>${body}<p class="prep-note"><a class="hub-link" href="chat.html?mode=practice">Manage in Partner Practice</a></p></section>`;
 }
 
 function renderMemory() {

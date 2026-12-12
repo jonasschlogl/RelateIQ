@@ -77,10 +77,6 @@ Dilo de forma sencilla: "Me gusta esto tal como está, y ahora mismo no busco na
 
 Y acordad lo básico, como si os veis con otras personas y qué haréis si uno de los dos empieza a querer más. Después volved a hablarlo en un par de meses, porque los sentimientos cambian.
 
-:::tool practice
-¿Lista para la charla de "qué somos"? Ensáyala primero
-:::
-
 ## Camino 2: definirla
 
 Elige un momento tranquilo, no justo después de una espiral de celos ni a la una de la madrugada por mensaje. Sé breve, di lo que quieres y dale espacio para responder con sinceridad.
@@ -117,7 +113,7 @@ Algo como: "Me encanta pasar tiempo contigo, pero ahora mismo no busco una relac
 
 Si la incertidumbre te está haciendo entrar en espiral, nuestra guía sobre la [ansiedad en la relación](/blog/relationship-anxiety/) puede ayudarte. Y si estás con alguien que te mantiene cerca pero nunca te deja entrar, lee sobre las [parejas emocionalmente no disponibles](/blog/emotionally-unavailable-partner/).
 
-El mensaje de "¿qué somos?" es el que la gente reescribe diez veces. Message check puede decirte cómo es probable que suene, y Partner Practice te permite ensayar cómo decirlo en persona.
+El mensaje de "¿qué somos?" es el que la gente reescribe diez veces.
 
 ## Respuestas rápidas
 

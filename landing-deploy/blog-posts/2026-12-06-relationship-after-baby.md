@@ -2,7 +2,6 @@
 title: "Relationship after baby: why it gets harder, and what actually helps"
 seo_title: "Relationship After Baby: Why It Gets Harder and What Helps"
 date: 2026-12-06
-checker: tone
 description: "Your relationship after baby feels different, and research says that's normal. Why the first year is so hard on couples, and the small habits that protect you."
 tags: relationship after baby, new parents relationship
 ---
@@ -45,11 +44,9 @@ That's why so many fights after a baby are really about something else. "You lef
 
 ## Say what you need, not what's wrong
 
-At 3am, the message that wants to come out is usually sarcastic. We ran a typical one through our own [Message check](/message-check/) tool to see how it reads from the other side. This is the real result:
+At 3am, the message that wants to come out is usually sarcastic. A typical one: "must be nice to sleep through the night. i was up with her 4 times again".
 
-![A real Message check result: the text "must be nice to sleep through the night. i was up with her 4 times again" is flagged as could go wrong, with a calmer and a more direct rewrite](/img/blog/2026-12-06-relationship-after-baby-shot.jpg "A real result from Message check for a tired 3am text.")
-
-What it picked up is worth noticing even without the tool. "Must be nice" says you're exhausted and alone, but it says it as an accusation, so your partner hears blame and defends themselves. The more direct version ("Can you take a turn tonight?") is less satisfying to send and much more likely to get you what you actually need, which is sleep.
+"Must be nice" says you're exhausted and alone, but it says it as an accusation, so your partner hears blame and defends themselves. The more direct version ("Can you take a turn tonight?") is less satisfying to send and much more likely to get you what you actually need, which is sleep.
 
 A few lines that work better than hints or sarcasm:
 

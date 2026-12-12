@@ -91,10 +91,6 @@ No necesitas rehacer tu relación entera. El cambio aquí empieza muy pequeño, 
 
 Mi opinión: empieza más pequeño de lo que crees. Decir "esta te la dejo a ti" una vez esta semana hace más que una gran promesa de cambiarlo todo.
 
-:::tool practice
-¿Quieres practicar cómo decir que no con amabilidad? Ensáyalo primero
-:::
-
 ## Palabras para cuando cuesta
 
 **Cuando tu pareja está mal y sientes el impulso de arreglarlo:**
@@ -108,8 +104,6 @@ Mi opinión: empieza más pequeño de lo que crees. Decir "esta te la dejo a ti"
 
 **Cuando tu pareja se resiste:**
 «Sé que esto es distinto de como suelo ser. No me voy a ninguna parte. Solo intento estar aquí como una persona completa.»
-
-Si decir estas frases en voz alta te da miedo, puedes ensayarlas en privado en Partner Practice tantas veces como necesites.
 
 ## Cuando no se trata (solo) de ti
 

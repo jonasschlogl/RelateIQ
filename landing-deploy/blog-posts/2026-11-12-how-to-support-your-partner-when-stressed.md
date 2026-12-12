@@ -139,7 +139,7 @@ Support works both ways. You can make it much easier for your partner to help:
 
 If stress is leading to more arguments, a few [communication habits](/blog/relationship-advice-communication-habits/) can stop small fights from escalating. If something hurtful was said, our guide on [how to apologize to your partner](/blog/how-to-apologize-to-your-partner/) helps you repair it.
 
-If you're not sure what to say, you can think it through in Coach Chat, or run a text past Message check before you send it.
+If you're not sure what to say, you can think it through in Coach Chat first.
 
 ## Quick answers
 

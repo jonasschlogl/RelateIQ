@@ -128,8 +128,8 @@ Thank them by name, mention one specific thing you enjoyed.
 
 A short message afterwards via your partner ("Please thank your mom again for dinner") adds a nice finish.
 
-:::tool practice
-Nervous about a specific question? Practise your answer first
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## What to talk about when meeting your boyfriend's or girlfriend's parents

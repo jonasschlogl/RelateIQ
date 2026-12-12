@@ -2,7 +2,6 @@
 title: "How to ask your partner to move in together (and make it a real decision, not a slide)"
 seo_title: "How to Ask Your Partner to Move In Together"
 date: 2026-12-03
-checker: tone
 description: "How to ask your partner to move in together: what to say, when to bring it up, what to agree on first, and what research says about couples who just slide into it."
 tags: how to ask your partner to move in together, moving in together
 ---
@@ -41,11 +40,9 @@ Most people name love and companionship, and many name money and convenience too
 
 **Pick the moment.** Not during a fight, not right after sex, not on the way to their parents' place, and not over text if you can avoid it. A quiet evening at home or a walk works better: somewhere you both have time to think out loud.
 
-**Ask a real question.** The most common mistake is hinting or joking, because it feels safer. But a joke makes the other person guess whether you're serious, and a hint makes them feel tested. To see how this lands, we ran a typical half-joking text through our own [Message check](/message-check/) tool. This is the real result:
+**Ask a real question.** The most common mistake is hinting or joking, because it feels safer. But a joke makes the other person guess whether you're serious, and a hint makes them feel tested. Take a typical half-joking text: "so are we ever going to move in together or are we just doing this forever lol".
 
-![A real Message check result: the text "so are we ever going to move in together or are we just doing this forever lol" is flagged as could go wrong, with a calmer and a more direct rewrite](/img/blog/2026-12-03-how-to-ask-your-partner-to-move-in-together-shot.jpg "A real result from Message check for a half-joking text about moving in.")
-
-The point isn't the tool. It's what it noticed: "are we just doing this forever" can read as an ultimatum, and "lol" makes a serious question harder to answer honestly. Either rewrite opens the door instead.
+Look at what that text signals: "are we just doing this forever" can read as an ultimatum, and "lol" makes a serious question harder to answer honestly. A plain, direct version opens the door instead.
 
 **Say why, in one sentence.** For example: "I love waking up with you and I'd like that to be our normal, not a sleepover." Or: "I feel like we're ready, and I'd like us to choose it together instead of just drifting into it."
 
@@ -53,8 +50,8 @@ The point isn't the tool. It's what it noticed: "are we just doing this forever"
 
 **Don't ask for an answer on the spot.** "You don't have to decide tonight. I just didn't want to keep it in my head" takes the pressure off and usually gets you a more honest yes or no.
 
-:::tool practice
-Nervous about how to start? Rehearse the conversation first
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## What to talk through before either of you says yes

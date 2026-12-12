@@ -4,7 +4,6 @@ seo_title: "Silent Treatment vs Needing Space: 6 Ways to Tell"
 date: 2026-11-26
 updated: 2026-11-26
 description: "Silent treatment vs needing space: 6 clear differences, a side-by-side table and the words to use whether you're the one going quiet or the one left waiting."
-checker: tone
 tags: silent treatment vs needing space, silent treatment in a relationship
 ---
 Two people can go quiet after the same argument and be doing completely different things. One is walking around the block so they don't say something they'll regret. The other is making a point: you'll hear from me when you've figured out what you did.
@@ -111,8 +110,8 @@ The difference between space and the silent treatment is often one or two senten
 > **Why it works**
 > Silence without words leaves your partner to fill the gap, and an anxious mind rarely fills it kindly. A return time turns an open-ended threat into a short, survivable wait. The Gottman Institute also suggests agreeing on a signal in advance, because simply walking off can read as an even bigger shutdown.
 
-:::tool practice
-Want to practice saying "I need a break" calmly?
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## What to say if you're on the receiving end
@@ -148,7 +147,7 @@ The research points somewhere more useful. Weinstein's studies suggest it's the 
 
 My take: if you only change one thing, add the return time. "I'll come back at eight" costs four words, and it turns most of what feels like the silent treatment into ordinary space.
 
-If you want help finding those words in the moment, you can describe the situation in Coach Chat and work out what you actually need before you say it. And if the "we need to talk about how you go quiet" conversation feels too big, Partner Practice lets you rehearse it first.
+If you want help finding those words in the moment, you can describe the situation in Coach Chat and work out what you actually need before you say it.
 
 ## Quick answers
 

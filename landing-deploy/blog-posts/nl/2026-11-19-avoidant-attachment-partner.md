@@ -113,10 +113,6 @@ Probeer: "Je hoeft nu niet te antwoorden. Zullen we het er morgenavond over hebb
 
 Als je zelf angstiger bent in relaties, kan een vermijdende partner je angsten sterk triggeren. Houd je vriendschappen, hobby's en steun vast. Onze gidsen over [relatieangst](/blog/relationship-anxiety/) en [emotioneel onbeschikbare partners](/blog/emotionally-unavailable-partner/) kunnen helpen.
 
-:::tool practice
-Wil je oefenen om om nabijheid te vragen zonder druk te zetten?
-:::
-
 ## Vermijdend betekent niet kil
 
 Veel artikelen beschrijven vermijdende mensen als kil of niet in staat om lief te hebben. Dat is oneerlijk en meestal onjuist. Een vermijdende partner kan heel loyaal, stabiel en zorgzaam zijn. Diegene laat het alleen anders zien en heeft meer ruimte nodig.

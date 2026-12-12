@@ -109,10 +109,6 @@ Ero oman tilan ja mykkäkoulun välillä on usein yksi tai kaksi lausetta. Sano 
 > **Miksi se toimii**
 > Sanaton hiljaisuus jättää kumppanisi täyttämään aukon, ja ahdistunut mieli täyttää sen harvoin ystävällisesti. Paluuaika muuttaa avoimen uhan lyhyeksi odotukseksi, josta selviää. Gottman Institute ehdottaa myös, että sovitte merkistä etukäteen, koska pelkkä pois käveleminen voi näyttää vielä isommalta sulkeutumiselta.
 
-:::tool practice
-Haluatko harjoitella sanomaan rauhallisesti "tarvitsen tauon"?
-:::
-
 ## Mitä sanoa, jos olet vastaanottavana osapuolena
 
 Et voi pakottaa ketään puhumaan. Voit tehdä paluun hänelle helpoksi ja kertoa selvästi, mitä tarvitset.
@@ -146,7 +142,7 @@ Tutkimus osoittaa hyödyllisempään suuntaan. Weinsteinin tutkimusten mukaan ju
 
 Minun näkemykseni: jos muutat vain yhden asian, lisää paluuaika. "Palaan kahdeksalta" vie pari sanaa, ja se muuttaa suurimman osan siitä, mikä tuntuu mykkäkoululta, tavalliseksi omaksi tilaksi.
 
-Jos haluat apua noiden sanojen löytämiseen hetkessä, voit kuvata tilanteen Coach Chatissa ja selvittää, mitä oikeasti tarvitset, ennen kuin sanot sen. Ja jos keskustelu "meidän pitää puhua siitä, miten sinä hiljenet" tuntuu liian isolta, Partner Practicessa voit harjoitella sitä ensin.
+Jos haluat apua noiden sanojen löytämiseen hetkessä, voit kuvata tilanteen Coach Chatissa ja selvittää, mitä oikeasti tarvitset, ennen kuin sanot sen.
 
 ## Nopeat vastaukset
 

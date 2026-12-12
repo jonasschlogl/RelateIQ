@@ -2,7 +2,6 @@
 title: "Mental load in a relationship: why \"just ask me\" doesn't fix it (and what does)"
 seo_title: "Mental Load in a Relationship: Why \"Just Ask Me\" Doesn't Work"
 date: 2026-12-05
-checker: tone
 description: "Mental load in a relationship is the invisible work of noticing, planning and remembering. Why it causes so many fights, and how to actually share it."
 tags: mental load in a relationship, invisible labor
 ---
@@ -105,8 +104,8 @@ And for the person taking it on: "Got it, it's mine now. If I do it differently 
 
 My take: this is where most attempts fail, and it's usually not laziness. Handing over a job means accepting a different standard for a while. If the shopping arrives without your favourite yoghurt, say so once, then let them keep owning it. If you quietly fix it yourself, you've taken the job back.
 
-:::tool practice
-Want to bring this up without it turning into a fight? Rehearse it first
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## How to bring it up

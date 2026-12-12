@@ -296,7 +296,7 @@
     node = stage.lastElementChild;
     node.innerHTML = '<h2 class="qz-h">Real replies.<br>In your voice.</h2><p class="qz-sub">Here’s how your coach would rework a message in your pattern.</p>' +
       '<div class="qz-seg" role="tablist"><button type="button" class="on" data-m="before" role="tab">Before</button><button type="button" data-m="after" role="tab">After</button></div>' +
-      '<div class="qz-phone"><div class="who"><i></i>Message check</div><div class="qz-swap" id="sw"></div></div>' +
+      '<div class="qz-phone"><div class="who"><i></i>Coach</div><div class="qz-swap" id="sw"></div></div>' +
       '<div class="qz-sticky" style="margin-top:auto"><button type="button" class="qz-btn" data-umami-event="start-replies-continue">Continue ' + ARROW + '</button></div>';
     var sw = node.querySelector('#sw');
     var btns = node.querySelectorAll('.qz-seg button');
@@ -319,10 +319,10 @@
   }
 
   var VP = [
-    { h: 'Rehearse the hard talk.', p: 'An AI plays your partner so you can practice with nothing at stake, then gives you a short debrief.',
-      vis: '<div class="qz-phone" style="margin:0"><div class="who"><i></i>Practice with Alex</div><div class="qz-b me">There’s something I want to tell you.</div><div class="qz-b ai">Okay. I’m listening.</div><div class="qz-b note"><small>Debrief</small>Calm start, clear feeling. Next time: say what you need.</div></div>' },
-    { h: 'Check it before you send.', p: 'Paste a message and see how it may land, with a calmer, warmer or more direct version.',
-      vis: '<div class="qz-phone" style="margin:0"><div class="who"><i></i>Message check</div><div class="qz-b me">Fine. Do whatever you want.</div><div class="qz-b note"><small>Reads as cold</small>Likely to start a fight.</div><div class="qz-b ai">I’m upset you didn’t tell me. Can we talk tonight?</div></div>' },
+    { h: 'Talk it through, together.', p: 'Send your partner a link. You take turns, and a calm AI mediator keeps it fair.',
+      vis: '<div class="qz-phone" style="margin:0"><div class="who"><i></i>Together</div><div class="qz-b me">I feel like we never talk anymore.</div><div class="qz-b ai">I hear that. Alex, what is it like on your side?</div><div class="qz-b note"><small>Mediator</small>Both of you want more time together.</div></div>' },
+    { h: 'Upload a whole chat.', p: 'Drop in an exported WhatsApp, Telegram or Instagram chat and ask what they meant.',
+      vis: '<div class="qz-phone" style="margin:0"><div class="who"><i></i>Coach</div><div class="qz-b me">What did she mean by fine?</div><div class="qz-b note"><small>Reads the whole chat</small>It shows up right after plans change.</div><div class="qz-b ai">That reads as hurt, not agreement.</div></div>' },
     { h: 'A coach that remembers.', p: 'It knows your partner and your past chats, so you never start from zero, even at 2am.',
       vis: '<div class="qz-phone" style="margin:0"><div class="who"><i></i>Coach Chat</div><div class="qz-b me">He went quiet again.</div><div class="qz-b note"><small>Remembers</small>He withdraws when stressed.</div><div class="qz-b ai">That’s his stress pattern, not rejection.</div></div>' }
   ];

@@ -123,10 +123,6 @@ Poți spune în continuare ce e în coloana din stânga, sau varianta sinceră a
 > **Ce scapă majoritatea sfaturilor**
 > Multe sfaturi spun că intenția nu contează, doar efectul. Cercetările nu spun chiar asta. Oamenii se îndepărtează mai mult când cred că rana a fost deliberată, deci intenția ta chiar contează pentru partener. Problema e momentul. Dacă începi cu intenția, sună a „sentimentele tale sunt greșite”. Dacă începi cu înțelegerea, aceeași explicație devine o veste bună: „N-am vrut să te rănesc și tot îmi pasă că am făcut-o.”
 
-:::tool practice
-Vrei să exersezi ce vei spune înainte de discuție?
-:::
-
 ## Ce să nu spui
 
 - **„Îmi pare rău că simți așa.”** Îți ceri scuze pentru sentimentele lui, nu pentru ce ai făcut.
@@ -145,8 +141,6 @@ Vrei să exersezi ce vei spune înainte de discuție?
 O rană e o discuție. Aceeași rană iar și iar e un tipar la care merită să vă uitați împreună. Ghidul nostru despre [problemele care revin în relație](/blog/relationship-problems-that-keep-coming-back/) vă poate ajuta să vedeți ce e dedesubt, iar cel despre [obiceiurile de comunicare](/blog/relationship-advice-communication-habits/) acoperă partea de zi cu zi.
 
 Dacă ar fi să păstrez un singur pas din ghidul ăsta, ar fi pasul 2. Să repeți ce ai auzit pare aproape prea simplu, dar schimbă toată temperatura discuției.
-
-Când știi că urmează o discuție grea, Partner Practice te lasă s-o repeți cu o inteligență artificială care joacă rolul partenerului, ca varianta calmă și nedefensivă să fie cea care iese atunci când contează.
 
 Părerea mea: dacă același comentariu continuă să-l rănească, scuzele nu mai sunt soluția. Schimbarea obiceiului este. Asta e partea care reconstruiește încrederea.
 

@@ -91,10 +91,6 @@ Después de una pelea, las parejas a menudo se evitan un poco, incluso cuando ya
 >
 > *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
 
-:::tool practice
-¿Quieres ensayar antes la conversación para hacer las paces?
-:::
-
 ## Si eres tú quien salió herido
 
 Tienes derecho a necesitar tiempo. La confianza después de una pelea dolorosa no vuelve porque alguien haya pedido perdón una vez. Vuelve a medida que su comportamiento coincide con sus palabras. Dile a tu pareja qué te ayudaría.
@@ -111,7 +107,7 @@ Mi opinión: después de una pelea, la confianza suele volver con pruebas peque�
 
 Si la confianza se rompió por algo más grande, como una infidelidad, mentiras o gastos a escondidas, el proceso es más largo. Mira nuestras guías sobre [recuperar la confianza tras una infidelidad](/blog/how-to-rebuild-trust-after-cheating/) y los [problemas de confianza en la pareja](/blog/trust-issues-in-a-relationship/). Y si las peleas incluyen amenazas, intimidación o miedo, eso no es un problema de comunicación. Nuestra guía sobre las [señales de una relación tóxica](/blog/signs-of-a-toxic-relationship/) puede ayudarte.
 
-A algunas personas les resulta más fácil ensayar antes la conversación de la mañana siguiente. Partner Practice te permite hacerlo con una IA que hace de tu pareja, tantas veces como necesites.
+A algunas personas les resulta más fácil ensayar antes la conversación de la mañana siguiente.
 
 ## Respuestas rápidas
 

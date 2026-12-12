@@ -138,8 +138,6 @@ Sprijinul merge în ambele direcții. Îi poți face partenerului mult mai ușor
 
 Dacă stresul duce la mai multe certuri, câteva [obiceiuri de comunicare](/blog/relationship-advice-communication-habits/) pot împiedica micile conflicte să escaladeze. Dacă s-a spus ceva rănitor, ghidul nostru despre [cum să-ți ceri scuze de la partener](/blog/how-to-apologize-to-your-partner/) te ajută să repari.
 
-Dacă nu știi ce să spui, te poți gândi la asta în Coach Chat sau poți trece un mesaj prin Message check înainte să-l trimiți.
-
 ## Răspunsuri rapide
 
 ### Ce să-i spun partenerului când e stresat?

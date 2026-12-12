@@ -111,10 +111,6 @@ Vaak houdt de cirkel zichzelf in stand. In een onderzoek uit 2022 met 175 stelle
 
 Mijn mening: als een ruzie zich woord voor woord herhaalt, zou ik stoppen met discussiëren over het onderwerp en een andere vraag stellen: "Waar gaat dit eigenlijk over voor jou?" Het antwoord is meestal kleiner en zachter dan de ruzie.
 
-:::tool practice
-Wil je dit gesprek oefenen voordat je het voert?
-:::
-
 ## Zo praat je over een probleem dat steeds terugkomt
 
 Wat het onderwerp ook is, dezelfde vier stappen helpen meestal:
@@ -126,7 +122,7 @@ Wat het onderwerp ook is, dezelfde vier stappen helpen meestal:
 
 Bij blijvende problemen is het doel niet om te winnen of het verschil te laten verdwijnen. Het doel is er met enig begrip, en liefst met wat humor, over te kunnen praten. Onze gids over [communicatieproblemen in je relatie](/blog/relationship-advice-communication-habits/) vertelt meer over hoe je deze gesprekken zacht begint.
 
-Het moeilijke is de behoefte hardop uitspreken. Wil je eerst oefenen, dan kun je hem tegen Coach Chat zeggen, horen hoe het klinkt en daarna het echte gesprek oefenen in Partner Practice.
+Het moeilijke is de behoefte hardop uitspreken.
 
 ## Wat je hieruit meeneemt
 

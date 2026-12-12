@@ -111,10 +111,6 @@ Usein kierre pitää itse itseään yllä. Vuoden 2022 tutkimuksessa, jossa oli 
 
 Minun näkemykseni: kun riita toistuu sanasta sanaan, lopettaisin aiheesta väittelemisen ja kysyisin toisen kysymyksen: "Mistä tässä oikeasti on kyse sinulle?" Vastaus on yleensä pienempi ja pehmeämpi kuin riita.
 
-:::tool practice
-Haluatko harjoitella tätä keskustelua ennen kuin käyt sen?
-:::
-
 ## Miten puhua ongelmasta, joka palaa aina
 
 Aiheesta riippumatta samat neljä askelta auttavat yleensä:
@@ -126,7 +122,7 @@ Aiheesta riippumatta samat neljä askelta auttavat yleensä:
 
 Pysyvissä ongelmissa tavoite ei ole voittaa eikä saada eroa katoamaan. Tavoite on pystyä puhumaan siitä ymmärtäväisesti ja mieluiten vähän huumorilla. Oppaassamme [kommunikaatiosta parisuhteessa](/blog/relationship-advice-communication-habits/) kerrotaan lisää siitä, miten nämä keskustelut aloitetaan pehmeästi.
 
-Vaikeinta on sanoa tarve ääneen. Jos haluat harjoitella ensin, voit sanoa sen Coach Chatille, kuulla miltä se kuulostaa ja harjoitella sitten oikeaa keskustelua Partner Practicessa.
+Vaikeinta on sanoa tarve ääneen.
 
 ## Mitä tästä kannattaa muistaa
 

@@ -91,10 +91,6 @@ Du behöver inte göra om hela relationen. Förändring börjar här i det väld
 
 Min åsikt: börja mindre än du tror. Att säga "den där får du sköta" en gång den här veckan gör mer än ett stort löfte om att ändra allt.
 
-:::tool practice
-Vill du öva på att säga nej vänligt? Öva först
-:::
-
 ## Ord för när det känns svårt
 
 **När din partner mår dåligt och du känner dragningen att fixa det:**
@@ -108,8 +104,6 @@ Vill du öva på att säga nej vänligt? Öva först
 
 **När din partner protesterar:**
 "Jag vet att det här är annorlunda mot hur jag brukar vara. Jag går ingenstans. Jag försöker bara finnas här som en hel människa."
-
-Om det känns läskigt att säga det här högt kan du öva i lugn och ro i Partner Practice så många gånger du behöver.
 
 ## När det inte (bara) handlar om dig
 

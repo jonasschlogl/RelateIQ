@@ -108,7 +108,7 @@ Uneori, o scânteie care se stinge e un simptom. Resentimentele din certuri nere
 
 E în regulă și ca o relație să aibă perioade mai liniștite. Important e să observați și să vă întoarceți unul spre celălalt când viața vă permite.
 
-Dacă ți-e greu să deschizi subiectul, Partner Practice din RelationshipAI te lasă să repeți discuția cu un AI care joacă rolul partenerului tău, iar Coach Chat te ajută să lămurești ce vrei de fapt să ceri. Nu e terapie, dar e un loc liniștit de unde să începi.
+Nu e terapie, dar e un loc liniștit de unde să începi.
 
 Părerea mea: uneori o scânteie care se stinge e doar o perioadă obositoare: un bebeluș, un job greu, o mutare. Aș fi blândă cu voi înainte să decideți că înseamnă ceva mai mare.
 

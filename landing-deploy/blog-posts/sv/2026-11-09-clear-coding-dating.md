@@ -66,10 +66,6 @@ Det här är steget där folk börjar gissa. Gör inte det.
 11. "Jag tycker verkligen om att vara med dig. Jag har ingen brådska, men jag hoppas att det här kan bli något."
 12. *Om hen har blivit tyst:* "Hej, jag har märkt att vi inte har pratat så mycket den här veckan. Är du fortfarande intresserad? Det är okej om inte."
 
-:::tool check
-Orolig att ditt meddelande låter för intensivt? Kolla det innan du skickar
-:::
-
 ## Steg 4: Att definiera det
 
 "Vad är vi?"-samtalet blir lättare när det är kort och lugnt. Vår guide om [situationships](/blog/situationship/) har mer hjälp om det här har dragit ut i månader.
@@ -108,7 +104,7 @@ Min åsikt: ett vänligt nej är något av det generösaste du kan ge någon du 
 
 Om tydlighet skrämmer dig kan det vara för att ett "nej" känns som ett bevis på att du inte är älskvärd. Det är det inte. Det är bara information om ni passar ihop. Om osäkerhet får tankarna att gå på högvarv kan våra guider om [relationsångest](/blog/relationship-anxiety/) och [hur du slutar överanalysera](/blog/how-to-stop-overthinking-in-a-relationship/) hjälpa. Och att känna till de motsatta mönstren hjälper också: någon som ger dig precis lagom mycket uppmärksamhet för att hålla dig kvar kan ägna sig åt [breadcrumbing](/blog/breadcrumbing/), och någon som rusar på intensivt kan ägna sig åt [love bombing](/blog/love-bombing/).
 
-Fastnar du på formuleringen? Message check visar hur ett sms troligen uppfattas och föreslår en lugnare version om det låter klängigt eller hårt.
+Fastnar du på formuleringen?
 
 ## Snabba svar
 

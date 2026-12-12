@@ -109,10 +109,6 @@ La diferencia entre espacio y ley del hielo suele estar en una o dos frases. Dil
 > **Por qué funciona**
 > El silencio sin palabras obliga a tu pareja a llenar el vacío, y una mente ansiosa rara vez lo llena con amabilidad. Una hora de vuelta convierte una amenaza sin final en una espera corta y llevadera. El Gottman Institute también sugiere acordar una señal de antemano, porque marcharse sin más puede interpretarse como un bloqueo todavía mayor.
 
-:::tool practice
-¿Quieres practicar cómo decir "necesito un descanso" con calma?
-:::
-
 ## Qué decir si eres quien recibe el silencio
 
 No puedes obligar a nadie a hablar. Sí puedes ponerle fácil volver y dejar claro lo que necesitas.
@@ -146,7 +142,7 @@ La investigación apunta a algo más útil. Los estudios de Weinstein sugieren q
 
 Mi opinión: si solo cambias una cosa, añade la hora de vuelta. «Vuelvo a las ocho» son cuatro palabras, y convierte la mayor parte de lo que parece ley del hielo en espacio normal y corriente.
 
-Si quieres ayuda para encontrar esas palabras en el momento, puedes describir la situación en Coach Chat y aclarar qué necesitas de verdad antes de decirlo. Y si la conversación de «tenemos que hablar de cómo te quedas callado» te parece demasiado grande, Partner Practice te permite ensayarla antes.
+Si quieres ayuda para encontrar esas palabras en el momento, puedes describir la situación en Coach Chat y aclarar qué necesitas de verdad antes de decirlo.
 
 ## Respuestas rápidas
 

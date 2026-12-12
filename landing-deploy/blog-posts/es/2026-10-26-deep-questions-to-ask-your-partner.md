@@ -80,10 +80,6 @@ Ideales para: una mañana tranquila de fin de semana, un aniversario, el comienz
 29. ¿Qué haría que este año fuera significativo para ti?
 30. ¿Qué cosa de lo nuestro no quieres dar nunca por sentada?
 
-:::tool practice
-¿Te dan nervios las preguntas más profundas? Practica primero
-:::
-
 ## Cómo responder para que siga hablando
 
 Aquí es donde se ganan o se pierden la mayoría de las conversaciones profundas. Según lo que la investigación sobre la capacidad de respuesta sugiere que ayuda a las personas a sentirse comprendidas, aceptadas y queridas:

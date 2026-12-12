@@ -36,11 +36,7 @@ Minun näkemykseni: minusta tämä on vapauttavaa. Sinun ei odoteta lukevan hän
 
 ## Mitä ei kannata sanoa
 
-Kun "ihan hyvin" osuu kohdalle, ensireaktio on usein turhautuminen, varsinkin jos tunnet, että sinua syytetään jostain, mitä et osaa nimetä. Ajoimme tyypillisen turhautuneen vastauksen oman [Message check](/message-check/) -työkalumme läpi nähdäksemme, miltä se näyttää hänen näkökulmastaan. Tämä on oikea tulos (työkalu on englanniksi):
-
-![Oikea Message check -tulos: viesti "ok you obviously are not fine. if you're not going to tell me what i did i can't fix it" merkitään "could go wrong", ja sille annetaan rauhallisempi ja suorempi versio](/img/blog/2026-12-07-my-girlfriend-says-shes-fine-shot.jpg "Oikea Message check -tulos turhautuneelle vastaukselle “ihan hyvin” -viestiin.")
-
-Viesti sanoo "okei, et selvästikään ole ihan hyvin. jos et kerro mitä tein, en voi korjata sitä". Katso, mitä työkalu huomasi. "Et selvästikään ole ihan hyvin" kertoo hänelle, ettei hänen sanomisensa merkitse mitään. "En voi korjata sitä" tekee hänestä vastuullisen selittämään ennen kuin sinä teet mitään. Molemmat syntyvät halusta korjata tilanne, mutta ne painostavat häntä juuri silloin, kun hän on vähiten valmis puhumaan.
+Kun "ihan hyvin" osuu kohdalle, ensireaktio on usein turhautuminen, varsinkin jos tunnet, että sinua syytetään jostain, mitä et osaa nimetä.
 
 Muita lauseita, jotka yleensä osuvat huonosti:
 
@@ -60,10 +56,6 @@ Ajoitus on yhtä tärkeä kuin sanat. Tämä auttaa yleensä kussakin vaiheessa.
 **Jos hän sanoo, että se on jotain, mitä teit.** Kuuntele loppuun ennen kuin selität oman puolesi. "Ymmärrän. En tajunnut, että se näytti siltä." Jos olit väärässä, oppaamme [mitä sanoa, kun olet loukannut kumppaniasi](/blog/what-to-say-when-you-hurt-your-partners-feelings/) käy läpi aidon anteeksipyynnön.
 
 **Jos hän sanoo yhä, ettei se ole mitään.** Usko häntä toistaiseksi ja jätä ovi auki. "Okei. Olen tässä, jos se muuttuu." Ja ole sen jälkeen oikeasti normaali ja lämmin. Ei kylmä, ei ylivarovainen.
-
-:::tool practice
-Et tiedä, miten hän reagoi? Harjoittele keskustelu ensin
-:::
 
 ## Anna tilaa katoamatta
 

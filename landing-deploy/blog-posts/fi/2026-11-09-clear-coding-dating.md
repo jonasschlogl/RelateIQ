@@ -66,10 +66,6 @@ Tässä vaiheessa ihmiset alkavat arvailla. Älä arvaile.
 11. "Tykkään todella viettää aikaa kanssasi. Minulla ei ole kiire, mutta toivon, että tästä voisi tulla jotain."
 12. *Jos hän on hiljentynyt:* "Hei, huomasin, ettemme ole jutelleet paljon tällä viikolla. Oletko vielä kiinnostunut? Se on ok, jos et."
 
-:::tool check
-Pelkäätkö, että viestisi kuulostaa liian intensiiviseltä? Tarkista se ennen lähettämistä
-:::
-
 ## Vaihe 4: suhteen määrittely
 
 "Mitä me ollaan?" -keskustelu on helpompi, kun se on lyhyt ja rauhallinen. Oppaastamme [situationshipista](/blog/situationship/) saat lisää apua, jos tämä on venynyt kuukausia.
@@ -108,7 +104,7 @@ Minun näkemykseni: ystävällinen ei on yksi anteliaimmista asioista, joita voi
 
 Jos selkeys pelottaa sinua, se voi johtua siitä, että "ei" tuntuu todisteelta siitä, ettet ole rakastettava. Se ei ole sitä. Se on vain tietoa siitä, sovitteko yhteen. Jos epävarmuus panee ajatuksesi ylikierroksille, oppaamme [parisuhdeahdistuksesta](/blog/relationship-anxiety/) ja [ylianalysoinnin lopettamisesta](/blog/how-to-stop-overthinking-in-a-relationship/) voivat auttaa. Myös vastakkaisten kuvioiden tunteminen auttaa: joku, joka antaa juuri sen verran huomiota, että pysyt koukussa, voi harrastaa [breadcrumbingia](/blog/breadcrumbing/), ja joku, joka etenee kiihkeästi ja kiireellä, voi harrastaa [love bombingia](/blog/love-bombing/).
 
-Jumittuuko sanamuoto? Message check näyttää, miten viesti todennäköisesti ymmärretään, ja ehdottaa rauhallisempaa versiota, jos se kuulostaa takertuvalta tai tylyltä.
+Jumittuuko sanamuoto?
 
 ## Nopeat vastaukset
 

@@ -120,7 +120,7 @@ Want to think this through privately first?
 
 Asking the question is a good sign. Look honestly at Level 1 and 2 in your own behavior: contempt, never apologizing, punishing with silence, controlling your partner's choices. If you recognize them, you can change them, and a therapist can help. Our guide on [how to apologize to your partner](/blog/how-to-apologize-to-your-partner/) is a good place to start repairing.
 
-For Level 1 and 2 situations, it can help to rehearse a hard conversation first, for example in Partner Practice. For Level 3, an app isn't the answer. Please contact a helpline.
+For Level 3, an app isn't the answer. Please contact a helpline.
 
 If you decide to end things, our guides on [whether to break up](/blog/should-i-break-up-with-my-partner/) and [how to get over a breakup](/blog/how-to-get-over-a-breakup/) can help, and our guide to [codependency](/blog/codependent-relationship/) explains why caring can sometimes keep you stuck.
 

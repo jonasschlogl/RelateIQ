@@ -55,10 +55,6 @@ Je hebt geen perfecte woorden nodig. Je hebt een begin nodig dat eerlijk en lief
 
 **Als je partner er zelf over begint.** "Dank je dat je het zegt. Ik weet dat dat niet makkelijk was." En vraag door voordat je iets uitlegt of jezelf verdedigt: "Kun je me meer vertellen over wat je graag zou willen?"
 
-:::tool practice
-Zenuwachtig om erover te beginnen? Oefen het gesprek eerst
-:::
-
 ## Wat je beter vermijdt
 
 - **Vergelijken.** Met exen, met verhalen van vrienden of met wat je online hebt gezien. Dan gaat het gesprek over niet goed genoeg zijn.

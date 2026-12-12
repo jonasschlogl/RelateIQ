@@ -99,10 +99,6 @@ Om du lutar åt oro i relationer kan en vanlig hektisk vecka kännas som avvisni
 
 Jag skulle lägga ordentligt med tid på det här steget. En hektisk månad och ett förhållande som falnar kan se identiska ut inifrån, särskilt om du redan är orolig.
 
-:::tool practice
-Osäker på hur du ska börja samtalet? Öva på det först
-:::
-
 ## Vad du kan säga
 
 Börja med vad du märker och hur du känner, inte med en slutsats.
@@ -125,8 +121,6 @@ Och vänd dig mot din partner, med flit, på små sätt: svara på hens kontaktf
 ## Om det verkligen är förhållandet
 
 Ibland är det ärliga svaret att hen har glidit iväg, eller att hen är osäker. Det gör ont, men det är information ni kan arbeta med. Många par hittar tillbaka med ansträngning från båda håll, ibland med hjälp av en parterapeut. Om din partner säger att hen inte vet vad hen känner, ge det lite tid, men inte obegränsat med tid. Våra guider om [känslomässigt otillgängliga partner](/blog/emotionally-unavailable-partner/) och om [huruvida du ska göra slut](/blog/should-i-break-up-with-my-partner/) kan hjälpa dig att bestämma vad du behöver.
-
-Om du bävar inför det första samtalet kan du planera det i Coach Chat och öva på det i Partner Practice först.
 
 Min åsikt: att fråga "är du fortfarande med i det här?" är läskigt, men att låta bli är oftast värre. Månader av gissningar kostar mer än ett ärligt samtal.
 

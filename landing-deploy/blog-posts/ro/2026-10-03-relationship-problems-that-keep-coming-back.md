@@ -111,10 +111,6 @@ Adesea cercul se alimentează singur. Într-un studiu din 2022 cu 175 de cupluri
 
 Părerea mea: când o ceartă se repetă cuvânt cu cuvânt, aș înceta să dezbat subiectul și aș pune o altă întrebare: "Despre ce e de fapt asta pentru tine?" Răspunsul e de obicei mai mic și mai blând decât cearta.
 
-:::tool practice
-Vrei să repeți discuția asta înainte s-o ai?
-:::
-
 ## Cum vorbești despre o problemă care revine mereu
 
 Indiferent de subiect, de obicei ajută aceiași patru pași:
@@ -126,7 +122,7 @@ Indiferent de subiect, de obicei ajută aceiași patru pași:
 
 În cazul problemelor perpetue, scopul nu e să câștigi sau să faci diferența să dispară. E să puteți vorbi despre ea cu puțină înțelegere și, ideal, cu puțin umor. Ghidul nostru despre [comunicarea în cuplu](/blog/relationship-advice-communication-habits/) are mai multe despre cum să începi blând aceste discuții.
 
-Partea grea e să spui nevoia cu voce tare. Dacă vrei o repetiție înainte, i-o poți spune lui Coach Chat, să vezi cum sună, apoi poți repeta discuția adevărată în Partner Practice.
+Partea grea e să spui nevoia cu voce tare.
 
 ## Ce să reții
 

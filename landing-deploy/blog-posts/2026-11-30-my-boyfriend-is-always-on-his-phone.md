@@ -2,7 +2,6 @@
 title: "My boyfriend is always on his phone when we're together: why it hurts more than it looks, and what to say"
 seo_title: "My Boyfriend Is Always on His Phone: What to Say"
 date: 2026-12-02
-checker: tone
 description: "My boyfriend is always on his phone when we're together. Why it stings, what research says about phubbing, and what to say without starting a fight."
 tags: my boyfriend is always on his phone, phubbing in relationships
 ---
@@ -68,8 +67,8 @@ Pick a calm moment, not mid-scroll and not right after he's ignored you. Start w
 
 My take: the most useful thing you can do is make your request smaller than you think it should be. "No phones at dinner" works better than "be less on your phone", because he can actually succeed at it, and success is what changes habits.
 
-:::tool practice
-Want to practice this conversation before you have it?
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## A phone agreement that doesn't feel like rules

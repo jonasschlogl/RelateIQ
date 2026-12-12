@@ -117,7 +117,7 @@ Mi opinión: si llevas meses explicándote a ti misma el comportamiento de tu pa
 
 Hacerte la pregunta es buena señal. Mira con honestidad los niveles 1 y 2 en tu propio comportamiento: desprecio, no pedir nunca perdón, castigar con el silencio, controlar las decisiones de tu pareja. Si los reconoces, puedes cambiarlos, y un terapeuta puede ayudarte. Nuestra guía sobre [cómo pedir perdón a tu pareja](/blog/how-to-apologize-to-your-partner/) es un buen sitio para empezar a reparar.
 
-En situaciones de nivel 1 y 2, puede ayudar ensayar antes una conversación difícil, por ejemplo en Partner Practice. Para el nivel 3, una app no es la respuesta. Contacta con una línea de ayuda.
+Para el nivel 3, una app no es la respuesta. Contacta con una línea de ayuda.
 
 Si decides terminar, nuestras guías sobre [si deberías dejar a tu pareja](/blog/should-i-break-up-with-my-partner/) y [cómo superar una ruptura](/blog/how-to-get-over-a-breakup/) pueden ayudarte, y nuestra guía sobre la [codependencia](/blog/codependent-relationship/) explica por qué cuidar puede a veces dejarte atrapado.
 

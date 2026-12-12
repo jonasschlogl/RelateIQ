@@ -92,7 +92,7 @@ Hyödyllisin testi on ensimmäinen rivi. Sano "hitaammin, kiitos" ja katso, mit�
 
 Jos et ole varma, ylianalysoitko, oppaamme [vihreistä lipuista parisuhteessa](/blog/green-flags-in-a-relationship/) näyttää, miltä vakaa, terve kiinnostus näyttää. Vastakkainen kaava, hyvin vähän mutta juuri tarpeeksi, on [breadcrumbingia](/blog/breadcrumbing/). Ja joku, joka on yksinkertaisesti selkeä siitä, mitä haluaa, harjoittaa [clear codingia](/blog/clear-coding-dating/).
 
-On vaikeaa sanoa "otetaan rauhallisemmin" ihmiselle, joka hukuttaa sinut huomioon. Jos se auttaa, voit harjoitella sitä ensin yksityisesti Partner Practicessa.
+On vaikeaa sanoa "otetaan rauhallisemmin" ihmiselle, joka hukuttaa sinut huomioon.
 
 Jos testaat vain yhden asian, testaa "ei". Sano ei johonkin pieneen ja katso, mitä tapahtuu. Aito kiinnostus kestää ein. Love bombing ei yleensä kestä.
 

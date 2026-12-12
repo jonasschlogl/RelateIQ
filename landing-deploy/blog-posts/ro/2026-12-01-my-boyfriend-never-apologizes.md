@@ -65,10 +65,6 @@ Efectele au fost modeste, iar majoritatea reacțiilor destul de blânde. Dar exp
 
 Ultimul pas contează mai mult decât pare. Dacă fiecare încercare e criticată ("Asta nu e o scuză adevărată"), el învață că e riscant să încerce și se oprește.
 
-:::tool practice
-Vrei să repeți discuția asta înainte s-o ai?
-:::
-
 Părerea mea: aș înceta să aștept cuvântul "scuze" și aș începe să ascult dacă își asumă. "Am greșit" sau "Ai dreptate, n-ar fi trebuit să spun asta" e o scuză, chiar dacă nu sună ca cea din capul tău. Ce ceri de fapt e să știi că te vede.
 
 > **Exemplu: cina uitată**

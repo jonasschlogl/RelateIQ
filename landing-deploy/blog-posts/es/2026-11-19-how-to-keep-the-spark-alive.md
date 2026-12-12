@@ -108,7 +108,7 @@ A veces una chispa que se apaga es un síntoma. El resentimiento por peleas que 
 
 También está bien que una relación tenga temporadas más tranquilas. Lo importante es darse cuenta y volver el uno al otro cuando la vida lo permita.
 
-Si te cuesta sacar el tema, Partner Practice de RelationshipAI te deja ensayar la conversación con una IA que hace de tu pareja, y Coach Chat te ayuda a aclarar qué quieres pedir. No es terapia, pero es un lugar tranquilo para empezar.
+No es terapia, pero es un lugar tranquilo para empezar.
 
 Mi opinión: a veces una chispa que se apaga es solo una etapa cansada: un bebé, un trabajo duro, una mudanza. Yo sería amable con vosotros antes de decidir que significa algo más grande.
 

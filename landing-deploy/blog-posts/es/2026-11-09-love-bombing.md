@@ -92,7 +92,7 @@ La prueba más útil es la primera fila. Di "más despacio, por favor" y mira qu
 
 Si no sabes si estás pensando demasiado, nuestra guía sobre las [banderas verdes en una relación](/blog/green-flags-in-a-relationship/) muestra cómo es un interés estable y sano. El patrón contrario, muy poco pero justo lo suficiente, es el [breadcrumbing](/blog/breadcrumbing/). Y alguien que simplemente es claro sobre lo que quiere está practicando el [clear coding](/blog/clear-coding-dating/).
 
-Decirle "vamos más despacio" a alguien que te colma de atenciones es difícil. Si te ayuda, puedes ensayarlo antes en privado en Partner Practice.
+Decirle "vamos más despacio" a alguien que te colma de atenciones es difícil.
 
 Si solo pruebas una cosa, prueba el "no". Di que no a algo pequeño y observa qué pasa. El interés real sobrevive a un no. El love bombing normalmente no.
 

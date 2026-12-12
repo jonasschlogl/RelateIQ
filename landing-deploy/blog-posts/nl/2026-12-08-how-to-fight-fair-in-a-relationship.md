@@ -26,11 +26,7 @@ Dat betekent niet dat stellen van hetzelfde geslacht nooit worstelen: 20% van de
 
 Hoe een ruzie begint, bepaalt hoe die eindigt. Bij de hetero stellen die Gottman bestudeerde, werd een negatief begin bijna altijd nog negatiever.
 
-Zacht beginnen is niet vaag of nep-aardig. Je benoemt het probleem, zegt hoe je je voelt en vraagt iets, zonder er een beschuldiging aan vast te plakken. Hier is een echt voorbeeld. We haalden een typisch harde opening door onze eigen tool [Message check](/message-check/) (de tool is in het Engels):
-
-![Een echt resultaat van Message check: het bericht "we need to talk tonight. you always leave everything to me and i'm done pretending it's fine" wordt gemarkeerd als "could go wrong", met een rustigere en een directere versie](/img/blog/2026-12-08-how-to-fight-fair-in-a-relationship-shot.jpg "Een echt resultaat van Message check voor een harde manier om een gesprek te beginnen.")
-
-Het bericht zegt "we moeten vanavond praten. je laat altijd alles aan mij over en ik ben het zat om te doen alsof het goed gaat". Kijk wat de tool markeerde: "altijd" klinkt als een oordeel over de hele relatie, en "ik ben het zat" kan als dreigement overkomen nog voordat het gesprek begint. Beide herschreven versies houden de frustratie en het verzoek vast. Ze laten alleen ruimte voor de ander om te antwoorden zonder zich eerst te moeten verdedigen.
+Zacht beginnen is niet vaag of nep-aardig. Je benoemt het probleem, zegt hoe je je voelt en vraagt iets, zonder er een beschuldiging aan vast te plakken.
 
 ## 2. Eén onderwerp tegelijk
 
@@ -65,10 +61,6 @@ Mijn mening: ik denk dat dit de meest onderschatte regel van de lijst is. De mee
 Soms loopt een ruzie te hoog op om nog nuttig te zijn. Je hart gaat tekeer, je herhaalt jezelf en je luistert niet meer. Dat is een goed moment voor een pauze.
 
 Het verschil tussen een pauze en weglopen is de belofte om terug te komen. "Ik ben te opgefokt om nu goed te praten. Zullen we twintig minuten nemen en het na het eten weer oppakken?" is een pauze. Zwijgend de kamer uitlopen is terugtrekken, en de studie uit 2024 vond dat terugtrekken een grotere kans op een breuk voorspelde. Ons artikel over [de stiltebehandeling versus ruimte nodig hebben](/blog/silent-treatment-vs-needing-space/) legt uit waar de grens ligt.
-
-:::tool practice
-Zie je op tegen een moeilijk gesprek? Oefen het eerst
-:::
 
 ## 7. Wil het oplossen, niet winnen
 

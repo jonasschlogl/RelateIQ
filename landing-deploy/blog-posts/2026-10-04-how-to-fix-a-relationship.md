@@ -90,8 +90,8 @@ A practical way to start:
 - **Take ten minutes each evening to really talk.** Not about logistics. About how the day actually felt.
 - **Plan one thing a week that has nothing to do with problems.** A walk, a meal, a film. Our [date night questions](/blog/date-night-questions-for-couples/) can help it feel like a date again.
 
-:::tool practice
-Want to rehearse a hard conversation before you have it?
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## Step 5: Ask what each of you needs
@@ -115,7 +115,7 @@ Help doesn't always have to mean weekly therapy, either. In a randomized trial o
 
 A newer trial led by Yunying Le, with Doss on the team, tested the same program with 740 low-income couples in 2023. Couples improved clearly compared with a waiting list whether they had a human coach or mostly automated support, and the gains held at the follow-up about four months later.
 
-Between sessions, it can help to have somewhere to think out loud. That's what I built Coach Chat and Partner Practice for. They're a place to prepare, not a replacement for a good therapist.
+Between sessions, it can help to have somewhere to think out loud. That's what I built Coach Chat for. It's a place to prepare, not a replacement for a good therapist.
 
 ## What if only one of you is trying?
 

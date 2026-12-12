@@ -104,10 +104,6 @@ Iar pentru cel care preia: "Bine, acum e a mea. Dacă o fac altfel decât tine, 
 
 Părerea mea: aici eșuează cele mai multe încercări și de obicei nu din lene. A preda o responsabilitate înseamnă să accepți un alt standard o vreme. Dacă vin cumpărăturile fără iaurtul tău preferat, spune o dată și lasă-l pe celălalt să rămână responsabil. Dacă repari tu în tăcere, ți-ai luat responsabilitatea înapoi.
 
-:::tool practice
-Vrei să aduci vorba fără să iasă ceartă? Repetă mai întâi
-:::
-
 ## Cum să aduci vorba
 
 **Alege un moment liniștit.** Nu imediat după programarea uitată, când o să sune a pedeapsă.

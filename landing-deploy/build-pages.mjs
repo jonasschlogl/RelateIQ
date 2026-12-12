@@ -9,7 +9,7 @@ const SRC = path.join(HERE, "pages-src");
 const read = (n) => fs.readFileSync(path.join(SRC, n), "utf8");
 const write = (rel, html) => { const f = path.join(LANDING, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
 
-const URL_OF = { practice: "/partner-practice/", coach: "/coach-chat/", message: "/message-check/", more: "/other-tools/", support: "/contact/", "blog-all": "/blog/",
+const URL_OF = { coach: "/coach-chat/", support: "/contact/", "blog-all": "/blog/",
   "blog-attachment": "/blog/topic/attachment-styles/", "blog-communication": "/blog/topic/communication/", "blog-conflict": "/blog/topic/conflict/",
   "blog-repair": "/blog/topic/repairing-a-relationship/", "blog-overthinking": "/blog/topic/overthinking/" };
 
@@ -25,14 +25,8 @@ function panelHtml(id) {
 }
 const JOIN_CTA = `<section class="sp-end"><div class="hx-wrap"><div class="sp-end-card"><h2>Your next conversation can go <em>better.</em></h2><p>Create a free account and talk it through tonight. No card needed.</p><a class="hx-btn" href="https://app.relationshipaiadvice.com/register.html" data-umami-event="cta-page-end">Try it free</a></div></div></section>`;
 
-const TRY_URL = "https://app.relationshipaiadvice.com/try.html";
-const TRY_CTA = read("try-widget.html");
-
 const PAGES = [
-  { slug: "partner-practice", panel: "practice", title: "Partner Practice: rehearse the hard conversation | RelationshipAI", desc: "An AI plays your partner, in character, so you can rehearse a hard conversation, get a debrief and a readiness score, and walk in knowing how it can go." },
   { slug: "coach-chat", panel: "coach", title: "Coach Chat: a relationship coach that remembers your story | RelationshipAI", desc: "Talk it through at 2am. Coach Chat remembers your partner and your past chats, so you never start from zero." },
-  { slug: "message-check", panel: "message", title: "Message check: read it the way they will | RelationshipAI", desc: "Paste a message before you send it. See how it may land and get a calmer, warmer or more direct version." },
-  { slug: "other-tools", panel: "more", title: "More tools for the moments in between | RelationshipAI", desc: "Everything else inside RelationshipAI: after a fight, daily check-ins, weekly focus, talk plans, therapist summaries and more." },
   { slug: "contact", panel: "support", title: "Contact RelationshipAI", desc: "Questions, feedback or a bug? Write to us by email or on Instagram and we will get back to you." },
   { slug: "blog/topic/attachment-styles", panel: "blog-attachment", title: "Attachment styles: articles | RelationshipAI", desc: "Articles on attachment style: the pattern you learned for getting close to people, and how you react when closeness feels uncertain." },
   { slug: "blog/topic/communication", panel: "blog-communication", title: "Communication in relationships: articles | RelationshipAI", desc: "Practical articles on communicating in a relationship: how to say hard things, apologise and be heard." },
@@ -44,7 +38,7 @@ const PAGES = [
 for (const p of PAGES) {
   const cls = p.panel.startsWith("blog") ? "sp-topic" : "sp-feature";
   write(`${p.slug}/index.html`, page({ title: p.title, description: p.desc, path: `/${p.slug}/`, cls,
-    body: `<div class="sp-panel">${panelHtml(p.panel)}</div>\n${p.panel === "message" ? TRY_CTA : ""}${p.panel.startsWith("blog") || p.panel === "support" ? "" : JOIN_CTA}` }));
+    body: `<div class="sp-panel">${panelHtml(p.panel)}</div>\n${p.panel.startsWith("blog") || p.panel === "support" ? "" : JOIN_CTA}` }));
 }
 
 // about
@@ -73,5 +67,3 @@ console.log(`pages: ${PAGES.length + 1 + Object.keys(LEGAL).length + 3} pages wr
 // free quizzes (/quiz/)
 await import("./build-quiz.mjs");
 
-// free tool pages (/tools/)
-await import("./build-tools.mjs");

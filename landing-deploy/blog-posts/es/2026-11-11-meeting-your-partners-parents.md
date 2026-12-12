@@ -127,10 +127,6 @@ Dales las gracias por su nombre y menciona algo concreto que te gustó.
 
 Un mensaje corto después a través de tu pareja («Dale otra vez las gracias a tu madre por la cena») pone un buen broche.
 
-:::tool practice
-¿Te pone nerviosa una pregunta concreta? Practica tu respuesta primero
-:::
-
 ## Después: el repaso
 
 Pregúntale a tu pareja cómo cree que fue y escucha la respuesta sin entrar en bucle. Si hubo tensión, separa el *estilo* del *rechazo*. Algunas familias son reservadas con todo el mundo al principio.

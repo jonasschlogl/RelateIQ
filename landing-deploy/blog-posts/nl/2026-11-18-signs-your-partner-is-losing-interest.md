@@ -99,10 +99,6 @@ Neig je naar angst in relaties, dan kan een gewone drukke week voelen als afwijz
 
 Ik zou echt tijd aan deze stap besteden. Een drukke maand en een relatie die wegebt, kunnen er van binnenuit precies hetzelfde uitzien, vooral als je al ongerust bent.
 
-:::tool practice
-Weet je niet hoe je dit gesprek begint? Oefen het eerst
-:::
-
 ## Wat je kunt zeggen
 
 Begin met wat je opmerkt en hoe je je voelt, niet met een conclusie.
@@ -125,8 +121,6 @@ En keer je bewust naar je partner toe, in kleine dingen: reageer op de pogingen 
 ## Als het echt aan de relatie ligt
 
 Soms is het eerlijke antwoord dat je partner is weggedreven, of dat die twijfelt. Dat doet pijn, maar het is informatie waarmee je verder kunt. Veel stellen vinden de weg terug met inzet van beide kanten, soms met een relatietherapeut. Zegt je partner niet te weten wat die voelt, geef het dan wat tijd, maar geen onbeperkte tijd. Onze gidsen over [emotioneel onbereikbare partners](/blog/emotionally-unavailable-partner/) en over [of je het moet uitmaken](/blog/should-i-break-up-with-my-partner/) kunnen je helpen bepalen wat je nodig hebt.
-
-Zie je op tegen dat eerste gesprek, dan kun je het voorbereiden in Coach Chat en eerst oefenen in Partner Practice.
 
 Mijn mening: vragen "zit je hier nog in?" is eng, maar het niet vragen is meestal erger. Maanden gissen kost meer dan één eerlijk gesprek.
 

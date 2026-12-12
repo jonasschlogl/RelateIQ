@@ -117,7 +117,7 @@ Haluatko miettiä tätä ensin rauhassa?
 
 Kysymyksen esittäminen on hyvä merkki. Katso rehellisesti tasoja 1 ja 2 omassa käytöksessäsi: halveksuntaa, sitä, ettet koskaan pyydä anteeksi, mykkäkoululla rankaisemista, kumppanisi valintojen kontrollointia. Jos tunnistat ne, voit muuttaa niitä, ja terapeutti voi auttaa. Oppaamme [anteeksipyynnöstä kumppanille](/blog/how-to-apologize-to-your-partner/) on hyvä paikka aloittaa korjaaminen.
 
-Tason 1 ja 2 tilanteissa voi auttaa, että harjoittelet vaikeaa keskustelua ensin, esimerkiksi Partner Practicessa. Tasolla 3 sovellus ei ole ratkaisu. Ota yhteyttä auttavaan puhelimeen.
+Tasolla 3 sovellus ei ole ratkaisu. Ota yhteyttä auttavaan puhelimeen.
 
 Jos päätät lopettaa suhteen, oppaamme siitä, [pitäisikö sinun erota](/blog/should-i-break-up-with-my-partner/), ja [erosta toipumisesta](/blog/how-to-get-over-a-breakup/) voivat auttaa, ja oppaamme [läheisriippuvuudesta](/blog/codependent-relationship/) selittää, miksi välittäminen voi joskus pitää sinut jumissa.
 

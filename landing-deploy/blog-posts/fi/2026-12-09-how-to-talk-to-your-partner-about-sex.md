@@ -55,10 +55,6 @@ Et tarvitse täydellisiä sanoja. Tarvitset aloituksen, joka on rehellinen ja ys
 
 **Kun kumppanisi ottaa asian puheeksi.** "Kiitos, että kerroit. Tiedän, ettei se ollut helppoa." Kysy sitten ennen kuin selität tai puolustaudut: "Kertoisitko lisää siitä, mitä haluaisit?"
 
-:::tool practice
-Jännittääkö ottaa asia puheeksi? Harjoittele keskustelu ensin
-:::
-
 ## Mitä kannattaa välttää
 
 - **Vertailua.** Entisiin kumppaneihin, ystävien tarinoihin tai siihen, mitä olet nähnyt netissä. Silloin keskustelusta tulee riittämättömyyttä.

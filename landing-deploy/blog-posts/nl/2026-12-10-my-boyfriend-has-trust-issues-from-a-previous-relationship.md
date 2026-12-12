@@ -39,11 +39,7 @@ Mijn mening: ik denk dat dit de belangrijkste zin van het hele artikel is. Als j
 
 ## Wat je zegt als je het zat bent om jezelf te bewijzen
 
-Op een gegeven moment stuurt bijna iedereen in jouw situatie zoiets. We haalden een typische versie door onze eigen tool [Message check](/message-check/) om te zien hoe het bij hem aankomt. Dit is het echte resultaat (de tool is in het Engels):
-
-![Een echt resultaat van Message check: het bericht "i'm so tired of having to prove i'm not cheating. i'm not your ex" wordt gemarkeerd als "could go wrong", met een rustigere en een directere versie](/img/blog/2026-12-10-my-boyfriend-has-trust-issues-from-a-previous-relationship-shot.jpg "Een echt resultaat van Message check voor een gefrustreerd bericht over vertrouwensproblemen.")
-
-Het bericht zegt "ik ben het zo zat om steeds te moeten bewijzen dat ik niet vreemdga. ik ben je ex niet". Wat de tool opmerkte, is het onthouden waard. "Ik ben je ex niet" voelt helemaal terecht, maar sleept zijn ex de ruzie in en kan aankomen als een steek in zijn pijn. De herschreven versies houden jouw punt vast, dat je uitgeput bent en niet langer als schuldige behandeld wilt worden, zonder dat het gesprek over haar gaat.
+Op een gegeven moment stuurt bijna iedereen in jouw situatie zoiets.
 
 Betere manieren om het te zeggen, het liefst in het echt:
 
@@ -52,10 +48,6 @@ Betere manieren om het te zeggen, het liefst in het echt:
 - "Wat zou je helpen om je veiliger te voelen, zonder mij te controleren?"
 
 Die laatste vraag is de nuttige. Ze brengt het gesprek van "bewijs het" naar "wat heb je nodig", en legt een deel van het werk terug bij hem.
-
-:::tool practice
-Wil je dit zeggen zonder dat het ruzie wordt? Oefen het gesprek eerst
-:::
 
 ## Geruststellen versus jezelf bewijzen: waar de grens ligt
 

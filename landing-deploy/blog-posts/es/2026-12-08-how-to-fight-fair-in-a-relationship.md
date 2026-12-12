@@ -26,11 +26,7 @@ Eso no significa que las parejas del mismo sexo nunca tengan problemas: el 20% d
 
 Cómo empieza una pelea marca cómo termina. En las parejas heterosexuales que estudió Gottman, un comienzo negativo casi siempre se volvía todavía más negativo.
 
-Empezar con suavidad no es ser vago ni falsamente amable. Es nombrar el problema, decir cómo te sientes y pedir algo, sin una acusación pegada. Aquí tienes un ejemplo real. Pasamos un comienzo duro típico por nuestra herramienta [Message check](/message-check/) (la herramienta está en inglés):
-
-![Un resultado real de Message check: el mensaje "we need to talk tonight. you always leave everything to me and i'm done pretending it's fine" se marca como "could go wrong", con una versión más tranquila y otra más directa](/img/blog/2026-12-08-how-to-fight-fair-in-a-relationship-shot.jpg "Un resultado real de Message check para una forma dura de empezar una conversación.")
-
-El mensaje dice "tenemos que hablar esta noche. siempre me lo dejas todo a mí y ya no voy a seguir fingiendo que está bien". Fíjate en lo que señaló: "siempre" suena a veredicto sobre toda la relación, y "ya no voy a seguir" puede leerse como una amenaza antes incluso de que empiece la conversación. Las dos versiones reescritas mantienen la frustración y la petición. Solo dejan espacio para que la otra persona responda sin tener que defenderse primero.
+Empezar con suavidad no es ser vago ni falsamente amable. Es nombrar el problema, decir cómo te sientes y pedir algo, sin una acusación pegada.
 
 ## 2. Un tema cada vez
 
@@ -65,10 +61,6 @@ Mi opinión: creo que es la regla más infravalorada de la lista. La mayoría de
 A veces una pelea se calienta demasiado para ser útil. El corazón te va a mil, repites lo mismo y ya no escuchas. Es un buen momento para una pausa.
 
 La diferencia entre una pausa y marcharse es la promesa de volver. "Estoy demasiado alterado para hablar bien ahora. ¿Nos damos veinte minutos y lo retomamos después de cenar?" es una pausa. Salir de la habitación en silencio es retirarse, y el estudio de 2024 encontró que retirarse predecía más probabilidades de ruptura. Nuestro artículo sobre [la ley del hielo frente a necesitar espacio](/blog/silent-treatment-vs-needing-space/) explica dónde está el límite.
-
-:::tool practice
-¿Te da miedo una conversación difícil? Practícala primero
-:::
 
 ## 7. Busca resolverlo, no ganar
 

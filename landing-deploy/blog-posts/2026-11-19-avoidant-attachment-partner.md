@@ -119,8 +119,8 @@ One way to put it: "You don't have to answer now. Can we talk about it tomorrow 
 
 If you're more anxious in relationships, an avoidant partner can trigger your fears strongly. Keep your own friendships, hobbies and support. Our guides on [relationship anxiety](/blog/relationship-anxiety/) and [emotionally unavailable partners](/blog/emotionally-unavailable-partner/) may help.
 
-:::tool practice
-Want to practice asking for closeness without pressure?
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## Avoidant does not mean cold

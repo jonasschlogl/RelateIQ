@@ -2,7 +2,6 @@
 title: "My boyfriend takes hours to text back: should you worry, and how to bring it up without sounding needy"
 seo_title: "My Boyfriend Takes Hours to Text Back: Should I Worry?"
 date: 2026-12-01
-checker: tone
 description: "My boyfriend takes hours to text back. Is it a red flag or just how he texts? A quick self-check, what research says about texting, and what to say to him."
 tags: my boyfriend takes hours to text back, slow texter
 ---
@@ -83,8 +82,8 @@ Then ask about his side. Some people find constant texting draining. Some don't 
 
 A simple agreement often fixes most of it: a "good morning" or a quick message at lunch, and a heads-up when he'll be unreachable for a while. Small, specific and easy to keep.
 
-:::tool check
-Not sure how your text will come across? Check it before you send
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 > **Example: the "busy, talk later" deal**

@@ -138,8 +138,6 @@ Stöd går åt båda hållen. Du kan göra det mycket lättare för din partner 
 
 Om stressen leder till fler gräl kan några [kommunikationsvanor](/blog/relationship-advice-communication-habits/) hindra små bråk från att trappas upp. Om något sårande sades hjälper vår guide om att [be om ursäkt till din partner](/blog/how-to-apologize-to-your-partner/) dig att reparera det.
 
-Om du inte vet vad du ska säga kan du tänka igenom det i Coach Chat, eller köra ett sms genom Message check innan du skickar det.
-
 ## Snabba svar
 
 ### Vad ska jag säga till min partner när hen är stressad?

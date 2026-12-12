@@ -3,7 +3,6 @@ title: "How to communicate better in a relationship: 7 habits that change how yo
 seo_title: "How to Communicate Better in a Relationship: 7 Habits"
 date: 2026-10-05
 description: "How to communicate better in a relationship: 7 research-based habits that change how you argue, from softer starts to taking breaks, with lines to use tonight."
-checker: tone
 tags: relationship advice, communication
 updated: 2026-11-26
 ---
@@ -104,8 +103,8 @@ This is also the antidote to defensiveness, another of Gottman's "four horsemen"
 
 For example: "Before I answer, let me check I've got it. You felt like I didn't take your plans seriously?"
 
-:::tool practice
-Want to try a soft start-up before the real conversation?
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## 6. Take a break when you're flooded
@@ -159,7 +158,7 @@ Say it simply: "Wait, you got it? That's huge. How did they tell you?"
 
 Don't try all seven at once. Pick one, maybe the soft start, and use it for a week. If you want to practice before a real conversation, writing down what you plan to say, or saying it out loud first, can make a bigger difference than you'd expect.
 
-This is honestly the reason Coach Chat exists. You paste in the angry first draft, it helps you turn it into a soft start, and you can rehearse the actual conversation in Partner Practice before you have it.
+This is the reason Coach Chat exists. You paste in the angry first draft, and it helps you turn it into a soft start.
 
 My own pick would be habit 6, the break with a promise to come back. It sounds the least impressive of the seven, but it's the one that stops a bad argument from turning into a bad week.
 

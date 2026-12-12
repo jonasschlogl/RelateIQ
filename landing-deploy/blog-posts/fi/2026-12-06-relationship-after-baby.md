@@ -44,11 +44,7 @@ Siksi niin moni vauvan jälkeinen riita koskee oikeasti jotain muuta. "Jätit ta
 
 ## Sano, mitä tarvitset, älä sitä, mikä on vialla
 
-Kello kolmelta yöllä ulos haluava viesti on yleensä sarkastinen. Ajoimme tyypillisen viestin oman [Message check](/message-check/) -työkalumme läpi nähdäksemme, miltä se kuulostaa toisen silmin. Tämä on oikea tulos (työkalu on englanniksi):
-
-![Oikea Message check -tulos: viesti "must be nice to sleep through the night. i was up with her 4 times again" merkitään "could go wrong", ja sille annetaan rauhallisempi ja suorempi versio](/img/blog/2026-12-06-relationship-after-baby-shot.jpg "Oikea Message check -tulos väsyneelle viestille kello kolmelta yöllä.")
-
-Viesti sanoo "kiva varmaan nukkua koko yö, minä olin taas neljä kertaa hereillä hänen kanssaan". Työkalun huomio kannattaa panna merkille ilman työkaluakin. "Kiva varmaan" kertoo, että olet uupunut ja yksin, mutta sanoo sen syytöksenä, joten kumppani kuulee moitteen ja puolustautuu. Suorempi versio ("Voisitko hoitaa vuoron tänä yönä?") on vähemmän tyydyttävä lähettää, mutta paljon todennäköisemmin se antaa sinulle sen, mitä oikeasti tarvitset, eli unta.
+Kello kolmelta yöllä ulos haluava viesti on yleensä sarkastinen.
 
 Muutama lause, joka toimii paremmin kuin vihjaukset tai sarkasmi:
 

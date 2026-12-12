@@ -99,10 +99,6 @@ Si tiendes a la ansiedad en las relaciones, una semana normal de mucho trabajo p
 
 Yo dedicaría tiempo de verdad a este paso. Un mes de mucho trabajo y una relación que se apaga pueden verse idénticos desde dentro, sobre todo si ya estás preocupado.
 
-:::tool practice
-¿No sabes cómo empezar esta conversación? Ensáyala primero
-:::
-
 ## Qué decir
 
 Empieza por lo que notas y cómo te sientes, no por una conclusión.
@@ -125,8 +121,6 @@ Y gírate hacia tu pareja, a propósito, en cosas pequeñas: responde a sus inte
 ## Si de verdad es la relación
 
 A veces la respuesta sincera es que tu pareja se ha ido alejando, o que no lo tiene claro. Duele, pero es información con la que se puede trabajar. Muchas parejas encuentran el camino de vuelta con esfuerzo por ambas partes, a veces con un terapeuta de pareja. Si tu pareja dice que no sabe lo que siente, dale un poco de tiempo, pero no un tiempo ilimitado. Nuestras guías sobre las [parejas emocionalmente no disponibles](/blog/emotionally-unavailable-partner/) y sobre [si deberías dejar a tu pareja](/blog/should-i-break-up-with-my-partner/) pueden ayudarte a decidir qué necesitas.
-
-Si te da miedo esa primera conversación, puedes planearla en Coach Chat y ensayarla antes en Partner Practice.
 
 Mi opinión: preguntar "¿sigues en esto?" da miedo, pero no preguntarlo suele ser peor. Meses de suposiciones cuestan más que una conversación sincera.
 

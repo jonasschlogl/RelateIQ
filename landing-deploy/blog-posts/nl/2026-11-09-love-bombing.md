@@ -92,7 +92,7 @@ De nuttigste test is de eerste rij. Zeg "iets rustiger graag" en kijk wat er geb
 
 Twijfel je of je aan het overdenken bent, dan laat onze gids over [groene vlaggen in een relatie](/blog/green-flags-in-a-relationship/) zien hoe stabiele, gezonde interesse eruitziet. Het tegenovergestelde patroon, heel weinig maar net genoeg, is [breadcrumbing](/blog/breadcrumbing/). En iemand die gewoon duidelijk is over wat die wil, doet aan [clear coding](/blog/clear-coding-dating/).
 
-"Laten we het rustiger aan doen" zeggen tegen iemand die je overlaadt met aandacht, is moeilijk. Als het helpt, kun je het eerst privé oefenen in Partner Practice.
+"Laten we het rustiger aan doen" zeggen tegen iemand die je overlaadt met aandacht, is moeilijk.
 
 Test je maar één ding, test dan het "nee". Zeg nee tegen iets kleins en kijk wat er gebeurt. Echte interesse overleeft een nee. Love bombing meestal niet.
 

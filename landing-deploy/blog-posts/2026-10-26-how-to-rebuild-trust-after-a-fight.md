@@ -4,7 +4,6 @@ seo_title: "How to Make Up After a Fight: Tonight to Next Week"
 date: 2026-10-26
 updated: 2026-11-26
 description: "How to make up after a fight: what to do that night, the next morning and the week after, plus a 21-minute exercise that kept couples happier for longer."
-checker: fight
 tags: rebuild trust, after an argument
 ---
 A bad fight can leave a strange silence afterwards. You've both said things you didn't quite mean, and now even passing the salt feels careful. The fight is over, but the trust hasn't come back yet.
@@ -95,8 +94,8 @@ After a fight, couples often avoid each other a little, even when it's resolved.
 >
 > *Names and details in this example are invented to show the idea.*
 
-:::tool practice
-Want to rehearse the repair conversation first?
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## If you're the one who was hurt
@@ -115,7 +114,7 @@ My take: trust after a fight usually comes back through small, boring proof, not
 
 If trust was broken by something bigger, like cheating, lying or secret spending, the process is longer. See our guides on [rebuilding trust after cheating](/blog/how-to-rebuild-trust-after-cheating/) and [trust issues in a relationship](/blog/trust-issues-in-a-relationship/). And if fights involve threats, intimidation or fear, that's not a communication problem. Our guide to [signs of a toxic relationship](/blog/signs-of-a-toxic-relationship/) can help.
 
-Some people find it easier to rehearse the morning-after conversation first. Partner Practice lets you do that with an AI playing your partner, as many times as you need.
+Some people find it easier to rehearse the morning-after conversation first.
 
 ## Quick answers
 

@@ -55,10 +55,6 @@ Nu ai nevoie de cuvinte perfecte. Ai nevoie de un început sincer și blând. Ia
 
 **Când partenerul aduce el vorba.** "Mulțumesc că mi-ai spus. Știu că nu ți-a fost ușor." Apoi întreabă înainte să explici sau să te aperi: "Îmi spui mai multe despre ce ți-ai dori?"
 
-:::tool practice
-Ai emoții să aduci vorba? Repetă mai întâi discuția
-:::
-
 ## Ce să eviți
 
 - **Comparațiile.** Cu foști parteneri, cu poveștile prietenilor sau cu ce ai văzut online. Discuția devine despre a nu fi destul de bun.

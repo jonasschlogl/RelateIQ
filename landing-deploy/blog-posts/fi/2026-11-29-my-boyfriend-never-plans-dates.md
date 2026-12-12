@@ -112,10 +112,6 @@ Muutama yksinkertainen järjestelmä toimii paremmin kuin toistuvat muistutukset
 - **Tehkää yhteinen lista.** Aina kun jompikumpi ajattelee "tuota pitäisi kokeilla", se lisätään listaan. Suunnittelusta tulee valitsemista.
 - **Pitäkää se pienenä.** Suunniteltu kävely uuteen kahvilaan lasketaan. Laske rimaa, niin treffejä tulee useammin.
 
-:::tool practice
-Haluatko harjoitella tätä keskustelua ennen kuin käyt sen?
-:::
-
 > **Esimerkki: treffipurkki**
 > Sam oli suunnitellut kaikki treffit kahden vuoden ajan ja alkoi katkeroitua. Uuden "sinä et koskaan suunnittele mitään" -lauseen sijaan hän ehdotti, että kumpikin kirjoittaa kymmenen treffi-ideaa lapuille. Joka toinen perjantai Theo nosti lapun ja hoiti kaiken: varauksen, aikataulun ja reitin. Ensimmäinen oli minigolf. "En olisi valinnut sitä itse", Sam sanoi, "mutta minun ei tarvinnut miettiä siitä mitään, ja juuri se oli koko pointti."
 >

@@ -121,8 +121,6 @@ Be patient with the feeling and firm about the behavior. You can reassure withou
 
 One way to put it: "I understand you feel worried, and I want to help. I'm also not okay with you going through my phone. Can we talk about what would actually help you feel safer?"
 
-If you'd rather practice that conversation first, Partner Practice lets you do it privately with an AI playing your partner.
-
 ## Quick answers
 
 ### Is some jealousy in a relationship normal?

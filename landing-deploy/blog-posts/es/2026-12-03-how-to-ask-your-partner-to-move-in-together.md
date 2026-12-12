@@ -40,21 +40,13 @@ La mayoría menciona el amor y la compañía, y muchos también el dinero y la c
 
 **Elige el momento.** No en mitad de una pelea, no justo después del sexo, no de camino a casa de sus padres y, si puedes evitarlo, no por mensaje. Una tarde tranquila en casa o un paseo funcionan mejor: un sitio donde los dos tengáis tiempo para pensar en voz alta.
 
-**Haz una pregunta de verdad.** El error más común es lanzar indirectas o bromear, porque parece más seguro. Pero una broma obliga a la otra persona a adivinar si hablas en serio, y una indirecta le hace sentir que la estás poniendo a prueba. Para ver cómo suena, pasamos un mensaje típico medio en broma por nuestra propia herramienta [Message check](/message-check/). Este es el resultado real (la herramienta está en inglés):
-
-![Un resultado real de Message check: el mensaje "so are we ever going to move in together or are we just doing this forever lol" se marca como "could go wrong", con una versión más tranquila y otra más directa](/img/blog/2026-12-03-how-to-ask-your-partner-to-move-in-together-shot.jpg "Un resultado real de Message check para un mensaje medio en broma sobre irse a vivir juntos.")
-
-Lo importante no es la herramienta. Es lo que detectó: "are we just doing this forever" ("¿o vamos a seguir así para siempre?") puede sonar a ultimátum, y el "lol" hace que una pregunta seria sea más difícil de responder con sinceridad. Las dos versiones reescritas abren la puerta en lugar de cerrarla.
+**Haz una pregunta de verdad.** El error más común es lanzar indirectas o bromear, porque parece más seguro. Pero una broma obliga a la otra persona a adivinar si hablas en serio, y una indirecta le hace sentir que la estás poniendo a prueba.
 
 **Di por qué, en una frase.** Por ejemplo: "Me encanta despertarme contigo y me gustaría que fuera lo normal, no una noche de visita". O: "Siento que estamos preparados y me gustaría que lo eligiéramos juntos en lugar de dejarnos llevar".
 
 **Pregunta qué quiere y escucha.** "¿Cómo lo ves?" o "¿Es algo que ves para nosotros, y cuándo?". Después deja que hable. Su primera reacción puede ser sorpresa, ilusión o duda, y cualquiera de ellas es un buen punto de partida.
 
 **No le pidas una respuesta en el momento.** "No tienes que decidirlo esta noche. Solo no quería seguir dándole vueltas yo solo" quita presión y suele traer un sí o un no más sincero.
-
-:::tool practice
-¿Te da nervios cómo empezar? Ensaya la conversación primero
-:::
 
 ## Qué hablar antes de que ninguno diga que sí
 

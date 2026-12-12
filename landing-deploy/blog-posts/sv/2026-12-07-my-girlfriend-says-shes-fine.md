@@ -36,11 +36,7 @@ Min åsikt: jag tycker att det är befriande. Du förväntas inte läsa hennes t
 
 ## Vad du inte ska säga
 
-När "det är bra" landar är första reaktionen ofta frustration, särskilt om du känner dig anklagad för något du inte kan sätta fingret på. Vi körde ett typiskt frustrerat svar genom vårt eget verktyg [Message check](/message-check/) för att se hur det läses från hennes sida. Det här är det riktiga resultatet (verktyget är på engelska):
-
-![Ett riktigt resultat från Message check: meddelandet "ok you obviously are not fine. if you're not going to tell me what i did i can't fix it" markeras som "could go wrong", med en lugnare och en mer direkt version](/img/blog/2026-12-07-my-girlfriend-says-shes-fine-shot.jpg "Ett riktigt resultat från Message check för ett frustrerat svar på “det är bra”.")
-
-Meddelandet säger "okej, det är uppenbarligen inte bra. om du inte säger vad jag gjorde kan jag inte fixa det". Titta på vad det fångade. "Det är uppenbarligen inte bra" säger till henne att det hon sa inte räknas. "Jag kan inte fixa det" gör henne ansvarig för att förklara innan du gör något. Båda kommer ur att vilja göra det bra igen, men de pressar henne just när hon är minst redo att prata.
+När "det är bra" landar är första reaktionen ofta frustration, särskilt om du känner dig anklagad för något du inte kan sätta fingret på.
 
 Andra repliker som brukar slå fel:
 
@@ -60,10 +56,6 @@ Timing spelar lika stor roll som orden. Det här brukar hjälpa i varje läge.
 **Om hon säger att det är något du gjorde.** Lyssna till slutet innan du förklarar din sida. "Det låter rimligt. Jag fattade inte att det uppfattades så." Om du hade fel går vår guide om [vad du kan säga när du har sårat din partner](/blog/what-to-say-when-you-hurt-your-partners-feelings/) igenom en riktig ursäkt.
 
 **Om hon fortfarande säger att det inte är något.** Tro henne för stunden och lämna dörren öppen. "Okej. Jag finns här om det ändras." Och var sedan faktiskt normal och varm. Inte kall, inte överdrivet försiktig.
-
-:::tool practice
-Osäker på hur hon reagerar? Öva på samtalet först
-:::
 
 ## Ge utrymme utan att försvinna
 

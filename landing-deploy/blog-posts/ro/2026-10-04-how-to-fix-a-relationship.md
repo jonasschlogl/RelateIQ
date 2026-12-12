@@ -84,10 +84,6 @@ Un mod practic de a începe:
 - **Luați-vă zece minute în fiecare seară ca să vorbiți cu adevărat.** Nu despre logistică. Despre cum a fost de fapt ziua.
 - **Plănuiți un lucru pe săptămână care n-are legătură cu problemele.** O plimbare, o cină, un film. [Întrebările noastre pentru o întâlnire în doi](/blog/date-night-questions-for-couples/) vă pot ajuta să simțiți din nou că e o întâlnire.
 
-:::tool practice
-Vrei să repeți o discuție grea înainte s-o ai?
-:::
-
 ## Pasul 5: Întrebați-vă ce are nevoie fiecare
 
 În loc de "Ce e în neregulă cu noi?", încearcă o întrebare care privește înainte. Apoi răspunde și tu la aceeași întrebare. Vina se transformă astfel în informație, iar cu informația se lucrează mult mai ușor.
@@ -108,8 +104,6 @@ Dovezile sunt încurajatoare chiar și pentru cuplurile cu probleme serioase. Î
 Nici ajutorul nu trebuie să însemne neapărat terapie săptămânală. Într-un studiu randomizat cu 300 de cupluri, Brian Doss și colegii săi au testat OurRelationship, un program online pe care îl parcurgi singur în câteva ore, cu scurte apeluri cu un coach. Față de cuplurile de pe lista de așteptare, cele care au urmat programul au raportat o satisfacție clar mai mare în relație și mai puține simptome depresive, iar cele mai multe îmbunătățiri erau încă acolo după un an.
 
 Un studiu mai recent, condus de Yunying Le, cu Doss în echipă, a testat același program în 2023 cu 740 de cupluri cu venituri mici. Cuplurile s-au îmbunătățit clar față de lista de așteptare, fie că au avut un coach uman, fie un sprijin în mare parte automat, iar progresele s-au menținut la evaluarea de după aproximativ patru luni.
-
-Un coach AI precum RelationshipAI poate fi util ca să te gândești la lucruri în Coach Chat și să repeți discuții dificile în Partner Practice între ședințe, dar nu înlocuiește ajutorul specializat.
 
 ## Ce faci dacă doar unul dintre voi încearcă?
 

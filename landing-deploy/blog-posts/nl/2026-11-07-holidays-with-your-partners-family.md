@@ -83,10 +83,6 @@ Reken erop dat je partner een beetje verandert. Veel mensen vallen thuis terug i
 
 **Als je overspoeld raakt, ga dan even naar buiten.** Merk je dat je hart tekeergaat en je geduld opraakt, neem dan 20 minuten pauze voordat je iets zegt. Het Gottman Institute raadt zo'n pauze aan omdat het heel moeilijk is om rustig te luisteren of te praten als je lichaam in vecht-of-vluchtstand staat.
 
-:::tool practice
-Zie je op tegen een bepaald gesprek met de familie? Oefen het eerst
-:::
-
 ## De gespannen momenten: wat je zegt aan tafel
 
 **"En wanneer gaan jullie trouwen?" / "Wanneer komen de kleinkinderen?"**

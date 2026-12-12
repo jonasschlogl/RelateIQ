@@ -83,10 +83,6 @@ Cuenta con que tu pareja cambie un poco. Mucha gente vuelve a su papel familiar 
 
 **Cuando te sientas desbordado, sal un momento.** Si notas el corazón acelerado y que se te acaba la paciencia, tómate 20 minutos antes de decir nada. El Gottman Institute recomienda este tipo de pausa porque es muy difícil escuchar o hablar con calma cuando el cuerpo está en modo de lucha o huida.
 
-:::tool practice
-¿Te da miedo una conversación concreta con su familia? Ensáyala primero
-:::
-
 ## Los momentos tensos: qué decir en la mesa
 
 **«¿Y para cuándo la boda?» / «¿Y los nietos para cuándo?»**

@@ -104,10 +104,6 @@ Esto también es el antídoto contra la actitud defensiva, otro de los "cuatro j
 
 Por ejemplo: "Antes de responder, déjame comprobar si lo he entendido. ¿Sentiste que no me tomé en serio tus planes?"
 
-:::tool practice
-¿Quieres probar un inicio suave antes de la conversación real?
-:::
-
 ## 6. Haz una pausa cuando te desbordes
 
 Cuando el corazón te late con fuerza y los pensamientos van a toda velocidad, una conversación productiva es casi imposible. Gottman llama a esto desbordamiento. En su investigación, el ritmo cardíaco de las personas desbordadas superaba las 100 pulsaciones por minuto, a veces hasta 165. En ese punto el cuerpo está en modo lucha o huida y escuchar se vuelve muy difícil.
@@ -159,7 +155,7 @@ Dilo de forma sencilla: "Espera, ¿te lo han dado? Eso es enorme. ¿Cómo te lo 
 
 No intentes los siete a la vez. Elige uno, quizá el comienzo suave, y úsalo durante una semana. Si quieres practicar antes de una conversación real, escribir lo que piensas decir, o decirlo antes en voz alta, puede marcar más diferencia de la que esperas.
 
-Sinceramente, para esto existe Coach Chat. Pegas el primer borrador enfadado, te ayuda a convertirlo en un comienzo suave y puedes ensayar la conversación real en Partner Practice antes de tenerla.
+Sinceramente, para esto existe Coach Chat.
 
 Mi elección personal sería el hábito 6, la pausa con la promesa de volver. Parece el menos impresionante de los siete, pero es el que evita que una mala discusión se convierta en una mala semana.
 

@@ -111,10 +111,6 @@ Iată fraze pentru momentele în care de obicei lucrurile o iau razna. Schimbă 
 
 Cea mai utilă e adesea cea mai simplă: numește un singur lucru, apoi taci. Explicațiile lungi îi dau unei persoane defensive mai multe lucruri cu care să se certe.
 
-:::tool practice
-Ai emoții cum va reacționa? Exersează înainte
-:::
-
 ## De ce întoarce totul împotriva mea?
 
 „Păi și când tu..." se numește contra-reproș și e una dintre cele mai comune forme de defensivă. În mintea lui, nu schimbă subiectul. Echilibrează balanța, pentru că nemulțumirea ta a sunat ca o acuzație, iar o contra-acuzație i se pare corectă.
@@ -183,7 +179,7 @@ Observă momentul în care începi să-ți construiești apărarea și încearc�
 
 ## Găsește cuvintele potrivite
 
-Dacă vrei să aduci subiectul printr-un mesaj, trece-l întâi prin Message check. Îți arată cum va fi probabil perceput mesajul, ceea ce contează mult cu cineva care aude tonul ca pe un atac.
+Îți arată cum va fi probabil perceput mesajul, ceea ce contează mult cu cineva care aude tonul ca pe un atac.
 
 ## O notă despre siguranță
 

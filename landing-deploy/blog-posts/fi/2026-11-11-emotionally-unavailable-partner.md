@@ -107,7 +107,7 @@ Rehellinen näkemykseni: syy 5 on se, jota ihmiset haluavat vähiten harkita, ja
 
 Syystä riippumatta sinulla saa olla tarpeita. Jos olet aina se, joka kurottaa kohti toista, se voi liukua uupumukseksi tai [läheisriippuvuudeksi](/blog/codependent-relationship/). Pidä kiinni ystävistä, joille voit avautua, seuraa, paranevatko asiat hitaasti, ja päätä, mitä tarvitset pitkällä aikavälillä. Ja jos huomaat, että ahdistus on enimmäkseen omaasi, oppaamme [ylianalysoinnista parisuhteessa](/blog/how-to-stop-overthinking-in-a-relationship/) voi auttaa.
 
-Sulkeutuvan kumppanin kanssa sanavalinnoilla on suuri merkitys. Partner Practicessa voit kokeilla erilaisia keskustelun aloituksia tekoälyn kanssa, joka esittää kumppaniasi, ja löytää ne, jotka kutsuvat mukaan painostamisen sijaan.
+Sulkeutuvan kumppanin kanssa sanavalinnoilla on suuri merkitys.
 
 Minun näkemykseni: voit olla kärsivällinen jonkun syiden kanssa ja silti päättää, ettei suhde anna sinulle tarpeeksi. Syyn ymmärtäminen ei ole sama kuin suostuminen odottamaan ikuisesti.
 

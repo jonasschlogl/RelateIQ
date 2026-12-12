@@ -39,11 +39,7 @@ Părerea mea: cred că asta e cea mai importantă frază din tot articolul. Dac�
 
 ## Ce să spui când te-ai săturat să-ți dovedești nevinovăția
 
-La un moment dat, aproape oricine e în situația ta trimite ceva de genul ăsta. Am trecut o variantă tipică prin propriul nostru instrument [Message check](/message-check/) ca să vedem cum ajunge la el. Acesta e rezultatul real (instrumentul e în engleză):
-
-![Un rezultat real Message check: mesajul "i'm so tired of having to prove i'm not cheating. i'm not your ex" e marcat "could go wrong", cu o variantă mai calmă și una mai directă](/img/blog/2026-12-10-my-boyfriend-has-trust-issues-from-a-previous-relationship-shot.jpg "Un rezultat real Message check pentru un mesaj frustrat despre probleme de încredere.")
-
-Mesajul spune "m-am săturat să tot dovedesc că nu te înșel. nu sunt fosta ta". Ce a observat instrumentul merită reținut. "Nu sunt fosta ta" pare complet corect de spus, dar o aduce pe fosta lui în ceartă și poate fi simțit ca o împunsătură în durerea lui. Variantele rescrise îți păstrează ideea, că ești epuizată și vrei să nu mai fii tratată ca vinovată, fără ca discuția să ajungă despre ea.
+La un moment dat, aproape oricine e în situația ta trimite ceva de genul ăsta.
 
 Moduri mai bune de a spune asta, ideal față în față:
 
@@ -52,10 +48,6 @@ Moduri mai bune de a spune asta, ideal față în față:
 - "Ce te-ar ajuta să te simți mai în siguranță, fără să mă verifici?"
 
 Ultima întrebare e cea utilă. Mută discuția de la "dovedește" la "de ce ai nevoie" și îi dă înapoi o parte din muncă.
-
-:::tool practice
-Vrei să spui asta fără să iasă ceartă? Exersează mai întâi discuția
-:::
 
 ## Să-l liniștești sau să te dovedești: unde e limita
 

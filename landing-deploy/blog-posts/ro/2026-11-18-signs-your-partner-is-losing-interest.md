@@ -99,10 +99,6 @@ Dacă înclini spre anxietate în relații, o săptămână aglomerată obișnui
 
 Aș acorda timp serios acestui pas. O lună aglomerată și o relație care se stinge pot arăta identic din interior, mai ales dacă ești deja îngrijorat.
 
-:::tool practice
-Nu știi cum să începi discuția asta? Repet-o mai întâi
-:::
-
 ## Ce să spui
 
 Pornește de la ce observi și ce simți, nu de la o concluzie.
@@ -125,8 +121,6 @@ Apoi ascultă. Răspunsul poate fi despre muncă, sănătate, ceva ce ai făcut 
 ## Dacă e într-adevăr relația
 
 Uneori răspunsul sincer e că partenerul s-a îndepărtat sau că nu e sigur. Doare, dar e o informație cu care puteți lucra. Multe cupluri își găsesc drumul înapoi cu efort din ambele părți, uneori cu ajutorul unui terapeut de cuplu. Dacă partenerul spune că nu știe ce simte, dă-i puțin timp, dar nu timp nelimitat. Ghidurile noastre despre [partenerii indisponibili emoțional](/blog/emotionally-unavailable-partner/) și despre [dacă ar trebui să te desparți](/blog/should-i-break-up-with-my-partner/) te pot ajuta să decizi de ce ai nevoie.
-
-Dacă te temi de prima discuție, o poți plănui în Coach Chat și o poți repeta mai întâi în Partner Practice.
 
 Părerea mea: să întrebi "mai ești implicat în asta?" e înfricoșător, dar să nu întrebi e de obicei mai rău. Lunile de ghicit costă mai mult decât o discuție sinceră.
 

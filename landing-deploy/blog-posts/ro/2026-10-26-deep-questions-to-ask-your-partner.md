@@ -80,10 +80,6 @@ Bune pentru: o dimineață liniștită de weekend, o aniversare, începutul unui
 29. Ce ar face ca anul acesta să aibă un sens pentru tine?
 30. Ce lucru despre noi nu vrei să-l iei niciodată ca de la sine înțeles?
 
-:::tool practice
-Emoționată de întrebările mai mari? Exersează mai întâi
-:::
-
 ## Cum să răspunzi ca să continue să vorbească
 
 Aici se câștigă sau se pierd cele mai multe discuții profunde. Pe baza a ceea ce cercetările despre receptivitate sugerează că îi ajută pe oameni să se simtă înțeleși, acceptați și îngrijiți:

@@ -84,10 +84,6 @@ Een praktische manier om te beginnen:
 - **Neem elke avond tien minuten om echt te praten.** Niet over logistiek. Over hoe de dag echt voelde.
 - **Plan één ding per week dat niets met problemen te maken heeft.** Een wandeling, een etentje, een film. Onze [vragen voor een date-avond](/blog/date-night-questions-for-couples/) kunnen helpen om het weer als een date te laten voelen.
 
-:::tool practice
-Wil je een moeilijk gesprek oefenen voordat je het voert?
-:::
-
 ## Stap 5: Vraag wat ieder van jullie nodig heeft
 
 Probeer in plaats van "Wat is er mis met ons?" een vraag die vooruitkijkt. Beantwoord dezelfde vraag daarna zelf. Zo wordt schuld informatie, en met informatie kun je veel makkelijker aan de slag.
@@ -108,8 +104,6 @@ Het bewijs is bemoedigend, zelfs voor stellen met ernstige problemen. In een gro
 Hulp hoeft ook niet altijd wekelijkse therapie te betekenen. In een gerandomiseerd onderzoek met 300 stellen testten Brian Doss en collega's OurRelationship, een online programma van een paar uur dat je zelf doorloopt, met korte gesprekken met een coach. Vergeleken met stellen op een wachtlijst waren degenen die het programma volgden duidelijk tevredener over hun relatie en hadden ze minder depressieve klachten, en de meeste verbeteringen waren een jaar later nog steeds zichtbaar.
 
 Een nieuwer onderzoek onder leiding van Yunying Le, met Doss in het team, testte in 2023 hetzelfde programma bij 740 stellen met een laag inkomen. De stellen gingen duidelijk vooruit vergeleken met een wachtlijst, of ze nu een menselijke coach hadden of vooral geautomatiseerde ondersteuning, en de winst hield stand bij de follow-up zo'n vier maanden later.
-
-Een AI-coach zoals RelationshipAI kan handig zijn om dingen te overdenken in Coach Chat en moeilijke gesprekken te oefenen in Partner Practice tussen sessies door, maar vervangt geen professionele hulp.
 
 ## Wat als maar één van jullie het probeert?
 

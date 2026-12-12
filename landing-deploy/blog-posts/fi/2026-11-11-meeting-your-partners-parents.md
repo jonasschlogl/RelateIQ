@@ -127,10 +127,6 @@ Kiitä heitä nimeltä ja mainitse yksi asia, josta erityisesti pidit.
 
 Lyhyt viesti jälkeenpäin kumppanisi kautta ("Kiitä äitiäsi vielä kerran illallisesta") on mukava lopetus.
 
-:::tool practice
-Jännittääkö jokin tietty kysymys? Harjoittele vastaustasi ensin
-:::
-
 ## Jälkeenpäin: yhteenveto
 
 Kysy kumppaniltasi, miten hänen mielestään meni, ja kuuntele vastaus jäämättä vatvomaan. Jos ilmassa oli jännitettä, erota *tyyli* *torjunnasta*. Jotkut perheet ovat aluksi pidättyväisiä kaikkien kanssa.

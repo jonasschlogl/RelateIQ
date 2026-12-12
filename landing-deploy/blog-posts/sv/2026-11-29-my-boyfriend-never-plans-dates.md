@@ -112,10 +112,6 @@ Några enkla system fungerar bättre än upprepade påminnelser:
 - **Gör en gemensam lista.** Varje gång någon av er tänker "det borde vi testa" skrivs det upp. Planering blir att välja.
 - **Håll det litet.** En planerad promenad till ett nytt kafé räknas. Sänk ribban så händer det oftare.
 
-:::tool practice
-Vill du öva på det här samtalet innan du tar det?
-:::
-
 > **Exempel: dejtburken**
 > Sam hade planerat varje dejt i två år och började känna sig bitter. I stället för ännu ett "du planerar aldrig något" föreslog hon att de skulle skriva tio dejtidéer var på lappar. Varannan fredag drog Theo en lapp och fixade allt: bokning, tider, vägbeskrivning. Hans första lapp var minigolf. "Det var inget jag hade valt", sa Sam, "men jag behövde inte tänka på något av det, och det var hela poängen."
 >

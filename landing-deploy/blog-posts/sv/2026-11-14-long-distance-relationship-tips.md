@@ -74,10 +74,6 @@ I en studie av dejtande par på distans fann Laura Stafford och Andy Merolla att
 
 Om du har sparat ett svårt samtal till "när vi ses" blir besöket spänt redan innan det börjat. Ta de stora frågorna i telefon och använd besöken till närhet.
 
-:::tool check
-Osäker på hur ett sms landar på flera mils avstånd? Kolla det först
-:::
-
 ## Fas 3: när ni slutar bo isär
 
 Det här är delen som de flesta guider hoppar över, och forskningen säger att den spelar roll. I Stafford och Merollas studie var par på distans stabilare än par som bodde nära *så länge de var isär*, men ganska många gjorde slut efter att de flyttat till samma ort. Längre uppehåll mellan besöken och mycket stark idealisering under distansen förutsade den instabiliteten.

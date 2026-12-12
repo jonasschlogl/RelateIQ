@@ -3,7 +3,6 @@ title: "How to apologize to your partner sincerely: 5 steps, real examples and w
 seo_title: "How to Apologize to Your Partner Sincerely (With Examples)"
 date: 2026-10-08
 description: "How to apologize to your partner sincerely: a 5-step structure based on apology research, real example apologies, and the phrases that make it worse."
-checker: apology
 tags: how to apologize to your partner, apology
 updated: 2026-11-26
 ---
@@ -90,8 +89,8 @@ You don't need all six elements every time. Here is a short structure built on t
 > **The five silent questions**
 > Each step answers a question your partner is silently asking. Do you understand what you did? (specific). Are you going to defend it? (no conditions). Do you understand what it did to me? (impact). Will it happen again? (repair). Am I allowed to still be upset? (room). When all five questions are answered, there's much less left to argue about.
 
-:::tool practice
-Want to rehearse your apology before you say it?
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## A full example, start to finish
@@ -171,7 +170,7 @@ If the same thing keeps happening, the apology isn't the missing piece. Change i
 
 For bigger breaches, like lying, cheating or breaking a major promise, one good conversation is the start, not the end. Trust is rebuilt through consistent actions over time. Our guide on [how to rebuild trust after a fight](/blog/how-to-rebuild-trust-after-a-fight/) goes into that process step by step.
 
-If apologies keep going nowhere, or the pattern involves disrespect, a couples therapist can help you both see what's happening underneath. And if you just can't find the words, you can draft the apology in Coach Chat first and say it out loud in Partner Practice before the real thing.
+If apologies keep going nowhere, or the pattern involves disrespect, a couples therapist can help you both see what's happening underneath. And if you just can't find the words, you can draft the apology in Coach Chat first.
 
 My take: an apology that comes with the same behavior a week later slowly teaches your partner that sorry means nothing. Fewer apologies with real change beat many apologies without it.
 

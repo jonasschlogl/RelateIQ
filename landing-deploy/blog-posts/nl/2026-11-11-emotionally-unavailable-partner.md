@@ -107,7 +107,7 @@ Mijn eerlijke mening: reden 5 is degene waar mensen het minst aan willen denken,
 
 Wat de reden ook is, je mag behoeften hebben. Als jij altijd degene bent die de ander opzoekt, kan dat overgaan in uitputting of [codependentie](/blog/codependent-relationship/). Houd vrienden bij wie je open kunt zijn, let op of het langzaam beter wordt en bepaal wat je op de lange termijn nodig hebt. En merk je dat de onrust vooral van jou is, dan kan onze gids over [stoppen met piekeren in je relatie](/blog/how-to-stop-overthinking-in-a-relationship/) helpen.
 
-Bij een partner die dichtklapt, maakt je woordkeuze veel uit. In Partner Practice kun je verschillende openingszinnen uitproberen met een AI die je partner speelt, zodat je de zinnen vindt die uitnodigen in plaats van onder druk zetten.
+Bij een partner die dichtklapt, maakt je woordkeuze veel uit.
 
 Mijn mening: je kunt geduld hebben met iemands redenen en toch besluiten dat de relatie je niet genoeg geeft. Begrijpen waarom is niet hetzelfde als akkoord gaan met eeuwig wachten.
 

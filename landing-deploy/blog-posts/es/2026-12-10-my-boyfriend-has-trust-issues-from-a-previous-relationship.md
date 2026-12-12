@@ -39,11 +39,7 @@ Mi opinión: creo que es la frase más importante de todo el artículo. Si tú h
 
 ## Qué decir cuando estás harta de demostrar nada
 
-En algún momento, casi todo el mundo en tu situación envía algo así. Pasamos una versión típica por nuestra herramienta [Message check](/message-check/) para ver cómo le llega a él. Este es el resultado real (la herramienta está en inglés):
-
-![Un resultado real de Message check: el mensaje "i'm so tired of having to prove i'm not cheating. i'm not your ex" se marca como "could go wrong", con una versión más tranquila y otra más directa](/img/blog/2026-12-10-my-boyfriend-has-trust-issues-from-a-previous-relationship-shot.jpg "Un resultado real de Message check para un mensaje de frustración por la desconfianza.")
-
-El mensaje dice "estoy harta de tener que demostrar que no te engaño. no soy tu ex". Lo que detectó merece atención. "No soy tu ex" parece totalmente justo, pero mete a su ex en la discusión y puede sentarle como un golpe a su dolor. Las versiones reescritas mantienen tu idea, que estás agotada y quieres dejar de ser tratada como culpable, sin que la conversación gire en torno a ella.
+En algún momento, casi todo el mundo en tu situación envía algo así.
 
 Mejores formas de decirlo, a ser posible en persona:
 
@@ -52,10 +48,6 @@ Mejores formas de decirlo, a ser posible en persona:
 - "¿Qué te ayudaría a sentirte más seguro que no sea vigilarme?"
 
 Esa última pregunta es la útil. Pasa la conversación de "demuéstralo" a "¿qué necesitas?", y le devuelve a él parte del trabajo.
-
-:::tool practice
-¿Quieres decirlo sin que acabe en pelea? Practica la conversación primero
-:::
 
 ## Tranquilizar frente a demostrar: dónde poner el límite
 

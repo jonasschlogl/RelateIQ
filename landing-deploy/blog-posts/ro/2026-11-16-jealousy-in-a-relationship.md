@@ -120,8 +120,6 @@ Ai răbdare cu emoția și fii ferm în privința comportamentului. Poți liniș
 
 Un mod de a spune: "Înțeleg că te simți îngrijorat și vreau să te ajut. Dar nu sunt de acord să-mi verifici telefonul. Putem vorbi despre ce te-ar ajuta cu adevărat să te simți mai în siguranță?"
 
-Dacă vrei să exersezi întâi discuția, Partner Practice îți permite să faci asta în privat, cu un AI care îți joacă partenerul.
-
 ## Răspunsuri rapide
 
 ### E normală puțină gelozie în relație?

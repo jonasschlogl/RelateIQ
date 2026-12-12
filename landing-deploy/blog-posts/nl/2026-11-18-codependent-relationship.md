@@ -91,10 +91,6 @@ Je hoeft je relatie niet helemaal om te gooien. Verandering begint hier heel kle
 
 Mijn mening: begin kleiner dan je denkt. Deze week één keer zeggen "die laat ik aan jou over" doet meer dan een grote belofte om alles te veranderen.
 
-:::tool practice
-Wil je oefenen om vriendelijk nee te zeggen? Oefen eerst
-:::
-
 ## Woorden voor als het moeilijk voelt
 
 **Als je partner van slag is en je de neiging voelt het op te lossen:**
@@ -108,8 +104,6 @@ Wil je oefenen om vriendelijk nee te zeggen? Oefen eerst
 
 **Als je partner tegengas geeft:**
 "Ik weet dat dit anders is dan hoe ik meestal ben. Ik ga nergens heen. Ik probeer er gewoon als een heel mens te zijn."
-
-Voelt het eng om dit hardop te zeggen, dan kun je het in alle rust oefenen in Partner Practice, zo vaak als je nodig hebt.
 
 ## Als het niet (alleen) om jou gaat
 

@@ -104,10 +104,6 @@ Och för den som tar över: "Okej, det är mitt nu. Om jag gör det annorlunda �
 
 Min åsikt: det är här de flesta försök faller, och det beror sällan på lathet. Att lämna över ett jobb betyder att acceptera en annan standard ett tag. Kommer matkassen utan din favoritfil, säg det en gång och låt hen fortsätta äga det. Fixar du det tyst själv har du tagit tillbaka jobbet.
 
-:::tool practice
-Vill du ta upp det utan att det blir bråk? Öva först
-:::
-
 ## Så tar du upp det
 
 **Välj ett lugnt tillfälle.** Inte direkt efter den glömda tiden, då låter det som ett straff.

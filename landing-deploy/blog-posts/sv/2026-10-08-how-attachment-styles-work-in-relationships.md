@@ -205,7 +205,7 @@ Testa: "Jag vill vara nära, och samtidigt skrämmer det mig lite. Kan vi ta det
 
 Välj ett lugnt tillfälle och låt var och en svara på tre frågor: När jag känner mig bortkopplad, vad gör jag oftast? Vad är jag rädd för i det ögonblicket? Vad skulle hjälpa mig att känna mig trygg? Kom sedan överens om en liten ritual till nästa gång loopen startar, som ett kodord, en paus på 20 minuter med bestämd tid för att komma tillbaka eller en hand på axeln innan samtalet börjar.
 
-RelationshipAI är byggt kring de här idéerna, så om du kör fast på vad du ska säga i en specifik situation kan du jobba igenom det där eller öva i Partner Practice. Se det bara inte som en diagnos. Det kan inte ge dig en, och det kan inte ett test heller.
+Se det bara inte som en diagnos. Det kan inte ge dig en, och det kan inte ett test heller.
 
 ## Snabba svar
 

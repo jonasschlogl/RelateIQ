@@ -108,7 +108,7 @@ My honest take: reason 5 is the one people least want to consider, and the one w
 
 Whatever the reason, you're allowed to have needs. If you're always the one reaching, it can slide into exhaustion or [codependency](/blog/codependent-relationship/). Keep friends you can be open with, notice whether things are slowly improving, and decide what you need long term. And if you notice the anxiety is mostly yours, our guide on [how to stop overthinking in a relationship](/blog/how-to-stop-overthinking-in-a-relationship/) can help.
 
-With a partner who shuts down, the wording matters a lot. Partner Practice lets you try different openings with an AI playing your partner, so you can find the ones that invite instead of pressure.
+With a partner who shuts down, the wording matters a lot.
 
 My take: you can be patient with someone's reasons and still decide the relationship doesn't give you enough. Understanding why isn't the same as agreeing to wait forever.
 

@@ -123,10 +123,6 @@ Du får fortfarande säga det i vänstra kolumnen, eller den ärliga versionen a
 > **Det de flesta råd missar**
 > Många råd säger att avsikten inte spelar någon roll, bara effekten. Forskningen säger inte riktigt det. Människor drar sig undan mer när de tror att det sårande var avsiktligt, så din avsikt betyder verkligen något för din partner. Problemet är tajmingen. Börjar du med avsikten låter det som "dina känslor är fel". Börjar du med förståelse blir samma förklaring goda nyheter: "Jag ville inte såra dig, och jag bryr mig ändå om att jag gjorde det."
 
-:::tool practice
-Vill du öva på vad du ska säga innan samtalet?
-:::
-
 ## Vad du inte ska säga
 
 - **"Förlåt att du känner så."** Det ber om ursäkt för hens känslor, inte för det du gjorde.
@@ -145,8 +141,6 @@ Vill du öva på vad du ska säga innan samtalet?
 En sårad känsla är ett samtal. Samma sårade känsla om och om igen är ett mönster som är värt att titta på tillsammans. Vår guide om [relationsproblem som kommer tillbaka](/blog/relationship-problems-that-keep-coming-back/) kan hjälpa er att se vad som ligger under, och [kommunikationsvanor](/blog/relationship-advice-communication-habits/) handlar om vardagen.
 
 Om jag bara fick behålla ett steg från guiden skulle det vara steg 2. Att säga tillbaka det du hörde känns nästan för enkelt, men det ändrar hela temperaturen i samtalet.
-
-När du vet att ett svårt samtal är på väg kan du öva på det i Partner Practice med en AI som spelar din partner, så att den lugna, icke-defensiva versionen är den som kommer ut när det gäller.
 
 Min åsikt: om samma kommentar fortsätter att såra hen är ursäkten inte längre lösningen. Att ändra vanan är det. Det är den delen som bygger upp tilliten igen.
 

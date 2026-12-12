@@ -117,7 +117,7 @@ Wil je hier eerst in alle rust over nadenken?
 
 Dat je die vraag stelt, is een goed teken. Kijk eerlijk naar niveau 1 en 2 in je eigen gedrag: minachting, nooit sorry zeggen, straffen met zwijgen, de keuzes van je partner controleren. Herken je ze, dan kun je ze veranderen, en een therapeut kan helpen. Onze gids over [sorry zeggen tegen je partner](/blog/how-to-apologize-to-your-partner/) is een goede plek om met herstel te beginnen.
 
-Bij situaties op niveau 1 en 2 kan het helpen om een moeilijk gesprek eerst te oefenen, bijvoorbeeld in Partner Practice. Bij niveau 3 is een app niet het antwoord. Neem contact op met een hulplijn.
+Bij niveau 3 is een app niet het antwoord. Neem contact op met een hulplijn.
 
 Besluit je ermee te stoppen, dan kunnen onze gidsen over [of je het moet uitmaken](/blog/should-i-break-up-with-my-partner/) en [over een breuk heen komen](/blog/how-to-get-over-a-breakup/) helpen, en onze gids over [codependentie](/blog/codependent-relationship/) legt uit waarom zorgen soms juist kan maken dat je vast blijft zitten.
 

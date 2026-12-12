@@ -205,7 +205,7 @@ Prueba: "Quiero estar cerca, y a la vez me da un poco de miedo. ¿Podemos ir des
 
 Elegid un momento tranquilo y que cada uno responda a tres preguntas: cuando me siento desconectado, ¿qué suelo hacer? ¿A qué tengo miedo en ese momento? ¿Qué me ayudaría a sentirme seguro? Después acordad un pequeño ritual para la próxima vez que empiece el círculo, como una palabra clave, una pausa de 20 minutos con una hora de vuelta fijada o una mano en el hombro antes de empezar a hablar.
 
-RelationshipAI está construido alrededor de estas ideas, así que si te atascas con qué decir en una situación concreta, puedes trabajarlo allí o ensayarlo en Partner Practice. Solo no lo tomes como un diagnóstico. No puede darte uno, y un test tampoco.
+Solo no lo tomes como un diagnóstico. No puede darte uno, y un test tampoco.
 
 ## Respuestas rápidas
 

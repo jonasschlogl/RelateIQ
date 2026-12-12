@@ -97,10 +97,6 @@ Para una guía completa sobre disculpas que funcionan, lee [cómo pedir perdón 
 > **Por qué funciona el puente y no la carta larga**
 > Un mensaje puente hace una sola cosa: le dice a tu pareja que seguís en el mismo equipo. Una carta larga le pide que lea todo tu alegato, a solas, sin tono de voz que lo suavice, y que decida cómo responder. La mayoría reacciona como ante un ataque: defendiéndose.
 
-:::tool check
-¿Ya has escrito algo? Revísalo antes de enviarlo
-:::
-
 ## Qué no enviar después de una pelea
 
 - **«Tenemos que hablar.»** Sin contexto, suena a aviso de ruptura. Añade de qué y cuándo: «¿Hablamos esta noche de lo de esta mañana?»
@@ -119,8 +115,6 @@ Para una guía completa sobre disculpas que funcionan, lee [cómo pedir perdón 
 El objetivo de cada mensaje de esta lista es llevaros a una conversación de verdad, más tranquila que la pelea. Cuando lleguéis, empieza con suavidad, habla de una sola cosa y escucha hasta que tu pareja se sienta comprendida antes de exponer lo tuyo. Nuestra guía sobre [hábitos de comunicación](/blog/relationship-advice-communication-habits/) te enseña cómo, y [cómo recuperar la confianza después de una pelea](/blog/how-to-rebuild-trust-after-a-fight/) te acompaña al día siguiente y la semana después.
 
 Si tuviera que quedarme con un mensaje de esta lista, sería el que propone un momento para hablar. Convierte un silencio tenso en un plan y le dice a tu pareja que la relación no está en duda.
-
-Si has escrito y borrado el mismo mensaje cinco veces, Message check puede mostrarte cómo es probable que suene antes de enviarlo, y sugerirte una versión más suave si parece frío o a la defensiva.
 
 Mi opinión: el mejor mensaje después de una pelea muchas veces solo prepara la conversación: "¿Hablamos esta noche? Te echo de menos." No arregla nada, y no le hace falta.
 

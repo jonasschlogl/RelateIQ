@@ -66,10 +66,6 @@ Dit is de fase waarin mensen gaan gissen. Doe dat niet.
 11. "Ik vind het echt fijn om tijd met je door te brengen. Ik heb geen haast, maar ik hoop dat dit iets kan worden."
 12. *Als het stil is geworden:* "Hé, ik merk dat we deze week weinig gepraat hebben. Heb je nog interesse? Het is oké als dat niet zo is."
 
-:::tool check
-Bang dat je bericht te intens klinkt? Check het voordat je het verstuurt
-:::
-
 ## Fase 4: het benoemen
 
 Het "wat zijn we?"-gesprek is makkelijker als het kort en rustig is. Onze gids over een [situationship](/blog/situationship/) helpt verder als dit al maanden aansleept.
@@ -108,7 +104,7 @@ Mijn mening: een vriendelijk nee is een van de gulste dingen die je kunt geven a
 
 Als duidelijkheid je bang maakt, kan dat zijn omdat een "nee" voelt als bewijs dat je niet de moeite waard bent om van te houden. Dat is het niet. Het is alleen informatie over of jullie bij elkaar passen. Als onzekerheid je hoofd op hol brengt, kunnen onze gidsen over [relatieangst](/blog/relationship-anxiety/) en [stoppen met overdenken](/blog/how-to-stop-overthinking-in-a-relationship/) helpen. En het helpt ook om de tegenovergestelde patronen te kennen: iemand die je net genoeg aandacht geeft om je aan het lijntje te houden, doet misschien aan [breadcrumbing](/blog/breadcrumbing/), en iemand die heel intens van stapel loopt, doet misschien aan [love bombing](/blog/love-bombing/).
 
-Kom je niet uit de woorden? Message check laat zien hoe een bericht waarschijnlijk overkomt en stelt een rustigere versie voor als het wanhopig of hard klinkt.
+Kom je niet uit de woorden?
 
 ## Snelle antwoorden
 

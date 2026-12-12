@@ -93,7 +93,7 @@ The single most useful test is the first column's first row. Say "slower, please
 
 If you're unsure whether you're overthinking, our guide to [green flags in a relationship](/blog/green-flags-in-a-relationship/) shows what steady, healthy interest looks like. The opposite pattern, very little but just enough, is [breadcrumbing](/blog/breadcrumbing/). And someone who is simply clear about what they want is practicing [clear coding](/blog/clear-coding-dating/).
 
-Saying "let's slow down" to someone who's showering you with attention is hard. If it helps, you can rehearse it privately in Partner Practice first.
+Saying "let's slow down" to someone who's showering you with attention is hard.
 
 If you only test one thing, test the "no". Say no to something small and watch what happens. Real interest survives a no. Love bombing usually doesn't.
 

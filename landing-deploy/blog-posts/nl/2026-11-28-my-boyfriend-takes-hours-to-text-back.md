@@ -82,10 +82,6 @@ Vraag daarna naar zijn kant. Sommige mensen vinden constant appen uitputtend. So
 
 Een simpele afspraak lost vaak het meeste op: een "goedemorgen" of een snel bericht tijdens de lunch, en een seintje als hij een tijd onbereikbaar is. Klein, concreet en makkelijk vol te houden.
 
-:::tool check
-Weet je niet hoe je bericht overkomt? Check het voordat je het verstuurt
-:::
-
 > **Voorbeeld: de "druk, spreek je later"-afspraak**
 > Priya bracht haar middagen door met het verversen van haar chat met Daniel. Toen ze het eindelijk aankaartte, verwachtte ze dat hij defensief zou worden. In plaats daarvan vertelde hij dat hij zijn telefoon op het werk omgekeerd neerlegde omdat meldingen zijn concentratie verpestten, en dat hij geen idee had dat zij het merkte. Ze spraken af dat hij tijdens de lunch één bericht stuurt, al is het maar een emoji, en een "ik ga naar huis". "Het ging niet om meer appen", zei Priya. "Het ging om niet meer hoeven raden."
 >

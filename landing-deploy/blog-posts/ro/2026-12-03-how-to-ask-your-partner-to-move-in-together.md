@@ -40,21 +40,13 @@ Cei mai mulți numesc dragostea și compania, iar mulți numesc și banii și co
 
 **Alege momentul.** Nu în mijlocul unei certe, nu imediat după sex, nu în drum spre părinții lui sau ai ei și, dacă poți, nu prin mesaj. O seară liniștită acasă sau o plimbare merg mai bine: un loc unde amândoi aveți timp să gândiți cu voce tare.
 
-**Pune o întrebare adevărată.** Cea mai frecventă greșeală e să faci aluzii sau să glumești, pentru că pare mai sigur. Dar o glumă îl obligă pe celălalt să ghicească dacă vorbești serios, iar o aluzie îl face să se simtă testat. Ca să vedem cum sună, am trecut un mesaj tipic, pe jumătate în glumă, prin propriul nostru instrument [Message check](/message-check/). Acesta e rezultatul real (instrumentul e în engleză):
-
-![Un rezultat real Message check: mesajul "so are we ever going to move in together or are we just doing this forever lol" e marcat "could go wrong", cu o variantă mai calmă și una mai directă](/img/blog/2026-12-03-how-to-ask-your-partner-to-move-in-together-shot.jpg "Un rezultat real Message check pentru un mesaj pe jumătate în glumă despre mutatul împreună.")
-
-Important nu e instrumentul. E ce a observat: "are we just doing this forever" ("sau o ținem așa la nesfârșit?") poate suna ca un ultimatum, iar "lol" face o întrebare serioasă mai greu de răspuns sincer. Ambele variante rescrise deschid ușa în loc s-o închidă.
+**Pune o întrebare adevărată.** Cea mai frecventă greșeală e să faci aluzii sau să glumești, pentru că pare mai sigur. Dar o glumă îl obligă pe celălalt să ghicească dacă vorbești serios, iar o aluzie îl face să se simtă testat.
 
 **Spune de ce, într-o propoziție.** De exemplu: "Îmi place să mă trezesc lângă tine și aș vrea să fie normalul nostru, nu o vizită peste noapte." Sau: "Simt că suntem pregătiți și aș vrea să alegem asta împreună, nu doar să alunecăm în asta."
 
 **Întreabă ce vrea și ascultă.** "Cum vezi tu asta?" sau "E ceva ce vezi pentru noi, și când?" Apoi lasă-l să vorbească. Prima reacție poate fi surprindere, entuziasm sau ezitare, și toate sunt puncte bune de plecare.
 
 **Nu cere un răspuns pe loc.** "Nu trebuie să decizi în seara asta. Doar nu voiam să mai port asta în cap" ia presiunea și aduce de obicei un da sau un nu mai sincer.
-
-:::tool practice
-Emoționat cum să începi? Repetă mai întâi discuția
-:::
 
 ## Ce să discutați înainte ca vreunul să spună da
 

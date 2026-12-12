@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://relationshipaiadvice.com/</loc></url>
-  <url><loc>https://relationshipaiadvice.com/partner-practice/</loc></url>
   <url><loc>https://relationshipaiadvice.com/coach-chat/</loc></url>
-  <url><loc>https://relationshipaiadvice.com/message-check/</loc></url>
-  <url><loc>https://relationshipaiadvice.com/other-tools/</loc></url>
   <url><loc>https://relationshipaiadvice.com/about/</loc></url>
   <url><loc>https://relationshipaiadvice.com/contact/</loc></url>
   <url><loc>https://relationshipaiadvice.com/pricing/</loc></url>
@@ -30,10 +27,6 @@
   <url><loc>https://relationshipaiadvice.com/quiz/toxic-relationship/</loc></url>
   <url><loc>https://relationshipaiadvice.com/quiz/losing-interest/</loc></url>
   <url><loc>https://relationshipaiadvice.com/quiz/codependency/</loc></url>
-  <url><loc>https://relationshipaiadvice.com/tools/</loc></url>
-  <url><loc>https://relationshipaiadvice.com/tools/text-tone-checker/</loc></url>
-  <url><loc>https://relationshipaiadvice.com/tools/apology-text-checker/</loc></url>
-  <url><loc>https://relationshipaiadvice.com/tools/passive-aggressive-text-checker/</loc></url>
   <url><loc>https://relationshipaiadvice.com/blog/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://relationshipaiadvice.com/blog/"/>
     <xhtml:link rel="alternate" hreflang="sv" href="https://relationshipaiadvice.com/sv/blog/"/>

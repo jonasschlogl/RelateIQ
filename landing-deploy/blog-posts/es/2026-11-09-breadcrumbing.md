@@ -72,10 +72,6 @@ En el mismo estudio de 2023, las personas que habían sufrido breadcrumbing desc
 
 Si tiendes a un [estilo de apego](/blog/how-attachment-styles-work-in-relationships/) ansioso, el tirón puede ser aún más fuerte, porque la propia incertidumbre parece un motivo para esforzarte más. Darte cuenta de eso es el primer paso para no actuar en automático.
 
-:::tool check
-¿Le estás escribiendo un mensaje? Revísalo antes de enviarlo
-:::
-
 ## 6. «¿Debería preguntarle directamente?»
 
 Sí, una vez, si quieres claridad más de lo que quieres mantener viva la esperanza. Sé breve y ponle fácil responder.
@@ -106,7 +102,7 @@ Puede dejar huella. En el estudio de 2023, los nueve participantes dijeron tener
 
 Lo que ayuda: hablarlo con amigos, notar la diferencia entre alguien constante y alguien intenso y, si la preocupación entra en espiral, nuestra guía sobre [cómo dejar de darle vueltas en la pareja](/blog/how-to-stop-overthinking-in-a-relationship/). También ayuda conocer el patrón opuesto. Alguien que va demasiado rápido y con demasiada intensidad puede estar haciendo [love bombing](/blog/love-bombing/), y alguien que tiene claro lo que quiere está haciendo lo que se llama [clear coding](/blog/clear-coding-dating/).
 
-Escribir ese mensaje de «¿vamos en serio o no?» es lo más difícil. Si quieres una segunda opinión antes de enviarlo, Message check te muestra cómo es probable que suene y si se lee como necesitado o como duro.
+Escribir ese mensaje de «¿vamos en serio o no?» es lo más difícil.
 
 ## Respuestas rápidas
 

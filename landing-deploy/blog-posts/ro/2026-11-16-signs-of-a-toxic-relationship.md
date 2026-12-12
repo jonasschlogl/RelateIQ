@@ -117,7 +117,7 @@ Vrei să te gândești mai întâi în liniște?
 
 Faptul că îți pui întrebarea e un semn bun. Privește sincer nivelurile 1 și 2 în propriul comportament: dispreț, să nu-ți ceri niciodată scuze, să pedepsești cu tăcerea, să controlezi alegerile partenerului. Dacă le recunoști, le poți schimba, iar un terapeut te poate ajuta. Ghidul nostru despre [cum să-ți ceri scuze de la partener](/blog/how-to-apologize-to-your-partner/) e un loc bun de unde să începi repararea.
 
-În situațiile de nivel 1 și 2 poate ajuta să repeți mai întâi o discuție grea, de exemplu în Partner Practice. Pentru nivelul 3, o aplicație nu e răspunsul. Te rugăm să contactezi o linie de ajutor.
+Pentru nivelul 3, o aplicație nu e răspunsul. Te rugăm să contactezi o linie de ajutor.
 
 Dacă decizi să închei relația, ghidurile noastre despre [dacă ar trebui să te desparți](/blog/should-i-break-up-with-my-partner/) și [cum să treci peste o despărțire](/blog/how-to-get-over-a-breakup/) te pot ajuta, iar ghidul despre [codependență](/blog/codependent-relationship/) explică de ce grija te poate ține uneori blocat.
 

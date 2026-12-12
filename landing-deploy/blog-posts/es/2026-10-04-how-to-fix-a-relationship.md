@@ -84,10 +84,6 @@ Una forma práctica de empezar:
 - **Dedicad diez minutos cada noche a hablar de verdad.** No de logística. De cómo os ha ido el día de verdad.
 - **Planead una cosa a la semana que no tenga nada que ver con los problemas.** Un paseo, una cena, una película. Nuestras [preguntas para una cita en pareja](/blog/date-night-questions-for-couples/) pueden ayudar a que vuelva a parecer una cita.
 
-:::tool practice
-¿Quieres ensayar una conversación difícil antes de tenerla?
-:::
-
 ## Paso 5: Preguntad qué necesita cada uno
 
 En lugar de "¿Qué nos pasa?", prueba una pregunta que mire hacia delante. Luego responde tú también a la misma pregunta. Así la culpa se convierte en información, y con información es mucho más fácil trabajar.
@@ -108,8 +104,6 @@ Las pruebas son alentadoras incluso para parejas con problemas serios. En un amp
 La ayuda tampoco tiene por qué ser terapia semanal. En un ensayo aleatorizado con 300 parejas, Brian Doss y sus colegas probaron OurRelationship, un programa en línea autoguiado de unas pocas horas con llamadas breves de un coach. Frente a las parejas en lista de espera, las que hicieron el programa dijeron estar claramente más satisfechas con su relación y tener menos síntomas depresivos, y la mayoría de las mejoras seguían ahí un año después.
 
 Un ensayo más reciente, dirigido por Yunying Le con Doss en el equipo, probó el mismo programa en 2023 con 740 parejas de bajos ingresos. Las parejas mejoraron claramente frente a la lista de espera tanto si tenían un coach humano como si el apoyo era sobre todo automático, y las mejoras se mantenían en el seguimiento unos cuatro meses después.
-
-Un coach de IA como RelationshipAI puede ser útil para pensar las cosas en Coach Chat y ensayar conversaciones difíciles en Partner Practice entre sesiones, pero no sustituye a la atención profesional.
 
 ## ¿Y si solo uno de los dos lo intenta?
 

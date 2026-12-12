@@ -72,10 +72,6 @@ In dezelfde studie uit 2023 beschreven de mensen die waren gebreadcrumbd de aant
 
 Neig je naar een angstige [hechtingsstijl](/blog/how-attachment-styles-work-in-relationships/), dan kan de aantrekkingskracht nog sterker zijn, omdat de onzekerheid zelf aanvoelt als een reden om harder je best te doen. Dat opmerken is de eerste stap om er niet automatisch naar te handelen.
 
-:::tool check
-Schrijf je een bericht aan die persoon? Check het voordat je het verstuurt
-:::
-
 ## 6. "Moet ik het gewoon direct vragen?"
 
 Ja, één keer, als je duidelijkheid belangrijker vindt dan de hoop levend houden. Houd het kort en maak het de ander makkelijk om te antwoorden.
@@ -106,7 +102,7 @@ Het kan sporen achterlaten. In de studie uit 2023 zeiden alle negen deelnemers d
 
 Wat helpt: erover praten met vrienden, het verschil opmerken tussen iemand die consequent is en iemand die intens is, en als het piekeren uit de hand loopt, onze gids over [stoppen met piekeren in je relatie](/blog/how-to-stop-overthinking-in-a-relationship/). Het helpt ook om het tegenovergestelde patroon te kennen. Iemand die te veel, te snel is, doet misschien aan [love bombing](/blog/love-bombing/), en iemand die duidelijk zegt wat hij of zij wil, doet aan wat [clear coding](/blog/clear-coding-dating/) heet.
 
-Dat "gaan we hiervoor of niet?"-bericht schrijven is het moeilijkste. Wil je een tweede mening voordat je op versturen drukt, dan laat Message check zien hoe het waarschijnlijk overkomt en of het als behoeftig of als hard leest.
+Dat "gaan we hiervoor of niet?"-bericht schrijven is het moeilijkste.
 
 ## Snelle antwoorden
 

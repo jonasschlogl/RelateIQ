@@ -39,11 +39,7 @@ Min åsikt: jag tror att det här är den viktigaste meningen i hela artikeln. O
 
 ## Vad du kan säga när du är trött på att bevisa dig
 
-Någon gång skickar nästan alla i din situation något sådant här. Vi körde en typisk version genom vårt eget verktyg [Message check](/message-check/) för att se hur det landar hos honom. Det här är det riktiga resultatet (verktyget är på engelska):
-
-![Ett riktigt resultat från Message check: meddelandet "i'm so tired of having to prove i'm not cheating. i'm not your ex" markeras som "could go wrong", med en lugnare och en mer direkt version](/img/blog/2026-12-10-my-boyfriend-has-trust-issues-from-a-previous-relationship-shot.jpg "Ett riktigt resultat från Message check för ett frustrerat sms om tillitsproblem.")
-
-Meddelandet säger "jag är så trött på att behöva bevisa att jag inte är otrogen. jag är inte ditt ex". Det verktyget fångade är värt att lägga märke till. "Jag är inte ditt ex" känns helt rimligt att säga, men det drar in hans ex i bråket och kan landa som en pik mot hans smärta. Omskrivningarna behåller din poäng, att du är utmattad och vill sluta bli behandlad som skyldig, utan att samtalet handlar om henne.
+Någon gång skickar nästan alla i din situation något sådant här.
 
 Bättre sätt att säga det, helst öga mot öga:
 
@@ -52,10 +48,6 @@ Bättre sätt att säga det, helst öga mot öga:
 - "Vad skulle hjälpa dig att känna dig tryggare som inte handlar om att kontrollera mig?"
 
 Den sista frågan är den användbara. Den flyttar samtalet från "bevisa det" till "vad behöver du", och den lägger tillbaka en del av arbetet hos honom.
-
-:::tool practice
-Vill du säga det utan att det blir bråk? Öva på samtalet först
-:::
 
 ## Lugna eller bevisa: var gränsen går
 

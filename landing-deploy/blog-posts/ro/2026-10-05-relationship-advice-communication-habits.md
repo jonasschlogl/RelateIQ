@@ -104,10 +104,6 @@ Acesta e și antidotul pentru defensivă, încă unul dintre "cei patru călăre
 
 De exemplu: "Înainte să răspund, lasă-mă să verific dacă am înțeles. Ai simțit că nu ți-am luat planurile în serios?"
 
-:::tool practice
-Vrei să încerci un început blând înainte de discuția adevărată?
-:::
-
 ## 6. Ia o pauză când te copleșește
 
 Când inima îți bate tare și gândurile aleargă, o discuție productivă e aproape imposibilă. Gottman numește asta inundare emoțională. În cercetările lui, pulsul partenerilor copleșiți urca peste 100 de bătăi pe minut, uneori chiar până la 165. În acel moment corpul e în modul luptă sau fugi, iar ascultatul devine foarte greu.
@@ -159,7 +155,7 @@ Spune simplu: "Stai, l-ai primit? E uriaș. Cum ți-au spus?"
 
 Nu le încerca pe toate șapte deodată. Alege unul, poate începutul blând, și folosește-l o săptămână. Dacă vrei să exersezi înainte de o discuție reală, să scrii ce ai de gând să spui sau să spui cu voce tare mai întâi poate face o diferență mai mare decât te aștepți.
 
-Sincer, de aceea există Coach Chat. Lipești prima ciornă furioasă, te ajută s-o transformi într-un început blând și poți repeta discuția reală în Partner Practice înainte s-o ai.
+Sincer, de aceea există Coach Chat.
 
 Alegerea mea ar fi obiceiul 6, pauza cu promisiunea că revii. Pare cel mai puțin impresionant dintre cele șapte, dar e cel care împiedică o ceartă proastă să devină o săptămână proastă.
 

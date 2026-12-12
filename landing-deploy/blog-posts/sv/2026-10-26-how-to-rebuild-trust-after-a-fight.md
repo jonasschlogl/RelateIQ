@@ -91,10 +91,6 @@ Efter ett gräl undviker par ofta varandra lite, även när det är löst. Gör 
 >
 > *Namn och detaljer i exemplet är påhittade för att visa idén.*
 
-:::tool practice
-Vill du öva på försoningssamtalet först?
-:::
-
 ## Om det är du som blev sårad
 
 Du får behöva tid. Tillit efter ett sårande gräl kommer inte tillbaka för att någon sa förlåt en gång. Den kommer tillbaka när beteendet stämmer med orden. Berätta för din partner vad som skulle hjälpa dig.
@@ -111,7 +107,7 @@ Min åsikt: tilliten efter ett bråk kommer oftast tillbaka genom små, tråkiga
 
 Om tilliten bröts av något större, som otrohet, lögner eller hemliga utgifter, är processen längre. Läs våra guider om att [bygga upp förtroendet efter otrohet](/blog/how-to-rebuild-trust-after-cheating/) och om [tillitsproblem i förhållandet](/blog/trust-issues-in-a-relationship/). Och om grälen innehåller hot, skrämsel eller rädsla är det inte ett kommunikationsproblem. Vår guide om [tecken på en giftig relation](/blog/signs-of-a-toxic-relationship/) kan hjälpa.
 
-En del tycker att det är lättare att öva på morgonen-efter-samtalet först. I Partner Practice kan du göra det med en AI som spelar din partner, så många gånger du behöver.
+En del tycker att det är lättare att öva på morgonen-efter-samtalet först.
 
 ## Snabba svar
 

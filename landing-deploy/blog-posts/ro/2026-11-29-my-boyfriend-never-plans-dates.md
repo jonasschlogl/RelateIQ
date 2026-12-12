@@ -112,10 +112,6 @@ Câteva sisteme simple funcționează mai bine decât amintirile repetate:
 - **Faceți o listă comună.** De fiecare dată când unul dintre voi se gândește „ar trebui să încercăm asta", o adăugați. Planificarea devine alegere.
 - **Păstrați-o mică.** O plimbare plănuită până la o cafenea nouă se pune. Coboară ștacheta și se va întâmpla mai des.
 
-:::tool practice
-Vrei să exersezi discuția asta înainte s-o ai?
-:::
-
 > **Exemplu: borcanul cu întâlniri**
 > Sam plănuise fiecare întâlnire timp de doi ani și începea să simtă resentimente. În loc de încă un „nu plănuiești niciodată nimic", i-a propus lui Theo să scrie fiecare câte zece idei de întâlniri pe bilețele. O dată la două vineri, Theo trăgea un bilețel și se ocupa de tot: rezervare, ore, drum. Primul a fost minigolf. „Nu era ce aș fi ales eu", a spus Sam, „dar n-a trebuit să mă gândesc la nimic, și asta era tot ideea."
 >

@@ -74,10 +74,6 @@ Laura Staffordin ja Andy Merollan tutkimuksessa etänä seurustelevista pareista
 
 Jos olet säästänyt vaikeaa keskustelua siihen "kun ollaan yhdessä", vierailu muuttuu jännittyneeksi jo ennen kuin se alkaa. Hoitakaa isoimmat asiat puhelimessa ja käyttäkää vierailut läheisyyteen.
 
-:::tool check
-Etkö tiedä, miten viesti kuulostaa satojen kilometrien päähän? Tarkista se ensin
-:::
-
 ## Vaihe 3: kun välimatka päättyy
 
 Tämä on se osa, jonka useimmat oppaat ohittavat, ja tutkimuksen mukaan sillä on merkitystä. Staffordin ja Merollan tutkimuksessa etäparit olivat vakaampia kuin lähellä asuvat parit *niin kauan kuin he olivat erossa*, mutta melko moni erosi muutettuaan samaan paikkaan. Pidemmät tauot vierailujen välillä ja hyvin vahva idealisointi etäaikana ennustivat tätä epävakautta.

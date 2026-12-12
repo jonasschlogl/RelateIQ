@@ -91,10 +91,6 @@ Nu trebuie să-ți refaci toată relația. Schimbarea începe aici foarte mic, p
 
 Părerea mea: începe mai mic decât crezi. Să spui o dată săptămâna asta "pe asta te las pe tine s-o rezolvi" face mai mult decât o promisiune mare că schimbi totul.
 
-:::tool practice
-Vrei să exersezi cum să spui nu cu blândețe? Repetă mai întâi
-:::
-
 ## Cuvinte pentru când e greu
 
 **Când partenerul e supărat și simți impulsul să rezolvi tu:**
@@ -108,8 +104,6 @@ Vrei să exersezi cum să spui nu cu blândețe? Repetă mai întâi
 
 **Când partenerul se opune:**
 „Știu că asta e diferit de cum sunt de obicei. Nu plec nicăieri. Încerc doar să fiu aici ca un om întreg.”
-
-Dacă ți se pare înfricoșător să spui aceste lucruri cu voce tare, le poți exersa în liniște în Partner Practice de câte ori ai nevoie.
 
 ## Când nu e vorba (doar) despre tine
 

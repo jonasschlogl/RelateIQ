@@ -268,6 +268,27 @@ app.get(["/", "/index.html"], (req, res) => {
   const q = req.originalUrl.indexOf("?");
   res.redirect(302, "/login.html" + (q >= 0 ? req.originalUrl.slice(q) : ""));
 });
+// Pages of features that were removed (the app is Coach + Together now). Old links, emails and
+// bookmarks land somewhere useful instead of a 404.
+const REMOVED_PAGES = {
+  "message.html": "/chat.html?read=1",
+  "try.html": "/chat.html?read=1",
+  "practice.html": "/chat.html",
+  "prep.html": "/chat.html",
+  "sos.html": "/chat.html?upset=1",
+  "ask.html": "/dashboard.html",
+  "daily.html": "/dashboard.html",
+  "insights.html": "/dashboard.html",
+  "pack.html": "/dashboard.html",
+  "playbook.html": "/dashboard.html",
+  "program.html": "/dashboard.html",
+  "review.html": "/dashboard.html",
+  "wrapped.html": "/dashboard.html",
+  "invite.html": "/dashboard.html",
+};
+app.get(Object.keys(REMOVED_PAGES).map((p) => "/" + p), (req, res) => {
+  res.redirect(302, REMOVED_PAGES[req.path.slice(1)]);
+});
 app.use(
   express.static(path.join(__dirname, "public"), {
     // ETag + Last-Modified so the browser revalidates and gets a cheap 304 instead of the whole file.
@@ -2789,7 +2810,8 @@ async function runMonthlyReviews() {
     }
   }
 }
-setInterval(() => runMonthlyReviews().catch((err) => console.error("Monthly review job failed:", err.message)), 15 * 60 * 1000).unref();
+// Monthly review emails are switched off: the feature was removed (the app is Coach + Together).
+// setInterval(() => runMonthlyReviews().catch(...), 15 * 60 * 1000).unref();
 
 // ------------------------------ hard-talk planner ------------------------------
 
@@ -7004,26 +7026,9 @@ async function runExperimentReminders() {
 }
 
 function emailJobsDueCheck() {
-  runExperimentReminders().catch((err) => console.error("Experiment reminder job failed:", err));
-  runSosFollowUps().catch((err) => console.error("SOS follow-up job failed:", err));
-  runWeeklyFocusPush().catch((err) => console.error("Weekly focus job failed:", err));
-  const emailJobs = getEmailJobs();
-  const now = new Date();
-  const today = todayKey();
-
-  if (now.getUTCHours() >= DAILY_REMINDER_HOUR_UTC && emailJobs.lastDailyReminder !== today) {
-    setEmailJobField("lastDailyReminder", today);
-    runDailyCheckinReminders().catch((err) => console.error("Daily reminder job failed:", err));
-  }
-
-  if (
-    now.getUTCDay() === WEEKLY_DIGEST_DAY_UTC &&
-    now.getUTCHours() >= WEEKLY_DIGEST_HOUR_UTC &&
-    emailJobs.lastWeeklyDigest !== today
-  ) {
-    setEmailJobField("lastWeeklyDigest", today);
-    runWeeklyInsightsDigest().catch((err) => console.error("Weekly digest job failed:", err));
-  }
+  // Switched off: experiment (Playbook) reminders, SOS follow-ups, the weekly focus push, daily
+  // check-in reminders and the weekly insights digest all belonged to features that were removed.
+  // The functions above stay in the file until the server code is cleaned up.
 }
 
 setInterval(emailJobsDueCheck, 15 * 60 * 1000);

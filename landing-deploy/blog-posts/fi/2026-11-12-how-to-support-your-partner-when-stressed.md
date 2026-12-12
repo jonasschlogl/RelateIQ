@@ -138,8 +138,6 @@ Tuki toimii molempiin suuntiin. Voit tehdä kumppanillesi paljon helpommaksi aut
 
 Jos stressi johtaa useampiin riitoihin, muutama [viestintätapa](/blog/relationship-advice-communication-habits/) voi estää pieniä riitoja kärjistymästä. Jos jotain loukkaavaa sanottiin, oppaamme [anteeksipyynnöstä kumppanille](/blog/how-to-apologize-to-your-partner/) auttaa korjaamaan sen.
 
-Jos et tiedä, mitä sanoa, voit miettiä asiaa Coach Chatissa tai ajaa viestin Message checkin läpi ennen lähettämistä.
-
 ## Nopeat vastaukset
 
 ### Mitä sanoa kumppanille, kun hän on stressaantunut?

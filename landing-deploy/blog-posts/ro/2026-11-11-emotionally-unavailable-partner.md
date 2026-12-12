@@ -107,7 +107,7 @@ Părerea mea sinceră: motivul 5 e cel la care oamenii vor cel mai puțin să se
 
 Oricare ar fi motivul, ai voie să ai nevoi. Dacă tu ești mereu cel care se întinde spre celălalt, poate aluneca spre epuizare sau [codependență](/blog/codependent-relationship/). Păstrează-ți prietenii cu care poți fi deschis, observă dacă lucrurile se îmbunătățesc încet și decide de ce ai nevoie pe termen lung. Iar dacă observi că anxietatea e mai ales a ta, ghidul nostru despre [overthinking în relație](/blog/how-to-stop-overthinking-in-a-relationship/) te poate ajuta.
 
-Cu un partener care se închide, formularea contează mult. Partner Practice te lasă să încerci diferite feluri de a începe discuția cu o inteligență artificială care joacă rolul partenerului, ca să le găsești pe cele care invită în loc să preseze.
+Cu un partener care se închide, formularea contează mult.
 
 Părerea mea: poți avea răbdare cu motivele cuiva și totuși să decizi că relația nu îți oferă destul. Să înțelegi de ce nu înseamnă să accepți să aștepți la nesfârșit.
 

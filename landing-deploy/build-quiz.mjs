@@ -103,7 +103,7 @@ export const QUIZZES = [
         tip: "Suggest one phone-free hour each week, same day, same time. Protected time beats random good intentions." },
     ],
     article: ["/blog/love-languages/", "The 5 love languages, explained"],
-    tool: ["/message-check/", "Ask for what you need with Message check", "Write how you want to ask for more of your love language, and see how it will land before you send it.", "Ask for what you need, and see how it lands first."],
+    tool: ["/coach-chat/", "Ask for what you need, with a coach", "Tell the coach what you wish your partner did more of, and find words that ask for it without it sounding like a complaint.", "Find the words to ask for what you need."],
   },
   {
     slug: "fight-style",
@@ -148,7 +148,7 @@ export const QUIZZES = [
         tip: "Ask: \"Do you want to solve this now, or do you need a bit of time first?\" Matching their pace is part of repair." },
     ],
     article: ["/blog/how-to-rebuild-trust-after-a-fight/", "How to rebuild trust after a fight"],
-    tool: ["/partner-practice/", "Rehearse your next hard talk", "Partner Practice plays your partner so you can try a calmer way to say it before the real conversation.", "Practise your next hard talk before it's real."],
+    tool: ["/coach-chat/", "Talk through your last fight", "The coach helps you see your pattern in a real argument and find a calmer way to say it.", "Work out a calmer way to say it."],
   },  {
     slug: "overthinker",
     cat: "overthinking",
@@ -192,7 +192,7 @@ export const QUIZZES = [
         tip: "If your partner overthinks, send one small, clear message when plans change. It costs you seconds and saves them hours." },
     ],
     article: ["/blog/how-to-stop-overthinking-in-a-relationship/", "How to stop overthinking in a relationship"],
-    tool: ["/message-check/", "Check a text instead of overthinking it", "Message check shows how a message will probably land, so you don't have to guess.", "Check a text before you overthink it."],
+    tool: ["/coach-chat/", "Talk it through instead of overthinking", "Tell the coach what is going round in your head and get a calm second view.", "Talk it through instead of overthinking."],
   },
   {
     slug: "relationship-needs",
@@ -237,7 +237,7 @@ export const QUIZZES = [
         tip: "List everything that keeps your home running, including planning and remembering. Then hand over one whole task, from noticing to finishing." },
     ],
     article: ["/blog/relationship-problems-that-keep-coming-back/", "5 relationship problems that keep coming back"],
-    tool: ["/partner-practice/", "Rehearse the talk you keep putting off", "Partner Practice plays your partner so you can try a calm way to ask for what you need.", "Practise the talk you keep putting off."],
+    tool: ["/coach-chat/", "Plan the talk you keep putting off", "The coach helps you find calm words to ask for what you need, step by step.", "Plan the talk you keep putting off."],
   },
   {
     slug: "comfort-style",
@@ -282,7 +282,7 @@ export const QUIZZES = [
         tip: "Listen for a few minutes first. When they start to relax, that is your moment for the funny part." },
     ],
     article: ["/blog/how-to-support-your-partner-when-stressed/", "How to support your partner when they're stressed"],
-    tool: ["/message-check/", "Find words that comfort, not fix", "Message check shows how a caring message will land, so your support sounds like support.", "Find the words that comfort, not fix."],
+    tool: ["/coach-chat/", "Find words that comfort, not fix", "The coach helps you word your support so it sounds like support, not advice.", "Find the words that comfort, not fix."],
   },
   {
     slug: "apology-style",
@@ -327,7 +327,7 @@ export const QUIZZES = [
         tip: "Promise one small change you can keep this week and say it out loud. Small and kept beats big and broken." },
     ],
     article: ["/blog/how-to-apologize-to-your-partner/", "How to apologize to your partner"],
-    tool: ["/partner-practice/", "Practise the apology before it's real", "Partner Practice plays your partner so you can try a calm, honest apology first.", "Practise the apology before it's real."],
+    tool: ["/coach-chat/", "Work out the apology first", "The coach helps you find a calm, honest apology before you say it.", "Work out the apology first."],
   },
   {
     slug: "toxic-relationship",
@@ -417,7 +417,7 @@ export const QUIZZES = [
         tip: "Ask directly and kindly, at a calm moment: \"It feels like you've pulled away. I'd rather know the truth than keep guessing.\"" },
     ],
     article: ["/blog/signs-your-partner-is-losing-interest/", "Signs your partner is losing interest"],
-    tool: ["/partner-practice/", "Rehearse the talk first", "Partner Practice plays your partner so you can practise asking the hard question calmly.", "Practise the talk before it's real."],
+    tool: ["/coach-chat/", "Find a calm way to ask", "The coach helps you find words to ask the hard question calmly.", "Find the words before the talk."],
   },
   {
     slug: "codependency",
@@ -521,8 +521,8 @@ const card = (q, ev) => `<a class="post-card qz-pc" href="/quiz/${q.slug}/" data
     </section>
     <section>
       <div class="cta-banner">
-        <h2>Know your pattern? Now practise the talk.</h2>
-        <p>Partner Practice plays your partner, so you can try a calmer way to say the hard thing before the real conversation.</p>
+        <h2>Know your pattern? Now talk it through.</h2>
+        <p>Your coach remembers your story and helps you find a calmer way to say the hard thing. When you are ready, talk it through with your partner in Together.</p>
         <a href="${REG}" class="btn" data-umami-event="cta-quiz-banner">Try it free</a>
       </div>
     </section>
@@ -607,7 +607,7 @@ function latestPost() {
   <p class="lk-label">More quizzes</p>
   ${rest.map((q) => item(`/quiz/${q.slug}/`, `links-quiz-${q.slug}`, q.tint, esc(q.kicker), q.h, "")).join("\n  ")}
   <p class="lk-label">Try the coach</p>
-  ${item(REG, "links-try-free", "#3b2218", "Free, no card needed", "Rehearse a hard conversation <em>before it's real</em>", "An AI plays your partner so you can practise what to say.")}
+  ${item(REG, "links-try-free", "#3b2218", "Free, no card needed", "Talk it through <em>with a coach</em>", "A private AI coach that remembers your story. Any hour.")}
   ${post ? `<p class="lk-label">New on the blog</p>\n  ${item(`/blog/${post.slug}/`, "links-latest-article", "#f9cfae", "Latest article", esc(post.title), "")}` : ""}
   <p class="lk-foot"><a href="/" data-umami-event="links-home">relationshipaiadvice.com</a> · <a href="/quiz/" data-umami-event="links-all-quizzes">All quizzes</a> · <a href="/blog/" data-umami-event="links-blog">Blog</a></p>
 </div>

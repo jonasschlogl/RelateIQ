@@ -82,10 +82,6 @@ Fråga sedan om hans sida. Vissa tycker att ständigt sms:ande är dränerande. 
 
 En enkel överenskommelse löser ofta det mesta: ett "god morgon" eller ett snabbt meddelande vid lunch, och en förvarning när han inte kommer att gå att nå på ett tag. Litet, konkret och lätt att hålla.
 
-:::tool check
-Osäker på hur ditt meddelande uppfattas? Kolla det innan du skickar
-:::
-
 > **Exempel: "upptagen, hörs sen"-överenskommelsen**
 > Priya brukade tillbringa eftermiddagarna med att uppdatera chatten med Daniel. När hon till slut tog upp det väntade hon sig att han skulle gå i försvar. I stället berättade han att han lade mobilen med skärmen nedåt på jobbet eftersom notiserna förstörde hans koncentration, och att han inte hade en aning om att hon märkte det. De kom överens om att han skickar ett meddelande vid lunch, även om det bara är en emoji, och ett "på väg hem". "Det handlade inte om att sms:a mer", sa Priya. "Det handlade om att slippa gissa."
 >

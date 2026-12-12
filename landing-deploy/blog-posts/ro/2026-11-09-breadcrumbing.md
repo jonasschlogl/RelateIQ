@@ -72,10 +72,6 @@ Motivul lor explică situația. Nu te obligă să o accepți în continuare.
 
 Dacă tinzi spre un [stil de atașament](/blog/how-attachment-styles-work-in-relationships/) anxios, atracția poate fi și mai puternică, pentru că incertitudinea însăși pare un motiv să te străduiești mai mult. Să observi asta e primul pas ca să nu mai reacționezi automat.
 
-:::tool check
-Îi scrii un mesaj? Verifică-l înainte să-l trimiți
-:::
-
 ## 6. „Ar trebui să-l întreb direct?”
 
 Da, o dată, dacă îți dorești claritate mai mult decât să ții speranța în viață. Fii scurt și fă-i ușor să răspundă.
@@ -106,7 +102,7 @@ Poate lăsa urme. În studiul din 2023, toți cei nouă participanți au spus c�
 
 Ce ajută: să vorbești despre asta cu prietenii, să observi diferența dintre cineva constant și cineva intens și, dacă grija o ia razna, ghidul nostru despre [overthinking în relație](/blog/how-to-stop-overthinking-in-a-relationship/). Ajută și să cunoști tiparul opus. Cineva care e prea mult, prea repede poate face [love bombing](/blog/love-bombing/), iar cineva care spune clar ce vrea face ceea ce se numește [clear coding](/blog/clear-coding-dating/).
 
-Să scrii mesajul acela de tipul „facem asta sau nu?” e partea cea mai grea. Dacă vrei o a doua părere înainte să-l trimiți, Message check îți arată cum va fi probabil primit și dacă sună disperat sau dur.
+Să scrii mesajul acela de tipul „facem asta sau nu?” e partea cea mai grea.
 
 ## Răspunsuri rapide
 

@@ -4,7 +4,6 @@ seo_title: "What to Say When Your Partner Says You Hurt Their Feelings"
 date: 2026-11-25
 updated: 2026-11-26
 description: "What to say when your partner says you hurt their feelings: a 6-step guide for the first five minutes, with exact words, and what to do if you didn't mean it."
-checker: apology
 tags: what to say when you hurt your partner's feelings, partner hurt feelings
 ---
 When psychologist Mark Leary and his colleagues asked 164 people about a time their feelings were hurt, one pattern stood out. What hurt most wasn't the words themselves. It was what the words seemed to say about the relationship: that the person mattered less than they had thought. Leary called this *relational devaluation*.
@@ -125,8 +124,8 @@ You still get to say the things in the left column, or the honest version of the
 > **What most advice gets wrong**
 > A lot of advice says intent doesn't matter, only impact does. The research doesn't quite say that. People pull away more when they believe a hurt was deliberate, so your intent genuinely matters to your partner. The problem is timing. Lead with intent and it sounds like "your feelings are wrong". Lead with understanding, and the same explanation becomes good news: "I didn't mean to hurt you, and I still care that I did."
 
-:::tool practice
-Want to practice what you'll say before the conversation?
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## What not to say
@@ -147,8 +146,6 @@ Want to practice what you'll say before the conversation?
 One hurt is a conversation. The same hurt again and again is a pattern worth looking at together. Our guide to [relationship problems that keep coming back](/blog/relationship-problems-that-keep-coming-back/) can help you work out what's underneath, and [communication habits](/blog/relationship-advice-communication-habits/) covers the daily side. If the hurt has turned into "you never care about my feelings", our guide on [what to do when your girlfriend says you don't care](/blog/my-girlfriend-says-i-dont-care/) looks at that bigger complaint.
 
 If I had to keep only one step from this guide, it would be step 2. Repeating back what you heard feels almost too simple, but it changes the whole temperature of the conversation.
-
-When you know a hard conversation is coming, Partner Practice lets you rehearse it with an AI playing your partner, so the calm, non-defensive version is the one that comes out when it counts.
 
 My take: if the same comment keeps hurting them, the apology isn't the fix anymore. Changing the habit is. That's the part that rebuilds trust.
 

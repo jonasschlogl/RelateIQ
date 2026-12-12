@@ -45,11 +45,7 @@ In de praktijk:
 
 ## Wat je zegt (en wat niet)
 
-Als je elke dag boosheid over je heen krijgt, is het logisch dat je het wilt benoemen. Hier is een typische versie, door onze eigen tool [Message check](/message-check/) gehaald om te zien hoe het bij haar zou aankomen. Dit is het echte resultaat (de tool is in het Engels):
-
-![Een echt resultaat van Message check: het bericht "why are you always so angry at me? i literally can't do anything right in your eyes" wordt gemarkeerd als "could go wrong", met een rustigere en een directere versie](/img/blog/2026-12-11-my-wife-is-always-angry-at-me-shot.jpg "Een echt resultaat van Message check voor een gefrustreerd bericht aan een boze partner.")
-
-Het bericht zegt "waarom ben je altijd zo boos op me? ik kan letterlijk niets goed doen in jouw ogen". Kijk wat de tool markeerde. "Altijd" en "letterlijk niets goed doen" maken van je gevoel een beschuldiging, en dan wordt het gesprek een ruzie over of dat klopt. De herschreven versies houden het eerlijke deel vast, dat je je bekritiseerd voelt, en maken er een vraag van.
+Als je elke dag boosheid over je heen krijgt, is het logisch dat je het wilt benoemen.
 
 Betere manieren om te beginnen, het liefst in het echt en niet midden in een ruzie:
 
@@ -58,10 +54,6 @@ Betere manieren om te beginnen, het liefst in het echt en niet midden in een ruz
 - "Ik weet dat ik stil word als je van streek bent. Dat is omdat ik overweldigd raak, niet omdat het me niks kan schelen. Zullen we het bespreken als we allebei rustiger zijn?"
 
 Luister daarna zonder jezelf te verdedigen, ook als iets oneerlijk voelt. Je kunt jouw kant later vertellen. Zegt ze dat er niets is, dan gaat ons artikel over [wat je doet als ze zegt dat het goed gaat maar het niet zo is](/blog/my-girlfriend-says-shes-fine/) over dat moment.
-
-:::tool practice
-Geen idee hoe ze reageert? Oefen het gesprek eerst
-:::
 
 ## Als het niet om jou gaat
 

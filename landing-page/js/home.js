@@ -134,9 +134,9 @@
       ["In a hard talk, you fear most...", ["Being left or ignored", "Being controlled or overwhelmed", "Not being understood"]]
     ];
     var RES = {
-      p: ["The Pursuer", "You move toward conflict to feel safe again. You care deeply and you speak up, which is a real strength.", "Urgent messages sent at 11pm can feel like pressure to the other person.", "Pause for 20 minutes, run your message through Message check, then send it."],
+      p: ["The Pursuer", "You move toward conflict to feel safe again. You care deeply and you speak up, which is a real strength.", "Urgent messages sent at 11pm can feel like pressure to the other person.", "Pause for 20 minutes, talk it through with your coach, then send it."],
       w: ["The Withdrawer", "You go quiet to stay calm. You rarely escalate, and you think before you react.", "Silence can feel like distance or punishment to your partner.", "Say \"I need an hour, then let's talk\" instead of disappearing."],
-      s: ["The Steady One", "You can stay calm and say what you mean. You make it feel safe to be honest.", "Don't assume the other person can do the same under stress.", "Rehearse the hard conversation first with Partner Practice, so it goes even better."]
+      s: ["The Steady One", "You can stay calm and say what you mean. You make it feel safe to be honest.", "Don't assume the other person can do the same under stress.", "Talk it through with your coach first, so it goes even better."]
     };
     var qi = 0, sc = { p: 0, w: 0, s: 0 }, prog = $("#qz-prog");
     var showQ = function () {

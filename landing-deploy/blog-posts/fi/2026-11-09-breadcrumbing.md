@@ -72,10 +72,6 @@ Samassa vuoden 2023 tutkimuksessa breadcrumbingin kohteeksi joutuneet kuvasivat 
 
 Jos kallistut ahdistuneeseen [kiintymystyyliin](/blog/how-attachment-styles-work-in-relationships/), veto voi olla vielä vahvempi, koska epävarmuus itsessään tuntuu syyltä yrittää kovemmin. Sen huomaaminen on ensimmäinen askel siihen, ettet toimi automaattisesti.
 
-:::tool check
-Kirjoitatko hänelle viestiä? Tarkista se ennen lähettämistä
-:::
-
 ## 6. "Pitäisikö minun kysyä häneltä suoraan?"
 
 Kyllä, kerran, jos haluat selkeyttä enemmän kuin haluat pitää toivon elossa. Pidä se lyhyenä ja tee vastaamisesta hänelle helppoa.
@@ -106,7 +102,7 @@ Se voi jättää jäljen. Vuoden 2023 tutkimuksessa kaikki yhdeksän osallistuja
 
 Mikä auttaa: asian läpikäyminen ystävien kanssa, eron huomaaminen johdonmukaisen ja intensiivisen ihmisen välillä ja, jos huoli lähtee kierteelle, oppaamme [ylianalysoinnista parisuhteessa](/blog/how-to-stop-overthinking-in-a-relationship/). Auttaa myös tuntea päinvastainen kaava. Joku, joka on liikaa liian nopeasti, saattaa tehdä [love bombingia](/blog/love-bombing/), ja joku, joka kertoo selvästi, mitä haluaa, tekee sitä, mitä kutsutaan [clear codingiksi](/blog/clear-coding-dating/).
 
-Sen "jatketaanko tätä vai ei?" -viestin kirjoittaminen on vaikeinta. Jos haluat toisen mielipiteen ennen lähettämistä, Message check näyttää, miten se todennäköisesti otetaan vastaan ja kuulostaako se tarvitsevalta vai tylyltä.
+Sen "jatketaanko tätä vai ei?" -viestin kirjoittaminen on vaikeinta.
 
 ## Nopeat vastaukset
 

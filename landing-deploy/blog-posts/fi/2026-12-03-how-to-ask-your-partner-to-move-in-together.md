@@ -40,21 +40,13 @@ Useimmat mainitsevat rakkauden ja seuran, ja moni mainitsee myös rahan ja käyt
 
 **Valitse hetki.** Ei kesken riidan, ei heti seksin jälkeen, ei matkalla hänen vanhempiensa luo ja mieluiten ei viestillä. Rauhallinen ilta kotona tai kävely toimii paremmin: paikka, jossa kummallakin on aikaa ajatella ääneen.
 
-**Kysy oikea kysymys.** Yleisin virhe on vihjailla tai vitsailla, koska se tuntuu turvallisemmalta. Mutta vitsi pakottaa toisen arvaamaan, oletko tosissasi, ja vihjaus saa hänet tuntemaan, että häntä testataan. Nähdäksemme, miltä se kuulostaa, ajoimme tyypillisen puoliksi vitsikkään viestin oman [Message check](/message-check/) -työkalumme läpi. Tämä on oikea tulos (työkalu on englanniksi):
-
-![Oikea Message check -tulos: viesti "so are we ever going to move in together or are we just doing this forever lol" merkitään "could go wrong", ja sille annetaan rauhallisempi ja suorempi versio](/img/blog/2026-12-03-how-to-ask-your-partner-to-move-in-together-shot.jpg "Oikea Message check -tulos puoliksi vitsikkäälle viestille yhteen muuttamisesta.")
-
-Pointti ei ole työkalu. Se on se, mitä se huomasi: "are we just doing this forever" ("vai jatketaanko vain näin ikuisesti?") voi kuulostaa uhkavaatimukselta, ja "lol" tekee vakavaan kysymykseen rehellisesti vastaamisesta vaikeampaa. Molemmat uudelleenkirjoitukset avaavat oven sulkemisen sijaan.
+**Kysy oikea kysymys.** Yleisin virhe on vihjailla tai vitsailla, koska se tuntuu turvallisemmalta. Mutta vitsi pakottaa toisen arvaamaan, oletko tosissasi, ja vihjaus saa hänet tuntemaan, että häntä testataan.
 
 **Kerro miksi, yhdellä lauseella.** Esimerkiksi: "Rakastan herätä vierestäsi ja haluaisin, että se olisi meidän tavallista arkea eikä yökyläilyä." Tai: "Tuntuu, että olemme valmiita, ja haluaisin, että valitsemme sen yhdessä emmekä vain ajaudu siihen."
 
 **Kysy, mitä hän haluaa, ja kuuntele.** "Miltä se sinusta tuntuu?" tai "Onko se jotain, mitä näet meille, ja milloin?" Anna hänen sitten puhua. Ensireaktio voi olla yllätys, innostus tai epäröinti, ja kaikki ovat hyviä lähtökohtia.
 
 **Älä pyydä vastausta heti.** "Sinun ei tarvitse päättää tänään. En vain halunnut kantaa tätä yksin päässäni" vie paineen pois ja tuo yleensä rehellisemmän kyllän tai ein.
-
-:::tool practice
-Jännittääkö, miten aloittaa? Harjoittele keskustelu ensin
-:::
 
 ## Mistä puhua ennen kuin kumpikaan sanoo kyllä
 

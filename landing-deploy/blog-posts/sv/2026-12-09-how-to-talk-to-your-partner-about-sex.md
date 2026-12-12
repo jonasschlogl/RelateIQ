@@ -55,10 +55,6 @@ Du behöver inga perfekta ord. Du behöver en början som är ärlig och vänlig
 
 **När din partner tar upp något med dig.** "Tack för att du säger det. Jag vet att det inte var lätt." Fråga sedan innan du förklarar eller försvarar dig: "Kan du berätta mer om vad du skulle vilja?"
 
-:::tool practice
-Nervös för att ta upp det? Öva på samtalet först
-:::
-
 ## Det här bör du undvika
 
 - **Att jämföra.** Med ex, med vänners historier eller med det du har sett på nätet. Det gör samtalet till en fråga om att inte räcka till.

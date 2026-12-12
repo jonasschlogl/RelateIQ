@@ -65,10 +65,6 @@ Los efectos fueron modestos y la mayoría de las reacciones bastante suaves. Per
 
 Ese último paso importa más de lo que parece. Si cada intento recibe una crítica ("Eso no es una disculpa de verdad"), aprende que intentarlo es arriesgado, y deja de hacerlo.
 
-:::tool practice
-¿Quieres ensayar esta conversación antes de tenerla?
-:::
-
 Mi opinión: yo dejaría de esperar la palabra "perdón" y empezaría a escuchar si asume lo que hizo. "La fastidié" o "Tienes razón, no debería haberlo dicho" es una disculpa, aunque no suene como la que tienes en la cabeza. Lo que de verdad estás pidiendo es saber que te ve.
 
 > **Ejemplo: la cena olvidada**

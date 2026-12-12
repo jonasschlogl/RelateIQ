@@ -81,8 +81,8 @@ Good for: a quiet weekend morning, an anniversary, the start of a new year.
 29. What would make this year feel meaningful for you?
 30. What's one thing about us you never want to take for granted?
 
-:::tool practice
-Nervous about asking the bigger questions? Practice first
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## How to respond so they keep talking

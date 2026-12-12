@@ -3,7 +3,6 @@ title: "Why do we keep having the same fight? 5 relationship problems that keep 
 seo_title: "Why Do We Keep Having the Same Fight? 5 Real Reasons"
 date: 2026-10-03
 description: "Why do we keep having the same fight? Chores, time, money, closeness: what usually sits underneath the 5 fights couples repeat, and how to break the loop."
-checker: passive
 tags: relationship problems, relationship tips
 updated: 2026-11-26
 ---
@@ -113,8 +112,8 @@ Often the loop keeps itself going. In a 2022 study of 175 couples, Ione Bretaña
 
 My take: when a fight repeats word for word, I'd stop debating the topic and ask a different question: "What is this one really about for you?" The answer is usually smaller and softer than the argument.
 
-:::tool practice
-Want to rehearse this conversation before you have it?
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## How to talk about a problem that keeps coming back
@@ -128,7 +127,7 @@ Whatever the topic, the same four steps tend to help:
 
 The goal with perpetual problems isn't to win or to make the difference disappear. It's to be able to talk about it with some understanding, and ideally a bit of humor. Our guide to [communication habits](/blog/relationship-advice-communication-habits/) has more on how to start these talks softly.
 
-Saying the need out loud is the hard part. If you want a dry run first, you can say it to Coach Chat, see how it sounds, and then rehearse the real conversation in Partner Practice.
+Saying the need out loud is the hard part. If you want a dry run first, you can say it to Coach Chat and see how it sounds.
 
 ## What to take from this
 

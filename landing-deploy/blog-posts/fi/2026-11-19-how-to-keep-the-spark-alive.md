@@ -108,7 +108,7 @@ Joskus hiipuva kipinä on oire. Katkeruus riidoista, jotka eivät koskaan ratkea
 
 On myös ihan hyvä, että suhteessa on hiljaisempia kausia. Tärkeintä on huomata se ja palata toistenne luo, kun elämä antaa tilaa.
 
-Jos asian ottaminen puheeksi tuntuu vaikealta, RelationshipAI:n Partner Practice antaa sinun harjoitella keskustelua tekoälyn kanssa, joka esittää kumppaniasi, ja Coach Chat auttaa selvittämään, mitä oikeastaan haluat pyytää. Se ei ole terapiaa, mutta rauhallinen paikka aloittaa.
+Se ei ole terapiaa, mutta rauhallinen paikka aloittaa.
 
 Minun näkemykseni: joskus hiipuva kipinä on vain väsynyt jakso: uusi vauva, raskas työ, muutto. Olisin lempeä itsellenne ennen kuin päätätte sen tarkoittavan jotain isompaa.
 

@@ -66,10 +66,6 @@ Esta es la etapa en la que la gente empieza a adivinar. No lo hagas.
 11. «Me gusta mucho pasar tiempo contigo. No tengo prisa, pero tengo la esperanza de que esto se convierta en algo.»
 12. *Si se ha quedado en silencio:* «Oye, he notado que esta semana apenas hemos hablado. ¿Sigues interesado? No pasa nada si no.»
 
-:::tool check
-¿Te preocupa que tu mensaje suene demasiado intenso? Revísalo antes de enviarlo
-:::
-
 ## Etapa 4: ponerle nombre
 
 La conversación de «¿qué somos?» es más fácil cuando es corta y tranquila. Nuestra guía sobre [situationships](/blog/situationship/) tiene más ayuda si esto lleva meses alargándose.
@@ -108,7 +104,7 @@ Mi opinión: un no amable es una de las cosas más generosas que puedes darle a 
 
 Si la claridad te da miedo, puede ser porque un «no» se siente como la prueba de que no mereces amor. No lo es. Es solo información sobre si encajáis. Si la incertidumbre te dispara la cabeza, nuestras guías sobre la [ansiedad en la relación](/blog/relationship-anxiety/) y [cómo dejar de darle vueltas a todo](/blog/how-to-stop-overthinking-in-a-relationship/) pueden ayudar. Y conocer los patrones contrarios también ayuda: alguien que te da justo la atención suficiente para tenerte enganchado puede estar haciendo [breadcrumbing](/blog/breadcrumbing/), y alguien que va deprisa y con mucha intensidad puede estar haciendo [love bombing](/blog/love-bombing/).
 
-¿Te atascas con las palabras? Message check te muestra cómo es probable que se lea un mensaje y te sugiere una versión más tranquila si suena necesitado o brusco.
+¿Te atascas con las palabras?
 
 ## Respuestas rápidas
 

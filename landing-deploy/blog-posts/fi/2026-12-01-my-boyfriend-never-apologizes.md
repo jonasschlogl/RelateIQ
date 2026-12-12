@@ -65,10 +65,6 @@ Vaikutukset olivat maltillisia ja useimmat reaktiot melko lieviä. Mutta se seli
 
 Viimeinen askel on tärkeämpi kuin miltä näyttää. Jos jokaista yritystä arvostellaan ("Tuo ei ole oikea anteeksipyyntö"), hän oppii, että yrittäminen on riskialtista, ja lopettaa.
 
-:::tool practice
-Haluatko harjoitella tätä keskustelua ennen kuin käyt sen?
-:::
-
 Minun näkemykseni: lopettaisin "anteeksi"-sanan odottamisen ja alkaisin kuunnella, ottaako hän vastuun. "Minä mokasin" tai "Olet oikeassa, ei olisi pitänyt sanoa noin" on anteeksipyyntö, vaikka se ei kuulostaisi siltä, jonka kuulet päässäsi. Se, mitä oikeasti pyydät, on tieto siitä, että hän näkee sinut.
 
 > **Esimerkki: unohtunut illallinen**

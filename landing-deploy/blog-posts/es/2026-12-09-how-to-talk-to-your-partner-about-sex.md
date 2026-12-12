@@ -55,10 +55,6 @@ No necesitas palabras perfectas. Necesitas un comienzo sincero y amable. Aquí t
 
 **Cuando es tu pareja quien saca el tema.** "Gracias por decírmelo. Sé que no ha sido fácil." Y pregunta antes de explicarte o defenderte: "¿Me cuentas más sobre lo que te gustaría?"
 
-:::tool practice
-¿Te da corte sacar el tema? Ensaya la conversación primero
-:::
-
 ## Qué evitar
 
 - **Comparar.** Con exparejas, con historias de amigos o con lo que has visto en internet. Convierte la conversación en no estar a la altura.

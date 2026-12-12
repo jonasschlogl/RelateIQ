@@ -104,10 +104,6 @@ En voor degene die het overneemt: "Oké, het is nu van mij. Als ik het anders do
 
 Mijn mening: hier gaan de meeste pogingen mis, en meestal niet door luiheid. Een klus overdragen betekent een tijdje een andere standaard accepteren. Komen de boodschappen zonder jouw favoriete yoghurt, zeg het dan één keer en laat de ander eigenaar blijven. Los je het stilletjes zelf op, dan heb je de klus teruggenomen.
 
-:::tool practice
-Wil je het bespreken zonder dat het ruzie wordt? Oefen het eerst
-:::
-
 ## Zo begin je erover
 
 **Kies een rustig moment.** Niet direct na de vergeten afspraak, want dan klinkt het als straf.

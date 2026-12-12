@@ -77,10 +77,6 @@ Sano se yksinkertaisesti: "Nautin tästä tällaisena, enkä etsi juuri nyt mit�
 
 Ja sopikaa perusasioista, kuten tapailetteko muita ja miten toimitte, jos toinen alkaa haluta enemmän. Palatkaa asiaan parin kuukauden päästä, koska tunteet muuttuvat.
 
-:::tool practice
-Valmis "mitä me olemme" -keskusteluun? Harjoittele se ensin
-:::
-
 ## Polku 2: Määrittele suhde
 
 Valitse rauhallinen hetki, älä heti mustasukkaisuuskierteen jälkeen tai kello yhdeltä yöllä viestillä. Pidä se lyhyenä, sano mitä haluat ja anna hänelle tilaa vastata rehellisesti.
@@ -117,7 +113,7 @@ Jotain tällaista: "Vietän tosi mielelläni aikaa kanssasi, mutta en etsi juuri
 
 Jos epävarmuus saa sinut kierteelle, oppaamme [parisuhdeahdistuksesta](/blog/relationship-anxiety/) voi auttaa. Ja jos olet sellaisen ihmisen kanssa, joka pitää sinut lähellä mutta ei koskaan päästä sisälle, lue [tunnetasolla tavoittamattomista kumppaneista](/blog/emotionally-unavailable-partner/).
 
-"Mitä me olemme?" -viesti on se, jonka ihmiset kirjoittavat uudelleen kymmenen kertaa. Message check voi kertoa, miten se todennäköisesti otetaan vastaan, ja Partner Practicessa voit harjoitella sen sanomista kasvokkain.
+"Mitä me olemme?" -viesti on se, jonka ihmiset kirjoittavat uudelleen kymmenen kertaa.
 
 ## Nopeat vastaukset
 

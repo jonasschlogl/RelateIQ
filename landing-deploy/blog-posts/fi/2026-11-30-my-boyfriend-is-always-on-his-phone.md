@@ -67,10 +67,6 @@ Valitse rauhallinen hetki, ei kesken selaamisen eikä heti sen jälkeen, kun hä
 
 Minun näkemykseni: hyödyllisin asia, jonka voit tehdä, on pyytää pienempää kuin mitä mielestäsi pitäisi. "Ei puhelimia ruokapöydässä" toimii paremmin kuin "ole vähemmän puhelimella", koska hän voi oikeasti onnistua siinä, ja onnistuminen on se, mikä muuttaa tapoja.
 
-:::tool practice
-Haluatko harjoitella tätä keskustelua ennen kuin käyt sen?
-:::
-
 ## Puhelinsopimus, joka ei tunnu säännöiltä
 
 Parit, jotka hoitavat tämän hyvin, eivät yleensä kiellä puhelimia. He sopivat muutamasta suojatusta hetkestä. Valitkaa yksi tai kaksi, ei kaikkia:

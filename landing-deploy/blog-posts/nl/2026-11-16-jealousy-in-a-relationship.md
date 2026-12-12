@@ -120,8 +120,6 @@ Wees geduldig met het gevoel en duidelijk over het gedrag. Je kunt geruststellen
 
 Een manier om het te zeggen: "Ik snap dat je je zorgen maakt, en ik wil helpen. Maar ik vind het niet oké dat je mijn telefoon doorzoekt. Kunnen we praten over wat je echt zou helpen om je veiliger te voelen?"
 
-Wil je dat gesprek liever eerst oefenen, dan kan dat in Partner Practice, privé met een AI die je partner speelt.
-
 ## Snelle antwoorden
 
 ### Is een beetje jaloezie in een relatie normaal?

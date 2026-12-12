@@ -82,10 +82,6 @@ Kaikkia kuutta osaa ei tarvita joka kerta. Tässä on lyhyt rakenne tärkeimpien
 > **Viisi hiljaista kysymystä**
 > Jokainen vaihe vastaa kysymykseen, jota kumppanisi kysyy hiljaa. Ymmärrätkö mitä teit? (tarkkuus). Aiotko puolustella sitä? (ei ehtoja). Ymmärrätkö mitä se teki minulle? (vaikutus). Tapahtuuko se uudelleen? (korjaus). Saanko olla vielä harmissani? (tila). Kun kaikkiin viiteen on vastattu, riideltävää jää paljon vähemmän.
 
-:::tool practice
-Haluatko harjoitella anteeksipyyntöäsi ennen kuin sanot sen?
-:::
-
 ## Kokonainen esimerkki alusta loppuun
 
 Näin rakenne näyttää oikeassa tilanteessa verrattuna siihen, miten se usein menee.
@@ -161,7 +157,7 @@ Jos sama asia toistuu yhä uudelleen, puuttuva palanen ei ole anteeksipyyntö. S
 
 Suuremmissa loukkauksissa, kuten valehtelussa, pettämisessä tai tärkeän lupauksen rikkomisessa, yksi hyvä keskustelu on alku, ei loppu. Luottamus rakennetaan uudelleen johdonmukaisilla teoilla ajan myötä. Oppaamme [luottamuksen palauttamisesta riidan jälkeen](/blog/how-to-rebuild-trust-after-a-fight/) käy prosessin läpi vaihe vaiheelta.
 
-Jos anteeksipyynnöt eivät johda mihinkään tai kuvioon liittyy epäkunnioitusta, pariterapeutti voi auttaa teitä näkemään, mitä pinnan alla tapahtuu. Jos haluat harjoitella, mitä sanoa ennen vaikeaa keskustelua, RelationshipAI on tekoälypohjainen parisuhdevalmentaja, joka auttaa pukemaan anteeksipyynnön sanoiksi ja harjoittelemaan sitä Partner Practicessa. Se ei ole terapiaa, mutta se voi auttaa alkuun.
+Jos anteeksipyynnöt eivät johda mihinkään tai kuvioon liittyy epäkunnioitusta, pariterapeutti voi auttaa teitä näkemään, mitä pinnan alla tapahtuu. Se ei ole terapiaa, mutta se voi auttaa alkuun.
 
 Minun näkemykseni: anteeksipyyntö, jota seuraa sama käytös viikkoa myöhemmin, opettaa kumppanillesi hitaasti, ettei anteeksi tarkoita mitään. Harvemmat anteeksipyynnöt todellisen muutoksen kanssa ovat parempia kuin monet ilman sitä.
 

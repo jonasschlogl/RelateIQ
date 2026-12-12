@@ -84,10 +84,6 @@ Ett praktiskt sätt att börja:
 - **Ta tio minuter varje kväll till att verkligen prata.** Inte om logistik. Om hur dagen faktiskt kändes.
 - **Planera en sak i veckan som inte har med problem att göra.** En promenad, en middag, en film. Våra [frågor till dejtkvällen](/blog/date-night-questions-for-couples/) kan få det att kännas som en dejt igen.
 
-:::tool practice
-Vill du öva på ett svårt samtal innan du tar det?
-:::
-
 ## Steg 5: Fråga vad ni var och en behöver
 
 I stället för "Vad är det för fel på oss?", testa en fråga som pekar framåt. Svara sedan själv på samma fråga. Då blir skuld till information, och information är mycket lättare att jobba med.
@@ -108,8 +104,6 @@ Forskningen är uppmuntrande även för par med allvarliga problem. I en stor st
 Hjälp behöver inte heller betyda terapi varje vecka. I en randomiserad studie med 300 par testade Brian Doss och kollegor OurRelationship, ett självguidat onlineprogram på några timmar med korta samtal med en coach. Jämfört med par på väntelista rapporterade de som gick programmet tydligt högre nöjdhet med relationen och färre depressiva symtom, och de flesta förbättringarna fanns kvar ett år senare.
 
 En nyare studie ledd av Yunying Le, med Doss i forskargruppen, testade samma program 2023 med 740 par med låga inkomster. Paren blev tydligt bättre jämfört med en väntelista, oavsett om de hade en mänsklig coach eller mest automatiskt stöd, och förbättringarna höll vid uppföljningen ungefär fyra månader senare.
-
-En AI-coach som RelationshipAI kan vara till hjälp för att tänka igenom saker i Coach Chat och öva på svåra samtal i Partner Practice mellan sessionerna, men den ersätter inte professionell hjälp.
 
 ## Vad gör man om bara en av er försöker?
 

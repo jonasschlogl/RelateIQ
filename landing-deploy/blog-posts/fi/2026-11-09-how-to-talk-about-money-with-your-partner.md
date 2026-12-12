@@ -83,10 +83,6 @@ Vastustaisin houkutusta ohittaa kierros 1. Puhuminen siitä, miten raha toimi pe
 
 Olsonin tutkimuksen mukaan kaiken yhdistäminen voi auttaa pareja tuntemaan itsensä yhtenäisemmiksi, mutta tärkeintä on, että olette molemmat aidosti samaa mieltä eikä kumpikaan jää ilman pääsyä rahaan.
 
-:::tool practice
-Haluatko harjoitella rahakeskustelua ennen kuin käyt sen?
-:::
-
 ## Mitä sanoa neljässä hankalassa tilanteessa
 
 ### 1. Sinulla on velkaa, josta kumppani ei tiedä

@@ -77,10 +77,6 @@ Spune simplu: "Îmi place cum e acum și nu caut nimic serios în momentul ăsta
 
 Și stabiliți lucrurile de bază, de exemplu dacă vă vedeți și cu alți oameni și ce faceți dacă unul dintre voi începe să vrea mai mult. Apoi mai discutați peste câteva luni, pentru că sentimentele se schimbă.
 
-:::tool practice
-Gata pentru discuția "ce suntem"? Repet-o mai întâi
-:::
-
 ## Drumul 2: definiți relația
 
 Alege un moment calm, nu imediat după o spirală de gelozie sau la unu noaptea pe mesaj. Fii scurt, spune ce vrei și lasă-i loc să răspundă sincer.
@@ -117,7 +113,7 @@ Ceva de genul: "Îmi place mult să petrec timp cu tine, dar nu caut o relație 
 
 Dacă nesiguranța te aruncă în spirale, ghidul nostru despre [anxietatea în relație](/blog/relationship-anxiety/) te poate ajuta. Iar dacă ești cu cineva care te ține aproape, dar nu te lasă niciodată să intri, citește despre [partenerii indisponibili emoțional](/blog/emotionally-unavailable-partner/).
 
-Mesajul "ce suntem noi?" e cel pe care oamenii îl rescriu de zece ori. Message check îți poate spune cum va fi probabil primit, iar Partner Practice îți permite să exersezi cum să-l spui față în față.
+Mesajul "ce suntem noi?" e cel pe care oamenii îl rescriu de zece ori.
 
 ## Răspunsuri rapide
 

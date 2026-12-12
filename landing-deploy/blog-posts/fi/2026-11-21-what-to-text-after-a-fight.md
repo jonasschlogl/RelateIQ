@@ -97,10 +97,6 @@ Kattavan oppaan toimivista anteeksipyynnöistä löydät artikkelista [anteeksip
 > **Miksi silta toimii ja essee ei**
 > Siltaviestillä on yksi tehtävä: se kertoo kumppanille, että olette yhä samassa joukkueessa. Pitkä essee pyytää häntä lukemaan koko puolustuspuheesi yksin, ilman äänensävyä, joka pehmentäisi sitä, ja päättämään, miten vastata. Useimmat reagoivat siihen kuin hyökkäykseen: puolustautumalla.
 
-:::tool check
-Kirjoititko jo jotain? Tarkista se ennen kuin painat lähetä
-:::
-
 ## Mitä ei kannata lähettää riidan jälkeen
 
 - **"Meidän pitää puhua."** Ilman asiayhteyttä se kuulostaa eron enteeltä. Lisää mistä ja milloin: "Voidaanko puhua illalla tämän aamun jutusta?"
@@ -119,8 +115,6 @@ Kirjoititko jo jotain? Tarkista se ennen kuin painat lähetä
 Jokaisen tämän listan viestin tavoite on saada teidät oikeaan keskusteluun, joka on riitaa rauhallisempi. Kun olette siinä, aloita lempeästi, puhukaa yhdestä asiasta ja kuuntele, kunnes kumppani tuntee tulleensa ymmärretyksi, ennen kuin esität oman näkökulmasi. Oppaamme [viestintätavoista](/blog/relationship-advice-communication-habits/) näyttää, miten, ja [luottamus riidan jälkeen](/blog/how-to-rebuild-trust-after-a-fight/) opastaa seuraavan päivän ja viikon yli.
 
 Jos minun pitäisi valita listalta yksi viesti, se olisi se, joka ehdottaa aikaa puhua. Se muuttaa jännittyneen hiljaisuuden suunnitelmaksi ja kertoo kumppanille, ettei suhde ole kyseenalainen.
-
-Jos olet kirjoittanut ja poistanut saman viestin viisi kertaa, Message check voi näyttää, miten se todennäköisesti otetaan vastaan, ennen kuin painat lähetä, ja ehdottaa lempeämpää versiota, jos se kuulostaa kylmältä tai puolustelevalta.
 
 Minun näkemykseni: paras viesti riidan jälkeen usein vain pohjustaa keskustelua: "Voidaanko puhua tänä iltana? Minulla on ikävä sinua." Se ei ratkaise mitään, eikä sen tarvitsekaan.
 

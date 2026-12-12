@@ -111,10 +111,6 @@ Ofta håller cirkeln igång sig själv. I en studie från 2022 med 175 par fann 
 
 Min åsikt: när ett bråk upprepas ord för ord skulle jag sluta debattera ämnet och ställa en annan fråga: "Vad handlar det här egentligen om för dig?" Svaret är oftast mindre och mjukare än grälet.
 
-:::tool practice
-Vill du öva på det här samtalet innan du tar det?
-:::
-
 ## Så pratar ni om ett problem som hela tiden kommer tillbaka
 
 Oavsett ämne brukar samma fyra steg hjälpa:
@@ -126,7 +122,7 @@ Oavsett ämne brukar samma fyra steg hjälpa:
 
 Med eviga problem är målet inte att vinna eller att få skillnaden att försvinna. Det är att kunna prata om den med lite förståelse och gärna lite humor. Vår guide om [kommunikationsproblem i relationen](/blog/relationship-advice-communication-habits/) har mer om hur ni börjar de här samtalen mjukt.
 
-Det svåra är att säga behovet högt. Om du vill testa först kan du säga det till Coach Chat, höra hur det låter och sedan öva på det riktiga samtalet i Partner Practice.
+Det svåra är att säga behovet högt.
 
 ## Det viktigaste att ta med sig
 

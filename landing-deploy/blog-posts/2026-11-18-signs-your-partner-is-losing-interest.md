@@ -100,8 +100,8 @@ If you lean toward anxiety in relationships, a normal busy week can feel like re
 
 I'd spend real time on this step. A busy month and a fading relationship can look identical from the inside, especially if you're already worried.
 
-:::tool practice
-Not sure how to start this conversation? Rehearse it first
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 If the phone is the main thing coming between you, read [my boyfriend is always on his phone when we're together](/blog/my-boyfriend-is-always-on-his-phone/).
@@ -129,7 +129,7 @@ And turn toward them, on purpose, in small ways: respond to their bids, put your
 
 Sometimes the honest answer is that they've drifted, or that they're unsure. That hurts, but it's information you can work with. Many couples find their way back with effort on both sides, sometimes with a couples therapist. If your partner says they don't know how they feel, give it a little time, but not unlimited time. Our guides on [emotionally unavailable partners](/blog/emotionally-unavailable-partner/) and [whether to break up](/blog/should-i-break-up-with-my-partner/) may help you decide what you need.
 
-If you're dreading that first conversation, you can plan it in Coach Chat and rehearse it in Partner Practice first.
+If you're dreading that first conversation, you can plan it in Coach Chat first.
 
 My take: asking "are you still in this?" is scary, but not asking is usually worse. Months of guessing cost more than one honest conversation.
 

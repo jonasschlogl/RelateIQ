@@ -92,7 +92,7 @@ Cel mai util test e primul rând. Spune "mai încet, te rog" și vezi ce se înt
 
 Dacă nu ești sigur dacă nu cumva te gândești prea mult, ghidul nostru despre [semnalele verzi într-o relație](/blog/green-flags-in-a-relationship/) arată cum arată un interes stabil și sănătos. Tiparul opus, foarte puțin, dar exact cât trebuie, e [breadcrumbing](/blog/breadcrumbing/). Iar cineva care e pur și simplu clar în privința a ceea ce vrea practică [clear coding](/blog/clear-coding-dating/).
 
-E greu să-i spui "hai să mergem mai încet" cuiva care te copleșește cu atenție. Dacă te ajută, poți exersa întâi în privat în Partner Practice.
+E greu să-i spui "hai să mergem mai încet" cuiva care te copleșește cu atenție.
 
 Dacă testezi un singur lucru, testează "nu"-ul. Spune nu la ceva mic și urmărește ce se întâmplă. Interesul real supraviețuiește unui nu. Love bombingul de obicei nu.
 

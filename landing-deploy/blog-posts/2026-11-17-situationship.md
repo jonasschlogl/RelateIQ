@@ -78,8 +78,8 @@ Say it simply: "I'm enjoying this the way it is, and I'm not looking for anythin
 
 And agree on the basics, such as whether you're seeing other people and how you'll handle it if one of you starts wanting more. Then check in again in a couple of months, because feelings move.
 
-:::tool practice
-Ready for the "what are we" talk? Rehearse it first
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## Path 2: Define it
@@ -118,7 +118,7 @@ Something like: "I really like spending time with you, but I'm not looking for a
 
 If uncertainty is making you spiral, our guide on [relationship anxiety](/blog/relationship-anxiety/) can help. And if you're with someone who keeps you close but never lets you in, read about [emotionally unavailable partners](/blog/emotionally-unavailable-partner/).
 
-The "what are we?" message is the one people rewrite ten times. Message check can tell you how it's likely to come across, and Partner Practice lets you rehearse saying it in person.
+The "what are we?" message is the one people rewrite ten times. Talking it through in Coach Chat first can help you find words that sound like you.
 
 ## Quick answers
 

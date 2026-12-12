@@ -26,11 +26,7 @@ Asta nu înseamnă că acele cupluri nu au niciodată greutăți: 20% dintre cup
 
 Felul în care începe o ceartă îi modelează finalul. La cuplurile heterosexuale studiate de Gottman, un început negativ devenea aproape întotdeauna și mai negativ.
 
-Un început blând nu e vag sau prefăcut de drăguț. Numește problema, spune ce simți și cere ceva, fără o acuzație atașată. Iată un exemplu real. Am trecut un început dur tipic prin propriul nostru instrument [Message check](/message-check/) (instrumentul e în engleză):
-
-![Un rezultat real Message check: mesajul "we need to talk tonight. you always leave everything to me and i'm done pretending it's fine" e marcat "could go wrong", cu o variantă mai calmă și una mai directă](/img/blog/2026-12-08-how-to-fight-fair-in-a-relationship-shot.jpg "Un rezultat real Message check pentru un mod dur de a începe o discuție.")
-
-Mesajul spune "trebuie să vorbim diseară. mereu îmi lași totul mie și m-am săturat să mă prefac că e în regulă". Uită-te la ce a semnalat: "mereu" sună ca o sentință despre toată relația, iar "m-am săturat" poate fi citit ca o amenințare înainte ca discuția să înceapă. Ambele variante rescrise păstrează frustrarea și cererea. Doar lasă loc celuilalt să răspundă fără să se apere mai întâi.
+Un început blând nu e vag sau prefăcut de drăguț. Numește problema, spune ce simți și cere ceva, fără o acuzație atașată.
 
 ## 2. Un singur subiect pe rând
 
@@ -65,10 +61,6 @@ Părerea mea: cred că e cea mai subestimată regulă de pe listă. Cele mai mul
 Uneori o ceartă se încinge prea tare ca să mai fie utilă. Inima îți bate cu putere, te repeți și nu mai asculți. E un moment bun pentru o pauză.
 
 Diferența dintre o pauză și plecat e promisiunea că revii. "Sunt prea agitat ca să vorbesc bine acum. Luăm douăzeci de minute și reluăm după cină?" e o pauză. Să ieși din cameră în tăcere înseamnă retragere, iar studiul din 2024 a arătat că retragerea prezicea o șansă mai mare de despărțire. Articolul nostru despre [tăcerea ca pedeapsă versus nevoia de spațiu](/blog/silent-treatment-vs-needing-space/) explică unde e granița.
-
-:::tool practice
-Te temi de o discuție grea? Exers-o mai întâi
-:::
 
 ## 7. Încearcă să rezolvi, nu să câștigi
 

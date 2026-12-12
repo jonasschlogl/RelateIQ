@@ -2,7 +2,6 @@
 title: "How to talk to your partner about sex (without it feeling awkward or like criticism)"
 seo_title: "How to Talk to Your Partner About Sex Without It Being Awkward"
 date: 2026-12-09
-checker: tone
 description: "How to talk to your partner about sex: when to bring it up, what to say for common situations, and why the way you talk matters more than how often."
 tags: how to talk to your partner about sex, sexual communication
 ---
@@ -56,8 +55,8 @@ You don't need perfect words. You need a start that's honest and kind. Here are 
 
 **When your partner raises something with you.** "Thank you for telling me. I know that wasn't easy." Then ask before you explain or defend: "Can you tell me more about what you'd like?"
 
-:::tool practice
-Nervous about how to bring it up? Rehearse the conversation first
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## What to avoid

@@ -67,10 +67,6 @@ Välj en lugn stund, inte mitt i scrollandet och inte direkt efter att han har i
 
 Min åsikt: det mest användbara du kan göra är att göra din önskan mindre än du tycker att den borde vara. "Inga mobiler vid middagen" fungerar bättre än "var mindre på mobilen", eftersom han faktiskt kan lyckas med det, och det är lyckandet som förändrar vanor.
 
-:::tool practice
-Vill du öva på det här samtalet innan du tar det?
-:::
-
 ## En mobilöverenskommelse som inte känns som regler
 
 Par som hanterar det här bra förbjuder oftast inte mobiler. De kommer överens om några skyddade stunder. Välj en eller två, inte alla:

@@ -205,7 +205,7 @@ Mergi încet. Observă tragerea și împingerea fără să te judeci pentru ele.
 
 Alegeți un moment liniștit și fiecare răspundeți la trei întrebări: Când mă simt deconectat, ce fac de obicei? De ce mi-e frică în acel moment? Ce m-ar ajuta să mă simt în siguranță? Apoi stabiliți un mic ritual pentru data viitoare când pornește cercul, cum ar fi un cuvânt-cod, o pauză de 20 de minute cu o oră fixă de întoarcere sau o mână pe umăr înainte să înceapă discuția.
 
-RelationshipAI e construit în jurul acestor idei, așa că dacă te blochezi la ce să spui într-o situație anume, poți lucra asta acolo sau poți repeta în Partner Practice. Doar nu-l lua drept diagnostic. Nu-ți poate pune unul, și nici un test nu poate.
+Doar nu-l lua drept diagnostic. Nu-ți poate pune unul, și nici un test nu poate.
 
 ## Răspunsuri rapide
 

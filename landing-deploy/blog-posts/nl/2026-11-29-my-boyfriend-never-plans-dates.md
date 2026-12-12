@@ -112,10 +112,6 @@ Een paar simpele systemen werken beter dan steeds herinneren:
 - **Maak een gedeelde lijst.** Elke keer dat een van jullie denkt "dat moeten we eens proberen", komt het erop. Plannen wordt kiezen.
 - **Houd het klein.** Een geplande wandeling naar een nieuw koffietentje telt. Leg de lat lager en het gebeurt vaker.
 
-:::tool practice
-Wil je dit gesprek oefenen voordat je het voert?
-:::
-
 > **Voorbeeld: de datepot**
 > Sam had twee jaar lang elke date gepland en begon er een wrok aan over te houden. In plaats van weer een "jij plant nooit iets" stelde ze voor dat ze allebei tien date-ideeën op briefjes zouden schrijven. Om de vrijdag trok Theo een briefje en regelde hij alles: reserveren, tijden, de route. Zijn eerste briefje was midgetgolf. "Het was niet wat ik zelf had gekozen", zei Sam, "maar ik hoefde nergens over na te denken, en daar ging het juist om."
 >

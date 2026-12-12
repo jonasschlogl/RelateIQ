@@ -40,21 +40,13 @@ De meesten noemen liefde en gezelschap, en velen noemen ook geld en gemak. Prakt
 
 **Kies het moment.** Niet midden in een ruzie, niet direct na de seks, niet op weg naar zijn of haar ouders en liever niet via een appje. Een rustige avond thuis of een wandeling werkt beter: een plek waar jullie allebei tijd hebben om hardop na te denken.
 
-**Stel een echte vraag.** De meest gemaakte fout is hinten of grappen maken, omdat dat veiliger voelt. Maar een grap dwingt de ander te raden of je het meent, en een hint geeft het gevoel getest te worden. Om te zien hoe dat overkomt, haalden we een typisch half grappend appje door onze eigen tool [Message check](/message-check/). Dit is het echte resultaat (de tool is in het Engels):
-
-![Een echt resultaat van Message check: het bericht "so are we ever going to move in together or are we just doing this forever lol" wordt gemarkeerd als "could go wrong", met een rustigere en een directere versie](/img/blog/2026-12-03-how-to-ask-your-partner-to-move-in-together-shot.jpg "Een echt resultaat van Message check voor een half grappend appje over samenwonen.")
-
-Het gaat niet om de tool. Het gaat om wat die opmerkte: "are we just doing this forever" ("of doen we dit gewoon voor altijd zo?") kan klinken als een ultimatum, en "lol" maakt een serieuze vraag moeilijker om eerlijk te beantwoorden. Beide herschreven versies openen de deur in plaats van hem dicht te doen.
+**Stel een echte vraag.** De meest gemaakte fout is hinten of grappen maken, omdat dat veiliger voelt. Maar een grap dwingt de ander te raden of je het meent, en een hint geeft het gevoel getest te worden.
 
 **Zeg waarom, in één zin.** Bijvoorbeeld: "Ik word zo graag naast je wakker en ik wil dat dat ons normaal wordt, geen logeerpartij." Of: "Ik heb het gevoel dat we er klaar voor zijn, en ik wil dat we er samen voor kiezen in plaats van er gewoon in te rollen."
 
 **Vraag wat je partner wil en luister.** "Hoe denk jij erover?" of "Zie je dat voor ons, en wanneer?" Laat de ander dan praten. De eerste reactie kan verrassing, enthousiasme of twijfel zijn, en dat zijn allemaal goede beginpunten.
 
 **Vraag niet meteen om een antwoord.** "Je hoeft vanavond niet te beslissen. Ik wilde het gewoon niet langer alleen in mijn hoofd houden" haalt de druk weg en levert meestal een eerlijker ja of nee op.
-
-:::tool practice
-Zenuwachtig over hoe je begint? Oefen het gesprek eerst
-:::
 
 ## Wat je bespreekt voordat een van jullie ja zegt
 

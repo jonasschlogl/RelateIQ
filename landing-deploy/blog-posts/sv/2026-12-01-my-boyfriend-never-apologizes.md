@@ -65,10 +65,6 @@ Effekterna var måttliga och de flesta reaktionerna ganska milda. Men det förkl
 
 Det sista steget betyder mer än det verkar. Om varje försök kritiseras ("Det där är ingen riktig ursäkt") lär han sig att det är riskabelt att försöka, och slutar.
 
-:::tool practice
-Vill du öva på det här samtalet innan du tar det?
-:::
-
 Min åsikt: jag skulle sluta vänta på ordet "förlåt" och börja lyssna efter ansvar. "Jag klantade mig" eller "Du har rätt, jag borde inte ha sagt så" är en ursäkt, även om den inte låter som den i ditt huvud. Det du egentligen ber om är att få veta att han ser dig.
 
 > **Exempel: den glömda middagen**

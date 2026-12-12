@@ -74,10 +74,6 @@ En un estudio con parejas de novios a distancia, Laura Stafford y Andy Merolla e
 
 Si llevas tiempo guardando una conversación difícil para «cuando estemos juntos», la visita se vuelve tensa antes de empezar. Tratad los temas principales por llamada y usad las visitas para conectar.
 
-:::tool check
-¿No sabes cómo sonará un mensaje a kilómetros de distancia? Revísalo primero
-:::
-
 ## Fase 3: cuando por fin vivís en el mismo sitio
 
 Esta es la parte que la mayoría de las guías se saltan, y la investigación dice que importa. En el estudio de Stafford y Merolla, las parejas a distancia eran más estables que las que vivían cerca *mientras estaban separadas*, pero bastantes rompieron después de mudarse al mismo lugar. Las separaciones más largas entre visitas y una idealización muy fuerte durante la distancia predecían esa inestabilidad.

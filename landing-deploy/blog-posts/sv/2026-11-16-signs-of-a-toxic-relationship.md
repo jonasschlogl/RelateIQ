@@ -117,7 +117,7 @@ Vill du tänka igenom det här i lugn och ro först?
 
 Att ställa frågan är ett gott tecken. Titta ärligt på nivå 1 och 2 i ditt eget beteende: förakt, att aldrig be om ursäkt, att straffa med tystnad, att kontrollera din partners val. Om du känner igen dem kan du ändra dem, och en terapeut kan hjälpa. Vår guide om [hur du ber din partner om ursäkt](/blog/how-to-apologize-to-your-partner/) är ett bra ställe att börja reparera.
 
-I situationer på nivå 1 och 2 kan det hjälpa att öva på ett svårt samtal först, till exempel i Partner Practice. För nivå 3 är en app inte svaret. Kontakta en stödlinje.
+För nivå 3 är en app inte svaret. Kontakta en stödlinje.
 
 Om du bestämmer dig för att avsluta kan våra guider om [huruvida du ska göra slut](/blog/should-i-break-up-with-my-partner/) och [att komma över ett uppbrott](/blog/how-to-get-over-a-breakup/) hjälpa, och vår guide om [medberoende](/blog/codependent-relationship/) förklarar varför omtanke ibland kan hålla dig fast.
 

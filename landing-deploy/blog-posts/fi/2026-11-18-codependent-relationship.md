@@ -91,10 +91,6 @@ Sinun ei tarvitse uudistaa koko suhdettasi. Muutos alkaa tässä hyvin pienestä
 
 Minun näkemykseni: aloita pienemmin kuin luulet. Kun sanot tällä viikolla kerran "hoida sinä tuo", se tekee enemmän kuin iso lupaus muuttaa kaikki.
 
-:::tool practice
-Haluatko harjoitella ystävällistä kieltäytymistä? Harjoittele ensin
-:::
-
 ## Sanoja hetkiin, jolloin se tuntuu vaikealta
 
 **Kun kumppanilla on paha olla ja tunnet vetoa korjata asia:**
@@ -108,8 +104,6 @@ Haluatko harjoitella ystävällistä kieltäytymistä? Harjoittele ensin
 
 **Kun kumppani vastustaa:**
 "Tiedän, että tämä on erilaista kuin miten yleensä toimin. En ole lähdössä mihinkään. Yritän vain olla tässä kokonaisena ihmisenä."
-
-Jos näiden sanominen ääneen tuntuu pelottavalta, voit harjoitella niitä rauhassa Partner Practicessa niin monta kertaa kuin tarvitset.
 
 ## Kun kyse ei ole (vain) sinusta
 

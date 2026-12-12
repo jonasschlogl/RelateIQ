@@ -83,10 +83,6 @@ Eu aș rezista tentației de a sări peste runda 1. Să vorbiți despre cum func
 
 Studiul lui Olson sugerează că unirea completă îi poate ajuta pe parteneri să se simtă mai uniți, dar ce contează cel mai mult e să fiți cu adevărat de acord amândoi și ca niciunul să nu rămână fără acces la bani.
 
-:::tool practice
-Vrei să exersezi discuția despre bani înainte s-o ai?
-:::
-
 ## Ce să spui în 4 situații delicate
 
 ### 1. Ai o datorie despre care partenerul nu știe

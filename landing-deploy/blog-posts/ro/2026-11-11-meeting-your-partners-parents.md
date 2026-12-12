@@ -127,10 +127,6 @@ Mulțumește-le pe nume și menționează un lucru anume care ți-a plăcut.
 
 Un mesaj scurt după aceea, prin partener („Mai mulțumește-i o dată mamei tale pentru cină”), e un final frumos.
 
-:::tool practice
-Te emoționează o anumită întrebare? Exersează-ți mai întâi răspunsul
-:::
-
 ## După aceea: discuția în doi
 
 Întreabă-ți partenerul cum crede că a mers și ascultă răspunsul fără să intri în spirală. Dacă a existat tensiune, separă *stilul* de *respingere*. Unele familii sunt rezervate la început cu toată lumea.

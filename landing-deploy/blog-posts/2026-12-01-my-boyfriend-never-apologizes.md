@@ -2,7 +2,6 @@
 title: "My boyfriend never apologizes: why some people can't say sorry, and what actually helps"
 seo_title: "My Boyfriend Never Apologizes: Why, and What Helps"
 date: 2026-12-02
-checker: tone
 description: "My boyfriend never apologizes, even when he's clearly wrong. Why some people can't say sorry, what a new 2026 study found, and what to say instead."
 tags: my boyfriend never apologizes, partner won't say sorry
 ---
@@ -66,8 +65,8 @@ The effects were modest, and most reactions were fairly mild. But it explains so
 
 That last step matters more than it looks. If every attempt gets critiqued ("That's not a real apology"), he learns that trying is risky, and he stops.
 
-:::tool practice
-Want to rehearse this conversation before you have it?
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 My take: I'd stop waiting for the word "sorry" and start listening for ownership. "I messed up" or "You're right, I shouldn't have said that" is an apology, even if it doesn't sound like the one in your head. What you're really asking for is to know he sees you.

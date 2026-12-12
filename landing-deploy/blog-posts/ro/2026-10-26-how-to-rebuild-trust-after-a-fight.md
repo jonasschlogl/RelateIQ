@@ -91,10 +91,6 @@ După o ceartă, cuplurile se evită adesea puțin, chiar și când lucrurile s-
 >
 > *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
 
-:::tool practice
-Vrei să repeți mai întâi discuția de împăcare?
-:::
-
 ## Dacă tu ești cel rănit
 
 Ai voie să ai nevoie de timp. Încrederea după o ceartă dureroasă nu revine pentru că cineva și-a cerut scuze o dată. Revine pe măsură ce comportamentul lui se potrivește cu vorbele. Spune-i partenerului ce te-ar ajuta.
@@ -111,7 +107,7 @@ Părerea mea: după o ceartă, încrederea revine de obicei prin dovezi mici și
 
 Dacă încrederea a fost ruptă de ceva mai mare, cum ar fi infidelitatea, minciunile sau cheltuielile ascunse, procesul e mai lung. Vezi ghidurile noastre despre [încrederea după infidelitate](/blog/how-to-rebuild-trust-after-cheating/) și [problemele de încredere în relație](/blog/trust-issues-in-a-relationship/). Iar dacă certurile includ amenințări, intimidare sau frică, nu e o problemă de comunicare. Ghidul nostru despre [semnele unei relații toxice](/blog/signs-of-a-toxic-relationship/) te poate ajuta.
 
-Unora le e mai ușor să repete mai întâi discuția de a doua zi. Partner Practice îți permite să faci asta cu un AI care îți joacă partenerul, de câte ori ai nevoie.
+Unora le e mai ușor să repete mai întâi discuția de a doua zi.
 
 ## Răspunsuri rapide
 

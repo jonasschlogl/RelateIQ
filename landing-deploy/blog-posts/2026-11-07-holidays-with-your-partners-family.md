@@ -84,8 +84,8 @@ Expect your partner to change a bit. Many people slip back into family roles at 
 
 **When you feel flooded, step out.** If you notice your heart racing and your patience going, take a 20-minute break before you say anything. The Gottman Institute recommends this kind of pause because it's very hard to listen or speak calmly when your body is in fight-or-flight mode.
 
-:::tool practice
-Dreading a specific conversation with their family? Rehearse it first
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## The tense moments: what to say at the table

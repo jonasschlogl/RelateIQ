@@ -107,7 +107,7 @@ Mi opinión sincera: la razón 5 es la que menos gente quiere plantearse, y la q
 
 Sea cual sea la razón, tienes derecho a tener necesidades. Si siempre eres tú quien se acerca, puede acabar en agotamiento o en [codependencia](/blog/codependent-relationship/). Mantén amistades con las que puedas abrirte, fíjate en si las cosas mejoran poco a poco y decide qué necesitas a largo plazo. Y si notas que la ansiedad es sobre todo tuya, nuestra guía sobre [cómo dejar de darle vueltas en la pareja](/blog/how-to-stop-overthinking-in-a-relationship/) puede ayudarte.
 
-Con una pareja que se cierra, las palabras importan mucho. Partner Practice te permite probar distintas formas de empezar la conversación con una IA que hace de tu pareja, para encontrar las que invitan en vez de presionar.
+Con una pareja que se cierra, las palabras importan mucho.
 
 Mi opinión: puedes tener paciencia con las razones de alguien y aun así decidir que la relación no te da lo suficiente. Entender el porqué no es lo mismo que aceptar esperar para siempre.
 

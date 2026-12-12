@@ -83,10 +83,6 @@ Räkna med att din partner förändras lite. Många faller tillbaka i sina famil
 
 **När du känner dig översvämmad, gå ut en stund.** Om du märker att hjärtat rusar och tålamodet tar slut, ta en paus på 20 minuter innan du säger något. Gottman Institute rekommenderar den här sortens paus eftersom det är väldigt svårt att lyssna eller prata lugnt när kroppen är i kamp- eller flyktläge.
 
-:::tool practice
-Bävar du inför ett visst samtal med deras familj? Öva på det först
-:::
-
 ## De spända stunderna: vad du kan säga vid bordet
 
 **"Så när ska ni gifta er?" / "När kommer barnbarnen?"**

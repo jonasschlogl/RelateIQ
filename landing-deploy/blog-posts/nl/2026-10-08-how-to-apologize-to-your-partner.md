@@ -82,10 +82,6 @@ Je hebt niet elke keer alle zes onderdelen nodig. Hier is een korte structuur ge
 > **De vijf stille vragen**
 > Elke stap beantwoordt een vraag die je partner in stilte stelt. Begrijp je wat je deed? (specifiek). Ga je het verdedigen? (geen voorwaarden). Begrijp je wat het met mij deed? (impact). Gaat het weer gebeuren? (goedmaken). Mag ik nog boos zijn? (ruimte). Als alle vijf beantwoord zijn, valt er veel minder te ruziën.
 
-:::tool practice
-Wil je je excuses oefenen voordat je ze aanbiedt?
-:::
-
 ## Een volledig voorbeeld, van begin tot eind
 
 Zo ziet de structuur eruit in een echte situatie, vergeleken met hoe het vaak gaat.
@@ -161,7 +157,7 @@ Als hetzelfde steeds opnieuw gebeurt, zijn het niet de excuses die ontbreken. He
 
 Bij grotere breuken, zoals liegen, vreemdgaan of een belangrijke belofte breken, is één goed gesprek het begin, niet het einde. Vertrouwen wordt opnieuw opgebouwd door consequent gedrag in de loop van de tijd. Onze gids over [vertrouwen herstellen na een ruzie](/blog/how-to-rebuild-trust-after-a-fight/) gaat stap voor stap door dat proces.
 
-Als excuses steeds nergens toe leiden, of het patroon gebrek aan respect bevat, kan een relatietherapeut jullie helpen zien wat er onder de oppervlakte speelt. Wil je oefenen wat je gaat zeggen voor een moeilijk gesprek? RelationshipAI is een AI-relatiecoach die je helpt om je excuses onder woorden te brengen en ze te oefenen in Partner Practice. Het is geen therapie, maar het kan je helpen beginnen.
+Als excuses steeds nergens toe leiden, of het patroon gebrek aan respect bevat, kan een relatietherapeut jullie helpen zien wat er onder de oppervlakte speelt. Wil je oefenen wat je gaat zeggen voor een moeilijk gesprek? Het is geen therapie, maar het kan je helpen beginnen.
 
 Mijn mening: een excuus dat een week later gevolgd wordt door hetzelfde gedrag, leert je partner langzaam dat sorry niets betekent. Minder excuses met echte verandering zijn beter dan veel excuses zonder.
 

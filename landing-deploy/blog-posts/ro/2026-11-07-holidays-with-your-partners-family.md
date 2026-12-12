@@ -83,10 +83,6 @@ Așteaptă-te ca partenerul să se schimbe puțin. Mulți oameni alunecă înapo
 
 **Când te simți copleșit, ieși puțin.** Dacă observi că-ți bate inima tare și ți se termină răbdarea, ia o pauză de 20 de minute înainte să spui ceva. Gottman Institute recomandă acest tip de pauză pentru că e foarte greu să asculți sau să vorbești calm când corpul e în modul „luptă sau fugi”.
 
-:::tool practice
-Te temi de o anumită discuție cu familia lui? Repet-o mai întâi
-:::
-
 ## Momentele tensionate: ce să spui la masă
 
 **„Și când vă căsătoriți?” / „Când vin nepoțeii?”**

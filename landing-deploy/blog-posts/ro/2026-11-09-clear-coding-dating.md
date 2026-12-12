@@ -66,10 +66,6 @@ Aceasta e etapa în care oamenii încep să ghicească. Nu o face.
 11. „Îmi place mult să petrec timp cu tine. Nu mă grăbesc, dar sper că asta se poate transforma în ceva.”
 12. *Dacă a tăcut:* „Hei, am observat că săptămâna asta nu prea am vorbit. Mai ești interesat? E în regulă dacă nu.”
 
-:::tool check
-Îți faci griji că mesajul sună prea intens? Verifică-l înainte să-l trimiți
-:::
-
 ## Etapa 4: definirea relației
 
 Discuția „ce suntem noi?” e mai ușoară când e scurtă și calmă. Ghidul nostru despre [situationship](/blog/situationship/) are mai mult ajutor dacă asta se tărăgănează de luni de zile.
@@ -108,7 +104,7 @@ Părerea mea: un "nu" spus cu blândețe e unul dintre cele mai generoase lucrur
 
 Dacă te sperie claritatea, poate e pentru că un „nu” pare dovada că nu meriți să fii iubit. Nu e. E doar o informație despre potrivire. Dacă incertitudinea îți pune mintea pe turații maxime, ghidurile noastre despre [anxietatea în relație](/blog/relationship-anxiety/) și [cum să nu mai analizezi totul excesiv](/blog/how-to-stop-overthinking-in-a-relationship/) te pot ajuta. Și ajută să cunoști și tiparele opuse: cineva care îți dă exact atâta atenție cât să te țină agățat poate face [breadcrumbing](/blog/breadcrumbing/), iar cineva care se grăbește intens poate face [love bombing](/blog/love-bombing/).
 
-Te blochezi la formulare? Message check îți arată cum va fi probabil perceput un mesaj și îți sugerează o variantă mai calmă dacă sună disperat sau dur.
+Te blochezi la formulare?
 
 ## Răspunsuri rapide
 

@@ -84,10 +84,6 @@ Käytännöllinen tapa aloittaa:
 - **Ottakaa joka ilta kymmenen minuuttia aitoon juttelemiseen.** Ei logistiikasta. Siitä, miltä päivä oikeasti tuntui.
 - **Suunnitelkaa kerran viikossa jotain, millä ei ole mitään tekemistä ongelmien kanssa.** Kävely, ateria, elokuva. [Kysymyksemme treffi-iltaan](/blog/date-night-questions-for-couples/) voivat auttaa, että se tuntuu taas treffeiltä.
 
-:::tool practice
-Haluatko harjoitella vaikeaa keskustelua ennen kuin käyt sen?
-:::
-
 ## Askel 5: Kysykää, mitä kumpikin tarvitsee
 
 Kysymyksen "Mikä meissä on vialla?" sijaan kokeile kysymystä, joka katsoo eteenpäin. Vastaa sitten itse samaan kysymykseen. Silloin syyllistäminen muuttuu tiedoksi, ja tiedon kanssa on paljon helpompi työskennellä.
@@ -108,8 +104,6 @@ Näyttö on rohkaisevaa myös pareille, joilla on vakavia ongelmia. Andrew Chris
 Avun ei myöskään tarvitse tarkoittaa viikoittaista terapiaa. Satunnaistetussa tutkimuksessa, jossa oli 300 paria, Brian Doss kollegoineen testasi OurRelationship-ohjelmaa, muutaman tunnin itsenäisesti tehtävää verkko-ohjelmaa lyhyine valmentajapuheluineen. Jonotuslistalla oleviin pareihin verrattuna ohjelman tehneet kertoivat olevansa selvästi tyytyväisempiä suhteeseensa ja heillä oli vähemmän masennusoireita, ja suurin osa hyödyistä säilyi vielä vuoden päästä.
 
 Uudemmassa, Yunying Len johtamassa tutkimuksessa, jossa Doss oli mukana, samaa ohjelmaa testattiin vuonna 2023 740 pienituloisella parilla. Parit kohenivat selvästi jonotuslistaan verrattuna, oli heillä sitten ihmisvalmentaja tai lähinnä automaattinen tuki, ja hyödyt säilyivät noin neljän kuukauden seurannassa.
-
-RelationshipAI:n kaltainen tekoälyvalmentaja voi auttaa miettimään asioita Coach Chatissa ja harjoittelemaan vaikeita keskusteluja Partner Practicessa istuntojen välillä, mutta se ei korvaa ammattiapua.
 
 ## Entä jos vain toinen yrittää?
 

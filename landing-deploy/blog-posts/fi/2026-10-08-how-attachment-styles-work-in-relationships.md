@@ -205,7 +205,7 @@ Kokeile: "Haluan olla lähellä, ja samalla se pelottaa mua vähän. Voidaanko e
 
 Valitkaa rauhallinen hetki ja vastatkaa kumpikin kolmeen kysymykseen: Kun tunnen itseni etäiseksi, mitä yleensä teen? Mitä pelkään sillä hetkellä? Mikä auttaisi minua tuntemaan oloni turvalliseksi? Sopikaa sitten pieni rituaali seuraavaa kertaa varten, kun kierre alkaa, kuten koodisana, 20 minuutin tauko sovitulla paluuajalla tai käsi olkapäällä ennen keskustelun alkua.
 
-RelationshipAI on rakennettu näiden ajatusten ympärille, joten jos jäät jumiin siihen, mitä sanoa tietyssä tilanteessa, voit käydä sen läpi siellä tai harjoitella sitä Partner Practicessa. Älä vain pidä sitä diagnoosina. Se ei voi antaa sellaista, eikä testikään voi.
+Älä vain pidä sitä diagnoosina. Se ei voi antaa sellaista, eikä testikään voi.
 
 ## Nopeat vastaukset
 

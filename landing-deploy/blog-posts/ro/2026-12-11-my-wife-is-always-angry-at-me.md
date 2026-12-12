@@ -45,11 +45,7 @@ Asta nu înseamnă să cedezi mereu. Înseamnă că, atunci când ea aduce ceva 
 
 ## Ce să spui (și ce nu)
 
-Când primești furie în fiecare zi, e firesc să vrei s-o numești. Iată o variantă tipică, trecută prin propriul nostru instrument [Message check](/message-check/) ca să vedem cum ar ajunge la ea. Acesta e rezultatul real (instrumentul e în engleză):
-
-![Un rezultat real Message check: mesajul "why are you always so angry at me? i literally can't do anything right in your eyes" e marcat "could go wrong", cu o variantă mai calmă și una mai directă](/img/blog/2026-12-11-my-wife-is-always-angry-at-me-shot.jpg "Un rezultat real Message check pentru un mesaj frustrat către o parteneră supărată.")
-
-Mesajul spune "de ce ești mereu atât de supărată pe mine? literalmente nu fac nimic bine în ochii tăi". Uită-te la ce a semnalat. "Mereu" și "literalmente nu fac nimic bine" îți transformă sentimentul într-o acuzație, iar discuția devine o ceartă despre dacă e adevărat. Variantele rescrise păstrează partea sinceră, că te simți criticat, și o transformă într-o întrebare.
+Când primești furie în fiecare zi, e firesc să vrei s-o numești.
 
 Moduri mai bune de a începe, ideal față în față și nu în mijlocul unei certe:
 
@@ -58,10 +54,6 @@ Moduri mai bune de a începe, ideal față în față și nu în mijlocul unei c
 - "Știu că tac când ești supărată. E pentru că mă simt copleșit, nu pentru că nu-mi pasă. Putem încerca să vorbim când suntem amândoi mai calmi?"
 
 Apoi ascultă fără să te aperi, chiar dacă ceva ți se pare nedrept. Îți poți spune partea mai târziu. Dacă îți spune că nu e nimic, articolul nostru despre [ce faci când spune că e bine, dar nu e](/blog/my-girlfriend-says-shes-fine/) tratează exact acel moment.
-
-:::tool practice
-Nu știi cum o să reacționeze? Exersează mai întâi discuția
-:::
 
 ## Când nu e vorba de tine
 

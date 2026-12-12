@@ -44,11 +44,7 @@ Daarom gaan zoveel ruzies na een baby eigenlijk over iets anders. "Je hebt de fl
 
 ## Zeg wat je nodig hebt, niet wat er mis is
 
-Om drie uur 's nachts is het bericht dat eruit wil meestal sarcastisch. We haalden een typisch bericht door onze eigen tool [Message check](/message-check/) om te zien hoe het aan de andere kant overkomt. Dit is het echte resultaat (de tool is in het Engels):
-
-![Een echt resultaat van Message check: het bericht "must be nice to sleep through the night. i was up with her 4 times again" wordt gemarkeerd als "could go wrong", met een rustigere en een directere versie](/img/blog/2026-12-06-relationship-after-baby-shot.jpg "Een echt resultaat van Message check voor een moe bericht om drie uur 's nachts.")
-
-Het bericht zegt "moet fijn zijn om de hele nacht door te slapen, ik was er weer vier keer uit voor haar". Wat de tool opmerkte, is ook zonder de tool de moeite waard. "Moet fijn zijn" zegt dat je uitgeput en alleen bent, maar zegt het als een beschuldiging, dus je partner hoort een verwijt en gaat zich verdedigen. De directere versie ("Kun jij vannacht een keer gaan?") is minder bevredigend om te sturen, maar veel kansrijker om je te geven wat je echt nodig hebt: slaap.
+Om drie uur 's nachts is het bericht dat eruit wil meestal sarcastisch.
 
 Een paar zinnen die beter werken dan hints of sarcasme:
 

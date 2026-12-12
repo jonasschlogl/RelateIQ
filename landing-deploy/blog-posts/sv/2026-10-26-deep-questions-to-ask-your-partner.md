@@ -80,10 +80,6 @@ Passar för: en lugn helgmorgon, en årsdag, början på ett nytt år.
 29. Vad skulle få det här året att kännas meningsfullt för dig?
 30. Vad med oss vill du aldrig ta för givet?
 
-:::tool practice
-Nervös för de större frågorna? Öva först
-:::
-
 ## Så svarar du så att hen fortsätter prata
 
 Det är här de flesta djupa samtal vinns eller förloras. Utifrån vad forskning om lyhördhet tyder på hjälper människor att känna sig förstådda, accepterade och omhändertagna:

@@ -104,10 +104,6 @@ Det här är också motgiftet mot försvar, en annan av Gottmans "fyra ryttare".
 
 Till exempel: "Innan jag svarar, låt mig kolla att jag har förstått. Du kände att jag inte tog dina planer på allvar?"
 
-:::tool practice
-Vill du testa en mjuk inledning innan det riktiga samtalet?
-:::
-
 ## 6. Ta en paus när du blir översvämmad
 
 När hjärtat bultar och tankarna rusar är ett konstruktivt samtal nästan omöjligt. Gottman kallar det översvämning. I hans forskning steg pulsen hos översvämmade partner över 100 slag i minuten, ibland ända upp till 165. Då är kroppen i kamp-eller-flykt-läge och det blir väldigt svårt att lyssna.
@@ -159,7 +155,7 @@ Säg det enkelt: "Vänta, fick du det? Det är ju jättestort. Hur sa de det?"
 
 Försök inte med alla sju på en gång. Välj en, kanske den mjuka starten, och använd den i en vecka. Om du vill öva innan ett riktigt samtal kan det göra större skillnad än du tror att skriva ner vad du tänker säga, eller säga det högt först.
 
-Det är ärligt talat därför Coach Chat finns. Du klistrar in det arga första utkastet, får hjälp att göra det till en mjuk start och kan öva på det riktiga samtalet i Partner Practice innan du har det.
+Det är ärligt talat därför Coach Chat finns.
 
 Mitt eget val skulle vara vana 6, pausen med löftet att komma tillbaka. Den låter minst imponerande av de sju, men det är den som hindrar att ett dåligt gräl blir en dålig vecka.
 

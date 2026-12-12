@@ -108,7 +108,7 @@ Ibland är en falnande gnista ett symptom. Bitterhet efter bråk som aldrig lös
 
 Det är också okej att ett förhållande har lugnare perioder. Det viktiga är att ni märker det och hittar tillbaka till varandra när livet tillåter.
 
-Om det känns svårt att ta upp kan du med RelationshipAI:s Partner Practice öva samtalet med en AI som spelar din partner, och Coach Chat hjälper dig att reda ut vad du faktiskt vill be om. Det är inte terapi, men ett lugnt ställe att börja.
+Det är inte terapi, men ett lugnt ställe att börja.
 
 Min åsikt: ibland är en falnande gnista bara en trött period: ett nytt barn, ett tufft jobb, en flytt. Jag skulle vara snäll mot er själva innan ni bestämmer att det betyder något större.
 

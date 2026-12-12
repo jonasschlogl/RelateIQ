@@ -99,10 +99,6 @@ Jos sinulla on taipumusta parisuhdeahdistukseen, tavallinen kiireinen viikko voi
 
 Käyttäisin tähän vaiheeseen kunnolla aikaa. Kiireinen kuukausi ja hiipuva suhde voivat näyttää sisältä päin samalta, varsinkin jos olet jo valmiiksi huolissasi.
 
-:::tool practice
-Etkö tiedä, miten aloittaa tämä keskustelu? Harjoittele se ensin
-:::
-
 ## Mitä sanoa
 
 Aloita siitä, mitä huomaat ja miltä sinusta tuntuu, älä johtopäätöksestä.
@@ -125,8 +121,6 @@ Ja käänny kumppaniasi kohti, tarkoituksella, pienillä tavoilla: vastaa hänen
 ## Jos kyse todella on suhteesta
 
 Joskus rehellinen vastaus on, että kumppani on ajautunut kauemmas tai että hän on epävarma. Se sattuu, mutta se on tietoa, jonka kanssa voi työskennellä. Moni pari löytää tiensä takaisin molempien ponnistelulla, joskus pariterapeutin avulla. Jos kumppanisi sanoo, ettei tiedä, mitä tuntee, anna vähän aikaa, mutta älä rajattomasti. Oppaamme [tunnetasolla tavoittamattomista kumppaneista](/blog/emotionally-unavailable-partner/) ja siitä, [pitäisikö sinun erota](/blog/should-i-break-up-with-my-partner/), voivat auttaa päättämään, mitä tarvitset.
-
-Jos ensimmäinen keskustelu jännittää, voit suunnitella sen Coach Chatissa ja harjoitella sitä ensin Partner Practicessa.
 
 Minun näkemykseni: kysyminen "oletko vielä mukana tässä?" pelottaa, mutta kysymättä jättäminen on yleensä pahempaa. Kuukausien arvailu maksaa enemmän kuin yksi rehellinen keskustelu.
 

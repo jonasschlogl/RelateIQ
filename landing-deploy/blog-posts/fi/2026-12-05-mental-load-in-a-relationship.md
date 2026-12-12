@@ -104,10 +104,6 @@ Ja sille, joka ottaa vastuun: "Selvä, se on nyt minun. Jos teen sen eri tavalla
 
 Minun näkemykseni: tähän useimmat yritykset kaatuvat, eikä syy yleensä ole laiskuus. Vastuun siirtäminen tarkoittaa, että hyväksyy hetken aikaa eri tason. Jos ostokset tulevat ilman lempijogurttiasi, sano se kerran ja anna hänen jatkaa omistajana. Jos korjaat asian hiljaa itse, otit vastuun takaisin.
 
-:::tool practice
-Haluatko ottaa asian puheeksi ilman riitaa? Harjoittele ensin
-:::
-
 ## Näin otat asian puheeksi
 
 **Valitse rauhallinen hetki.** Ei heti unohtuneen ajan jälkeen, jolloin se kuulostaa rangaistukselta.

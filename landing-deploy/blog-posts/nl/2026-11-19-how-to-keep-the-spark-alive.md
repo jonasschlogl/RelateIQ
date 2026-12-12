@@ -108,7 +108,7 @@ Soms is een dovende vonk een symptoom. Wrok over ruzies die nooit worden opgelos
 
 Het is ook prima dat een relatie rustigere periodes heeft. Waar het om gaat, is dat je het merkt en weer naar elkaar toe komt als het leven dat toelaat.
 
-Vind je het lastig om het aan te kaarten? Met Partner Practice van RelationshipAI kun je het gesprek oefenen met een AI die je partner speelt, en Coach Chat helpt je uitzoeken wat je eigenlijk wilt vragen. Het is geen therapie, maar wel een rustige plek om te beginnen.
+Vind je het lastig om het aan te kaarten? Het is geen therapie, maar wel een rustige plek om te beginnen.
 
 Mijn mening: soms is een dovende vonk gewoon een vermoeide periode: een baby, een zware baan, een verhuizing. Ik zou mild zijn voor jezelf en elkaar voordat je besluit dat het iets groters betekent.
 

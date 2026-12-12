@@ -50,7 +50,7 @@
     if (!yes) { hp.style.height = ''; return; }
     hp.style.height = (tr.scrollWidth - innerWidth + innerHeight + 160) + 'px';
   }
-  function open() { if (opened) return; opened = true; for (var i = 0; i < 2; i++) { var f = deck.querySelector('.page[data-s="front"] .pg-next'); if (f) f.click(); } }
+  function open() { if (opened) return; opened = true; for (var i = 0; i < 1; i++) { var f = deck.querySelector('.page[data-s="front"] .pg-next'); if (f) f.click(); } }
   function mv() {
     if (!on()) return;
     var r = hp.getBoundingClientRect(), p = Math.min(1, Math.max(0, -r.top / (hp.offsetHeight - innerHeight)));

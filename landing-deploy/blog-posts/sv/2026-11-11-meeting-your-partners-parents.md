@@ -127,10 +127,6 @@ Tacka dem med namn och nämn en sak du uppskattade särskilt.
 
 Ett kort meddelande efteråt via din partner ("Tacka din mamma igen för middagen") blir en fin avslutning.
 
-:::tool practice
-Nervös för en viss fråga? Öva på ditt svar först
-:::
-
 ## Efteråt: genomgången
 
 Fråga din partner hur hen tycker att det gick, och lyssna på svaret utan att börja älta. Om det fanns spänningar, skilj på *stil* och *avvisande*. Vissa familjer är reserverade mot alla i början.

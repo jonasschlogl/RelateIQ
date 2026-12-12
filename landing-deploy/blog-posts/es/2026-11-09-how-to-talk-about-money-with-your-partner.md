@@ -83,10 +83,6 @@ Yo resistiría la tentación de saltarte la ronda 1. Hablar de cómo funcionaba 
 
 El estudio de Olson sugiere que unirlo todo puede ayudar a las parejas a sentirse más unidas, pero lo que más importa es que los dos estéis realmente de acuerdo, y que ninguno se quede sin acceso al dinero.
 
-:::tool practice
-¿Quieres practicar la conversación sobre dinero antes de tenerla?
-:::
-
 ## Qué decir en 4 situaciones difíciles
 
 ### 1. Tienes una deuda que tu pareja no conoce

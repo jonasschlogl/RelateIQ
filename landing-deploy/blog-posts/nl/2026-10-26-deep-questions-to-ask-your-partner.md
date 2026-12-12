@@ -80,10 +80,6 @@ Goed voor: een rustige weekendochtend, een jubileum, het begin van een nieuw jaa
 29. Wat zou dit jaar betekenisvol voor je maken?
 30. Wat aan ons wil je nooit als vanzelfsprekend beschouwen?
 
-:::tool practice
-Zenuwachtig voor de grotere vragen? Oefen eerst
-:::
-
 ## Hoe je reageert zodat je partner blijft praten
 
 Hier worden de meeste diepe gesprekken gewonnen of verloren. Op basis van wat onderzoek naar betrokken reageren suggereert dat mensen helpt zich begrepen, geaccepteerd en verzorgd te voelen:

@@ -74,10 +74,6 @@ In een studie onder datende stellen op afstand ontdekten Laura Stafford en Andy 
 
 Heb je een moeilijk gesprek bewaard voor "als we bij elkaar zijn", dan wordt het bezoek al gespannen voordat het begint. Bespreek de grote dingen via een call en gebruik bezoeken voor verbinding.
 
-:::tool check
-Weet je niet hoe een bericht overkomt op honderden kilometers afstand? Check het eerst
-:::
-
 ## Fase 3: als de afstand verdwijnt
 
 Dit is het deel dat de meeste gidsen overslaan, en volgens onderzoek doet het ertoe. In de studie van Stafford en Merolla waren stellen op afstand stabieler dan stellen die dichtbij woonden *zolang ze uit elkaar waren*, maar een flink aantal ging uit elkaar nadat ze op dezelfde plek waren gaan wonen. Langere pauzes tussen bezoeken en heel sterke idealisering tijdens de afstand voorspelden die instabiliteit.

@@ -111,10 +111,6 @@ Tässä lauseita hetkiin, joissa tämä yleensä menee pieleen. Muuta sanat sell
 
 Hyödyllisin on usein yksinkertaisin: nimeä se yksi asia ja lopeta sitten puhuminen. Pitkät selitykset antavat puolustautuvalle ihmiselle enemmän vastaan väitettävää.
 
-:::tool practice
-Jännittääkö, miten hän reagoi? Harjoittele ensin
-:::
-
 ## Miksi hän kääntää asian minua vastaan?
 
 "No entäs kun sinä..." on nimeltään vastasyytös, ja se on yksi yleisimmistä puolustautumisen muodoista. Hänen päässään hän ei vaihda aihetta. Hän tasapainottaa vaakaa, koska huolesi tuntui syytökseltä ja vastasyytös tuntuu reilulta.
@@ -183,7 +179,7 @@ Huomaa hetki, jolloin alat rakentaa puolustustasi, ja kokeile yhtä lausetta enn
 
 ## Oikeat sanat
 
-Jos aiot ottaa asian puheeksi viestillä, aja se ensin Message checkin läpi. Se näyttää, miten viestisi todennäköisesti ymmärretään, mikä on tärkeää sellaisen ihmisen kanssa, joka kuulee äänensävyn hyökkäyksenä.
+Se näyttää, miten viestisi todennäköisesti ymmärretään, mikä on tärkeää sellaisen ihmisen kanssa, joka kuulee äänensävyn hyökkäyksenä.
 
 ## Huomio turvallisuudesta
 

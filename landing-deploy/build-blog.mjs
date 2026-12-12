@@ -50,7 +50,7 @@ const CONFIG = {
   domain: "relationshipaiadvice.com",
   siteName: "RelationshipAI",
   umami: "62eda2bd-4092-439e-9668-755fa2ca5aea",
-  staticPages: ["", "partner-practice/", "coach-chat/", "message-check/", "other-tools/", "about/", "contact/", "pricing/", "faq/", "early-access/", "start/", "method/", "privacy/", "terms/", "blog/topic/attachment-styles/", "blog/topic/communication/", "blog/topic/conflict/", "blog/topic/repairing-a-relationship/", "blog/topic/overthinking/", "quiz/", "quiz/attachment-style/", "quiz/love-language/", "quiz/fight-style/", "quiz/overthinker/", "quiz/relationship-needs/", "quiz/comfort-style/", "quiz/apology-style/", "quiz/toxic-relationship/", "quiz/losing-interest/", "quiz/codependency/", "tools/", "tools/text-tone-checker/", "tools/apology-text-checker/", "tools/passive-aggressive-text-checker/"],
+  staticPages: ["", "coach-chat/", "about/", "contact/", "pricing/", "faq/", "early-access/", "start/", "method/", "privacy/", "terms/", "blog/topic/attachment-styles/", "blog/topic/communication/", "blog/topic/conflict/", "blog/topic/repairing-a-relationship/", "blog/topic/overthinking/", "quiz/", "quiz/attachment-style/", "quiz/love-language/", "quiz/fight-style/", "quiz/overthinker/", "quiz/relationship-needs/", "quiz/comfort-style/", "quiz/apology-style/", "quiz/toxic-relationship/", "quiz/losing-interest/", "quiz/codependency/"],
   cssVersion: "26",
   jsVersion: "21",
 };
@@ -78,7 +78,7 @@ const EN = {
   blogSub: "Practical guides on communication, conflict and connection, drawing on methods real therapists use.",
   blogEmpty: "New articles are on the way.",
   bannerH2: "Ready for a clearer head?",
-  bannerP: "Try Coach Chat, Partner Practice and Message check. Free to start, no card needed.",
+  bannerP: "Talk it through with Coach Chat, or sit down with your partner in Together. Free to start, no card needed.",
   readArticle: "Read article",
   minRead: "{n} min read",
   back: "← All articles",
@@ -86,7 +86,7 @@ const EN = {
   articleNote:
     "This article is general information for personal growth and not a substitute for professional advice. If you feel unsafe in your relationship, please contact a local support service or helpline.",
   ctaH2: "Want help applying this to your own relationship?",
-  ctaP: "Talk it through in Coach Chat, then rehearse the conversation in Partner Practice. Free to start, no card needed.",
+  ctaP: "Talk it through in Coach Chat, then have the real conversation with your partner in Together. Free to start, no card needed.",
   ctaIg: "Or get daily tips on",
   homeTag: "From the blog",
   homeH2: "Relationship advice, tips & guides",
@@ -123,23 +123,7 @@ const EN = {
 };
 const AUTHOR = "Jonáš Schlögl";
 // which tool the sidebar card promotes, per article (default: Coach Chat)
-const AD_BY_POST = {
-  "2026-11-26-silent-treatment-vs-needing-space": "practice",
-  "2026-10-08-how-to-apologize-to-your-partner": "check",
-  "2026-10-05-relationship-advice-communication-habits": "check",
-  "2026-10-03-relationship-problems-that-keep-coming-back": "practice",
-  "2026-10-04-how-to-fix-a-relationship": "practice",
-  "2026-11-09-breadcrumbing": "check",
-  "2026-11-09-clear-coding-dating": "check",
-  "2026-11-09-love-bombing": "check",
-  "2026-10-08-how-to-stop-overthinking-in-a-relationship": "check",
-  "2026-11-13-relationship-anxiety": "check",
-  "2026-11-09-how-to-talk-about-money-with-your-partner": "practice",
-  "2026-11-07-holidays-with-your-partners-family": "practice",
-  "2026-11-11-meeting-your-partners-parents": "practice",
-  "2026-10-26-how-to-rebuild-trust-after-a-fight": "practice",
-  "2026-11-11-emotionally-unavailable-partner": "practice",
-};
+const AD_BY_POST = {};
 const APP_SIGNUP = "https://app.relationshipaiadvice.com/register.html";
 
 // Texts used by landing.js (the waitlist dialog and the mobile helpers).
@@ -636,10 +620,6 @@ function blogIndexPage(ctx, all) {
 
 // ----- article enhancements: at-a-glance box, early tool card, FAQ accordion, callouts
 const TOOL = {
-  check: { k: "Message check", title: "Not sure how your text will land?", text: "Paste it in and see how it may read to them, plus a calmer version you can send.",
-    demo: '<div class="tc-b me">Fine. Do whatever you want.</div><div class="tc-tag">Likely to read as: cold</div><div class="tc-b ai">I\u2019m upset and need a bit of time. Can we talk tonight?</div>' },
-  practice: { k: "Partner Practice", title: "Rehearse this conversation first", text: "An AI plays your partner so you can try the words before the real talk. Then you get feedback.",
-    demo: '<div class="tc-b me">Can we talk about this weekend? I want us to plan it together.</div><div class="tc-b them">Sure. What\u2019s on your mind?</div><div class="tc-tag">Feedback: calm start, clear ask</div>' },
   coach: { k: "Coach Chat", title: "Talk it through with a coach", text: "Tell it what happened and get calm, concrete next steps. Private, any time, even at 2am.",
     demo: '<div class="tc-b me">We had the same fight again and I don\u2019t know what to say.</div><div class="tc-b ai">Let\u2019s slow it down. What did you most want them to hear?</div>' },
 };

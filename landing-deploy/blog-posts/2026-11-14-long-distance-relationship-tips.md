@@ -75,8 +75,8 @@ In a study of long-distance dating couples, Laura Stafford and Andy Merolla foun
 
 If you've been holding a difficult conversation for "when we're together", the visit becomes tense before it even starts. Deal with the main issues on calls, and use visits for connection.
 
-:::tool check
-Not sure how a text will land from miles away? Check it first
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## Phase 3: when you close the gap

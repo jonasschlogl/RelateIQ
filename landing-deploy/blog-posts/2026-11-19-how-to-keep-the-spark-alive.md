@@ -118,7 +118,7 @@ Sometimes a fading spark is a symptom. Resentment from fights that never get res
 
 It's also fine for a relationship to have quieter seasons. What matters is that you notice, and come back to each other when life allows.
 
-Bringing this up can feel awkward, especially the desire part. If you want to work out what you're actually asking for first, Coach Chat can help, and you can rehearse the conversation in Partner Practice.
+Bringing this up can feel awkward, especially the desire part. If you want to work out what you're actually asking for first, Coach Chat can help.
 
 My take: sometimes a fading spark is just a tired season, a new baby, a hard job, a move. I'd be gentle with yourselves before deciding it means something bigger.
 

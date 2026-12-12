@@ -204,7 +204,7 @@ Try: "I want to be close, and it also scares me a bit. Can we go slowly?"
 
 Pick a calm moment and each answer three questions: When I feel disconnected, what do I usually do? What am I afraid of in that moment? What would help me feel safe? Then agree on one small ritual for the next time the loop starts, like a code word, a 20-minute break with a set return time, or a hand on the shoulder before the talk begins.
 
-RelationshipAI is built around these ideas, so if you're stuck on what to say in one specific situation, you can work it through there or rehearse it in Partner Practice. Just don't treat it as a diagnosis. It can't give you one, and neither can a quiz.
+RelationshipAI is built around these ideas, so if you're stuck on what to say in one specific situation, you can work it through there. Just don't treat it as a diagnosis. It can't give you one, and neither can a quiz.
 
 ## Quick answers
 

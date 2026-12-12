@@ -91,10 +91,6 @@ Riidan jälkeen parit usein välttelevät toisiaan vähän, vaikka asia olisi jo
 >
 > *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
 
-:::tool practice
-Haluatko harjoitella sovittelukeskustelua ensin?
-:::
-
 ## Jos sinä olet se, joka loukkaantui
 
 Saat tarvita aikaa. Luottamus loukkaavan riidan jälkeen ei palaa siksi, että joku pyysi anteeksi kerran. Se palaa sitä mukaa, kun hänen käytöksensä vastaa hänen sanojaan. Kerro kumppanillesi, mikä auttaisi sinua.
@@ -111,7 +107,7 @@ Minun näkemykseni: riidan jälkeen luottamus palaa yleensä pienten ja tylsien 
 
 Jos luottamuksen rikkoi jokin suurempi, kuten pettäminen, valehtelu tai salaiset menot, prosessi on pidempi. Katso oppaamme [luottamuksen palauttamisesta pettämisen jälkeen](/blog/how-to-rebuild-trust-after-cheating/) ja [luottamusongelmista parisuhteessa](/blog/trust-issues-in-a-relationship/). Ja jos riitoihin liittyy uhkailua, pelottelua tai pelkoa, kyse ei ole viestintäongelmasta. Oppaamme [myrkyllisen parisuhteen merkeistä](/blog/signs-of-a-toxic-relationship/) voi auttaa.
 
-Joidenkin on helpompi harjoitella seuraavan aamun keskustelua etukäteen. Partner Practicessa voit tehdä sen tekoälyn esittäessä kumppaniasi niin monta kertaa kuin tarvitset.
+Joidenkin on helpompi harjoitella seuraavan aamun keskustelua etukäteen.
 
 ## Nopeat vastaukset
 

@@ -2,7 +2,6 @@
 title: "My boyfriend never plans dates: 7 real reasons, and what to say about each one"
 seo_title: "My Boyfriend Never Plans Dates: 7 Reasons + What to Say"
 date: 2026-12-01
-checker: tone
 description: "My boyfriend never plans dates, and I'm tired of always being the one. 7 real reasons it happens, what research says about date nights, and what to say."
 tags: my boyfriend never plans dates, planning dates in a relationship
 ---
@@ -113,8 +112,8 @@ A few simple systems work better than repeated reminders:
 - **Make a shared list.** Every time either of you thinks "we should try that," add it. Planning becomes picking.
 - **Keep it small.** A planned walk to a new coffee place counts. Lower the bar and it happens more often.
 
-:::tool practice
-Want to rehearse this conversation before you have it?
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 > **Example: the date jar**

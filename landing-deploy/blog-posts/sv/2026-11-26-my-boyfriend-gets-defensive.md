@@ -111,10 +111,6 @@ Här är repliker för de ögonblick där det brukar gå snett. Byt orden så at
 
 Den mest användbara är ofta den enklaste: nämn den enda saken och sluta sedan prata. Långa förklaringar ger en person som går i försvar mer att argumentera emot.
 
-:::tool practice
-Nervös för hur han ska reagera? Öva först
-:::
-
 ## Varför vänder han det mot mig?
 
 "Men när du..." kallas motklagomål, och det är ett av de vanligaste sätten att gå i försvar. I hans huvud byter han inte ämne. Han jämnar ut vågskålen, eftersom din invändning kändes som en anklagelse och en motanklagelse känns rättvis.
@@ -183,7 +179,7 @@ Lägg märke till ögonblicket när du börjar bygga upp ditt försvar och prova
 
 ## Hitta rätt ord
 
-Om du ska ta upp det i ett meddelande, kör det genom Message check först. Den visar hur meddelandet sannolikt uppfattas, vilket spelar stor roll med någon som hör tonen som en attack.
+Den visar hur meddelandet sannolikt uppfattas, vilket spelar stor roll med någon som hör tonen som en attack.
 
 ## En kommentar om säkerhet
 

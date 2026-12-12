@@ -65,10 +65,6 @@ De effecten waren bescheiden en de meeste reacties vrij mild. Maar het verklaart
 
 Die laatste stap is belangrijker dan hij lijkt. Als elke poging bekritiseerd wordt ("Dat is geen echt excuus"), leert hij dat proberen riskant is, en stopt hij ermee.
 
-:::tool practice
-Wil je dit gesprek oefenen voordat je het voert?
-:::
-
 Mijn mening: ik zou stoppen met wachten op het woord "sorry" en gaan luisteren of hij verantwoordelijkheid neemt. "Ik heb het verpest" of "Je hebt gelijk, dat had ik niet moeten zeggen" is een excuus, ook als het niet klinkt zoals het excuus in je hoofd. Wat je eigenlijk vraagt, is weten dat hij je ziet.
 
 > **Voorbeeld: het vergeten etentje**

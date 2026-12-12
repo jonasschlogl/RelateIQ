@@ -138,8 +138,6 @@ El apoyo funciona en las dos direcciones. Puedes ponerle a tu pareja mucho más 
 
 Si el estrés está provocando más discusiones, algunos [hábitos de comunicación](/blog/relationship-advice-communication-habits/) pueden evitar que las pequeñas peleas vayan a más. Si se dijo algo hiriente, nuestra guía sobre [cómo pedir perdón a tu pareja](/blog/how-to-apologize-to-your-partner/) te ayuda a repararlo.
 
-Si no sabes qué decir, puedes pensarlo en Coach Chat, o pasar un mensaje por Message check antes de enviarlo.
-
 ## Respuestas rápidas
 
 ### ¿Qué le digo a mi pareja cuando está estresada?

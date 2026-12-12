@@ -83,10 +83,6 @@ Varaudu siihen, että kumppanisi muuttuu vähän. Moni palaa kotona perherooliin
 
 **Kun tunteet tulvivat yli, lähde hetkeksi ulos.** Jos huomaat sydämesi hakkaavan ja kärsivällisyytesi loppuvan, pidä 20 minuutin tauko ennen kuin sanot mitään. Gottman Institute suosittelee tällaista taukoa, koska on hyvin vaikeaa kuunnella tai puhua rauhallisesti, kun keho on taistele tai pakene -tilassa.
 
-:::tool practice
-Jännittääkö jokin tietty keskustelu hänen perheensä kanssa? Harjoittele se ensin
-:::
-
 ## Jännittyneet hetket: mitä sanoa pöydässä
 
 **"Milloinkas te menette naimisiin?" / "Milloin lapsenlapset tulevat?"**

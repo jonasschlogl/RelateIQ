@@ -2,7 +2,6 @@
 title: "My girlfriend says she's fine but she's not: what's going on and what to say"
 seo_title: "My Girlfriend Says She's Fine But She's Not: What to Say"
 date: 2026-12-07
-checker: tone
 description: "Your girlfriend says she's fine but she's clearly not. Why people say \"I'm fine\", what research says about reading a partner, and what to say instead."
 tags: my girlfriend says she's fine but she's not, partner says I'm fine
 ---
@@ -37,11 +36,9 @@ My take: I find this freeing. You're not supposed to read her mind, and you prob
 
 ## What not to say
 
-When "I'm fine" lands, the first reaction is often frustration, especially if you feel blamed for something you can't name. We ran a typical frustrated reply through our own [Message check](/message-check/) tool to see how it reads from her side. This is the real result:
+When "I'm fine" lands, the first reaction is often frustration, especially if you feel blamed for something you can't name. A typical frustrated reply: "ok you obviously are not fine. if you're not going to tell me what i did i can't fix it".
 
-![A real Message check result: the text "ok you obviously are not fine. if you're not going to tell me what i did i can't fix it" is flagged as could go wrong, with a calmer and a more direct rewrite](/img/blog/2026-12-07-my-girlfriend-says-shes-fine-shot.jpg "A real result from Message check for a frustrated reply to “I’m fine”.")
-
-Look at what it caught. "You obviously are not fine" tells her that what she said doesn't count. "I can't fix it" makes her responsible for explaining before you'll engage. Both come from wanting to make things right, but they put pressure on her at exactly the moment she's least ready to talk.
+Look at what that does. "You obviously are not fine" tells her that what she said doesn't count. "I can't fix it" makes her responsible for explaining before you'll engage. Both come from wanting to make things right, but they put pressure on her at exactly the moment she's least ready to talk.
 
 Other lines that tend to backfire:
 
@@ -62,8 +59,8 @@ Timing matters as much as wording. Here's what tends to help at each stage.
 
 **If she still says it's nothing.** Believe her for now, and leave the door open. "Okay. I'm here if that changes." Then actually act normal and warm. Not cold, not overly careful.
 
-:::tool practice
-Not sure how she'll react? Practice the conversation first
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## Give space without disappearing

@@ -83,10 +83,6 @@ Ik zou de neiging weerstaan om ronde 1 over te slaan. Praten over hoe geld in ju
 
 De studie van Olson suggereert dat alles samenvoegen stellen kan helpen zich meer verbonden te voelen, maar het belangrijkste is dat jullie het er allebei echt mee eens zijn en dat niemand zonder toegang tot geld komt te zitten.
 
-:::tool practice
-Wil je het geldgesprek oefenen voordat je het voert?
-:::
-
 ## Wat je zegt in 4 lastige situaties
 
 ### 1. Je hebt een schuld waar je partner niets van weet

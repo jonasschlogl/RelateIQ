@@ -120,8 +120,6 @@ Ole kärsivällinen tunteen kanssa ja jämäkkä käytöksen suhteen. Voit rauho
 
 Yksi tapa sanoa se: "Ymmärrän, että olet huolissasi, ja haluan auttaa. En kuitenkaan hyväksy, että käyt puhelimeni läpi. Voidaanko puhua siitä, mikä oikeasti auttaisi sinua tuntemaan olosi turvallisemmaksi?"
 
-Jos haluat harjoitella keskustelua ensin, Partner Practicessa voit tehdä sen yksityisesti tekoälyn esittäessä kumppaniasi.
-
 ## Nopeat vastaukset
 
 ### Onko vähäinen mustasukkaisuus parisuhteessa normaalia?

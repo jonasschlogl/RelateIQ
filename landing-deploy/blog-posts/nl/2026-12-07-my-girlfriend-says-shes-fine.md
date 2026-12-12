@@ -36,11 +36,7 @@ Mijn mening: ik vind dit bevrijdend. Je hoeft haar gedachten niet te lezen, en d
 
 ## Wat je beter niet zegt
 
-Als "het gaat prima" binnenkomt, is de eerste reactie vaak frustratie, zeker als je je beschuldigd voelt van iets wat je niet kunt benoemen. We haalden een typisch gefrustreerd antwoord door onze eigen tool [Message check](/message-check/) om te zien hoe het aan haar kant overkomt. Dit is het echte resultaat (de tool is in het Engels):
-
-![Een echt resultaat van Message check: het bericht "ok you obviously are not fine. if you're not going to tell me what i did i can't fix it" wordt gemarkeerd als "could go wrong", met een rustigere en een directere versie](/img/blog/2026-12-07-my-girlfriend-says-shes-fine-shot.jpg "Een echt resultaat van Message check voor een gefrustreerd antwoord op “het gaat prima”.")
-
-Het bericht zegt "oké, het gaat duidelijk niet prima. als je niet zegt wat ik heb gedaan, kan ik het niet oplossen". Kijk wat de tool opmerkte. "Het gaat duidelijk niet prima" zegt haar dat wat ze zei niet telt. "Ik kan het niet oplossen" maakt haar verantwoordelijk voor uitleg voordat jij iets doet. Allebei komen ze voort uit de wens om het goed te maken, maar ze zetten haar onder druk op het moment dat ze er het minst klaar voor is.
+Als "het gaat prima" binnenkomt, is de eerste reactie vaak frustratie, zeker als je je beschuldigd voelt van iets wat je niet kunt benoemen.
 
 Andere zinnen die vaak verkeerd vallen:
 
@@ -60,10 +56,6 @@ Timing is net zo belangrijk als woorden. Dit helpt meestal in elke fase.
 **Als ze zegt dat het iets is wat jij deed.** Luister tot het einde voordat je jouw kant uitlegt. "Dat snap ik. Ik had niet door dat het zo overkwam." Zat je fout, dan legt onze gids over [wat je zegt als je je partner hebt gekwetst](/blog/what-to-say-when-you-hurt-your-partners-feelings/) uit hoe een echte excuus eruitziet.
 
 **Als ze blijft zeggen dat het niets is.** Geloof haar voor nu en laat de deur open. "Oké. Ik ben er als dat verandert." En doe daarna echt normaal en warm. Niet koel, niet overdreven voorzichtig.
-
-:::tool practice
-Geen idee hoe ze reageert? Oefen het gesprek eerst
-:::
 
 ## Geef ruimte zonder te verdwijnen
 

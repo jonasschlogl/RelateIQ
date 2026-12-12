@@ -40,21 +40,13 @@ De flesta nämner kärlek och sällskap, och många nämner också pengar och be
 
 **Välj tillfället.** Inte mitt i ett bråk, inte direkt efter sex, inte på väg till hens föräldrar och helst inte i ett sms. En lugn kväll hemma eller en promenad fungerar bättre: någonstans där ni båda har tid att tänka högt.
 
-**Ställ en riktig fråga.** Det vanligaste misstaget är att antyda eller skämta, eftersom det känns tryggare. Men ett skämt tvingar den andra att gissa om du menar allvar, och en antydan får hen att känna sig testad. För att se hur det landar körde vi ett typiskt halvt skämtsamt sms genom vårt eget verktyg [Message check](/message-check/). Det här är det riktiga resultatet (verktyget är på engelska):
-
-![Ett riktigt resultat från Message check: sms:et "so are we ever going to move in together or are we just doing this forever lol" markeras som "could go wrong", med en lugnare och en mer direkt version](/img/blog/2026-12-03-how-to-ask-your-partner-to-move-in-together-shot.jpg "Ett riktigt resultat från Message check för ett halvt skämtsamt sms om att flytta ihop.")
-
-Poängen är inte verktyget. Det är vad det lade märke till: "are we just doing this forever" ("eller ska vi bara hålla på så här för alltid?") kan läsas som ett ultimatum, och "lol" gör en allvarlig fråga svårare att svara ärligt på. Båda omskrivningarna öppnar dörren i stället.
+**Ställ en riktig fråga.** Det vanligaste misstaget är att antyda eller skämta, eftersom det känns tryggare. Men ett skämt tvingar den andra att gissa om du menar allvar, och en antydan får hen att känna sig testad.
 
 **Säg varför, med en mening.** Till exempel: "Jag älskar att vakna bredvid dig och vill att det ska vara vårt vanliga, inte en övernattning." Eller: "Jag känner att vi är redo, och jag vill att vi väljer det tillsammans i stället för att bara glida in i det."
 
 **Fråga vad hen vill och lyssna.** "Vad tycker du?" eller "Är det något du ser för oss, och när?" Låt sedan hen prata. Den första reaktionen kan vara förvåning, glädje eller tvekan, och alla är bra startpunkter.
 
 **Be inte om ett svar direkt.** "Du behöver inte bestämma dig i kväll. Jag ville bara inte gå runt med det i huvudet" tar bort pressen och ger oftast ett ärligare ja eller nej.
-
-:::tool practice
-Nervös för hur du ska börja? Öva på samtalet först
-:::
 
 ## Det här bör ni prata igenom innan någon säger ja
 

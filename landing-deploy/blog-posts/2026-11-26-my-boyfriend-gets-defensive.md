@@ -3,7 +3,6 @@ title: "My boyfriend gets defensive when I bring something up: why it happens, a
 seo_title: "My Boyfriend Gets Defensive: Why, and What to Say Instead"
 date: 2026-11-26
 description: "My boyfriend gets defensive every time I bring something up. Why it happens, what research says about the first three minutes, and exact words to try tonight."
-checker: tone
 tags: my boyfriend gets defensive, defensive partner
 ---
 You pick a calm moment. You choose your words. You say something small, like "It bothered me that you were on your phone the whole dinner." And within ten seconds you're hearing about the time *you* were on your phone, how he can never do anything right, and why you always do this when he's tired.
@@ -112,8 +111,8 @@ Here are lines for the moments where this usually goes wrong. Change the words s
 
 The most useful one is often the simplest: name the one thing, then stop talking. Long explanations give a defensive person more to argue with.
 
-:::tool practice
-Nervous about how he'll react? Rehearse it first
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## Why does he flip it back on me?
@@ -184,7 +183,7 @@ Notice the moment you start building your case, and try one sentence before you 
 
 ## Getting the words right
 
-If you're going to bring it up over text, run it through Message check first. It shows how your message is likely to come across, which matters a lot with someone who reads tone as an attack.
+If you're going to bring it up over text, keep it short and start with how you feel, not with what he did. Someone who reads tone as an attack will hear a long message as a list of charges.
 
 ## A note on safety
 

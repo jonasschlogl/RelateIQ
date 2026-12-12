@@ -111,10 +111,6 @@ Hier zijn zinnen voor de momenten waarop het meestal misgaat. Verander de woorde
 
 De handigste is vaak de simpelste: benoem dat ene ding en stop dan met praten. Lange uitleg geeft iemand die defensief is meer om tegenin te gaan.
 
-:::tool practice
-Zenuwachtig voor hoe hij reageert? Oefen het eerst
-:::
-
 ## Waarom draait hij het om naar mij?
 
 "Ja, en toen jij..." heet een tegenklacht, en het is een van de meest voorkomende vormen van defensief reageren. In zijn hoofd verandert hij niet van onderwerp. Hij brengt de weegschaal in balans, omdat jouw zorg als een beschuldiging voelde en een tegenbeschuldiging eerlijk voelt.
@@ -183,7 +179,7 @@ Merk het moment op waarop je je verdediging begint op te bouwen, en probeer éé
 
 ## De juiste woorden vinden
 
-Als je het via een bericht gaat aankaarten, haal het dan eerst door Message check. Die laat zien hoe je bericht waarschijnlijk overkomt, wat veel uitmaakt bij iemand die toon als een aanval hoort.
+Die laat zien hoe je bericht waarschijnlijk overkomt, wat veel uitmaakt bij iemand die toon als een aanval hoort.
 
 ## Een opmerking over veiligheid
 

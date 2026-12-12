@@ -44,11 +44,7 @@ De aceea atâtea certuri de după un copil sunt de fapt despre altceva. "Iar ai 
 
 ## Spune ce îți trebuie, nu ce e greșit
 
-La 3 noaptea, mesajul care vrea să iasă e de obicei sarcastic. Am trecut unul tipic prin propriul nostru instrument [Message check](/message-check/) ca să vedem cum se citește din partea cealaltă. Acesta e rezultatul real (instrumentul e în engleză):
-
-![Un rezultat real Message check: mesajul "must be nice to sleep through the night. i was up with her 4 times again" e marcat "could go wrong", cu o variantă mai calmă și una mai directă](/img/blog/2026-12-06-relationship-after-baby-shot.jpg "Un rezultat real Message check pentru un mesaj obosit de la 3 noaptea.")
-
-Mesajul spune "trebuie să fie frumos să dormi toată noaptea, iar m-am trezit de 4 ori cu ea". Ce a observat instrumentul merită reținut și fără el. "Trebuie să fie frumos" spune că ești epuizată și singură, dar o spune ca pe o acuzație, așa că partenerul aude un reproș și se apără. Varianta mai directă ("Poți să te ocupi tu la noapte?") e mai puțin satisfăcătoare de trimis, dar are mult mai multe șanse să-ți aducă ce îți trebuie de fapt, adică somn.
+La 3 noaptea, mesajul care vrea să iasă e de obicei sarcastic.
 
 Câteva replici care funcționează mai bine decât aluziile sau sarcasmul:
 

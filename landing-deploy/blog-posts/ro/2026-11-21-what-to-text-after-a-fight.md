@@ -97,10 +97,6 @@ Pentru un ghid complet despre scuze care chiar ajung la celălalt, citește [cum
 > **De ce merge podul și nu eseul**
 > Un mesaj-pod face un singur lucru: îi spune partenerului că sunteți în continuare în aceeași echipă. Un eseu lung îi cere să-ți citească toată pledoaria, singur, fără un ton care s-o îndulcească, și să decidă cum răspunde. Cei mai mulți reacționează ca la un atac: apărându-se.
 
-:::tool check
-Ai scris deja ceva? Verifică înainte să apeși pe trimite
-:::
-
 ## Ce să nu trimiți după o ceartă
 
 - **„Trebuie să vorbim.”** Fără context, sună a avertisment de despărțire. Adaugă despre ce și când: „Vorbim diseară despre ce s-a întâmplat azi-dimineață?”
@@ -119,8 +115,6 @@ Ai scris deja ceva? Verifică înainte să apeși pe trimite
 Scopul fiecărui mesaj de pe listă e să vă aducă la o discuție adevărată, mai calmă decât cearta. Când ajungeți acolo, începe blând, vorbiți despre un singur lucru și ascultă până când partenerul se simte înțeles, înainte să-ți spui punctul de vedere. Ghidul nostru despre [obiceiurile de comunicare](/blog/relationship-advice-communication-habits/) îți arată cum, iar [cum refaci încrederea după o ceartă](/blog/how-to-rebuild-trust-after-a-fight/) te ghidează prin ziua următoare și săptămâna de după.
 
 Dacă ar fi să aleg un singur mesaj de pe listă, ar fi cel care propune un moment pentru discuție. Transformă o tăcere tensionată într-un plan și îi spune partenerului că relația nu e pusă sub semnul întrebării.
-
-Dacă ai scris și ai șters același mesaj de cinci ori, Message check îți poate arăta cum va fi probabil primit înainte să-l trimiți și îți poate sugera o variantă mai blândă dacă sună rece sau defensiv.
 
 Părerea mea: cel mai bun mesaj după o ceartă de multe ori doar pregătește discuția: "Putem vorbi diseară? Mi-e dor de tine." Nu rezolvă nimic și nici nu trebuie.
 

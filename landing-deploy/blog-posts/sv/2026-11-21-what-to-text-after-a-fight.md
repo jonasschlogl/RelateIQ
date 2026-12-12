@@ -97,10 +97,6 @@ En fullständig guide till ursäkter som når fram hittar du i [be om ursäkt ti
 > **Varför bron fungerar och uppsatsen inte gör det**
 > Ett brosms gör en enda sak: det säger till din partner att ni fortfarande är i samma lag. En lång uppsats ber hen läsa hela din argumentation, ensam, utan tonfall som mjukar upp den, och bestämma hur hen ska svara. De flesta reagerar som på en attack: genom att försvara sig.
 
-:::tool check
-Har du redan skrivit något? Kolla det innan du trycker på skicka
-:::
-
 ## Vad du inte ska skicka efter ett bråk
 
 - **"Vi måste prata."** Utan sammanhang låter det som en varning om uppbrott. Lägg till vad och när: "Kan vi prata i kväll om det i morse?"
@@ -119,8 +115,6 @@ Har du redan skrivit något? Kolla det innan du trycker på skicka
 Målet med varje sms på den här listan är att få er till ett riktigt samtal, lugnare än bråket. När ni är där, börja mjukt, prata om en sak i taget och lyssna tills din partner känner sig förstådd innan du lägger fram din sida. Vår guide om [kommunikationsvanor](/blog/relationship-advice-communication-habits/) visar hur, och [så bygger ni upp tilliten efter ett gräl](/blog/how-to-rebuild-trust-after-a-fight/) tar dig genom dagen efter och veckan som följer.
 
 Om jag fick välja ett sms från listan blir det det som föreslår en tid att prata. Det gör en spänd tystnad till en plan och säger till din partner att relationen inte är ifrågasatt.
-
-Om du har skrivit och raderat samma meddelande fem gånger kan Message check visa hur det troligen tas emot innan du trycker på skicka, och föreslå en mjukare version om det låter kallt eller defensivt.
 
 Min åsikt: det bästa sms:et efter ett bråk förbereder ofta bara samtalet: "Kan vi prata i kväll? Jag saknar dig." Det löser ingenting, och det behöver det inte heller.
 

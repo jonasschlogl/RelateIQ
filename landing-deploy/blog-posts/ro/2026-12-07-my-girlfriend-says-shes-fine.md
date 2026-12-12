@@ -36,11 +36,7 @@ Părerea mea: mie mi se pare eliberator. Nu se așteaptă de la tine să-i cite�
 
 ## Ce să nu spui
 
-Când vine "sunt bine", prima reacție e adesea frustrarea, mai ales dacă te simți acuzat de ceva ce nu poți numi. Am trecut un răspuns frustrat tipic prin propriul nostru instrument [Message check](/message-check/) ca să vedem cum se citește din partea ei. Acesta e rezultatul real (instrumentul e în engleză):
-
-![Un rezultat real Message check: mesajul "ok you obviously are not fine. if you're not going to tell me what i did i can't fix it" e marcat "could go wrong", cu o variantă mai calmă și una mai directă](/img/blog/2026-12-07-my-girlfriend-says-shes-fine-shot.jpg "Un rezultat real Message check pentru un răspuns frustrat la “sunt bine”.")
-
-Mesajul spune "ok, evident nu ești bine. dacă nu-mi spui ce am făcut, nu pot repara". Uită-te la ce a observat. "Evident nu ești bine" îi spune că ce a zis nu contează. "Nu pot repara" o face responsabilă să explice înainte ca tu să faci ceva. Ambele vin din dorința de a îndrepta lucrurile, dar o pun sub presiune exact când e cel mai puțin pregătită să vorbească.
+Când vine "sunt bine", prima reacție e adesea frustrarea, mai ales dacă te simți acuzat de ceva ce nu poți numi.
 
 Alte replici care de obicei ies prost:
 
@@ -60,10 +56,6 @@ Momentul contează la fel de mult ca vorbele. Iată ce ajută de obicei în fiec
 **Dacă îți spune că e ceva ce ai făcut.** Ascultă până la capăt înainte să-ți explici partea. "Are sens. Nu mi-am dat seama că s-a văzut așa." Dacă ai greșit, ghidul nostru despre [ce să spui când ți-ai rănit partenerul](/blog/what-to-say-when-you-hurt-your-partners-feelings/) explică cum arată o scuză adevărată.
 
 **Dacă tot spune că nu e nimic.** Crede-o deocamdată și lasă ușa deschisă. "Bine. Sunt aici dacă se schimbă ceva." Apoi chiar poartă-te normal și cald. Nici rece, nici exagerat de precaut.
-
-:::tool practice
-Nu știi cum o să reacționeze? Exersează mai întâi discuția
-:::
 
 ## Dă-i spațiu fără să dispari
 

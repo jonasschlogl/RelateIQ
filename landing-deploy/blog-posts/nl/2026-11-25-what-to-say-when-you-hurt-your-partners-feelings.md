@@ -123,10 +123,6 @@ Je mag nog steeds zeggen wat in de linkerkolom staat, of de eerlijke versie erva
 > **Wat de meeste adviezen missen**
 > Veel adviezen zeggen dat je bedoeling niet uitmaakt, alleen het effect. Dat zegt het onderzoek niet helemaal. Mensen nemen meer afstand als ze denken dat de kwetsuur opzettelijk was, dus je bedoeling doet er voor je partner echt toe. Het probleem is de timing. Begin je met je bedoeling, dan klinkt het als "je gevoelens kloppen niet". Begin je met begrip, dan wordt dezelfde uitleg goed nieuws: "Ik wilde je geen pijn doen, en het raakt me toch dat het gebeurde."
 
-:::tool practice
-Wil je oefenen wat je gaat zeggen voor het gesprek?
-:::
-
 ## Wat je beter niet zegt
 
 - **"Sorry dat je het zo voelt."** Het verontschuldigt zich voor de gevoelens van je partner, niet voor wat jij deed.
@@ -146,7 +142,7 @@ Eén kwetsuur is een gesprek. Steeds dezelfde kwetsuur is een patroon dat het wa
 
 Als ik maar één stap uit deze gids mocht houden, zou het stap 2 zijn. Terugzeggen wat je hoorde voelt bijna te simpel, maar het verandert de hele temperatuur van het gesprek.
 
-Weet je dat er een moeilijk gesprek aankomt? In Partner Practice kun je het oefenen met een AI die je partner speelt, zodat de rustige, niet-defensieve versie eruit komt als het ertoe doet.
+Weet je dat er een moeilijk gesprek aankomt?
 
 Mijn mening: als dezelfde opmerking de ander blijft kwetsen, is het excuus niet langer de oplossing. De gewoonte veranderen wel. Dat is het deel dat vertrouwen herstelt.
 

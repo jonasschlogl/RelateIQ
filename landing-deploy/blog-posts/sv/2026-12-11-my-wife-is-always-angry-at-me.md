@@ -45,11 +45,7 @@ I praktiken:
 
 ## Vad du kan säga (och inte säga)
 
-När du får ta emot ilska varje dag är det naturligt att vilja sätta ord på det. Här är en typisk version, körd genom vårt eget verktyg [Message check](/message-check/) för att se hur den skulle landa hos henne. Det här är det riktiga resultatet (verktyget är på engelska):
-
-![Ett riktigt resultat från Message check: meddelandet "why are you always so angry at me? i literally can't do anything right in your eyes" markeras som "could go wrong", med en lugnare och en mer direkt version](/img/blog/2026-12-11-my-wife-is-always-angry-at-me-shot.jpg "Ett riktigt resultat från Message check för ett frustrerat meddelande till en arg partner.")
-
-Meddelandet säger "varför är du alltid så arg på mig? jag kan bokstavligen inte göra något rätt i dina ögon". Titta på vad det flaggade. "Alltid" och "bokstavligen inte göra något rätt" gör din känsla till en anklagelse, och samtalet blir ett bråk om huruvida det stämmer. Omskrivningarna behåller den ärliga delen, att du känner dig kritiserad, och gör den till en fråga.
+När du får ta emot ilska varje dag är det naturligt att vilja sätta ord på det.
 
 Bättre sätt att börja, helst öga mot öga och inte mitt i ett bråk:
 
@@ -58,10 +54,6 @@ Bättre sätt att börja, helst öga mot öga och inte mitt i ett bråk:
 - "Jag vet att jag blir tyst när du är upprörd. Det är för att jag blir överväldigad, inte för att jag inte bryr mig. Kan vi prova att prata om det när vi båda är lugnare?"
 
 Lyssna sedan utan att försvara dig, även om något känns orättvist. Du kan ge din sida senare. Om hon säger att det inte är något handlar vår artikel om [vad du gör när hon säger att hon mår bra men inte gör det](/blog/my-girlfriend-says-shes-fine/) om just det läget.
-
-:::tool practice
-Osäker på hur hon reagerar? Öva på samtalet först
-:::
 
 ## När det inte handlar om dig
 

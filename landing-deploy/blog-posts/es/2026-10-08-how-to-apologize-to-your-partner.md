@@ -83,10 +83,6 @@ No necesitas los seis elementos cada vez. Esta es una estructura corta basada en
 > **Las cinco preguntas silenciosas**
 > Cada paso responde a una pregunta que tu pareja se hace en silencio. ¿Entiendes lo que hiciste? (concreto). ¿Vas a defenderlo? (sin condiciones). ¿Entiendes lo que me hizo? (impacto). ¿Volverá a pasar? (reparación). ¿Puedo seguir molesta? (espacio). Cuando las cinco preguntas tienen respuesta, queda mucho menos por lo que discutir.
 
-:::tool practice
-¿Quieres ensayar tu disculpa antes de decirla?
-:::
-
 ## Un ejemplo completo, de principio a fin
 
 Así se ve la estructura en una situación real, comparada con cómo suele ir.
@@ -183,7 +179,7 @@ Si lo mismo se repite una y otra vez, lo que falta no es la disculpa. Es un camb
 
 Ante faltas más graves, como mentir, ser infiel o romper una promesa importante, una buena conversación es el principio, no el final. La confianza se reconstruye con actos constantes a lo largo del tiempo. Nuestra guía sobre [cómo recuperar la confianza después de una pelea](/blog/how-to-rebuild-trust-after-a-fight/) explica ese proceso paso a paso.
 
-Si las disculpas no llevan a ninguna parte, o el patrón incluye faltas de respeto, un terapeuta de pareja puede ayudaros a ver qué pasa por debajo. Si quieres practicar qué decir antes de una conversación difícil, RelationshipAI es un coach de pareja con IA que te ayuda a poner en palabras tu disculpa y a ensayarla en Partner Practice. No es terapia, pero te puede ayudar a empezar.
+Si las disculpas no llevan a ninguna parte, o el patrón incluye faltas de respeto, un terapeuta de pareja puede ayudaros a ver qué pasa por debajo. No es terapia, pero te puede ayudar a empezar.
 
 Mi opinión: una disculpa que llega con el mismo comportamiento una semana después enseña poco a poco a tu pareja que el perdón no significa nada. Menos disculpas con un cambio real valen más que muchas sin él.
 

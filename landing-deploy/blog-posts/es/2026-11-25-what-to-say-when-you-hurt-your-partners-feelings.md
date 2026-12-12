@@ -123,10 +123,6 @@ Puedes seguir diciendo lo de la columna izquierda, o su versión sincera. Solo q
 > **Lo que la mayoría de los consejos no cuentan**
 > Muchos consejos dicen que la intención no importa, que solo importa el efecto. La investigación no dice exactamente eso. La gente se aleja más cuando cree que el daño fue deliberado, así que tu intención sí le importa a tu pareja. El problema es el momento. Si empiezas por la intención, suena a «tus sentimientos están mal». Si empiezas por la comprensión, la misma explicación se convierte en una buena noticia: «No quería hacerte daño, y aun así me importa haberlo hecho».
 
-:::tool practice
-¿Quieres practicar lo que vas a decir antes de la conversación?
-:::
-
 ## Qué no decir
 
 - **«Siento que te sientas así.»** Pide perdón por sus sentimientos, no por lo que hiciste.
@@ -145,8 +141,6 @@ Puedes seguir diciendo lo de la columna izquierda, o su versión sincera. Solo q
 Un daño es una conversación. El mismo daño una y otra vez es un patrón que conviene mirar juntos. Nuestra guía sobre [los problemas de pareja que se repiten](/blog/relationship-problems-that-keep-coming-back/) puede ayudaros a ver qué hay debajo, y la de [hábitos de comunicación](/blog/relationship-advice-communication-habits/) trata el lado del día a día.
 
 Si tuviera que quedarme con un solo paso de esta guía, sería el paso 2. Repetir lo que has oído parece casi demasiado simple, pero cambia toda la temperatura de la conversación.
-
-Cuando sabes que se acerca una conversación difícil, Partner Practice te permite ensayarla con una IA que hace de tu pareja, para que la versión tranquila y no defensiva sea la que salga cuando importa.
 
 Mi opinión: si el mismo comentario le sigue haciendo daño, la disculpa ya no es la solución. Cambiar el hábito, sí. Esa es la parte que reconstruye la confianza.
 

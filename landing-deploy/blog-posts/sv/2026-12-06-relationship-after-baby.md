@@ -44,11 +44,7 @@ Därför handlar så många bråk efter ett barn egentligen om något annat. "Du
 
 ## Säg vad du behöver, inte vad som är fel
 
-Klockan tre på natten är meddelandet som vill ut oftast sarkastiskt. Vi körde ett typiskt genom vårt eget verktyg [Message check](/message-check/) för att se hur det läses från andra sidan. Det här är det riktiga resultatet (verktyget är på engelska):
-
-![Ett riktigt resultat från Message check: meddelandet "must be nice to sleep through the night. i was up with her 4 times again" markeras som "could go wrong", med en lugnare och en mer direkt version](/img/blog/2026-12-06-relationship-after-baby-shot.jpg "Ett riktigt resultat från Message check för ett trött sms klockan tre på natten.")
-
-Meddelandet säger "måste vara skönt att sova hela natten, jag var uppe med henne fyra gånger igen". Det verktyget lade märke till är värt att notera även utan verktyget. "Måste vara skönt" säger att du är utmattad och ensam, men säger det som en anklagelse, så din partner hör en förebråelse och försvarar sig. Den mer direkta versionen ("Kan du ta en tur i natt?") är mindre tillfredsställande att skicka men mycket mer sannolik att ge dig det du faktiskt behöver, alltså sömn.
+Klockan tre på natten är meddelandet som vill ut oftast sarkastiskt.
 
 Några meningar som fungerar bättre än antydningar eller sarkasm:
 

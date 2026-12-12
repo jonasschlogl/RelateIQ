@@ -26,11 +26,7 @@ Det betyder inte att samkönade par aldrig kämpar: 20 % av paren i studien hade
 
 Hur ett bråk börjar formar hur det slutar. Hos de heterosexuella par som Gottman studerade blev en negativ början nästan alltid ännu mer negativ.
 
-En mjuk start är inte vag eller låtsastrevlig. Den sätter ord på problemet, säger hur du känner och ber om något, utan en anklagelse på köpet. Här är ett riktigt exempel. Vi körde en typisk hård öppning genom vårt eget verktyg [Message check](/message-check/) (verktyget är på engelska):
-
-![Ett riktigt resultat från Message check: meddelandet "we need to talk tonight. you always leave everything to me and i'm done pretending it's fine" markeras som "could go wrong", med en lugnare och en mer direkt version](/img/blog/2026-12-08-how-to-fight-fair-in-a-relationship-shot.jpg "Ett riktigt resultat från Message check för ett hårt sätt att börja ett samtal.")
-
-Meddelandet säger "vi måste prata i kväll. du lämnar alltid allt till mig och jag orkar inte låtsas att det är okej längre". Titta på vad det flaggade: "alltid" låter som en dom över hela relationen, och "jag orkar inte längre" kan uppfattas som ett hot innan samtalet ens har börjat. Båda omskrivningarna behåller frustrationen och önskemålet. De lämnar bara utrymme för den andra att svara utan att först behöva försvara sig.
+En mjuk start är inte vag eller låtsastrevlig. Den sätter ord på problemet, säger hur du känner och ber om något, utan en anklagelse på köpet.
 
 ## 2. En fråga i taget
 
@@ -65,10 +61,6 @@ Min åsikt: jag tror att det här är den mest underskattade regeln på listan. 
 Ibland blir ett bråk för hett för att vara till nytta. Hjärtat rusar, du upprepar dig och du lyssnar inte längre. Det är ett bra läge för en paus.
 
 Skillnaden mellan en paus och att gå därifrån är ett löfte om att komma tillbaka. "Jag är för uppe i varv för att prata bra nu. Kan vi ta tjugo minuter och fortsätta efter middagen?" är en paus. Att lämna rummet under tystnad är att dra sig undan, och studien från 2024 fann att det förutsade en större risk för uppbrott. Vår artikel om [tystnad som straff kontra att behöva utrymme](/blog/silent-treatment-vs-needing-space/) förklarar var gränsen går.
-
-:::tool practice
-Drar du dig för ett svårt samtal? Öva på det först
-:::
 
 ## 7. Försök lösa det, inte vinna
 

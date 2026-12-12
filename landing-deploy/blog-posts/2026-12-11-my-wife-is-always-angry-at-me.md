@@ -2,7 +2,6 @@
 title: "My wife is always angry at me: what's really going on and what to do"
 seo_title: "My Wife Is Always Angry at Me: What's Going On and What to Do"
 date: 2026-12-11
-checker: tone
 description: "If your wife is always angry at you, it's rarely about the dishes. What research says sits under the anger, why withdrawing makes it worse, and what to say instead."
 tags: my wife is always angry at me, wife always angry
 ---
@@ -46,11 +45,9 @@ In practice:
 
 ## What to say (and what not to)
 
-When you're on the receiving end of anger every day, it's natural to want to name it. Here's a typical version, run through our own [Message check](/message-check/) tool to see how it would land on her side. This is the real result:
+When you're on the receiving end of anger every day, it's natural to want to name it. Here's a typical version: "why are you always so angry at me? i literally can't do anything right in your eyes".
 
-![A real Message check result: the text "why are you always so angry at me? i literally can't do anything right in your eyes" is flagged as could go wrong, with a calmer and a more direct rewrite](/img/blog/2026-12-11-my-wife-is-always-angry-at-me-shot.jpg "A real result from Message check for a frustrated message to an angry partner.")
-
-What it flagged is worth noticing. "Always" and "literally can't do anything right" turn your feelings into an accusation, and the conversation becomes an argument about whether that's true. The rewrites keep the honest part, that you feel criticized, and turn it into a question.
+"Always" and "literally can't do anything right" turn your feelings into an accusation, and the conversation becomes an argument about whether that's true. A better version keeps the honest part, that you feel criticized, and turns it into a question.
 
 Better ways to start, ideally in person and not in the middle of a fight:
 
@@ -60,8 +57,8 @@ Better ways to start, ideally in person and not in the middle of a fight:
 
 Then listen without defending yourself, even if some of it feels unfair. You can give your side later. If she says it's nothing, our article on [what to do when she says she's fine but isn't](/blog/my-girlfriend-says-shes-fine/) covers that moment.
 
-:::tool practice
-Not sure how she'll react? Practice the conversation first
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## When it isn't about you

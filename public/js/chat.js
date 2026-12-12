@@ -159,7 +159,7 @@ document.addEventListener("DOMContentLoaded", async () => {
           if (!(conv && conv.therapistSummary)) {
             await new Promise((r) => setTimeout(r, 150));
             const go = await showAppConfirm(
-              "You've used your 1 free therapist summary export. Pro gives you unlimited exports, unlimited Practice and no daily message limit.",
+              "You've used your 1 free therapist summary export. Pro gives you unlimited exports and no daily message limit.",
               { confirmLabel: "Try Pro free", cancelLabel: "Not now" }
             );
             if (go) startCheckout("pro");
@@ -246,7 +246,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 async function renderFromUrl() {
   const params = new URLSearchParams(window.location.search);
   const requested = params.get("c");
-  if (params.get("mode") === "practice") {
+  if (false && params.get("mode") === "practice") { // Partner Practice was removed
     setActiveTab("practice");
     currentConversationId = null;
     currentConvCtx = { mode: "practice", partnerName: null };
@@ -2068,7 +2068,7 @@ function freeDailyLimitReached() {
 async function showDailyLimitUpgradeModal() {
   await new Promise((r) => setTimeout(r, 150));
   const go = await showAppConfirm(
-    "You've used your 8 free messages for today. They reset tomorrow, or Pro removes the daily limit (fair use applies) and gives you unlimited Practice, more partner profiles and unlimited attachments.",
+    "You've used your 8 free messages for today. They reset tomorrow, or Pro removes the daily limit (fair use applies) and gives you unlimited attachments and unlimited Together talks.",
     { confirmLabel: "Try Pro free", cancelLabel: "Maybe tomorrow" }
   );
   if (go) startCheckout("pro");
@@ -2283,65 +2283,19 @@ function buildCopyDraftRow(drafts) {
   return row;
 }
 
-// "Try this" card under a Coach reply (Playbook). One tap saves it as an
-// experiment; the Playbook page asks how it went later. "Not now" just hides
-// the card for this view — nothing is stored.
+// "Try this" card under a Coach reply: one small thing to try, nothing is stored.
 function buildTryCard(text, messageId) {
   const card = document.createElement("div");
   card.className = "try-card";
-  const bookIcon = '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>';
-  card.innerHTML = `<div class="try-card-label">${bookIcon} Try this</div><p class="try-card-text"></p><div class="try-card-actions"></div>`;
+  const icon = '<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>';
+  card.innerHTML = `<div class="try-card-label">${icon} Try this</div><p class="try-card-text"></p><div class="try-card-actions"></div>`;
   card.querySelector(".try-card-text").textContent = text;
-  const actions = card.querySelector(".try-card-actions");
-
-  const yes = document.createElement("button");
-  yes.type = "button";
-  yes.className = "btn btn-primary btn-sm";
-  yes.textContent = "I'll try it";
-  const no = document.createElement("button");
-  no.type = "button";
-  no.className = "btn btn-ghost btn-sm";
-  no.textContent = "Not now";
-  actions.append(yes, no);
-
-  no.addEventListener("click", () => card.remove());
-  yes.addEventListener("click", async () => {
-    yes.disabled = true;
-    card.querySelector(".try-card-err")?.remove();
-    try {
-      const res = await authFetch("/api/playbook", {
-        method: "POST",
-        body: JSON.stringify({ text, messageId, conversationId: currentConversationId }),
-      });
-      const data = await safeJson(res);
-      if (!res.ok) {
-        yes.disabled = false;
-        const err = document.createElement("div");
-        err.className = "try-card-err";
-        err.textContent = data.error || "Couldn't save that.";
-        if (data.upgrade) {
-          const a = document.createElement("a");
-          a.href = "#";
-          a.textContent = " Upgrade to Pro";
-          a.style.color = "var(--accent-1)";
-          a.addEventListener("click", (e) => {
-            e.preventDefault();
-            startCheckout("pro");
-          });
-          err.appendChild(a);
-        }
-        card.appendChild(err);
-        return;
-      }
-      actions.innerHTML = '<span class="try-card-saved">Saved to your Playbook. We\'ll ask how it went in a couple of days. <a href="playbook.html">Open Playbook</a></span>';
-    } catch (e) {
-      yes.disabled = false;
-      const err = document.createElement("div");
-      err.className = "try-card-err";
-      err.textContent = "Couldn't connect to the server.";
-      card.appendChild(err);
-    }
-  });
+  const ok = document.createElement("button");
+  ok.type = "button";
+  ok.className = "btn btn-ghost btn-sm";
+  ok.textContent = "Got it";
+  ok.addEventListener("click", () => card.remove());
+  card.querySelector(".try-card-actions").appendChild(ok);
   return card;
 }
 
@@ -2679,7 +2633,7 @@ function renderShareModalLink(share) {
   const url = `${window.location.origin}/partner-view.html?token=${share.token}`;
   body.innerHTML = `
     <h2>Link ready</h2>
-    <p class="text-muted">Anyone with this link can view this conversation. No account needed. Manage or revoke it anytime from <a href="share.html">Share with your partner</a>.</p>
+    <p class="text-muted">Anyone with this link can view this conversation. No account needed. Switch it off anytime under <a href="share.html">Me, Shared links</a>.</p>
     <div class="share-link-box">
       <span id="share-modal-link-text">${escapeHtml(url)}</span>
       <button class="btn btn-gradient btn-sm" id="share-modal-copy-btn" type="button">Copy link</button>

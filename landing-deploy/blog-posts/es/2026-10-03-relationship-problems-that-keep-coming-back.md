@@ -111,10 +111,6 @@ A menudo el círculo se alimenta solo. En un estudio de 2022 con 175 parejas, Io
 
 Mi opinión: cuando una pelea se repite palabra por palabra, yo dejaría de debatir el tema y haría otra pregunta: "¿De qué va esto realmente para ti?". La respuesta suele ser más pequeña y más suave que la discusión.
 
-:::tool practice
-¿Quieres ensayar esta conversación antes de tenerla?
-:::
-
 ## Cómo hablar de un problema que siempre vuelve
 
 Sea cual sea el tema, suelen ayudar los mismos cuatro pasos:
@@ -126,7 +122,7 @@ Sea cual sea el tema, suelen ayudar los mismos cuatro pasos:
 
 Con los problemas perpetuos, el objetivo no es ganar ni hacer que la diferencia desaparezca. Es poder hablar de ella con algo de comprensión y, si puede ser, con un poco de humor. Nuestra guía sobre [comunicación en pareja](/blog/relationship-advice-communication-habits/) explica cómo empezar estas conversaciones con suavidad.
 
-Decir la necesidad en voz alta es lo difícil. Si quieres un ensayo antes, puedes decírsela a Coach Chat, ver cómo suena y después ensayar la conversación de verdad en Partner Practice.
+Decir la necesidad en voz alta es lo difícil.
 
 ## Con qué quedarse
 

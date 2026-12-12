@@ -113,10 +113,6 @@ Kokeile: "Sinun ei tarvitse vastata nyt. Voitaisiinko puhua tästä huomenna ill
 
 Jos olet itse suhteissa ahdistuneempi, välttelevä kumppani voi herättää pelkosi voimakkaasti. Pidä kiinni ystävistäsi, harrastuksistasi ja tukiverkostostasi. Oppaamme [parisuhdeahdistuksesta](/blog/relationship-anxiety/) ja [tunnetasolla tavoittamattomista kumppaneista](/blog/emotionally-unavailable-partner/) voivat auttaa.
 
-:::tool practice
-Haluatko harjoitella läheisyyden pyytämistä painostamatta?
-:::
-
 ## Välttelevä ei tarkoita kylmää
 
 Monet artikkelit kuvaavat välttelevät ihmiset kylminä tai kyvyttöminä rakastamaan. Se on epäreilua ja yleensä väärin. Välttelevä kumppani voi olla syvästi lojaali, vakaa ja välittävä. Hän vain näyttää sen eri tavalla ja tarvitsee enemmän tilaa.

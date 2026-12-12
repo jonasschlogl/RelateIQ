@@ -104,10 +104,6 @@ Tämä on myös vastalääke puolustautumiselle, joka on yksi Gottmanin "neljäs
 
 Esimerkiksi: "Ennen kuin vastaan, tarkistan, ymmärsinkö oikein. Sinusta tuntui, etten ottanut suunnitelmiasi vakavasti?"
 
-:::tool practice
-Haluatko kokeilla pehmeää aloitusta ennen varsinaista keskustelua?
-:::
-
 ## 6. Pidä tauko, kun tunteet tulvivat yli
 
 Kun sydän hakkaa ja ajatukset laukkaavat, rakentava keskustelu on lähes mahdoton. Gottman kutsuu tätä tunnetulvaksi. Hänen tutkimuksessaan tunnetulvan vallassa olevien kumppanien syke nousi yli 100 lyöntiin minuutissa, joskus jopa 165:een. Silloin keho on taistele tai pakene -tilassa, ja kuunteleminen muuttuu hyvin vaikeaksi.
@@ -159,7 +155,7 @@ Sano se yksinkertaisesti: "Hetkinen, saitko sen? Sehän on tosi iso juttu. Miten
 
 Älä yritä kaikkia seitsemää kerralla. Valitse yksi, ehkä pehmeä aloitus, ja käytä sitä viikon ajan. Jos haluat harjoitella ennen oikeaa keskustelua, sen kirjoittaminen ylös, mitä aiot sanoa, tai sen sanominen ensin ääneen voi tehdä isomman eron kuin odotat.
 
-Rehellisesti sanottuna juuri tätä varten Coach Chat on olemassa. Liität vihaisen ensimmäisen luonnoksen, saat apua sen muuttamiseen pehmeäksi aloitukseksi ja voit harjoitella varsinaista keskustelua Partner Practicessa ennen kuin käyt sen.
+Rehellisesti sanottuna juuri tätä varten Coach Chat on olemassa.
 
 Oma valintani olisi tapa 6, tauko ja lupaus palata. Se kuulostaa seitsemästä vähiten vaikuttavalta, mutta juuri se estää huonoa riitaa muuttumasta huonoksi viikoksi.
 

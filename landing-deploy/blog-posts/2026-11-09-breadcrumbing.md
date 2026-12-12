@@ -73,8 +73,8 @@ In the same 2023 study, the people who had been breadcrumbed described the pull 
 
 If you lean toward an anxious [attachment style](/blog/how-attachment-styles-work-in-relationships/), the pull can be even stronger, because the uncertainty itself feels like a reason to try harder. Noticing that is the first step to not acting on it automatically.
 
-:::tool check
-Drafting a message to them? Check it before you send
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## 6. "Should I ask them directly?"
@@ -107,7 +107,7 @@ It can leave a mark. In the 2023 study, all nine participants said they had trus
 
 What helps: talking it through with friends, noticing the difference between someone who is consistent and someone who is intense, and, if the worry spirals, our guide on [how to stop overthinking in a relationship](/blog/how-to-stop-overthinking-in-a-relationship/). It also helps to know the opposite pattern. Someone who is too much, too fast may be [love bombing](/blog/love-bombing/), and someone who is clear about what they want is doing what's called [clear coding](/blog/clear-coding-dating/).
 
-Writing that "are we doing this or not?" message is the hardest part. If you want a second opinion before you hit send, Message check shows how it's likely to land and whether it reads as needy or harsh.
+Writing that "are we doing this or not?" message is the hardest part.
 
 ## Quick answers
 

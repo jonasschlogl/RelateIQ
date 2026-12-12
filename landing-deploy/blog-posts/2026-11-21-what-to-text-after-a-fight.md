@@ -4,7 +4,6 @@ seo_title: "What to Text After a Fight: 20 Messages That Actually Help"
 date: 2026-11-24
 updated: 2026-11-26
 description: "What to text after a fight with your boyfriend, girlfriend or partner: 20 messages sorted by situation, when to send them, and what research says text can't do."
-checker: fight
 tags: what to text after a fight, text after an argument
 ---
 In a 2021 experiment, researchers asked 43 couples to work through a real disagreement, either face to face or by text. Both groups made about the same progress toward solving it. The difference was elsewhere: over text, couples showed fewer of the warm, positive moves that soften a fight, like humor and affection, the same moves that set calmer couples apart in research on [how to fight fair](/blog/how-to-fight-fair-in-a-relationship/).
@@ -99,8 +98,8 @@ For a full guide to apologies that land, see [how to apologize to your partner](
 > **Why the bridge works and the essay doesn't**
 > A bridge text does one job: it tells your partner that you're still on the same team. An essay asks them to read your whole case, alone, with no tone of voice to soften it, and decide how to respond. Most people respond to that the way they would to an attack: by defending themselves.
 
-:::tool check
-Written something already? Check it before you hit send
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## What not to send after a fight
@@ -121,8 +120,6 @@ Written something already? Check it before you hit send
 The goal of every text on this list is to get you into a real conversation, calmer than the fight. When you get there, start gently, talk about one thing, and listen until your partner feels understood before you make your case. Our guide to [communication habits](/blog/relationship-advice-communication-habits/) shows how, and [how to rebuild trust after a fight](/blog/how-to-rebuild-trust-after-a-fight/) walks you through the next day and the week after. If your partner tells you in person that something you said really hurt, our guide on [what to say when you hurt your partner's feelings](/blog/what-to-say-when-you-hurt-your-partners-feelings/) gives you the words for the first five minutes.
 
 If I had to pick one text from this list, it's the one that names a time to talk. It turns a tense silence into a plan, and it tells your partner the relationship isn't in question.
-
-If you've typed and deleted the same message five times, Message check can show you how it's likely to come across before you hit send, and suggest a gentler version if it reads as cold or defensive.
 
 My take: the best post-fight text often just sets up the talk: "Can we talk tonight? I miss you." It doesn't fix anything, and it doesn't need to.
 

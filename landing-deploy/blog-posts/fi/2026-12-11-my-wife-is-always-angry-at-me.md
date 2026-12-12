@@ -45,11 +45,7 @@ Käytännössä:
 
 ## Mitä sanoa (ja mitä ei)
 
-Kun saat vihaa osaksesi joka päivä, on luonnollista haluta sanoa se ääneen. Tässä tyypillinen versio, ajettuna oman [Message check](/message-check/) -työkalumme läpi, jotta näkee, miltä se tuntuisi hänen päässään. Tämä on oikea tulos (työkalu on englanniksi):
-
-![Oikea Message check -tulos: viesti "why are you always so angry at me? i literally can't do anything right in your eyes" merkitään "could go wrong", ja sille annetaan rauhallisempi ja suorempi versio](/img/blog/2026-12-11-my-wife-is-always-angry-at-me-shot.jpg "Oikea Message check -tulos turhautuneelle viestille vihaiselle kumppanille.")
-
-Viesti sanoo "miksi olet aina noin vihainen minulle? en kirjaimellisesti tee mitään oikein sinun silmissäsi". Katso, mitä työkalu merkitsi. "Aina" ja "en kirjaimellisesti tee mitään oikein" muuttavat tunteesi syytökseksi, ja keskustelusta tulee riita siitä, pitääkö se paikkansa. Uudelleenkirjoitukset säilyttävät rehellisen osan, että tunnet tulevasi arvostelluksi, ja muuttavat sen kysymykseksi.
+Kun saat vihaa osaksesi joka päivä, on luonnollista haluta sanoa se ääneen.
 
 Parempia tapoja aloittaa, mieluiten kasvotusten eikä keskellä riitaa:
 
@@ -58,10 +54,6 @@ Parempia tapoja aloittaa, mieluiten kasvotusten eikä keskellä riitaa:
 - "Tiedän, että hiljenen, kun olet harmissasi. Se johtuu siitä, että ylikuormitun, ei siitä, etten välittäisi. Voisimmeko puhua siitä, kun olemme molemmat rauhallisempia?"
 
 Kuuntele sitten puolustautumatta, vaikka jokin tuntuisi epäreilulta. Voit kertoa oman puolesi myöhemmin. Jos hän sanoo, ettei mitään ole, artikkelimme siitä, [mitä tehdä, kun hän sanoo kaiken olevan hyvin mutta ei ole](/blog/my-girlfriend-says-shes-fine/), käsittelee sitä hetkeä.
-
-:::tool practice
-Et tiedä, miten hän reagoi? Harjoittele keskustelu ensin
-:::
 
 ## Kun kyse ei ole sinusta
 

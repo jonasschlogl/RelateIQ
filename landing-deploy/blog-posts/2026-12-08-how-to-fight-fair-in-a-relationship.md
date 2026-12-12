@@ -2,7 +2,6 @@
 title: "How to fight fair in a relationship: 7 rules, with lessons from same-sex couples"
 seo_title: "How to Fight Fair in a Relationship: 7 Rules That Work"
 date: 2026-12-08
-checker: fight
 description: "How to fight fair in a relationship: 7 practical rules, what to say instead, and what a 12-year study of gay and lesbian couples teaches every couple about conflict."
 tags: how to fight fair in a relationship, fighting fair
 ---
@@ -27,11 +26,9 @@ That doesn't mean same-sex couples never struggle: 20% of the couples in the stu
 
 How a fight begins shapes how it ends. In the straight couples Gottman studied, a negative opening almost always got more negative from there.
 
-A soft start isn't vague or fake-nice. It names the problem, says how you feel and asks for something, without an accusation attached. Here's a real example. We ran a typical harsh opener through our own [Message check](/message-check/) tool:
+A soft start isn't vague or fake-nice. It names the problem, says how you feel and asks for something, without an accusation attached. Here's a typical harsh opener: "we need to talk tonight. you always leave everything to me and i'm done pretending it's fine".
 
-![A real Message check result: the text "we need to talk tonight. you always leave everything to me and i'm done pretending it's fine" is flagged as could go wrong, with a calmer and a more direct rewrite](/img/blog/2026-12-08-how-to-fight-fair-in-a-relationship-shot.jpg "A real result from Message check for a harsh way to start a conversation.")
-
-Notice what it flagged: "always" makes it sound like a verdict on the whole relationship, and "I'm done" can read as a threat before the conversation even starts. Both rewrites keep the frustration and the request. They just leave room for the other person to answer without defending themselves first.
+Notice what's wrong with it: "always" makes it sound like a verdict on the whole relationship, and "I'm done" can read as a threat before the conversation even starts. A softer version keeps the frustration and the request, and leaves room for the other person to answer without defending themselves first.
 
 ## 2. One issue at a time
 
@@ -67,8 +64,8 @@ Sometimes a fight gets too hot to be useful. Your heart is racing, you're repeat
 
 The difference between a break and walking out is a promise to come back. "I'm too wound up to talk well right now. Can we take twenty minutes and pick this up after dinner?" is a break. Leaving the room in silence is withdrawal, and the 2024 study found that withdrawal predicted a higher chance of breaking up. (It's also one of the most common reasons a husband feels that [his wife is always angry at him](/blog/my-wife-is-always-angry-at-me/).) Our article on [the silent treatment vs needing space](/blog/silent-treatment-vs-needing-space/) explains where the line is.
 
-:::tool practice
-Dreading a hard conversation? Practice it first
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## 7. Aim to solve it, not to win

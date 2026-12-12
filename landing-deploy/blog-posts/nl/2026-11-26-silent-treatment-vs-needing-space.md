@@ -109,10 +109,6 @@ Het verschil tussen ruimte en doodzwijgen is vaak één of twee zinnen. Zeg ze v
 > **Waarom het werkt**
 > Stilte zonder woorden laat je partner het gat zelf invullen, en een angstig hoofd vult het zelden vriendelijk in. Een terugkeermoment maakt van een dreiging zonder einde een korte wachttijd die je wel aankunt. Het Gottman Institute raadt ook aan om van tevoren een signaal af te spreken, omdat gewoon weglopen kan overkomen als een nog grotere afsluiting.
 
-:::tool practice
-Wil je oefenen om rustig te zeggen "ik heb even een pauze nodig"?
-:::
-
 ## Wat je zegt als jij degene bent die wordt doodgezwegen
 
 Je kunt niemand dwingen om te praten. Je kunt het wel makkelijk maken om terug te komen, en duidelijk zijn over wat jij nodig hebt.
@@ -146,7 +142,7 @@ Het onderzoek wijst een nuttigere kant op. De studies van Weinstein suggereren d
 
 Mijn mening: als je maar één ding verandert, voeg dan het terugkeermoment toe. "Om acht uur kom ik terug" kost een paar woorden, en het maakt van het meeste wat voelt als doodzwijgen gewone ruimte.
 
-Wil je hulp bij het vinden van die woorden op het moment zelf? Dan kun je de situatie beschrijven in Coach Chat en uitzoeken wat je echt nodig hebt voordat je het zegt. En voelt het gesprek "we moeten het hebben over hoe jij stil wordt" te groot, dan kun je het in Partner Practice eerst oefenen.
+Wil je hulp bij het vinden van die woorden op het moment zelf? Dan kun je de situatie beschrijven in Coach Chat en uitzoeken wat je echt nodig hebt voordat je het zegt.
 
 ## Snelle antwoorden
 

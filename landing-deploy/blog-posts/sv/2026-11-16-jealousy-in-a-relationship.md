@@ -120,8 +120,6 @@ Var tålmodig med känslan och bestämd när det gäller beteendet. Du kan lugna
 
 Ett sätt att säga det: "Jag förstår att du känner dig orolig, och jag vill hjälpa. Men jag är inte okej med att du går igenom min mobil. Kan vi prata om vad som faktiskt skulle få dig att känna dig tryggare?"
 
-Om du hellre vill öva på det samtalet först kan du göra det i Partner Practice, privat med en AI som spelar din partner.
-
 ## Snabba svar
 
 ### Är lite svartsjuka i förhållandet normalt?

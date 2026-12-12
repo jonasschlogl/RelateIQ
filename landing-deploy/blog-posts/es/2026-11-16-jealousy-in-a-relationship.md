@@ -120,8 +120,6 @@ Ten paciencia con el sentimiento y firmeza con el comportamiento. Puedes tranqui
 
 Una forma de decirlo: "Entiendo que te sientas preocupado y quiero ayudarte. Pero no me parece bien que me revises el móvil. ¿Podemos hablar de qué te ayudaría de verdad a sentirte más seguro?"
 
-Si prefieres practicar antes esa conversación, Partner Practice te permite hacerlo en privado con una IA que hace de tu pareja.
-
 ## Respuestas rápidas
 
 ### ¿Es normal tener algo de celos en la pareja?

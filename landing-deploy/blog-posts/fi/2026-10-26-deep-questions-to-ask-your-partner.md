@@ -80,10 +80,6 @@ Sopivat: rauhalliseen viikonloppuaamuun, vuosipäivään, uuden vuoden alkuun.
 29. Mikä tekisi tästä vuodesta sinulle merkityksellisen?
 30. Mitä meissä et halua koskaan pitää itsestäänselvyytenä?
 
-:::tool practice
-Jännittävätkö isommat kysymykset? Harjoittele ensin
-:::
-
 ## Miten vastata, jotta hän jatkaa puhumista
 
 Tässä useimmat syvälliset keskustelut voitetaan tai hävitään. Sen perusteella, mikä vastaanottavaisuutta koskevan tutkimuksen mukaan auttaa ihmisiä tuntemaan itsensä ymmärretyiksi, hyväksytyiksi ja välitetyiksi:

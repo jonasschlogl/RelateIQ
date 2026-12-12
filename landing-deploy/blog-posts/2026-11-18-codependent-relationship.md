@@ -94,8 +94,8 @@ You don't need to overhaul your relationship. Change here starts very small, bec
 
 My take: start smaller than you think. Saying "I'll let you handle that one" once this week does more than a big promise to change everything.
 
-:::tool practice
-Want to practise saying no kindly? Rehearse it first
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## Words for when it feels hard
@@ -111,8 +111,6 @@ Want to practise saying no kindly? Rehearse it first
 
 **When they push back:**
 "I know this is different from how I usually am. I'm not going anywhere. I'm just trying to show up as a whole person."
-
-If saying these out loud feels scary, you can rehearse them privately in Partner Practice as many times as you need.
 
 ## When it's not (only) about you
 

@@ -92,7 +92,7 @@ Det mest användbara testet är första raden. Säg "lite långsammare, tack" oc
 
 Om du är osäker på om du övertänker visar vår guide om [gröna flaggor i ett förhållande](/blog/green-flags-in-a-relationship/) hur stabilt, sunt intresse ser ut. Det motsatta mönstret, väldigt lite men precis tillräckligt, är [breadcrumbing](/blog/breadcrumbing/). Och någon som helt enkelt är tydlig med vad hen vill håller på med [clear coding](/blog/clear-coding-dating/).
 
-Att säga "låt oss ta det lugnare" till någon som öser uppmärksamhet över dig är svårt. Om det hjälper kan du öva på det privat i Partner Practice först.
+Att säga "låt oss ta det lugnare" till någon som öser uppmärksamhet över dig är svårt.
 
 Om du bara testar en sak, testa "nej". Säg nej till något litet och se vad som händer. Äkta intresse överlever ett nej. Love bombing gör det oftast inte.
 

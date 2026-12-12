@@ -72,10 +72,6 @@ I samma studie från 2023 beskrev de som blivit breadcrumbade dragningen tydligt
 
 Om du lutar åt en ängslig [anknytningsstil](/blog/how-attachment-styles-work-in-relationships/) kan dragningen bli ännu starkare, eftersom själva ovissheten känns som ett skäl att anstränga sig mer. Att märka det är första steget till att inte agera automatiskt.
 
-:::tool check
-Skriver du ett meddelande till hen? Kolla det innan du skickar
-:::
-
 ## 6. "Ska jag fråga rakt ut?"
 
 Ja, en gång, om du vill ha klarhet mer än du vill hålla hoppet vid liv. Håll det kort och gör det lätt för hen att svara.
@@ -106,7 +102,7 @@ Det kan sätta spår. I studien från 2023 sa alla nio deltagare att de hade til
 
 Det som hjälper: att prata igenom det med vänner, att märka skillnaden mellan någon som är stabil och någon som är intensiv, och om oron spinner iväg, vår guide om att [sluta övertänka i relationen](/blog/how-to-stop-overthinking-in-a-relationship/). Det hjälper också att känna till det motsatta mönstret. Någon som är för mycket, för snabbt kan ägna sig åt [love bombing](/blog/love-bombing/), och någon som är tydlig med vad hen vill gör det som kallas [clear coding](/blog/clear-coding-dating/).
 
-Att skriva det där "ska vi satsa på det här eller inte?"-meddelandet är det svåraste. Vill du ha en second opinion innan du trycker på skicka visar Message check hur det troligen tas emot och om det låter behövande eller hårt.
+Att skriva det där "ska vi satsa på det här eller inte?"-meddelandet är det svåraste.
 
 ## Snabba svar
 

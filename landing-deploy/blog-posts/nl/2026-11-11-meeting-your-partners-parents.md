@@ -127,10 +127,6 @@ Bedank hen bij naam en noem één ding dat je echt leuk vond.
 
 Een kort berichtje achteraf via je partner ("Bedank je moeder nog even voor het eten") is een mooie afsluiting.
 
-:::tool practice
-Zenuwachtig voor een bepaalde vraag? Oefen eerst je antwoord
-:::
-
 ## Achteraf: de nabespreking
 
 Vraag je partner hoe het volgens hem of haar ging, en luister naar het antwoord zonder te gaan malen. Was er spanning, maak dan onderscheid tussen *stijl* en *afwijzing*. Sommige families zijn in het begin tegen iedereen gereserveerd.

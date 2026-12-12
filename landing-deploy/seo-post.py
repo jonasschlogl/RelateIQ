@@ -32,8 +32,8 @@ def crumbs(items):
         {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(items)]}
 
 # ---------- 1) h1 on sub-pages (first h2 becomes h1) ----------
-H1_PAGES = ["about", "pricing", "faq", "contact", "partner-practice", "coach-chat", "message-check",
-            "other-tools", "privacy", "terms"]
+H1_PAGES = ["about", "pricing", "faq", "contact", "coach-chat",
+            "privacy", "terms"]
 
 def to_h1(s):
     if re.search(r"<h1[\s>]", s):
@@ -88,14 +88,14 @@ rw("method/index.html", lambda s: s if "mt-h1-keep" in s else s.replace("</head>
 def home_ld(s):
     s2 = re.sub(r'<script type="application/ld\+json">\{"@context":"https://schema.org","@graph":\[\{"@type":"Organization".*?</script>',
                 lambda m: ld({"@context": "https://schema.org", "@graph": [
-                    dict(ORG, foundingDate="2026", description="RelationshipAI is a private AI relationship coach: talk things through, check a message before you send it, and rehearse hard conversations.",
+                    dict(ORG, foundingDate="2026", description="RelationshipAI is a private AI relationship coach: talk things through with Coach, or have the hard talk with your partner in Together.",
                          founder={"@id": SITE + "/about/#founder"},
                          contactPoint={"@type": "ContactPoint", "contactType": "customer support", "email": "hello@relationshipaiadvice.com", "availableLanguage": ["en"]}),
                     FOUNDER,
                     {"@type": "WebSite", "@id": SITE + "/#website", "name": "RelationshipAI", "url": SITE + "/", "publisher": {"@id": SITE + "/#org"}, "inLanguage": "en"},
                     {"@type": "WebApplication", "name": "RelationshipAI", "url": SITE + "/", "applicationCategory": "LifestyleApplication",
                      "operatingSystem": "Web", "browserRequirements": "Requires JavaScript",
-                     "description": "AI relationship coach with Coach Chat, Message check and Partner Practice. Free plan available.",
+                     "description": "AI relationship coach with Coach and Together. Free plan available.",
                      "publisher": {"@id": SITE + "/#org"},
                      "offers": [{"@type": "Offer", "name": "Free", "price": "0", "priceCurrency": "EUR"}]}]}),
                 s, count=1, flags=re.S)
@@ -136,7 +136,7 @@ rw("contact/index.html", lambda s: add_ld(s, {"@context": "https://schema.org", 
     dict(ORG, contactPoint={"@type": "ContactPoint", "contactType": "customer support", "email": "hello@relationshipaiadvice.com"}),
     crumbs([("RelationshipAI", SITE + "/"), ("Contact", SITE + "/contact/")])]}))
 
-TOOLS = {"partner-practice": "Partner Practice", "coach-chat": "Coach Chat", "message-check": "Message check", "other-tools": "More tools"}
+TOOLS = {"coach-chat": "Coach Chat"}
 for slug, name in TOOLS.items():
     def f(s, slug=slug, name=name):
         t = re.search(r"<title>([^<]*)</title>", s).group(1).split(" | ")[0]

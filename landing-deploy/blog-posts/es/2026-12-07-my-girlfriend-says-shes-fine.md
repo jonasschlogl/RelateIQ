@@ -36,11 +36,7 @@ Mi opinión: esto me parece liberador. No se espera que le leas la mente, y prob
 
 ## Qué no decir
 
-Cuando llega el "estoy bien", la primera reacción suele ser frustración, sobre todo si te sientes culpado de algo que no sabes nombrar. Pasamos una respuesta frustrada típica por nuestra herramienta [Message check](/message-check/) para ver cómo se lee desde su lado. Este es el resultado real (la herramienta está en inglés):
-
-![Un resultado real de Message check: el mensaje "ok you obviously are not fine. if you're not going to tell me what i did i can't fix it" se marca como "could go wrong", con una versión más tranquila y otra más directa](/img/blog/2026-12-07-my-girlfriend-says-shes-fine-shot.jpg "Un resultado real de Message check para una respuesta frustrada a “estoy bien”.")
-
-El mensaje dice "vale, está claro que no estás bien. si no me dices qué hice no lo puedo arreglar". Fíjate en lo que detectó. "Está claro que no estás bien" le dice que lo que ella dijo no cuenta. "No lo puedo arreglar" la hace responsable de explicarse antes de que tú hagas nada. Las dos frases nacen de querer arreglar las cosas, pero la presionan justo cuando menos preparada está para hablar.
+Cuando llega el "estoy bien", la primera reacción suele ser frustración, sobre todo si te sientes culpado de algo que no sabes nombrar.
 
 Otras frases que suelen salir mal:
 
@@ -60,10 +56,6 @@ El momento importa tanto como las palabras. Esto suele ayudar en cada fase.
 **Si te dice que es algo que hiciste.** Escucha hasta el final antes de explicar tu versión. "Tiene sentido. No me di cuenta de que se veía así." Si te equivocaste, nuestra guía sobre [qué decir cuando hieres a tu pareja](/blog/what-to-say-when-you-hurt-your-partners-feelings/) explica cómo pedir perdón de verdad.
 
 **Si sigue diciendo que no es nada.** Créela por ahora y deja la puerta abierta. "Vale. Aquí estoy si eso cambia." Y luego compórtate de verdad con normalidad y cariño. Ni frío ni excesivamente cuidadoso.
-
-:::tool practice
-¿No sabes cómo reaccionará? Practica la conversación primero
-:::
 
 ## Dale espacio sin desaparecer
 

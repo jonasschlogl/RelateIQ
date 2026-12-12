@@ -111,10 +111,6 @@ Aquí tienes frases para los momentos en los que esto suele torcerse. Cambia las
 
 La más útil suele ser la más simple: nombra la única cosa y deja de hablar. Las explicaciones largas le dan a una persona a la defensiva más cosas con las que discutir.
 
-:::tool practice
-¿Te pone nerviosa cómo va a reaccionar? Ensáyalo antes
-:::
-
 ## ¿Por qué me da la vuelta a la tortilla?
 
 "Bueno, ¿y cuando tú...?" se llama contraqueja, y es una de las formas más comunes de ponerse a la defensiva. En su cabeza no está cambiando de tema. Está equilibrando la balanza, porque tu queja le sonó a acusación y una contraacusación le parece justa.
@@ -183,7 +179,7 @@ Fíjate en el momento en que empiezas a construir tu defensa y prueba una frase 
 
 ## Encontrar las palabras
 
-Si vas a sacar el tema por mensaje, pásalo antes por Message check. Te muestra cómo es probable que suene tu mensaje, algo que importa mucho con alguien que oye el tono como un ataque.
+Te muestra cómo es probable que suene tu mensaje, algo que importa mucho con alguien que oye el tono como un ataque.
 
 ## Una nota sobre seguridad
 

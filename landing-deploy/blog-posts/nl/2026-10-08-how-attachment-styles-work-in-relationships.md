@@ -205,7 +205,7 @@ Probeer: "Ik wil dichtbij zijn, en tegelijk maakt het me een beetje bang. Kunnen
 
 Kies een rustig moment en beantwoord elk drie vragen: Als ik me losgekoppeld voel, wat doe ik dan meestal? Waar ben ik op dat moment bang voor? Wat zou me helpen me veilig te voelen? Spreek daarna een klein ritueel af voor de volgende keer dat de cirkel begint, zoals een codewoord, een pauze van 20 minuten met een vaste terugkomtijd of een hand op de schouder voordat het gesprek begint.
 
-RelationshipAI is rond deze ideeën gebouwd, dus als je vastloopt op wat je in een specifieke situatie moet zeggen, kun je het daar uitwerken of oefenen in Partner Practice. Zie het alleen niet als een diagnose. Die kan het je niet geven, en een quiz ook niet.
+Zie het alleen niet als een diagnose. Die kan het je niet geven, en een quiz ook niet.
 
 ## Snelle antwoorden
 

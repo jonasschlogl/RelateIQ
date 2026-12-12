@@ -2,7 +2,6 @@
 title: "My boyfriend has trust issues from a previous relationship: how to help without losing yourself"
 seo_title: "My Boyfriend Has Trust Issues From a Previous Relationship"
 date: 2026-12-10
-checker: tone
 description: "Your boyfriend has trust issues from a previous relationship. Why his past shows up with you, what actually helps, what to say, and where reassurance should stop."
 tags: my boyfriend has trust issues from a previous relationship, trust issues from past relationship
 ---
@@ -40,11 +39,9 @@ My take: I think this is the most important line in the whole article. If you're
 
 ## What to say when you're tired of proving yourself
 
-At some point, almost everyone in your position sends something like this. We ran a typical version through our own [Message check](/message-check/) tool to see how it lands on his side. This is the real result:
+At some point, almost everyone in your position sends something like this: "i'm so tired of having to prove i'm not cheating. i'm not your ex".
 
-![A real Message check result: the text "i'm so tired of having to prove i'm not cheating. i'm not your ex" is flagged as could go wrong, with a calmer and a more direct rewrite](/img/blog/2026-12-10-my-boyfriend-has-trust-issues-from-a-previous-relationship-shot.jpg "A real result from Message check for a frustrated text about trust issues.")
-
-What it caught is worth noticing. "I'm not your ex" feels completely fair to say, but it drags his ex into the argument and can land as a jab at his pain. The rewrites keep your point, that you're exhausted and you want to stop being treated as guilty, without making the conversation about her.
+"I'm not your ex" feels completely fair to say, but it drags his ex into the argument and can land as a jab at his pain. A better version keeps your point, that you're exhausted and you want to stop being treated as guilty, without making the conversation about her.
 
 Better ways to say it, ideally in person:
 
@@ -54,8 +51,8 @@ Better ways to say it, ideally in person:
 
 That last question is the useful one. It moves the conversation from "prove it" to "what do you need", and it puts some of the work back on him.
 
-:::tool practice
-Want to say this without it turning into a fight? Practice the conversation first
+:::tool coach
+Not sure what to say? Talk it through first
 :::
 
 ## Reassurance vs. proving yourself: where to draw the line

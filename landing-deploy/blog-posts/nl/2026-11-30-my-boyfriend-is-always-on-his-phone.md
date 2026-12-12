@@ -67,10 +67,6 @@ Kies een rustig moment, niet midden in het scrollen en niet net nadat hij je gen
 
 Mijn mening: het nuttigste wat je kunt doen, is je verzoek kleiner maken dan je denkt dat het zou moeten zijn. "Geen telefoons bij het eten" werkt beter dan "zit minder op je telefoon", omdat hij daar echt in kan slagen, en slagen is wat gewoontes verandert.
 
-:::tool practice
-Wil je dit gesprek oefenen voordat je het voert?
-:::
-
 ## Een telefoonafspraak die niet als regels voelt
 
 Stellen die hier goed mee omgaan, verbieden telefoons meestal niet. Ze spreken een paar beschermde momenten af. Kies er één of twee, niet allemaal:

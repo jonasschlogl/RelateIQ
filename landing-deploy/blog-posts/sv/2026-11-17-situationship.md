@@ -77,10 +77,6 @@ Säg det enkelt: "Jag tycker om det här som det är, och jag letar inte efter n
 
 Och kom överens om grunderna, som om ni träffar andra och hur ni hanterar det om en av er börjar vilja ha mer. Stäm sedan av igen om ett par månader, för känslor förändras.
 
-:::tool practice
-Redo för "vad är vi"-samtalet? Öva på det först
-:::
-
 ## Väg 2: Definiera det
 
 Välj ett lugnt tillfälle, inte direkt efter en svartsjukespiral eller klockan ett på natten i ett sms. Håll det kort, säg vad du vill och ge hen utrymme att svara ärligt.
@@ -117,7 +113,7 @@ Något i stil med: "Jag tycker verkligen om att vara med dig, men jag letar inte
 
 Om osäkerheten får dig att hamna i spiraler kan vår guide om [relationsångest](/blog/relationship-anxiety/) hjälpa. Och om du är med någon som håller dig nära men aldrig släpper in dig, läs om [känslomässigt otillgängliga partner](/blog/emotionally-unavailable-partner/).
 
-"Vad är vi?"-meddelandet är det som folk skriver om tio gånger. Message check kan visa hur det troligen kommer att uppfattas, och i Partner Practice kan du öva på att säga det ansikte mot ansikte.
+"Vad är vi?"-meddelandet är det som folk skriver om tio gånger.
 
 ## Snabba svar
 

@@ -91,10 +91,6 @@ Na een ruzie ontlopen stellen elkaar vaak een beetje, ook als het is opgelost. D
 >
 > *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
 
-:::tool practice
-Wil je eerst het verzoeningsgesprek oefenen?
-:::
-
 ## Als jij degene bent die gekwetst is
 
 Je mag tijd nodig hebben. Vertrouwen na een kwetsende ruzie komt niet terug omdat iemand één keer sorry heeft gezegd. Het komt terug naarmate het gedrag klopt met de woorden. Vertel je partner wat jou zou helpen.
@@ -111,7 +107,7 @@ Mijn mening: vertrouwen na een ruzie komt meestal terug via klein, saai bewijs, 
 
 Is het vertrouwen beschadigd door iets groters, zoals vreemdgaan, liegen of stiekem geld uitgeven, dan duurt het proces langer. Zie onze gidsen over [vertrouwen herstellen na vreemdgaan](/blog/how-to-rebuild-trust-after-cheating/) en [vertrouwensproblemen in een relatie](/blog/trust-issues-in-a-relationship/). En als ruzies gepaard gaan met dreigementen, intimidatie of angst, is dat geen communicatieprobleem. Onze gids over [signalen van een toxische relatie](/blog/signs-of-a-toxic-relationship/) kan helpen.
 
-Sommige mensen vinden het makkelijker om het gesprek van de ochtend erna eerst te oefenen. In Partner Practice kan dat met een AI die je partner speelt, zo vaak als je nodig hebt.
+Sommige mensen vinden het makkelijker om het gesprek van de ochtend erna eerst te oefenen.
 
 ## Snelle antwoorden
 

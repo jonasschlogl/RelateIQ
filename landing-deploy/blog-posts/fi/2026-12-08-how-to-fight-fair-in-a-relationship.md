@@ -26,11 +26,7 @@ Se ei tarkoita, etteivät samaa sukupuolta olevat parit koskaan kamppailisi: 20 
 
 Se, miten riita alkaa, muovaa sen, miten se päättyy. Gottmanin tutkimissa heteropareissa negatiivinen alku muuttui lähes aina vielä negatiivisemmaksi.
 
-Lempeä aloitus ei ole epämääräinen eikä teennäisen kiltti. Se nimeää ongelman, kertoo miltä sinusta tuntuu ja pyytää jotain ilman siihen liitettyä syytöstä. Tässä on oikea esimerkki. Ajoimme tyypillisen tylyn avauksen oman [Message check](/message-check/) -työkalumme läpi (työkalu on englanniksi):
-
-![Oikea Message check -tulos: viesti "we need to talk tonight. you always leave everything to me and i'm done pretending it's fine" merkitään "could go wrong", ja sille annetaan rauhallisempi ja suorempi versio](/img/blog/2026-12-08-how-to-fight-fair-in-a-relationship-shot.jpg "Oikea Message check -tulos tylylle tavalle aloittaa keskustelu.")
-
-Viesti sanoo "meidän pitää puhua tänä iltana. jätät aina kaiken minulle enkä aio enää esittää, että kaikki on hyvin". Katso, mihin työkalu tarttui: "aina" kuulostaa tuomiolta koko suhteesta, ja "en aio enää" voi kuulostaa uhkaukselta jo ennen kuin keskustelu alkaa. Molemmat uudelleenkirjoitukset säilyttävät turhautumisen ja pyynnön. Ne vain jättävät toiselle tilaa vastata ilman, että hänen pitää ensin puolustautua.
+Lempeä aloitus ei ole epämääräinen eikä teennäisen kiltti. Se nimeää ongelman, kertoo miltä sinusta tuntuu ja pyytää jotain ilman siihen liitettyä syytöstä.
 
 ## 2. Yksi asia kerrallaan
 
@@ -65,10 +61,6 @@ Minun näkemykseni: tämä on mielestäni listan aliarvostetuin sääntö. Useim
 Joskus riita kuumenee liikaa ollakseen hyödyllinen. Sydän hakkaa, toistat itseäsi etkä enää kuuntele. Silloin on hyvä hetki tauolle.
 
 Tauon ja lähtemisen ero on lupaus palata. "Olen liian kierroksilla puhuakseni nyt hyvin. Pidetäänkö kahdenkymmenen minuutin tauko ja jatketaan päivällisen jälkeen?" on tauko. Huoneesta poistuminen hiljaa on vetäytymistä, ja vuoden 2024 tutkimuksen mukaan vetäytyminen ennusti suurempaa eron todennäköisyyttä. Artikkelimme [mykkäkoulusta ja tilan tarpeesta](/blog/silent-treatment-vs-needing-space/) kertoo, missä raja kulkee.
-
-:::tool practice
-Jännittääkö vaikea keskustelu? Harjoittele se ensin
-:::
 
 ## 7. Pyri ratkaisemaan, älä voittamaan
 

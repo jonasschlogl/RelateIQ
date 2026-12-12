@@ -44,11 +44,7 @@ Por eso tantas peleas después de un bebé son en realidad sobre otra cosa. "Otr
 
 ## Di lo que necesitas, no lo que está mal
 
-A las 3 de la madrugada, el mensaje que quiere salir suele ser sarcástico. Pasamos uno típico por nuestra herramienta [Message check](/message-check/) para ver cómo se lee desde el otro lado. Este es el resultado real (la herramienta está en inglés):
-
-![Un resultado real de Message check: el mensaje "must be nice to sleep through the night. i was up with her 4 times again" se marca como "could go wrong", con una versión más tranquila y otra más directa](/img/blog/2026-12-06-relationship-after-baby-shot.jpg "Un resultado real de Message check para un mensaje cansado a las 3 de la madrugada.")
-
-El mensaje dice "qué bien debe de estar dormir toda la noche, yo me levanté con ella 4 veces otra vez". Lo que la herramienta detectó merece atención incluso sin ella. "Qué bien debe de estar" dice que estás agotada y sola, pero lo dice como una acusación, así que tu pareja oye un reproche y se defiende. La versión más directa ("¿Puedes encargarte tú esta noche?") da menos gusto enviarla y tiene muchas más posibilidades de darte lo que de verdad necesitas, que es dormir.
+A las 3 de la madrugada, el mensaje que quiere salir suele ser sarcástico.
 
 Algunas frases que funcionan mejor que las indirectas o el sarcasmo:
 
