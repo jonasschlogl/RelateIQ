@@ -138,3 +138,9 @@ html.is-embed body.v2-coach .chat-disclaimer { margin-bottom: 12px; }
 
 /* the rehearsal is its own chat: no chat upload inside it */
 html.is-embed #readit-btn { display: none; }
+
+/* Desktop menu: "+ New chat" sits right under the logo, without the two quick-action icons (those stay in the phone drawer) */
+.v2-side > .new-row { margin: 0 0 18px; }
+.v2-side > .new-row .new-ico { display: none; }
+.v2-side > .new-row #new-chat-btn { height: 46px; font-size: 15px; }
+.v2-side .v2-brand { padding-bottom: 18px; }
