@@ -2902,9 +2902,11 @@ async function onChatFilesSelected(e) {
   }
   if (r.error) { showComposerError(r.error); return; }
   if (r.kind === "images") {
-    await handleFilesSelected({ target: { files: r.files, value: "" } });
-    if (!pendingAttachments.length) return;
-    await sendMessage({ message: "Here are screenshots of a conversation.", chatUpload: { source: "screenshots", count: r.files.length } });
+    // Screenshots of a conversation do not count as ordinary attachments: they go with the chat upload (up to 8 at once).
+    const shots = await ChatFile.shrinkAll(r.files);
+    if (!shots.length) { showComposerError("Those pictures couldn't be opened."); return; }
+    pendingAttachments = shots.map((a) => ({ ...a, localId: "local_" + Math.random().toString(36).slice(2) }));
+    await sendMessage({ message: "Here are screenshots of a conversation.", chatUpload: { source: "screenshots", count: shots.length } });
     return;
   }
   await sendMessage({

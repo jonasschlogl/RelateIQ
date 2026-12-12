@@ -1923,11 +1923,11 @@ function formatBytes(bytes) {
 // under public/uploads/<userId>/, and returns their saved metadata. Throws
 // a { status, message } object on any validation failure, which callers
 // turn straight into an HTTP error response.
-function saveIncomingAttachments(user, rawAttachments) {
+function saveIncomingAttachments(user, rawAttachments, opts = {}) {
   const incoming = Array.isArray(rawAttachments) ? rawAttachments : [];
   if (incoming.length === 0) return [];
 
-  const limit = MAX_FILES_PER_MESSAGE_BY_PLAN[user.plan] ?? MAX_FILES_PER_MESSAGE_BY_PLAN.free;
+  const limit = opts.maxFiles || (MAX_FILES_PER_MESSAGE_BY_PLAN[user.plan] ?? MAX_FILES_PER_MESSAGE_BY_PLAN.free);
   if (incoming.length > limit) {
     const upgradeHint = user.plan === "free" ? " Upgrade to Pro for unlimited attachments." : "";
     throw { status: 400, message: `You can attach up to ${limit} file${limit === 1 ? "" : "s"} per message.${upgradeHint}` };
@@ -5436,7 +5436,28 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
     if (truncated) conv.messages = conv.messages.slice(0, -2);
   }
 
-  if (hasAttachments && user.plan === "free") {
+  // Screenshots of a conversation uploaded to Coach (up to 8) count as a chat upload (the daily limit), not as ordinary attachments.
+  const screenshotUpload =
+    wantsChatUpload &&
+    hasAttachments &&
+    conv.mode !== "practice" &&
+    String(rawChatUpload.source) === "screenshots" &&
+    rawAttachments.length <= 8 &&
+    rawAttachments.every((a) => a && typeof a.dataUrl === "string" && /^data:image\/(png|jpe?g|webp);base64,/.test(a.dataUrl));
+  if (screenshotUpload) {
+    const usage = messageCheckUsage(user);
+    if (usage.used >= usage.limit) {
+      return res.status(403).json({
+        error:
+          user.plan === "free"
+            ? `You've used today's ${usage.limit} free chat uploads. They reset tomorrow, and Pro gives you more.`
+            : `You've used today's ${usage.limit} chat uploads. They reset tomorrow.`,
+        upgradeRequired: user.plan === "free",
+      });
+    }
+  }
+
+  if (hasAttachments && user.plan === "free" && !screenshotUpload) {
     const usedSoFar = user.lifetimeAttachmentCount || 0;
     if (usedSoFar + rawAttachments.length > FREE_LIFETIME_ATTACHMENT_LIMIT) {
       const remaining = Math.max(0, FREE_LIFETIME_ATTACHMENT_LIMIT - usedSoFar);
@@ -5452,12 +5473,12 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
 
   let savedAttachments;
   try {
-    savedAttachments = saveIncomingAttachments(user, rawAttachments);
+    savedAttachments = saveIncomingAttachments(user, rawAttachments, screenshotUpload ? { maxFiles: 8 } : undefined);
   } catch (err) {
     return res.status(err.status || 400).json({ error: err.message || "Couldn't process the attached file(s)." });
   }
 
-  if (hasAttachments && user.plan === "free") {
+  if (hasAttachments && user.plan === "free" && !screenshotUpload) {
     incrementUserColumn(user.id, "lifetimeAttachmentCount", savedAttachments.length);
   }
 
@@ -5513,8 +5534,10 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
       // Only a counter goes into the daily limit: never the messages themselves.
       saveDoc({ id: generateId("mchk"), userId: user.id, kind: "mcheck", key: generateId("mk"), title: "", data: { readit: true, source: src } });
       track("chat_upload", user.id);
-    } else if (src === "screenshots") {
+    } else if (src === "screenshots" && screenshotUpload) {
       chatUpload = { source: "screenshots", count: Math.max(0, Math.min(8, Math.floor(+rawChatUpload.count) || 0)) };
+      saveDoc({ id: generateId("mchk"), userId: user.id, kind: "mcheck", key: generateId("mk"), title: "", data: { readit: true, source: src } });
+      track("chat_upload", user.id);
     }
   }
 

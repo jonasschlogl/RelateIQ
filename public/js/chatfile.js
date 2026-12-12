@@ -73,5 +73,36 @@
     return { error: "Use screenshots (PNG, JPG, WebP) or an exported chat (.txt, .zip, .json)." };
   }
 
-  window.ChatFile = { read: read };
+  // Screenshots are shrunk in the browser (long side 1600 px, JPEG) so eight of them stay well under the size limit.
+  function shrink(file) {
+    return new Promise(function (resolve) {
+      var r = new FileReader();
+      r.onload = function () {
+        var img = new Image();
+        img.onload = function () {
+          var w = img.naturalWidth, h = img.naturalHeight, s = Math.min(1, 1600 / Math.max(w, h));
+          var cv = document.createElement("canvas");
+          cv.width = Math.round(w * s); cv.height = Math.round(h * s);
+          var ctx = cv.getContext("2d");
+          ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, cv.width, cv.height);
+          ctx.drawImage(img, 0, 0, cv.width, cv.height);
+          resolve(cv.toDataURL("image/jpeg", 0.85));
+        };
+        img.onerror = function () { resolve(null); };
+        img.src = r.result;
+      };
+      r.onerror = function () { resolve(null); };
+      r.readAsDataURL(file);
+    });
+  }
+  async function shrinkAll(files) {
+    var out = [];
+    for (var i = 0; i < files.length; i++) {
+      var d = await shrink(files[i]);
+      if (d) out.push({ name: "screenshot-" + (out.length + 1) + ".jpg", mimeType: "image/jpeg", dataUrl: d, size: Math.floor(d.length * 0.75), kind: "image" });
+    }
+    return out;
+  }
+
+  window.ChatFile = { read: read, shrinkAll: shrinkAll };
 })();
