@@ -246,7 +246,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 async function renderFromUrl() {
   const params = new URLSearchParams(window.location.search);
   const requested = params.get("c");
-  if (false && params.get("mode") === "practice") { // Partner Practice was removed
+  if (params.get("mode") === "practice") {
     setActiveTab("practice");
     currentConversationId = null;
     currentConvCtx = { mode: "practice", partnerName: null };
@@ -1206,7 +1206,10 @@ function renderEmptyState() {
   const chatDiv = document.getElementById("chat");
   // Coach Chat with no conversation yet: no welcome screen at all, just the message box.
   if (currentConvCtx.mode !== "practice") {
-    chatDiv.innerHTML = '<div id="empty-state" class="empty-chat empty-blank"></div>';
+    chatDiv.innerHTML = '<div id="empty-state" class="empty-chat empty-blank"><div class="eb-actions">' +
+      '<a class="eb-pill" href="chat.html?read=1" data-readit="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>Upload a whole chat</a>' +
+      '<a class="eb-pill" href="chat.html?mode=practice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>Rehearse a hard talk</a>' +
+      '</div></div>';
     const inp0 = document.getElementById("input");
     if (inp0 && window.matchMedia("(min-width: 761px)").matches) inp0.focus();
     return;

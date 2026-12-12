@@ -273,7 +273,7 @@ app.get(["/", "/index.html"], (req, res) => {
 const REMOVED_PAGES = {
   "message.html": "/chat.html?read=1",
   "try.html": "/chat.html?read=1",
-  "practice.html": "/chat.html",
+  "practice.html": "/chat.html?mode=practice",
   "prep.html": "/chat.html",
   "sos.html": "/chat.html?upset=1",
   "ask.html": "/dashboard.html",

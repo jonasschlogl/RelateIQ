@@ -833,3 +833,10 @@ body { overscroll-behavior-y: none; }
 }
 .lang-switch-sidebar .lang-list { bottom: calc(100% + 8px); }
 .empty-chat.empty-blank::before { display: none; }
+
+/* Empty Coach chat: two quick starts (upload a chat, rehearse a hard talk) */
+.empty-blank .eb-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; padding: 22px 0 8px; }
+.eb-pill { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border-radius: 999px; background: var(--butter); color: var(--cocoa); font: 600 14.5px/1 var(--font-body, "DM Sans", sans-serif); text-decoration: none; transition: transform .15s, box-shadow .15s; }
+.eb-pill:nth-child(2) { background: var(--pink); }
+.eb-pill:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.eb-pill svg { width: 17px; height: 17px; }
