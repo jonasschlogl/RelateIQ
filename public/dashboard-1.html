@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home · RelationshipAI</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-48.png?v=3" sizes="48x48" type="image/png" />
+  <link rel="icon" href="/favicon-32.png?v=3" sizes="32x32" type="image/png" />
+  <link rel="icon" href="/favicon-16.png?v=3" sizes="16x16" type="image/png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css?v=68" />
+  <link rel="stylesheet" href="css/app-theme.css?v=26" />
+  <link rel="stylesheet" href="css/app-nav.css?v=2" />
+  <link rel="stylesheet" href="css/v2.css?v=2" />
+  <link rel="stylesheet" href="css/home.css?v=6" />
+  <link rel="stylesheet" href="css/prep.css?v=1" />
+    <script src="js/i18n.js?v=1"></script>
+</head>
+<body>
+  <script src="js/app-nav.js?v=6"></script>
+
+
+  <main class="dashboard dash-simple v2-home">
+    <section class="vh-hero">
+      <p class="v2-kicker" id="vh-hello">Hello</p>
+      <h1 class="v2-h1" id="vh-title">Let's talk it <em>through</em>.</h1>
+      <p class="v2-small" id="hero-meta" style="margin-top:10px"></p>
+      <span id="hero-name" hidden>there</span>
+    </section>
+    <div class="vh-top">
+      <div class="v2-card co vh-today" id="vh-main">
+        <p class="v2-kicker">Together</p>
+        <h2 class="v2-h2">Talk with your <em>partner</em>, with a calm AI mediator.</h2>
+        <p class="v2-p">One of you speaks, the other listens and says it back. You decide together when it is over, and you leave with one small step.</p>
+        <a class="v2-btn" href="together.html?new=1">Start a talk <svg class="v2-ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+    <div class="vh-talks v2-hidden" id="vh-talks"></div>
+    <p class="vh-sub">Not ready to talk yet? Start here.</p>
+    <div class="vh-three vh-two">
+      <a class="v2-card b vh-big" href="chat.html?read=1"><span class="v2-kicker on-col">Read it for me</span><span class="vh-ic"><svg class="v2-ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.6"/><path d="M21 15l-5-5L5 21"/></svg></span><b>What did they mean?</b><small>Upload a chat and see what is really going on, and what to send.</small></a>
+      <a class="v2-card pe vh-big" href="chat.html?new=1"><span class="v2-kicker on-col">Coach</span><span class="vh-ic"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></span><b>Talk it through privately</b><small>Say what happened. Get calm, honest advice before you talk to your partner.</small></a>
+    </div>
+    <a class="vh-coach vh-upset" href="chat.html?upset=1"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg><span><b>I'm upset right now</b> - tell your coach what just happened</span><svg class="v2-ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <section class="dashboard-card" id="convos-card">
+      <div class="dashboard-card-header">
+        <h2>Recent conversations</h2>
+        <a href="chat.html?new=1" class="btn btn-primary btn-sm">+ New</a>
+      </div>
+      <div id="conversation-list" class="conversation-list"></div>
+    </section>
+    <section class="dashboard-card checkin-card" id="checkin-card" style="display:none;">
+      <div class="dashboard-card-header">
+        <h2>Daily check-in</h2>
+        <div style="display:flex; align-items:center; gap:10px;">
+          <span class="streak-badge" id="streak-badge" style="display:none;"></span>
+          <span class="section-tag" style="margin:0;">Optional</span>
+        </div>
+      </div>
+      <p class="text-muted" style="margin-bottom:0;">One rating and one question, to help you notice how the relationship is actually going. Completely optional, skip it anytime. Nothing depends on it.</p>
+      <div id="checkin-body"></div>
+    </section>
+    <details class="dash-settings" id="dash-settings">
+      <summary><span>Account &amp; settings</span><small>Plan, emails, notifications, your data</small></summary>
+      <div class="dash-settings-body">
+    <section class="dashboard-card profile-card has-peek">
+      <img class="peek peek-dash" src="img/peek-flame.svg" alt="" width="84" height="109" />
+      <h1 id="profile-name">…</h1>
+      <p class="text-muted" id="profile-email"></p>
+
+      <div class="profile-meta">
+        <div><span class="label">Plan</span><span id="profile-plan">…</span></div>
+        <div><span class="label">Member since</span><span id="profile-since">…</span></div>
+      </div>
+
+      <div class="usage-box" id="usage-box" style="display:none;">
+        <span class="label" id="usage-label">Today's AI messages (Free plan)</span>
+        <span id="usage-count">0 / 8</span>
+      </div>
+      <div class="usage-box" id="strong-usage-box" style="display:none;">
+        <span class="label" id="strong-usage-label">Advanced-model messages this month</span>
+        <span id="strong-usage-count">0 / 0</span>
+      </div>
+
+      <div class="billing-actions" id="billing-actions"></div>
+
+      <div class="email-prefs" id="email-prefs">
+        <span class="label">Email me</span>
+        <label class="email-pref-toggle">
+          <input type="checkbox" id="pref-checkin" checked />
+          Daily check-in reminders
+        </label>
+        <label class="email-pref-toggle">
+          <input type="checkbox" id="pref-digest" checked />
+          Weekly insights digest
+        </label>
+      </div>
+
+      <div class="email-prefs" id="push-prefs">
+        <span class="label">Browser notifications</span>
+        <button class="btn btn-ghost btn-sm" id="push-toggle-btn" type="button">Enable notifications</button>
+        <span class="text-muted" id="push-status" style="font-size:12.5px;"></span>
+      </div>
+    </section>
+    <section class="dashboard-card" id="memory-card" style="display:none;">
+      <div class="dashboard-card-header">
+        <h2>What RelationshipAI remembers</h2>
+      </div>
+      <p class="text-muted">Notes your coach keeps between conversations, so you don't have to explain everything again. They are private, only you can see them, and you can remove anything here.</p>
+      <div id="memory-body" class="memory-body"></div>
+    </section>
+    <section class="dashboard-card" id="invite-card">
+      <div class="dashboard-card-header">
+        <h2>Invite a friend or partner</h2>
+      </div>
+      <p class="text-muted">When someone you invite subscribes to a paid plan, you both get a month free.</p>
+      <div class="referral-box">
+        <span id="referral-link-text">Loading your invite link…</span>
+        <button class="btn btn-gradient btn-sm" id="copy-referral-btn" type="button">Copy link</button>
+      </div>
+      <p class="text-muted referral-stats" id="referral-stats" style="display:none;"></p>
+    </section>
+    <section class="dashboard-card" id="privacy-card">
+      <div class="dashboard-card-header">
+        <h2>Privacy &amp; your data</h2>
+      </div>
+      <p class="text-muted">Download everything RelationshipAI has stored about your account (your profile, partner profiles, and full conversation history) as a JSON file. See our <a href="privacy.html">privacy policy</a> for details on what's stored and why.</p>
+      <div class="referral-box">
+        <span>A complete copy of your account data</span>
+        <button class="btn btn-gradient btn-sm" id="export-data-btn" type="button">Download my data</button>
+      </div>
+    </section>
+    <section class="dashboard-card danger-zone" id="delete-card">
+      <div class="dashboard-card-header">
+        <h2>Delete account</h2>
+      </div>
+      <p class="text-muted">Permanently deletes your account, every conversation, partner profile, check-in, and shared link. This can't be undone. Download your data above first if you want to keep a copy.</p>
+      <button class="btn btn-danger btn-sm" id="delete-account-open-btn" type="button">Delete my account</button>
+
+      <div class="danger-zone-confirm" id="delete-account-confirm" style="display:none;">
+        <div class="form-error" id="delete-account-error" style="display:none;"></div>
+        <label for="delete-account-password">Enter your password to confirm (if you log in with an email code, type your email address)</label>
+        <input type="password" id="delete-account-password" autocomplete="off" />
+        <div class="danger-zone-actions">
+          <button class="btn btn-ghost btn-sm" id="delete-account-cancel-btn" type="button">Cancel</button>
+          <button class="btn btn-danger btn-sm" id="delete-account-confirm-btn" type="button">Yes, permanently delete my account</button>
+        </div>
+      </div>
+    </section>
+        <div class="dash-logout"><button class="btn btn-ghost" id="logout-btn" type="button">Log out</button></div>
+      </div>
+    </details>
+  </main>
+
+  <script src="js/shared.js?v=28"></script>
+  <script src="js/checkin.js?v=1"></script>
+  <script src="js/home.js?v=2"></script>
+  <script src="js/dashboard.js?v=26"></script>
+</body>
+</html>

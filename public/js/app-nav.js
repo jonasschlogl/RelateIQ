@@ -1,8 +1,9 @@
 // The app menu, one place for every page: a cocoa sidebar on desktop, a bottom tab
-// bar on phones. Same order as the landing cards: Read it, Coach, Together. The product is Together (a live talk for two); Coach and Read it are the
+// bar on phones. Order follows the landing: Coach (which also reads an uploaded chat), then Together. The product is Together (a live talk for two); Coach and Read it are the
 // two ways in when you are not ready to talk yet. Everything else lives under Me. Chat sets window.V2_TABS_ONLY = true because it has its own
 // sidebar with the conversation history.
 (function () {
+  if (window.V2_EMBED) return; // read.html?embed=1 runs inside Coach, without a menu
   var ICO = {
     home: '<path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/>',
     coach: '<path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>',
@@ -18,7 +19,6 @@
   };
   var ITEMS = [
     ["home", "dashboard.html", "Home"],
-    ["read", "read.html", "Read it"],
     ["coach", "chat.html", "Coach"],
     ["together", "together.html", "Together"],
     ["me", "me.html", "Me"]
@@ -27,7 +27,7 @@
     "dashboard.html": "home",
     "together.html": "together",
     "chat.html": "coach",
-    "read.html": "read", "message.html": "read",
+    "read.html": "coach", "message.html": "coach",
     "practice.html": "coach", "prep.html": "coach",
     "me.html": "me", "wrapped.html": "me", "program.html": "me", "playbook.html": "me", "insights.html": "me",
     "know.html": "me", "daily.html": "me", "ask.html": "me", "share.html": "me", "review.html": "me",
@@ -38,7 +38,7 @@
   var tabsOnly = !!window.V2_TABS_ONLY;
 
   // ---- bottom tab bar (phones) ----
-  var TAB_KEYS = ["home", "read", "coach", "together", "me"];
+  var TAB_KEYS = ["home", "coach", "together", "me"];
   var tabs = TAB_KEYS.map(function (k) {
     var it = ITEMS.filter(function (x) { return x[0] === k; })[0];
     var on = it[0] === current;
@@ -52,7 +52,7 @@
   // ---- desktop sidebar ----
   var links = ITEMS.map(function (it) {
     var on = it[0] === current;
-    var label = it[0] === "read" ? "Read it for me" : it[2];
+    var label = it[2];
     return '<a class="v2-si' + (on ? " on" : "") + '" href="' + it[1] + '"' + (on ? ' aria-current="page"' : "") + ">" + svg(it[0]) + label + "</a>";
   }).join("");
   var side =

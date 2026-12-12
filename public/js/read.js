@@ -29,7 +29,7 @@
       b.className = "v2-btn bt sm";
       b.style.marginTop = "10px";
       b.textContent = "See Pro";
-      b.addEventListener("click", function () { startCheckout("pro"); });
+      b.addEventListener("click", function () { if (window.V2_EMBED && window.parent !== window) window.parent.postMessage({ readit: "upgrade" }, location.origin); else startCheckout("pro"); });
       e.appendChild(document.createElement("br"));
       e.appendChild(b);
     }
@@ -71,6 +71,8 @@
     $("rd-again").addEventListener("click", reset);
     $("rd-new").addEventListener("click", reset);
     $("rd-copy").addEventListener("click", copyReply);
+    $("rd-coach").addEventListener("click", sendToCoach);
+    $("rd-coach2").addEventListener("click", function () { sendToCoach(true); });
     $("rd-edit").addEventListener("click", toggleEdit);
     $("rd-share-btn").addEventListener("click", shareCard);
   }
@@ -276,6 +278,20 @@
       show("rd-start");
       showError("Couldn't connect to the server. Please try again.");
     }
+  }
+
+  // Inside Coach: hand a short summary of the reading to the chat, which sends it as the next message.
+  function sendToCoach(withReply) {
+    if (!result || window.parent === window) return;
+    var other = lastStats && lastStats.otherName ? lastStats.otherName : "them";
+    var parts = ["I just ran my chat with " + other + " through Read it. Here is what it found."];
+    if (result.headline) parts.push(result.headline);
+    if (result.pattern) parts.push("The pattern: " + result.pattern + (result.patternWhy ? " (" + result.patternWhy + ")" : ""));
+    if (result.theyNeed) parts.push("What " + other + " likely needs: " + result.theyNeed);
+    if (result.yourPart) parts.push("My part: " + result.yourPart);
+    if (withReply === true) { try { var rep = currentReply(); if (rep) parts.push("The reply I am thinking of sending: \"" + rep + "\""); } catch (e) {} }
+    parts.push("What should I do next?");
+    window.parent.postMessage({ readit: "coach", text: parts.join("\n\n") }, location.origin);
   }
 
   function el(tag, cls, text) {

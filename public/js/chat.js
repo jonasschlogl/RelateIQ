@@ -176,6 +176,21 @@ document.addEventListener("DOMContentLoaded", async () => {
   document.getElementById("share-conversation-btn")?.addEventListener("click", openShareModal);
   document.getElementById("attach-btn")?.addEventListener("click", () => document.getElementById("file-input")?.click());
   document.getElementById("file-input")?.addEventListener("change", handleFilesSelected);
+  // Read it lives inside Coach: the upload opens in a sheet, and its result continues as a normal Coach message.
+  document.getElementById("readit-btn")?.addEventListener("click", openReadIt);
+  document.getElementById("readit-close")?.addEventListener("click", closeReadIt);
+  document.addEventListener("click", (e) => {
+    const t = e.target.closest && e.target.closest("[data-readit]");
+    if (t) { e.preventDefault(); openReadIt(); }
+  });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeReadIt(); });
+  window.addEventListener("message", onReadItMessage);
+  try {
+    if (new URLSearchParams(location.search).get("read") === "1") {
+      history.replaceState(null, "", location.pathname);
+      setTimeout(openReadIt, 250);
+    }
+  } catch (e) { /* ignore */ }
   wireVoiceInput(document.getElementById("mic-btn"), document.getElementById("input"));
 
   // Only the real mode tabs (Coach/Practice) switch mode in-page — the
@@ -1212,7 +1227,7 @@ function renderEmptyState() {
   ];
   const ICO = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
   const TOOLS = [
-    { href: "read.html", title: "Read a chat", sub: "Upload a screenshot and see what is really going on, and what to send.", ico: ICO('<path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/><path d="M8 9h8M8 13h5"/>') },
+    { href: "chat.html?read=1", readit: true, title: "Upload your whole chat", sub: "WhatsApp, Telegram, Instagram or screenshots. See what is really going on, and what to send.", ico: ICO('<path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/><path d="M8 9h8M8 13h5"/>') },
   ];
   const ctxGroupHtml = (g) =>
     `<div class="ctx-group"><span class="ctx-label">${escapeHtml(g.label)}</span><div class="ctx-chips">${g.opts
@@ -1223,8 +1238,8 @@ function renderEmptyState() {
          <div class="empty-starters">${STARTERS.map((t) => `<button type="button" class="pb-choice empty-starter" data-text="${escapeHtml(t)}">${escapeHtml(t)}</button>`).join("")}</div>
          <button type="button" class="ctx-toggle" id="ctx-toggle" aria-expanded="false">Add a little context <small>(optional, makes the answer more specific)</small></button>
          <div class="ctx-panel" id="ctx-panel" hidden>${CONTEXT_GROUPS.map(ctxGroupHtml).join("")}</div>
-         <p class="empty-start-label">Or start with a tool</p>
-         <div class="empty-tools">${TOOLS.map((t) => `<a class="empty-tool" href="${t.href}"><span class="empty-tool-ico">${t.ico}</span><strong>${escapeHtml(t.title)}</strong><span>${escapeHtml(t.sub)}</span></a>`).join("")}</div>
+         <p class="empty-start-label">Or show me the conversation</p>
+         <div class="empty-tools">${TOOLS.map((t) => `<a class="empty-tool" href="${t.href}"${t.readit ? ' data-readit="1"' : ""}><span class="empty-tool-ico">${t.ico}</span><strong>${escapeHtml(t.title)}</strong><span>${escapeHtml(t.sub)}</span></a>`).join("")}</div>
        </div>`
     : "";
   let firstName = "";
@@ -2878,6 +2893,37 @@ function typeText(element, text, speed = 12) {
     }
   }
   typing();
+}
+
+// ---- Read it, inside Coach --------------------------------------------------
+function openReadIt() {
+  const ov = document.getElementById("readit-overlay");
+  const fr = document.getElementById("readit-frame");
+  if (!ov || !fr) return;
+  if (!fr.getAttribute("src") || fr.getAttribute("src") === "about:blank") fr.setAttribute("src", "read.html?embed=1");
+  ov.hidden = false;
+  document.body.style.overflow = "hidden";
+}
+function closeReadIt() {
+  const ov = document.getElementById("readit-overlay");
+  if (!ov || ov.hidden) return;
+  ov.hidden = true;
+  document.body.style.overflow = "";
+  // Start fresh next time so an old reading is not left behind.
+  document.getElementById("readit-frame")?.setAttribute("src", "about:blank");
+}
+async function onReadItMessage(e) {
+  if (e.origin !== location.origin) return;
+  const d = e.data || {};
+  if (d.readit === "upgrade") { closeReadIt(); startCheckout("pro"); return; }
+  if (d.readit !== "coach" || typeof d.text !== "string" || !d.text.trim()) return;
+  closeReadIt();
+  if (currentMode === "practice") await startNewChat("coach");
+  const input = document.getElementById("input");
+  if (!input) return;
+  input.value = d.text.slice(0, 4000);
+  input.dispatchEvent(new Event("input", { bubbles: true }));
+  sendMessage();
 }
 
 async function sendMessage() {
