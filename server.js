@@ -931,15 +931,28 @@ function buildPlaybookContext(userId) {
 // as plain excerpts (no extra model call): the newest few in more detail,
 // older ones as their opening and the user's latest words. Practice
 // rehearsals are left out. Bounded so it stays cheap on every request.
-function buildPastChatsContext(db, userId, currentConvId) {
+// Which memory the AI may use in a chat: everything (default, null), none, or only the chats the person picked.
+function normalizeMemoryChoice(raw, db, userId) {
+  if (!raw || typeof raw !== "object") return null;
+  if (raw.mode === "none") return { mode: "none", chatIds: [] };
+  if (raw.mode === "selected") {
+    const ids = [...new Set((Array.isArray(raw.chatIds) ? raw.chatIds : []).map((x) => String(x)))].slice(0, 30);
+    const chatIds = ids.filter((id) => (db.conversations || []).some((c) => c.id === id && c.userId === userId && c.mode !== "practice"));
+    return { mode: "selected", chatIds };
+  }
+  return null;
+}
+
+function buildPastChatsContext(db, userId, currentConvId, onlyIds) {
   const clip = (t, n) => {
     const x = String(t || "").replace(/\s+/g, " ").trim();
     return x.length > n ? x.slice(0, n - 1) + "…" : x;
   };
   const convs = (db.conversations || [])
     .filter((c) => c.userId === userId && c.mode !== "practice" && c.id !== currentConvId && Array.isArray(c.messages) && c.messages.length > 0)
+    .filter((c) => !onlyIds || onlyIds.includes(c.id))
     .sort((a, b) => new Date(b.updatedAt || b.createdAt || 0) - new Date(a.updatedAt || a.createdAt || 0))
-    .slice(0, 15);
+    .slice(0, onlyIds ? 30 : 15);
   if (!convs.length) return "";
   const TOTAL = 18000;
   let out = "";
@@ -947,7 +960,7 @@ function buildPastChatsContext(db, userId, currentConvId) {
     const date = String(c.updatedAt || c.createdAt || "").slice(0, 10) || "undated";
     const head = `(${date}${c.title ? ", " + clip(c.title, 70) : ""}, ${c.messages.length} messages)`;
     let lines;
-    if (i < 3) {
+    if (i < (onlyIds ? 8 : 3)) {
       lines = c.messages.slice(-8).map((m) => `${m.role === "user" ? "User" : "Coach"}: ${clip(m.content, 300)}`);
     } else {
       const users = c.messages.filter((m) => m.role === "user");
@@ -1066,7 +1079,7 @@ function lifeProfileBlock(user) {
   return `\n\nWHAT THE USER CHOSE TO TELL US ABOUT THEMSELVES (optional, self-reported, possibly incomplete or out of date). ${L.join(" ")}\nUse this quietly so the advice fits their real situation. Anything they say in the conversation overrides it. Never recite this back as a list, never mention a quiz or a profile, and never assume traits from gender or age: use gender only for correct grammar in gendered languages and for relevance. If their partner's pronouns are not given above, still do not guess them.`;
 }
 
-function buildCoachSystemPrompt(user, partner, recentCheckinContext, playbookContext, pastChatsContext) {
+function buildCoachSystemPrompt(user, partner, recentCheckinContext, playbookContext, pastChatsContext, memoryOpts = {}) {
   const styleKey = user?.attachmentStyle;
   const style = styleKey ? ATTACHMENT_STYLES[styleKey] : null;
   const memory = (user?.relationshipMemory || "").trim();
@@ -1093,7 +1106,7 @@ function buildCoachSystemPrompt(user, partner, recentCheckinContext, playbookCon
 HARD LIMITS ON USING EARLIER CHATS. They are background, not today's facts. (1) Each new chat starts from what the user writes now. Do not assume that today's problem involves the same person, the same situation or the same events as an earlier chat, and never state something as fact about today that is only in an old excerpt. When you want to use an old detail, ask about it: "Last time you mentioned X, is that still the case?" (2) Never turn an unrelated question into a conversation about an old serious topic. If an earlier chat contained something serious such as violence, a threat or self-harm and today's message is about something else, answer today's question as a normal coach would, and at most add one short, gentle line asking how that earlier situation is now, only if it truly bears on today's topic. Do not treat the earlier excerpt as an ongoing emergency, do not stop coaching, and do not give safety advice that today's message does not call for. (3) Names, events and quotes from old excerpts may belong to other people or situations, so never mix them into today's advice unless the user connects them. (4) A single old mention is not a pattern. Name a pattern only when it clearly shows up more than once.`;
   }
 
-  const insightsContext = buildInsightsContext(user);
+  const insightsContext = memoryOpts.noInsights ? "" : buildInsightsContext(user);
   if (insightsContext) {
     prompt += `\n\nRecurring patterns RelationshipAI's Insights feature has already named for this user, from looking across several of their Coach Chat conversations (titled and more specific than the standing summary above, treat it as another angle on the same continuity, not a separate fact to bring up on its own):\n${insightsContext}`;
   }
@@ -1516,6 +1529,39 @@ function buildRelationshipMemoryDigest(conversations) {
 // itself) just leaves the partner's existing learned profile (or lack of
 // one) untouched rather than blocking the user from starting their practice
 // conversation.
+// For a rehearsal where the person picked which chats to use: works out how the partner comes across from those chats only.
+// Not saved on the partner; it is used for that one rehearsal. Fails open (null).
+async function inferPartnerProfileFromChats(partner, convs) {
+  try {
+    const totalUserMessages = convs.reduce((sum, c) => sum + (c.messages || []).filter((m) => m.role === "user").length, 0);
+    if (!convs.length || totalUserMessages < 1) return null;
+    const digest = buildPartnerLearningDigest(convs);
+    if (!digest) return null;
+    const userContent = `Target partner's name: ${partner.name}${partner.context ? ` (context: ${partner.context})` : ""}
+
+Past Coach Chat messages the user picked as relevant (the user's own words, most recent conversations first):
+"""
+${digest}
+"""`;
+    const completion = await openai.chat.completions.create({
+      model: STANDARD_MODEL,
+      messages: [
+        { role: "system", content: PARTNER_LEARN_SYSTEM_PROMPT },
+        { role: "user", content: userContent },
+      ],
+      temperature: 0.4,
+      response_format: { type: "json_object" },
+    });
+    const parsed = JSON.parse(completion.choices[0]?.message?.content || "{}");
+    const profile = String(parsed.profile || "").trim().slice(0, 800);
+    if (!profile) return null;
+    return { profile, voice: String(parsed.voice || "").trim().slice(0, 300) };
+  } catch (err) {
+    console.error("Partner profile from picked chats error:", err.message);
+    return null;
+  }
+}
+
 async function learnPartnerProfileIfStale(db, userId, partner) {
   // A profile built from the partner's own real, pasted-in messages (see
   // learnPartnerProfileFromRealMessages / POST /api/partners/:id/learn-from-messages)
@@ -2180,6 +2226,7 @@ function publicPartner(p) {
     learnedProfileConfidence: p.learnedProfileConfidence || null,
     learnedProfileUpdatedAt: p.learnedProfileUpdatedAt || null,
     learnedProfileSource: p.learnedProfileSource || null,
+    memory: p.memory || null,
     createdAt: p.createdAt,
   };
 }
@@ -4985,7 +5032,7 @@ app.get("/api/partners", authMiddleware, (req, res) => {
 
 app.post("/api/partners", authMiddleware, (req, res) => {
   try {
-    const { name, traits, context, attachmentStyle } = req.body || {};
+    const { name, traits, context, attachmentStyle, memory } = req.body || {};
     if (!name || !String(name).trim()) {
       return res.status(400).json({ error: "Give your partner profile a name." });
     }
@@ -5016,6 +5063,7 @@ app.post("/api/partners", authMiddleware, (req, res) => {
       traits: String(traits || "").trim().slice(0, 500),
       context: String(context || "").trim().slice(0, 200),
       attachmentStyle: validStyle,
+      memory: normalizeMemoryChoice(memory, db, req.user.id),
       createdAt: new Date().toISOString(),
     };
     savePartnerProfile(partner);
@@ -5041,7 +5089,7 @@ app.patch("/api/partners/:id", authMiddleware, (req, res) => {
     const partner = req.db.partnerProfiles.find((p) => p.id === req.params.id && p.userId === req.user.id);
     if (!partner) return res.status(404).json({ error: "Partner profile not found." });
 
-    const { name, traits, context, attachmentStyle, resetLearned } = req.body || {};
+    const { name, traits, context, attachmentStyle, resetLearned, memory } = req.body || {};
 
     if (name !== undefined) {
       if (!String(name).trim()) {
@@ -5054,6 +5102,7 @@ app.patch("/api/partners/:id", authMiddleware, (req, res) => {
     if (attachmentStyle !== undefined) {
       partner.attachmentStyle = Object.prototype.hasOwnProperty.call(ATTACHMENT_STYLES, attachmentStyle) ? attachmentStyle : null;
     }
+    if (memory !== undefined) partner.memory = normalizeMemoryChoice(memory, req.db, req.user.id);
     if (resetLearned) {
       partner.learnedProfile = null;
       partner.learnedVoice = null;
@@ -5128,13 +5177,15 @@ app.get("/api/conversations", authMiddleware, (req, res) => {
 
 app.post("/api/conversations", authMiddleware, async (req, res) => {
   const db = req.db;
-  const { mode, partnerProfileId, scenario, intensity, roleSwap } = req.body || {};
+  const { mode, partnerProfileId, scenario, intensity, roleSwap, memory: rawMemory } = req.body || {};
   const isPractice = mode === "practice";
   if (isPractice && intensity === "tough" && req.user.plan !== "premium") {
     return res.status(403).json({ error: "Hard mode is part of Pro.", upgradeRequired: true });
   }
 
   let partner = null;
+  let practiceLearned = null; // {profile, voice} worked out from the chats picked for this rehearsal
+  let practiceMemory = null;
   if (isPractice) {
     partner = db.partnerProfiles.find((p) => p.id === partnerProfileId && p.userId === req.user.id);
     if (!partner) {
@@ -5153,7 +5204,17 @@ app.post("/api/conversations", authMiddleware, async (req, res) => {
     // this refreshes it before the rehearsal starts. See
     // learnPartnerProfileIfStale above for the staleness check and why it
     // fails open instead of blocking the conversation on an AI hiccup.
-    await learnPartnerProfileIfStale(db, req.user.id, partner);
+    // The memory the person chose for this rehearsal (or the partner's saved default): all Coach memory, none, or picked chats only.
+    const rehearsalMemory = normalizeMemoryChoice(rawMemory !== undefined ? rawMemory : partner.memory, db, req.user.id);
+    if (!rehearsalMemory) {
+      await learnPartnerProfileIfStale(db, req.user.id, partner);
+    } else if (rehearsalMemory.mode === "selected" && partner.learnedProfileSource !== "real_messages" && rehearsalMemory.chatIds.length) {
+      const picked = db.conversations
+        .filter((c) => c.userId === req.user.id && c.mode !== "practice" && rehearsalMemory.chatIds.includes(c.id))
+        .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
+      practiceLearned = await inferPartnerProfileFromChats(partner, picked);
+    }
+    practiceMemory = rehearsalMemory;
   } else {
     // Fully automatic, same fail-open shape as the partner learning above —
     // see updateRelationshipMemoryIfStale for the staleness/cooldown logic.
@@ -5179,8 +5240,22 @@ app.post("/api/conversations", authMiddleware, async (req, res) => {
     partnerTraits: partner ? partner.traits : null,
     partnerContext: partner ? partner.context : null,
     partnerAttachmentStyle: partner ? partner.attachmentStyle || null : null,
-    partnerLearnedProfile: partner ? partner.learnedProfile || null : null,
-    partnerLearnedVoice: partner ? partner.learnedVoice || null : null,
+    // Memory "none": only what the person typed or pasted in themselves (a profile built from real messages) is used, never Coach-chat learning.
+    partnerLearnedProfile: !partner
+      ? null
+      : practiceLearned
+        ? practiceLearned.profile
+        : practiceMemory && practiceMemory.mode !== "all" && partner.learnedProfileSource !== "real_messages"
+          ? null
+          : partner.learnedProfile || null,
+    partnerLearnedVoice: !partner
+      ? null
+      : practiceLearned
+        ? practiceLearned.voice || null
+        : practiceMemory && practiceMemory.mode !== "all" && partner.learnedProfileSource !== "real_messages"
+          ? null
+          : partner.learnedVoice || null,
+    memory: isPractice ? practiceMemory : normalizeMemoryChoice(rawMemory, db, req.user.id),
     scenario: practiceScenario,
     intensity: isPractice && intensity === "supportive" ? "supportive" : isPractice && intensity === "tough" ? "tough" : isPractice ? "realistic" : null,
     practiceRoleSwap: isPractice ? !!roleSwap : false,
@@ -5261,10 +5336,15 @@ app.patch("/api/conversations/:id", authMiddleware, (req, res) => {
     changed = true;
   }
 
+  if (Object.prototype.hasOwnProperty.call(body, "memory")) {
+    conv.memory = normalizeMemoryChoice(body.memory, db, req.user.id);
+    changed = true;
+  }
+
   if (!changed) return res.status(400).json({ error: "Nothing to update. Send aboutPartnerId, title, and/or pinned." });
 
   saveConversation(conv);
-  res.json({ id: conv.id, title: conv.title, aboutPartnerId: conv.aboutPartnerId, pinned: conv.pinned });
+  res.json({ id: conv.id, title: conv.title, aboutPartnerId: conv.aboutPartnerId, pinned: conv.pinned, memory: conv.memory || null });
 });
 
 app.get("/api/conversations/:id", authMiddleware, (req, res) => {
@@ -5569,7 +5649,9 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
   // Only computed for Coach Chat — Practice is a roleplay, not coaching, so
   // the user's own check-in answers aren't relevant to what "the partner"
   // would say next.
-  const recentCheckinContext = isPractice ? "" : buildRecentCheckinContext(db.checkins, user.id);
+  // The memory the person chose for this chat: all of it (default), none, or only the chats they picked.
+  const memMode = (conv.memory && conv.memory.mode) || "all";
+  const recentCheckinContext = isPractice || memMode !== "all" ? "" : buildRecentCheckinContext(db.checkins, user.id);
   const systemPrompt = isPractice
     ? buildPartnerSystemPrompt({
         name: conv.partnerName || "your partner",
@@ -5583,7 +5665,14 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
         intensity: conv.intensity,
         roleSwap: conv.practiceRoleSwap,
       })
-    : buildCoachSystemPrompt(user, taggedPartner, recentCheckinContext, buildPlaybookContext(user.id), buildPastChatsContext(db, user.id, conv.id));
+    : buildCoachSystemPrompt(
+        memMode === "all" ? user : { ...user, relationshipMemory: "" },
+        taggedPartner,
+        recentCheckinContext,
+        buildPlaybookContext(user.id),
+        memMode === "none" ? "" : buildPastChatsContext(db, user.id, conv.id, memMode === "selected" ? conv.memory.chatIds || [] : null),
+        { noInsights: memMode !== "all" }
+      );
 
   // Only the very first message of a conversation gets a generated title —
   // conv.messages here still reflects the state as of the START of this

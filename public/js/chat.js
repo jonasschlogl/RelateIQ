@@ -2,6 +2,9 @@ const IS_EMBED = new URLSearchParams(location.search).get("embed") === "1";
 // Inside the side panel there is no checkout page of our own (Stripe cannot be framed): ask the main page to do it.
 if (IS_EMBED) window.startCheckout = () => { try { window.parent.postMessage({ readit: "upgrade" }, location.origin); } catch (_) {} };
 let currentConversationId = null;
+let practiceMemory = null; // memory picked on the rehearsal setup screen (null = not touched: the partner's default applies)
+let partnerFormMemory = null;
+const coachChatsForMemory = () => conversations.filter((c) => (c.mode || "coach") !== "practice" && c.id !== currentConversationId && c.title && c.title !== "New conversation");
 const exportedConversationIds = new Set(); // conversations opened for export this session
 let conversations = [];
 let partners = [];
@@ -1215,6 +1218,38 @@ const CONTEXT_GROUPS = [
   ] },
 ];
 
+// The memory choice shown in a new, still empty Coach chat: all memory, none, or only the chats the person picks.
+function wireEmptyMemory() {
+  const btn = document.getElementById("eb-mem-btn");
+  const panel = document.getElementById("eb-mem-panel");
+  const lab = document.getElementById("eb-mem-label");
+  if (!btn || !panel || !lab || !window.MemoryPicker) return;
+  const refresh = () => { lab.textContent = MemoryPicker.label(currentConvCtx.memory); };
+  refresh();
+  let built = false;
+  btn.addEventListener("click", () => {
+    const open = panel.hidden;
+    if (open && !built) {
+      built = true;
+      panel.appendChild(MemoryPicker.build({
+        kind: "coach",
+        value: currentConvCtx.memory,
+        chats: coachChatsForMemory(),
+        onChange: async (v) => {
+          currentConvCtx.memory = v.mode === "all" ? null : v;
+          refresh();
+          if (!currentConversationId) return;
+          try {
+            await authFetch("/api/conversations/" + encodeURIComponent(currentConversationId), { method: "PATCH", body: JSON.stringify({ memory: currentConvCtx.memory }) });
+          } catch (_) { /* the choice is applied again on the next change */ }
+        },
+      }));
+    }
+    panel.hidden = !open;
+    btn.setAttribute("aria-expanded", String(open));
+  });
+}
+
 function renderEmptyState() {
   const chatDiv = document.getElementById("chat");
   // Coach Chat with no conversation yet: no welcome screen at all, just the message box.
@@ -1222,7 +1257,9 @@ function renderEmptyState() {
     chatDiv.innerHTML = '<div id="empty-state" class="empty-chat empty-blank"><div class="eb-actions">' +
       '<a class="eb-pill" href="chat.html?read=1" data-readit="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>Upload a whole chat</a>' +
       '<a class="eb-pill" href="chat.html?mode=practice" data-rehearse="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>Rehearse a hard talk</a>' +
-      '</div></div>';
+      '</div>' +
+      '<div class="eb-mem"><button type="button" class="eb-mem-btn" id="eb-mem-btn" aria-expanded="false">Memory: <b id="eb-mem-label"></b></button><div class="eb-mem-panel" id="eb-mem-panel" hidden></div></div></div>';
+    wireEmptyMemory();
     const inp0 = document.getElementById("input");
     if (inp0 && window.matchMedia("(min-width: 761px)").matches) inp0.focus();
     return;
@@ -1348,6 +1385,14 @@ function openPartnerForm(partner) {
   document.getElementById("partner-traits").value = partner?.traits || "";
   document.getElementById("partner-context").value = partner?.context || "";
   document.getElementById("partner-attachment").value = partner?.attachmentStyle || "";
+  document.getElementById("partner-real-text").value = "";
+  document.getElementById("partner-files-note").textContent = "";
+  partnerFormMemory = partner?.memory || null;
+  const mslot = document.getElementById("partner-memory-slot");
+  if (mslot && window.MemoryPicker) {
+    mslot.innerHTML = "";
+    mslot.appendChild(MemoryPicker.build({ kind: "practice", value: partnerFormMemory, chats: coachChatsForMemory(), onChange: (v) => { partnerFormMemory = v.mode === "all" ? null : v; } }));
+  }
   document.getElementById("partner-form-error").style.display = "none";
   document.getElementById("partner-form-submit").textContent = partner ? "Save changes" : "Save & start practicing";
   document.getElementById("partner-form-cancel-btn").style.display = partner ? "block" : "none";
@@ -1364,6 +1409,28 @@ function closePartnerForm() {
   form.reset();
   form.style.display = "none";
   document.getElementById("show-partner-form-btn").style.display = "block";
+}
+
+// The "Upload chat or files" button in the partner form fills the box below it with what it reads from the files.
+function wirePartnerFiles() {
+  const btn = document.getElementById("partner-files-btn");
+  const input = document.getElementById("partner-files-input");
+  const note = document.getElementById("partner-files-note");
+  const box = document.getElementById("partner-real-text");
+  if (!btn || !input || !box || !window.ChatFile) return;
+  btn.addEventListener("click", () => input.click());
+  input.addEventListener("change", async () => {
+    const files = Array.from(input.files || []);
+    input.value = "";
+    if (!files.length) return;
+    note.textContent = "Reading…";
+    const r = await ChatFile.readForPartner(files, 12000);
+    if (!r.text) { note.textContent = "I couldn't read those files. Chat exports and text files work."; return; }
+    box.value = (box.value ? box.value.trim() + "\n\n" : "") + r.text;
+    box.value = box.value.slice(-12000);
+    box.dispatchEvent(new Event("input", { bubbles: true }));
+    note.textContent = files.length === 1 ? files[0].name : files.length + " files";
+  });
 }
 
 async function renderPracticeSetup() {
@@ -1386,7 +1453,7 @@ async function renderPracticeSetup() {
         </div>
 
         <details class="practice-more">
-        <summary>More options <small>Intensity, swap roles, a plan first</small></summary>
+        <summary>More options <small>Intensity, swap roles, memory, a plan first</small></summary>
         <div class="practice-setup-field">
           <label class="practice-setup-field-label">Intensity</label>
           <div class="intensity-toggle" id="intensity-toggle" role="group" aria-label="Practice intensity">
@@ -1420,6 +1487,10 @@ async function renderPracticeSetup() {
             <span class="switch-track"><span class="switch-thumb"></span></span>
           </span>
         </label>
+        <div class="practice-setup-field">
+          <label class="practice-setup-field-label">Memory</label>
+          <div id="practice-memory-slot"></div>
+        </div>
         <label class="role-swap-row" for="practice-plan-first">
           <span class="role-swap-text">
             <span class="role-swap-title">Get a short plan first <span class="intensity-lock">Pro</span></span>
@@ -1454,6 +1525,16 @@ async function renderPracticeSetup() {
           <option value="avoidant">Avoidant</option>
           <option value="disorganized">Disorganized (Fearful-Avoidant)</option>
         </select>
+        <label>Real messages from them <span class="text-muted">(optional)</span></label>
+        <p class="text-muted" style="font-size:12px; margin:2px 0 8px;">Upload a chat export or a text file, or paste messages. The AI learns how they write.</p>
+        <div class="partner-files-row">
+          <button type="button" class="btn btn-ghost btn-sm" id="partner-files-btn">Upload chat or files</button>
+          <span class="text-muted partner-files-note" id="partner-files-note"></span>
+          <input type="file" id="partner-files-input" multiple accept=".txt,.json,.zip,.md,.csv,text/plain" hidden />
+        </div>
+        <textarea id="partner-real-text" rows="3" maxlength="12000" placeholder="Or paste messages here…"></textarea>
+        <label>Memory</label>
+        <div id="partner-memory-slot"></div>
         <p class="text-muted" style="font-size:12px; margin-top:8px;">When set, RelationshipAI plays them with realistic patterns for that style (like pulling back under pressure, or needing more reassurance) so the practice feels closer to the real thing.</p>
         <p class="text-muted" style="font-size:11.5px; margin-top:6px;">You're entering information about another real person here, not just yourself. Please use this to prepare for a kinder conversation, not to build a case against them. Only you can see this profile.</p>
         <div class="partner-form-actions">
@@ -1467,6 +1548,13 @@ async function renderPracticeSetup() {
 
   const form = document.getElementById("partner-form");
   const showFormBtn = document.getElementById("show-partner-form-btn");
+  practiceMemory = null;
+  if (window.MemoryPicker) {
+    document.getElementById("practice-memory-slot")?.appendChild(
+      MemoryPicker.build({ kind: "practice", value: null, chats: coachChatsForMemory(), onChange: (v) => { practiceMemory = v; } })
+    );
+  }
+  wirePartnerFiles();
 
   showFormBtn.addEventListener("click", () => openPartnerForm(null));
   document.getElementById("partner-form-cancel-btn").addEventListener("click", closePartnerForm);
@@ -1536,6 +1624,7 @@ async function renderPracticeSetup() {
     const traits = document.getElementById("partner-traits").value.trim();
     const context = document.getElementById("partner-context").value.trim();
     const attachmentStyle = document.getElementById("partner-attachment").value;
+    const realText = (document.getElementById("partner-real-text")?.value || "").trim();
     const errorBox = document.getElementById("partner-form-error");
     errorBox.style.display = "none";
 
@@ -1545,13 +1634,19 @@ async function renderPracticeSetup() {
       if (editingPartnerId) {
         const res = await authFetch(`/api/partners/${encodeURIComponent(editingPartnerId)}`, {
           method: "PATCH",
-          body: JSON.stringify({ name, traits, context, attachmentStyle }),
+          body: JSON.stringify({ name, traits, context, attachmentStyle, memory: partnerFormMemory }),
         });
-        const updated = await safeJson(res);
+        let updated = await safeJson(res);
         if (!res.ok) {
           errorBox.textContent = updated.error || "Couldn't save those changes.";
           errorBox.style.display = "block";
           return;
+        }
+        if (realText.length >= 40) {
+          const lr = await authFetch(`/api/partners/${encodeURIComponent(updated.id)}/learn-from-messages`, { method: "POST", body: JSON.stringify({ messages: realText }) });
+          const learned = await safeJson(lr);
+          if (!lr.ok) { errorBox.textContent = learned.error || "Couldn't learn from those messages."; errorBox.style.display = "block"; return; }
+          updated = learned;
         }
         const idx = partners.findIndex((x) => x.id === updated.id);
         if (idx !== -1) partners[idx] = updated;
@@ -1560,13 +1655,20 @@ async function renderPracticeSetup() {
       } else {
         const res = await authFetch("/api/partners", {
           method: "POST",
-          body: JSON.stringify({ name, traits, context, attachmentStyle }),
+          body: JSON.stringify({ name, traits, context, attachmentStyle, memory: partnerFormMemory }),
         });
-        const partner = await safeJson(res);
+        let partner = await safeJson(res);
         if (!res.ok) {
           errorBox.textContent = partner.error || "Couldn't save that partner profile.";
           errorBox.style.display = "block";
           return;
+        }
+        if (realText.length >= 40) {
+          try {
+            const lr = await authFetch(`/api/partners/${encodeURIComponent(partner.id)}/learn-from-messages`, { method: "POST", body: JSON.stringify({ messages: realText }) });
+            const learned = await safeJson(lr);
+            if (lr.ok) partner = learned;
+          } catch (_) { /* the profile is saved; the messages can be added again later */ }
         }
         partners.unshift(partner);
         await selectPartnerAndStart(partner.id);
@@ -1877,6 +1979,7 @@ function buildImportMessagesRow(p) {
   form.style.display = "none";
   form.innerHTML = `
     <p class="text-muted" style="font-size:12px; margin:6px 0;">Paste in real messages ${escapeHtml(p.name)} actually sent you (a chat export, or just copy-pasted texts). RelationshipAI will pick up on how they actually write, not just how you've described them.</p>
+    <div class="partner-files-row"><button type="button" class="btn btn-ghost btn-sm partner-import-files">Upload chat or files</button><span class="text-muted partner-files-note"></span><input type="file" multiple accept=".txt,.json,.zip,.md,.csv,text/plain" hidden /></div>
     <textarea class="partner-import-textarea" rows="5" maxlength="12000" placeholder="Paste messages here…"></textarea>
     <div class="form-error partner-import-error" style="display:none;"></div>
     <button type="button" class="btn btn-gradient btn-sm partner-import-submit">Learn from these messages</button>
@@ -1890,6 +1993,23 @@ function buildImportMessagesRow(p) {
   // export (up to 12,000 characters), unlike the shorter free-text fields
   // elsewhere that use the 240px default.
   autoGrowTextarea(textarea, 320);
+
+  const fBtn = form.querySelector(".partner-import-files");
+  const fInput = form.querySelector('input[type="file"]');
+  const fNote = form.querySelector(".partner-files-note");
+  fBtn.addEventListener("click", (e) => { e.stopPropagation(); fInput.click(); });
+  fInput.addEventListener("click", (e) => e.stopPropagation());
+  fInput.addEventListener("change", async () => {
+    const files = Array.from(fInput.files || []);
+    fInput.value = "";
+    if (!files.length || !window.ChatFile) return;
+    fNote.textContent = "Reading…";
+    const r = await ChatFile.readForPartner(files, 12000);
+    if (!r.text) { fNote.textContent = "I couldn't read those files."; return; }
+    textarea.value = ((textarea.value ? textarea.value.trim() + "\n\n" : "") + r.text).slice(-12000);
+    textarea.dispatchEvent(new Event("input", { bubbles: true }));
+    fNote.textContent = files.length === 1 ? files[0].name : files.length + " files";
+  });
 
   toggleBtn.addEventListener("click", (e) => {
     e.stopPropagation();
@@ -1939,10 +2059,10 @@ function buildImportMessagesRow(p) {
 // and retryPracticeConversation (the debrief card's "Try again" — task
 // #91) — both just POST the same conversation shape and land on the result
 // the same way, so the actual creation + navigation only lives once.
-async function startPracticeConversation({ partnerProfileId, scenario, intensity, roleSwap, planFirst }) {
+async function startPracticeConversation({ partnerProfileId, scenario, intensity, roleSwap, planFirst, memory }) {
   const res = await authFetch("/api/conversations", {
     method: "POST",
-    body: JSON.stringify({ mode: "practice", partnerProfileId, scenario, intensity, roleSwap }),
+    body: JSON.stringify({ mode: "practice", partnerProfileId, scenario, intensity, roleSwap, memory }),
   });
   const conv = await safeJson(res);
   if (!res.ok) return { ok: false, error: conv.error, upgradeRequired: !!conv.upgradeRequired };
@@ -1985,7 +2105,7 @@ async function selectPartnerAndStart(partnerId) {
       showPracticeSetupError("Write what you want to practice above first, so the plan fits it.");
       return;
     }
-    const result = await startPracticeConversation({ partnerProfileId: partnerId, scenario, intensity, roleSwap, planFirst });
+    const result = await startPracticeConversation({ partnerProfileId: partnerId, scenario, intensity, roleSwap, planFirst, memory: practiceMemory === null ? undefined : (practiceMemory.mode === "all" ? null : practiceMemory) });
     if (!result.ok) {
       // Most commonly the free-plan lifetime-practice limit (see
       // FREE_LIFETIME_PRACTICE_CONVERSATIONS in server.js) — the banner
@@ -2038,7 +2158,7 @@ async function startNewChat(mode) {
       aboutPartnerId: null,
     });
     currentConversationId = conv.id;
-    currentConvCtx = { mode: "coach", partnerName: null, aboutPartnerId: null };
+    currentConvCtx = { mode: "coach", partnerName: null, aboutPartnerId: null, memory: null };
     currentConvHasUserMessage = false;
     updateExportButtonVisibility();
     setActiveTab("coach");
@@ -2166,6 +2286,7 @@ async function openConversation(id, preloadedConv) {
       partnerProfileId: conv.partnerProfileId || null,
       scenario: conv.scenario || null,
       aboutPartnerId: conv.aboutPartnerId || null,
+      memory: conv.memory || null,
       intensity: conv.intensity || null,
       roleSwap: !!conv.practiceRoleSwap,
     };
@@ -2849,6 +2970,7 @@ async function retryPracticeConversation(ctx, btn) {
       scenario: ctx.scenario,
       intensity: ctx.intensity,
       roleSwap: ctx.roleSwap,
+      memory: ctx.memory || null,
     });
     if (!result.ok) {
       showComposerError(result.error || "Couldn't start a new rehearsal.", { upgradeRequired: result.upgradeRequired });

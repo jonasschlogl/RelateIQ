@@ -104,5 +104,25 @@
     return out;
   }
 
-  window.ChatFile = { read: read, shrinkAll: shrinkAll };
+  // For learning how a partner writes: chat exports and plain text files become one block of "Name: text" lines (the most recent part).
+  async function readForPartner(files, maxChars) {
+    maxChars = maxChars || 12000;
+    var parts = [], bad = 0;
+    var list = Array.prototype.slice.call(files || []).slice(0, 5);
+    for (var i = 0; i < list.length; i++) {
+      var f = list[i];
+      try {
+        var text = /\.zip$/i.test(f.name) || /zip/.test(f.type) ? await unzipChat(await f.arrayBuffer()) : await f.text();
+        if (!text) { bad++; continue; }
+        var parsed = window.ChatParse && /\.(txt|json|zip)$/i.test(f.name) ? ChatParse.parseChat(text) : null;
+        if (parsed) parts.push(parsed.messages.map(function (m) { return m.who + ": " + String(m.text).replace(/\n+/g, " / "); }).join("\n"));
+        else parts.push(String(text).trim());
+      } catch (e) { bad++; }
+    }
+    var out = parts.join("\n\n").trim();
+    if (out.length > maxChars) out = out.slice(out.length - maxChars);
+    return { text: out, unreadable: bad };
+  }
+
+  window.ChatFile = { read: read, shrinkAll: shrinkAll, readForPartner: readForPartner };
 })();
