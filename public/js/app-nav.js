@@ -10,7 +10,6 @@
     read: '<rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.6"/><path d="M21 15l-5-5L5 21"/>',
     me: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/>',
     sos: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.5"/><path d="M5.6 5.6l3.9 3.9M14.5 14.5l3.9 3.9M18.4 5.6l-3.9 3.9M9.5 14.5l-3.9 3.9"/>',
-    practice: '<path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>',
     together: '<path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>',
     admin: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>'
   };
@@ -20,7 +19,6 @@
   var ITEMS = [
     ["home", "dashboard.html", "Home"],
     ["coach", "chat.html", "Coach"],
-    ["practice", "chat.html?mode=practice", "Practice a talk"],
     ["together", "together.html", "Together"],
     ["me", "me.html", "Me"]
   ];
@@ -32,7 +30,6 @@
   };
   var page = (location.pathname.split("/").pop() || "").toLowerCase();
   var current = SECTION[page] || "";
-  if (page === "chat.html" && /(^|[?&])mode=practice(&|$)/.test(location.search)) current = "practice";
   var tabsOnly = !!window.V2_TABS_ONLY;
 
   // ---- bottom tab bar (phones) ----
