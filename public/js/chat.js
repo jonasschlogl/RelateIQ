@@ -1,3 +1,6 @@
+const IS_EMBED = new URLSearchParams(location.search).get("embed") === "1";
+// Inside the side panel there is no checkout page of our own (Stripe cannot be framed): ask the main page to do it.
+if (IS_EMBED) window.startCheckout = () => { try { window.parent.postMessage({ readit: "upgrade" }, location.origin); } catch (_) {} };
 let currentConversationId = null;
 const exportedConversationIds = new Set(); // conversations opened for export this session
 let conversations = [];
@@ -178,12 +181,14 @@ document.addEventListener("DOMContentLoaded", async () => {
   document.getElementById("file-input")?.addEventListener("change", handleFilesSelected);
   // Read it lives inside Coach: the upload opens in a sheet, and its result continues as a normal Coach message.
   document.getElementById("readit-btn")?.addEventListener("click", openReadIt);
-  document.getElementById("readit-close")?.addEventListener("click", closeReadIt);
+  document.getElementById("side-pane-close")?.addEventListener("click", closeSidePane);
   document.addEventListener("click", (e) => {
     const t = e.target.closest && e.target.closest("[data-readit]");
-    if (t) { e.preventDefault(); openReadIt(); }
+    if (t) { e.preventDefault(); openReadIt(); closeSidebarDrawer(); return; }
+    const r = e.target.closest && e.target.closest("[data-rehearse]");
+    if (r) { e.preventDefault(); openSidePane("practice"); closeSidebarDrawer(); }
   });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeReadIt(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeSidePane(); });
   window.addEventListener("message", onReadItMessage);
   try {
     if (new URLSearchParams(location.search).get("read") === "1") {
@@ -199,6 +204,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   document.querySelectorAll(".mode-tab[data-mode]").forEach((tab) => {
     tab.addEventListener("click", () => {
       const mode = tab.dataset.mode;
+      if (mode === "practice") { openSidePane("practice"); closeSidebarDrawer(); return; }
       pushModeUrl(mode);
       if (mode === "practice") {
         setActiveTab("practice");
@@ -244,7 +250,14 @@ document.addEventListener("DOMContentLoaded", async () => {
 });
 
 async function renderFromUrl() {
-  const params = new URLSearchParams(window.location.search);
+  let params = new URLSearchParams(window.location.search);
+  // Rehearsal lives in the side panel next to the Coach chat, so an old ?mode=practice link opens the Coach chat plus that panel.
+  let openRehearsal = false;
+  if (!IS_EMBED && params.get("mode") === "practice") {
+    openRehearsal = true;
+    try { history.replaceState(null, "", location.pathname); } catch (_) {}
+    params = new URLSearchParams("");
+  }
   const requested = params.get("c");
   if (params.get("mode") === "practice") {
     setActiveTab("practice");
@@ -284,6 +297,7 @@ async function renderFromUrl() {
     if (lastCoach) await openConversation(lastCoach.id);
     else renderEmptyState();
   }
+  if (openRehearsal) openSidePane("practice");
 }
 
 // Adds a history entry when the visible mode changes, so the browser's back
@@ -1208,7 +1222,7 @@ function renderEmptyState() {
   if (currentConvCtx.mode !== "practice") {
     chatDiv.innerHTML = '<div id="empty-state" class="empty-chat empty-blank"><div class="eb-actions">' +
       '<a class="eb-pill" href="chat.html?read=1" data-readit="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>Upload a whole chat</a>' +
-      '<a class="eb-pill" href="chat.html?mode=practice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>Rehearse a hard talk</a>' +
+      '<a class="eb-pill" href="chat.html?mode=practice" data-rehearse="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>Rehearse a hard talk</a>' +
       '</div></div>';
     const inp0 = document.getElementById("input");
     if (inp0 && window.matchMedia("(min-width: 761px)").matches) inp0.focus();
@@ -1957,6 +1971,7 @@ async function startPracticeConversation({ partnerProfileId, scenario, intensity
     partnerName: conv.partnerName,
   });
   await openConversation(conv.id, conv);
+  if (IS_EMBED) { try { window.parent.postMessage({ practice: "changed" }, location.origin); } catch (_) {} }
   return { ok: true };
 }
 
@@ -2127,6 +2142,11 @@ function updatePracticeCap(cap) {
 }
 
 async function openConversation(id, preloadedConv) {
+  // A rehearsal opens in the side panel, next to the Coach chat.
+  if (!IS_EMBED && !preloadedConv) {
+    const known = conversations.find((c) => c.id === id);
+    if (known && known.mode === "practice") { openSidePane("practice", id); return; }
+  }
   resetEditState();
   try {
     let conv = preloadedConv;
@@ -2792,7 +2812,19 @@ function appendPracticeDebrief(debrief, ctx) {
   coachLink.type = "button";
   coachLink.className = "btn btn-ghost btn-sm";
   coachLink.textContent = "Talk it through with Coach →";
-  coachLink.addEventListener("click", () => startNewChat("coach"));
+  coachLink.addEventListener("click", () => {
+    if (IS_EMBED) {
+      // The rehearsal is in the side panel: hand the feedback to the Coach chat next to it.
+      const parts = ["I just rehearsed a hard talk" + (debrief.progressWith ? " with " + debrief.progressWith : "") + " and got this feedback."];
+      if (debrief.wentWell) parts.push("What went well: " + debrief.wentWell);
+      if (debrief.watchFor) parts.push("Watch for: " + debrief.watchFor);
+      if (debrief.tip) parts.push("Try this: " + debrief.tip);
+      parts.push("Help me get ready for the real conversation.");
+      try { window.parent.postMessage({ readit: "coach", text: parts.join(" ") }, location.origin); } catch (_) {}
+      return;
+    }
+    startNewChat("coach");
+  });
   footer.appendChild(coachLink);
   card.appendChild(footer);
 
@@ -2853,28 +2885,42 @@ function typeText(element, text, speed = 12) {
 }
 
 // ---- Read it, inside Coach --------------------------------------------------
-function openReadIt() {
-  const ov = document.getElementById("readit-overlay");
-  const fr = document.getElementById("readit-frame");
-  if (!ov || !fr) return;
-  if (!fr.getAttribute("src") || fr.getAttribute("src") === "about:blank") fr.setAttribute("src", "read.html?embed=1");
-  ov.hidden = false;
-  document.body.style.overflow = "hidden";
+function openReadIt() { openSidePane("read"); }
+function closeReadIt() { closeSidePane(); }
+
+// The right-hand panel: the rehearsal (a second chat) or the chat analysis, both next to the Coach chat.
+const SIDE_PANE_INFO = { practice: ["Rehearsal", "Practice the hard talk"], read: ["Chat analysis", "Show me the conversation"] };
+function openSidePane(kind, convId) {
+  const pane = document.getElementById("side-pane");
+  const fr = document.getElementById("side-frame");
+  if (!pane || !fr || IS_EMBED) return;
+  let url = "read.html?embed=1";
+  if (kind === "practice") url = convId ? "chat.html?embed=1&c=" + encodeURIComponent(convId) : "chat.html?embed=1&mode=practice";
+  fr.setAttribute("src", url);
+  pane.dataset.kind = kind;
+  const info = SIDE_PANE_INFO[kind] || ["", ""];
+  document.getElementById("side-pane-kick").textContent = info[0];
+  document.getElementById("side-pane-title").textContent = info[1];
+  pane.hidden = false;
+  document.body.classList.add("has-side");
 }
-function closeReadIt() {
-  const ov = document.getElementById("readit-overlay");
-  if (!ov || ov.hidden) return;
-  ov.hidden = true;
-  document.body.style.overflow = "";
+async function closeSidePane() {
+  const pane = document.getElementById("side-pane");
+  if (!pane || pane.hidden) return;
+  const kind = pane.dataset.kind;
+  pane.hidden = true;
+  document.body.classList.remove("has-side");
   // Start fresh next time so an old reading is not left behind.
-  document.getElementById("readit-frame")?.setAttribute("src", "about:blank");
+  document.getElementById("side-frame")?.setAttribute("src", "about:blank");
+  if (kind === "practice") await loadConversations();
 }
 async function onReadItMessage(e) {
   if (e.origin !== location.origin) return;
   const d = e.data || {};
-  if (d.readit === "upgrade") { closeReadIt(); startCheckout("pro"); return; }
+  if (d.readit === "upgrade") { startCheckout("pro"); return; }
+  if (d.practice === "changed") { await loadConversations(); return; }
   if (d.readit !== "coach" || typeof d.text !== "string" || !d.text.trim()) return;
-  closeReadIt();
+  closeSidePane();
   if (currentMode === "practice") await startNewChat("coach");
   const input = document.getElementById("input");
   if (!input) return;
