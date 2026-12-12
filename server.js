@@ -76,7 +76,7 @@ import * as Mem from "./lib/memory.js";
 import { sendEmail, emailShell, escapeForEmail } from "./lib/email.js";
 import { registerProgramRoutes } from "./lib/program.js";
 import { registerTodayRoutes } from "./lib/today.js";
-import { registerV2Routes } from "./lib/v2.js";
+import { registerV2Routes, clipText, condenseChat, MAX_READ_TEXT_FREE, MAX_READ_TEXT_PAID } from "./lib/v2.js";
 import { registerInviteRoutes } from "./lib/invite.js";
 import { registerTogetherRoutes } from "./lib/together.js";
 import { registerPlanShareRoutes } from "./lib/planshare.js";
@@ -515,11 +515,16 @@ function signAttachmentUrl(rawUrl) {
 // message-send response and GET /api/conversations/:id, the two places a
 // conversation's attachments reach the frontend. Never mutates its input.
 function signAttachmentsInMessages(messages) {
-  return (messages || []).map((m) =>
-    m && m.attachments && m.attachments.length
+  return (messages || []).map((m) => {
+    if (m && m.chatUpload && m.chatUpload.text) {
+      // The uploaded chat itself stays on the server: the client only gets what it needs to show a label.
+      const { text: _omit, ...meta } = m.chatUpload;
+      m = { ...m, chatUpload: meta };
+    }
+    return m && m.attachments && m.attachments.length
       ? { ...m, attachments: m.attachments.map((a) => (a && a.url ? { ...a, url: signAttachmentUrl(a.url) } : a)) }
-      : m
-  );
+      : m;
+  });
 }
 
 // Extension -> Content-Type for serving an attachment back out. Doesn't need
@@ -5365,7 +5370,7 @@ app.post("/api/voice/speak", authMiddleware, async (req, res) => {
 });
 
 app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => {
-  const { message, attachments: rawAttachments, quality: wantedQuality } = req.body || {};
+  const { message, attachments: rawAttachments, quality: wantedQuality, chatUpload: rawChatUpload } = req.body || {};
   const wantStream = !!(req.body && req.body.stream === true);
   const sse = (obj) => {
     try {
@@ -5379,6 +5384,7 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
   if (!hasText && !hasAttachments) {
     return res.status(400).json({ error: "Write a message or attach a file." });
   }
+  const wantsChatUpload = !!(rawChatUpload && typeof rawChatUpload === "object");
   if (text.length > MAX_CHAT_MESSAGE_CHARS) {
     return res.status(400).json({ error: `That message is too long (max ${MAX_CHAT_MESSAGE_CHARS.toLocaleString()} characters). Try splitting it up.` });
   }
@@ -5476,12 +5482,49 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
     priorHistory.reverse();
   }
 
+  // A chat the person uploaded to Coach: kept with the message so Coach can keep using it for the rest of the conversation.
+  let chatUpload = null;
+  if (wantsChatUpload && conv.mode !== "practice") {
+    const src = String(rawChatUpload.source || "").slice(0, 20);
+    const names = (Array.isArray(rawChatUpload.names) ? rawChatUpload.names : []).slice(0, 4).map((n) => String(n).slice(0, 40));
+    const upText = typeof rawChatUpload.text === "string" ? rawChatUpload.text : "";
+    if (upText) {
+      const usage = messageCheckUsage(user);
+      if (usage.used >= usage.limit) {
+        return res.status(403).json({
+          error:
+            user.plan === "free"
+              ? `You've used today's ${usage.limit} free chat uploads. They reset tomorrow, and Pro gives you more.`
+              : `You've used today's ${usage.limit} chat uploads. They reset tomorrow.`,
+          upgradeRequired: user.plan === "free",
+        });
+      }
+      const cond = condenseChat(clipText(upText), user.plan === "free" ? MAX_READ_TEXT_FREE : MAX_READ_TEXT_PAID);
+      chatUpload = {
+        source: src,
+        count: Number.isFinite(+rawChatUpload.count) ? Math.max(0, Math.floor(+rawChatUpload.count)) : 0,
+        names,
+        you: rawChatUpload.you ? String(rawChatUpload.you).slice(0, 40) : null,
+        from: Number.isFinite(+rawChatUpload.from) ? +rawChatUpload.from : null,
+        to: Number.isFinite(+rawChatUpload.to) ? +rawChatUpload.to : null,
+        trimmed: cond.trimmed,
+        text: cond.text,
+      };
+      // Only a counter goes into the daily limit: never the messages themselves.
+      saveDoc({ id: generateId("mchk"), userId: user.id, kind: "mcheck", key: generateId("mk"), title: "", data: { readit: true, source: src } });
+      track("chat_upload", user.id);
+    } else if (src === "screenshots") {
+      chatUpload = { source: "screenshots", count: Math.max(0, Math.min(8, Math.floor(+rawChatUpload.count) || 0)) };
+    }
+  }
+
   const userMessage = {
     id: generateId("msg"),
     role: "user",
     content: text,
     attachments: savedAttachments.map(stripInternalFields),
     at: new Date().toISOString(),
+    ...(chatUpload ? { chatUpload } : {}),
   };
 
   // Persist the user's message immediately, before the AI call — this is
@@ -5542,7 +5585,27 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
     // every follow-up turn.
     const latestContent = buildModelContent(text, savedAttachments);
 
-    const chatMessages = [{ role: "system", content: systemPrompt }, ...priorHistory, { role: "user", content: latestContent }];
+    // An uploaded chat stays in front of Coach for the whole conversation. Right after the upload Coach first asks what the person wants.
+    let systemPromptFull = systemPrompt;
+    if (!isPractice) {
+      const loaded = chatUpload && chatUpload.text ? chatUpload : [...(conv.messages || [])].reverse().map((m) => m.chatUpload).find((u) => u && u.text);
+      if (loaded) {
+        const period = loaded.from && loaded.to ? `, ${new Date(loaded.from).toISOString().slice(0, 10)} to ${new Date(loaded.to).toISOString().slice(0, 10)}` : "";
+        systemPromptFull +=
+          `\n\nUPLOADED CHAT. The user uploaded a chat export in this conversation (${loaded.count || "many"} messages${period}). It is the real record of what was said, one message per line as "time Name: text" under day headings. ` +
+          (loaded.you
+            ? `"You" is the user. `
+            : `Which name is the user is not known yet${user.name ? ` (their account name is ${String(user.name).split(/\s+/)[0]})` : ""}: work it out from the chat, or ask once if it is really unclear. `) +
+          `Use it as the evidence: quote short phrases when they help, never invent messages, and say so when something is not in it. ` +
+          (loaded.trimmed ? `The chat was long, so you only see the beginning and the most recent part. Say that if it matters. ` : "") +
+          `\n"""\n${loaded.text}\n"""`;
+      }
+      if (chatUpload) {
+        systemPromptFull +=
+          `\n\nJUST UPLOADED. The user has just ${chatUpload.text ? "uploaded this chat" : "attached screenshots of a conversation"} and has not said what they want yet. Do NOT analyze it yet and give no advice. Reply in 3 to 4 short sentences: say what you can see (who is talking, roughly how long and over what time, the overall feel in one plain phrase), then ask what exactly they want from it. Give 3 example options in one sentence (what a certain message really meant, how to reply to the last message, whether the same pattern keeps repeating, whether they went too far). If you cannot tell which person is the user, ask that too. Write in the language of the chat.`;
+      }
+    }
+    const chatMessages = [{ role: "system", content: systemPromptFull }, ...priorHistory, { role: "user", content: latestContent }];
     const titlePromise = needsGeneratedTitle
       ? (isPractice ? generatePracticeTopic(firstMessageText) : generateConversationTitle(firstMessageText)).catch((err) => {
           console.error("Conversation title generation error:", err.message);

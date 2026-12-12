@@ -135,3 +135,6 @@ html.is-embed body.v2-coach .app-shell { height: 100vh; height: 100dvh; }
 html.is-embed body.v2-coach .chat-messages { padding: 14px 18px 10px; max-width: 100%; }
 html.is-embed body.v2-coach .input-area { width: calc(100% - 28px); max-width: none; }
 html.is-embed body.v2-coach .chat-disclaimer { margin-bottom: 12px; }
+
+/* the rehearsal is its own chat: no chat upload inside it */
+html.is-embed #readit-btn { display: none; }

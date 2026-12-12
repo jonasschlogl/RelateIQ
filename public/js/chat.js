@@ -190,11 +190,10 @@ document.addEventListener("DOMContentLoaded", async () => {
   });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeSidePane(); });
   window.addEventListener("message", onReadItMessage);
+  document.getElementById("chat-file-input")?.addEventListener("change", onChatFilesSelected);
   try {
-    if (new URLSearchParams(location.search).get("read") === "1") {
-      history.replaceState(null, "", location.pathname);
-      setTimeout(openReadIt, 250);
-    }
+    // Old "upload a chat" links land here: a browser only opens the file picker from a tap, so just tidy the address.
+    if (new URLSearchParams(location.search).get("read") === "1") history.replaceState(null, "", location.pathname);
   } catch (e) { /* ignore */ }
   wireVoiceInput(document.getElementById("mic-btn"), document.getElementById("input"));
 
@@ -2885,16 +2884,42 @@ function typeText(element, text, speed = 12) {
 }
 
 // ---- Read it, inside Coach --------------------------------------------------
-function openReadIt() { openSidePane("read"); }
-function closeReadIt() { closeSidePane(); }
+// Uploading a chat happens inside the Coach chat itself: pick the file, it is sent to Coach, and Coach asks what the person wants from it.
+function openReadIt() { document.getElementById("chat-file-input")?.click(); }
+
+async function onChatFilesSelected(e) {
+  const input = e.target;
+  const files = Array.from(input.files || []);
+  input.value = "";
+  if (!files.length || isSending) return;
+  if (freeDailyLimitReached()) { await showDailyLimitUpgradeModal(); return; }
+  let r;
+  try {
+    r = await ChatFile.read(files, (getUser() || {}).name);
+  } catch (err) {
+    showComposerError("I couldn't open that file.");
+    return;
+  }
+  if (r.error) { showComposerError(r.error); return; }
+  if (r.kind === "images") {
+    await handleFilesSelected({ target: { files: r.files, value: "" } });
+    if (!pendingAttachments.length) return;
+    await sendMessage({ message: "Here are screenshots of a conversation.", chatUpload: { source: "screenshots", count: r.files.length } });
+    return;
+  }
+  await sendMessage({
+    message: r.summary,
+    chatUpload: { source: r.source, count: r.count, names: r.names, you: r.you, from: r.from, to: r.to, text: r.text },
+  });
+}
 
 // The right-hand panel: the rehearsal (a second chat) or the chat analysis, both next to the Coach chat.
-const SIDE_PANE_INFO = { practice: ["Rehearsal", "Practice the hard talk"], read: ["Chat analysis", "Show me the conversation"] };
+const SIDE_PANE_INFO = { practice: ["Rehearsal", "Practice the hard talk"] };
 function openSidePane(kind, convId) {
   const pane = document.getElementById("side-pane");
   const fr = document.getElementById("side-frame");
   if (!pane || !fr || IS_EMBED) return;
-  let url = "read.html?embed=1";
+  let url = "";
   if (kind === "practice") url = convId ? "chat.html?embed=1&c=" + encodeURIComponent(convId) : "chat.html?embed=1&mode=practice";
   fr.setAttribute("src", url);
   pane.dataset.kind = kind;
@@ -2929,14 +2954,16 @@ async function onReadItMessage(e) {
   sendMessage();
 }
 
-async function sendMessage() {
+async function sendMessage(opts) {
+  // opts.chatUpload: the person just uploaded a chat (see onChatFilesSelected), Coach asks what they want from it.
+  const up = opts && opts.chatUpload ? opts : null;
   if (isSending) return;
   // Once the rehearsal starts, fold the plan away so the conversation is not hidden behind it
   // (especially on phones). It stays one tap away under the partner banner.
   document.getElementById("practice-plan")?.removeAttribute("open");
 
   const input = document.getElementById("input");
-  const message = input.value.trim();
+  const message = up ? up.message : input.value.trim();
   if (!message && pendingAttachments.length === 0) return;
 
   if (practiceCapClosed && currentConvCtx.mode === "practice" && currentConversationId) {
@@ -2969,7 +2996,8 @@ async function sendMessage() {
   }
 
   isSending = true;
-  input.value = "";
+  const draft = input.value;
+  input.value = up ? draft : "";
   input.style.height = "auto";
 
   const attachmentsForDisplay = pendingAttachments.map((a) => ({
@@ -2998,7 +3026,7 @@ async function sendMessage() {
   function rollBackFailedSend() {
     userBubble.closest(".message-row")?.remove();
     thinkingBubble.closest(".message-row")?.remove();
-    input.value = message;
+    input.value = up ? draft : message;
     resizeComposerInput();
     // Re-add localId (dropped by the attachmentsForDisplay mapping above,
     // since it's only meaningful to the composer, not the server or the
@@ -3018,7 +3046,7 @@ async function sendMessage() {
   try {
     const res = await authFetch(`/api/conversations/${encodeURIComponent(currentConversationId)}/messages`, {
       method: "POST",
-      body: JSON.stringify({ message, attachments: attachmentsForUpload, editMessageId, quality: effectiveQuality(), stream: true }),
+      body: JSON.stringify({ message, attachments: attachmentsForUpload, editMessageId, quality: effectiveQuality(), stream: true, chatUpload: up ? up.chatUpload : undefined }),
     });
     let data;
     let streamed = false;

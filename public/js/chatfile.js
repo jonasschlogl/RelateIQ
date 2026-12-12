@@ -1,0 +1,77 @@
+// Opens a chat the person uploads to Coach: an exported chat (.txt, .zip, .json) is read in the browser and sent to Coach as
+// context, screenshots go as normal attachments. Coach then asks what the person wants to know.
+(function () {
+  var MAX_CHARS = 220000;
+  var isChatFile = function (f) { return /\.(txt|json|zip)$/i.test(f.name || "") || /^(text\/plain|application\/json|application\/zip|application\/x-zip-compressed)$/.test(f.type); };
+  var isImage = function (f) { return /^image\/(png|jpe?g|webp)$/.test(f.type); };
+  var fmtMonth = function (ts) { return new Date(ts).toLocaleDateString("en-GB", { month: "short", year: "numeric" }); };
+
+  async function unzipChat(buf) {
+    var dv = new DataView(buf), u8 = new Uint8Array(buf), eocd = -1;
+    for (var i = u8.length - 22; i >= Math.max(0, u8.length - 65557); i--) { if (dv.getUint32(i, true) === 0x06054b50) { eocd = i; break; } }
+    if (eocd < 0) return "";
+    var count = dv.getUint16(eocd + 10, true), p = dv.getUint32(eocd + 16, true), best = null;
+    for (var n = 0; n < count && dv.getUint32(p, true) === 0x02014b50; n++) {
+      var method = dv.getUint16(p + 10, true), csize = dv.getUint32(p + 20, true), nl = dv.getUint16(p + 28, true), el2 = dv.getUint16(p + 30, true), cl = dv.getUint16(p + 32, true), lo = dv.getUint32(p + 42, true);
+      var name = new TextDecoder().decode(u8.subarray(p + 46, p + 46 + nl));
+      if (/\.(txt|json)$/i.test(name) && !/\/$/.test(name) && !/__MACOSX/.test(name)) {
+        var score = (/chat/i.test(name) ? 2 : 0) + (/\.txt$/i.test(name) ? 1 : 0);
+        if (!best || score > best.score) best = { score: score, method: method, csize: csize, lo: lo };
+      }
+      p += 46 + nl + el2 + cl;
+    }
+    if (!best) return "";
+    var ln = dv.getUint16(best.lo + 26, true), le = dv.getUint16(best.lo + 28, true), start = best.lo + 30 + ln + le;
+    var data = u8.subarray(start, start + best.csize);
+    if (best.method === 0) return new TextDecoder().decode(data);
+    if (best.method !== 8 || typeof DecompressionStream === "undefined") return "";
+    var stream = new Blob([data]).stream().pipeThrough(new DecompressionStream("deflate-raw"));
+    return new TextDecoder().decode(await new Response(stream).arrayBuffer());
+  }
+
+  // Phone screenshots are huge: scale to 1600px on the long side, JPEG 0.85.
+
+  function clampText(text) {
+    if (text.length <= MAX_CHARS) return text;
+    var head = Math.floor(MAX_CHARS * 0.08);
+    return text.slice(0, head) + "\n[... the middle of the chat is left out ...]\n" + text.slice(text.length - (MAX_CHARS - head - 60));
+  }
+
+  // files: FileList or array. Resolves to {kind:"chat", ...} | {kind:"images", files} | {error}
+  async function read(files, userName) {
+    var all = Array.prototype.slice.call(files || []);
+    var chatFile = all.filter(isChatFile)[0];
+    if (chatFile) {
+      if (chatFile.size > 90 * 1024 * 1024) return { error: "That file is very large, it probably includes photos and videos. Export the chat 'Without media' and try again." };
+      var text = "";
+      try {
+        text = /\.zip$/i.test(chatFile.name) || /zip/.test(chatFile.type) ? await unzipChat(await chatFile.arrayBuffer()) : await chatFile.text();
+      } catch (e) { text = ""; }
+      if (!text) return { error: "I couldn't find a chat inside that file. In WhatsApp: open the chat, Export chat, Without media." };
+      var parsed = window.ChatParse && ChatParse.parseChat(text);
+      if (!parsed) return { error: "That doesn't look like a chat I can read. WhatsApp, Telegram, Instagram and Messenger exports work." };
+      var first = String(userName || "").trim().split(/\s+/)[0].toLowerCase();
+      var you = null;
+      if (first) parsed.speakers.forEach(function (s) { if (!you && ChatParse.firstName(s.name).toLowerCase() === first) you = s.name; });
+      var f = ChatParse.format(parsed, { you: you, since: 0 });
+      var names = parsed.speakers.slice(0, 2).map(function (s) { return ChatParse.firstName(s.name); });
+      var span = parsed.from && parsed.to ? fmtMonth(parsed.from) + (fmtMonth(parsed.from) === fmtMonth(parsed.to) ? "" : " to " + fmtMonth(parsed.to)) : "";
+      return {
+        kind: "chat",
+        text: clampText(f.text),
+        count: f.count,
+        source: parsed.format,
+        names: names,
+        you: you ? ChatParse.firstName(you) : null,
+        from: parsed.from || null,
+        to: parsed.to || null,
+        summary: "Uploaded a chat: " + f.count.toLocaleString("en-GB") + " messages between " + names.join(" and ") + (parsed.speakers.length > 2 ? " and others" : "") + (span ? ", " + span : "") + ".",
+      };
+    }
+    var imgs = all.filter(isImage);
+    if (imgs.length) return { kind: "images", files: imgs.slice(0, 8) };
+    return { error: "Use screenshots (PNG, JPG, WebP) or an exported chat (.txt, .zip, .json)." };
+  }
+
+  window.ChatFile = { read: read };
+})();
