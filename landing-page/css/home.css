@@ -2461,3 +2461,11 @@ body.wo-pin .hx-sticky#sticky { opacity: 0 !important; pointer-events: none !imp
 /* talk it together: partner bubble */
 .wo-b.pt { background: #fbdcc3; align-self: flex-start; }
 .wo-b.pt small { color: #a45a2c; }
+
+/* mobile: promise text without the brown card */
+@media (max-width: 700px) {
+  body.hx #manifesto.f-st .hx-wrap { background: transparent !important; border-radius: 0 !important; padding: 24px 4px !important; }
+  body.hx #manifesto .lw { color: rgba(59, 34, 24, .28) !important; }
+  body.hx #manifesto .lw.on { color: #3b2218 !important; }
+  body.hx #manifesto .lw.on.pk, body.hx #manifesto .f-lead em { color: #e5718a !important; }
+}
