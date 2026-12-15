@@ -2378,7 +2378,7 @@ body.unveil #approach .apr-head { animation-delay: .12s; } body.unveil #approach
 .wo-nav button:focus-visible { outline: 2px solid var(--rose); outline-offset: 2px; }
 
 /* LIVE (pinned) mode */
-.wo-live .wo-track { height: 680svh; }
+.wo-live .wo-track { height: 880svh; }
 .wo-live .wo-stick { position: sticky; top: 0; height: 100svh; border-radius: 0; width: 100%; }
 .wo-live .wo-slide { position: absolute; inset: 0; padding: 80px 0 92px; opacity: var(--so, 0); visibility: hidden; transform: scale(calc(.985 + .015 * var(--so, 0))); }
 .wo-live .wo-slide.on { visibility: visible; }
@@ -2443,7 +2443,7 @@ body.wo-pin .hx-sticky#sticky { opacity: 0 !important; pointer-events: none !imp
 /* all three slides: plain white background */
 .wo-stick { background: #fff; }
 .wo-bg { display: none; }
-.wo:not(.wo-live) .wo-slide:nth-of-type(1), .wo:not(.wo-live) .wo-slide:nth-of-type(2), .wo:not(.wo-live) .wo-slide:nth-of-type(3) { background: none; }
+.wo:not(.wo-live) .wo-slide:nth-of-type(n) { background: none; }
 
 /* hero sticker under the title of slides 1 and 2 (desktop only) */
 .wo-hero { display: none; margin: 0; }
@@ -2452,8 +2452,12 @@ body.wo-pin .hx-sticky#sticky { opacity: 0 !important; pointer-events: none !imp
   .wo-hero .pic { position: relative; display: block; }
   .wo-hero .pic::before { content: ""; position: absolute; z-index: -1; inset: -10% -6%; border-radius: 50%; background: var(--bc); opacity: .75; }
   .wo-hero img { display: block; height: 11.5em; width: auto; filter: drop-shadow(0 .6em .7em rgba(59, 34, 24, .22)) drop-shadow(0 .1em .15em rgba(59, 34, 24, .2)); }
-  .wo-hero.h1 { --bc: #f7d99a; --r: -2deg; margin-left: 1.2em; } .wo-hero.h2 { --bc: #f6c4ce; --r: 2deg; margin-left: .6em; }
+  .wo-hero.h1 { --bc: #f7d99a; --r: -2deg; margin-left: 1.2em; } .wo-hero.h2 { --bc: #f6c4ce; --r: 2deg; margin-left: .6em; } .wo-hero.h3 { --bc: #f9cfae; --r: -1.6deg; margin-left: .8em; }
 }
 
 /* next section (proof): no blotchy generative background */
 #proof .bx, #proof .pfx { display: none !important; }
+
+/* talk it together: partner bubble */
+.wo-b.pt { background: #fbdcc3; align-self: flex-start; }
+.wo-b.pt small { color: #a45a2c; }
