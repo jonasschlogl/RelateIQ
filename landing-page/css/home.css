@@ -2370,3 +2370,13 @@ body.wo-pin .hx-sticky#sticky { opacity: 0 !important; pointer-events: none !imp
 .wo-stick { background: #fff; }
 .wo-bg { display: none; }
 .wo:not(.wo-live) .wo-slide:nth-of-type(1), .wo:not(.wo-live) .wo-slide:nth-of-type(2), .wo:not(.wo-live) .wo-slide:nth-of-type(3) { background: none; }
+
+/* hero sticker under the title of slides 1 and 2 (desktop only) */
+.wo-hero { display: none; margin: 0; }
+@media (min-width: 821px) {
+  .wo-slide.split .wo-hero { display: block; position: relative; margin-top: 2.6em; font-size: var(--wo-fs, 18px); isolation: isolate; width: max-content; transform: translateY(calc((1 - var(--v)) * 1.6em)) rotate(calc(var(--r, 0deg) * (.4 + .6 * var(--v)))) scale(calc(.85 + .15 * var(--v))); }
+  .wo-hero .pic { position: relative; display: block; }
+  .wo-hero .pic::before { content: ""; position: absolute; z-index: -1; inset: -10% -6%; border-radius: 50%; background: var(--bc); opacity: .75; }
+  .wo-hero img { display: block; height: 11.5em; width: auto; filter: drop-shadow(0 .6em .7em rgba(59, 34, 24, .22)) drop-shadow(0 .1em .15em rgba(59, 34, 24, .2)); }
+  .wo-hero.h1 { --bc: #f7d99a; --r: -2deg; margin-left: 1.2em; } .wo-hero.h2 { --bc: #f6c4ce; --r: 2deg; margin-left: .6em; }
+}
