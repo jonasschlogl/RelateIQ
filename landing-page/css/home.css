@@ -2502,4 +2502,27 @@ body.wo-pin .hx-sticky#sticky { opacity: 0 !important; pointer-events: none !imp
   html body.hx .trust-icon, html body.hx #trust .trust-icon, html body.hx .trust-item:nth-child(even) .trust-icon, html body.hx #trust .trust-item:nth-child(even) .trust-icon {
     background: #fbe3e9 !important; color: #b0476a !important;
   }
+  /* privacy icons: dark disc with gold glyph again */
+  html body.hx .trust-icon, html body.hx #trust .trust-icon, html body.hx .trust-item:nth-child(even) .trust-icon, html body.hx #trust .trust-item:nth-child(even) .trust-icon {
+    background: #3b2218 !important; color: #f9d98a !important;
+  }
+  /* FAQ answers readable */
+  html body.hx .faq-item p, html body.hx .faq-item[open] p {
+    color: #5a3e32 !important; opacity: 1 !important; transform: none !important; visibility: visible !important;
+  }
+  /* carousel controls (reviews, pricing): small and quiet */
+  html body.hx .m-dots { gap: 6px; margin-top: 14px; }
+  html body.hx .m-dots .m-arr {
+    width: 30px; height: 30px; margin: 0; background: transparent !important; color: #3b2218 !important;
+    border: 1px solid rgba(59,34,24,.28) !important; box-shadow: none !important;
+  }
+  html body.hx .m-dots .m-arr svg { width: 13px; height: 13px; }
+  html body.hx .m-dots .m-arr.prev { margin-right: 8px; }
+  html body.hx .m-dots .m-arr.next { margin-left: 8px; }
+  html body.hx .m-dots i { width: 5px; height: 5px; background: rgba(59,34,24,.22); }
+  html body.hx .m-dots i.on { width: 16px; background: #3b2218; }
+  html body.hx #faq .faq-item[open], html body.hx .faq-item[open] { background: transparent !important; }
+  html body.hx #faq .faq-item[open] summary, html body.hx .faq-item[open] summary { color: #3b2218 !important; }
+  html body.hx #faq .faq-item[open] p, html body.hx #faq .faq-item[open] p:not(#x) { color: #5a3e32 !important; }
+  html body.hx .faq-item::before, html body.hx .faq-item[open]::before { display: none !important; }
 }
