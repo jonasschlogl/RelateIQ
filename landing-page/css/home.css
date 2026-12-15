@@ -2469,3 +2469,8 @@ body.wo-pin .hx-sticky#sticky { opacity: 0 !important; pointer-events: none !imp
   body.hx #manifesto .lw.on { color: #3b2218 !important; }
   body.hx #manifesto .lw.on.pk, body.hx #manifesto .f-lead em { color: #e5718a !important; }
 }
+
+/* hero: less text on mobile (quote hidden) */
+@media (max-width: 760px) {
+  html body.hx.hx .hx-hero figure.hq-o, html body.hx .hx-hero .hq { display: none !important; }
+}
