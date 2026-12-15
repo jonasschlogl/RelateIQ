@@ -2349,3 +2349,16 @@ body.wo-pin .hx-sticky#sticky { opacity: 0 !important; pointer-events: none !imp
 }
 @media (max-width: 820px) and (max-height: 700px) { .wo-sub { display: none; } }
 
+
+/* slides 1 and 2 on wide screens: title + description left, chat right */
+.wo-b.fbk { display: flex; align-items: center; gap: 1em; }
+@media (min-width: 821px) {
+  .wo .wo-slide.split { flex-direction: row; align-items: center; justify-content: space-between; gap: 4vw; padding-left: max(20px, calc((100% - 1160px) / 2)); padding-right: max(20px, calc((100% - 1160px) / 2)); }
+  .wo-slide.split .wo-sh { width: auto; flex: 0 1 46%; margin: 0; display: block; }
+  .wo-slide.split .wo-sh h3 { max-width: 9em; }
+  .wo-slide.split .wo-sub { text-wrap: balance; margin-top: 18px; font-size: 18px; max-width: 20em; }
+  .wo-slide.split .wo-bw { flex: 0 0 auto; display: block; padding: 0; }
+  .wo-slide.split .wo-board { width: 33em; height: 33em; }
+  .wo-slide.split .wo-chat { left: 0; top: 0; width: 100%; display: flex; flex-direction: column; justify-content: center; height: 100%; gap: .75em; }
+  .wo-slide.split .wo-chat .wo-b { align-self: flex-start; max-width: 90%; } .wo-slide.split .wo-chat .wo-b.me { align-self: flex-end; }
+}
