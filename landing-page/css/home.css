@@ -2474,3 +2474,32 @@ body.wo-pin .hx-sticky#sticky { opacity: 0 !important; pointer-events: none !imp
 @media (max-width: 760px) {
   html body.hx.hx .hx-hero figure.hq-o, html body.hx .hx-hero .hq { display: none !important; }
 }
+
+/* mobile: cleaner, fewer bubbles */
+@media (max-width: 700px) {
+  html body.hx .hx-kicker, html body.hx .section-tag, html body.hx #compare .hx-kicker, html body.hx #trust .hx-kicker,
+  html body.hx #approach .hx-kicker, html body.hx #pricing .hx-kicker, html body.hx #faq .hx-kicker,
+  html body.hx #experts .hx-kicker, html body.hx #testers .hx-kicker, html body.hx #blog .hx-kicker {
+    background: transparent !important; border: 0 !important; padding: 0 !important; box-shadow: none !important;
+    border-radius: 0 !important; color: #b0476a !important; letter-spacing: .14em; font-size: 11.5px; opacity: 1 !important;
+  }
+  html body.hx .hx-kicker i, html body.hx .hx-kicker::before, html body.hx .hx-kicker::after, .wo-k i { display: none !important; content: none !important; }
+  .wo-k { color: #b0476a; letter-spacing: .14em; text-transform: uppercase; font-size: 11.5px; font-weight: 700; }
+  /* FAQ: plain list instead of coloured bubbles */
+  html body.hx .faq-item, html body.hx .faq-item:nth-child(n), html body.hx .faq-item:nth-child(even), html body.hx #faq .faq-item:nth-child(n) {
+    background: transparent !important; border: 0 !important; border-bottom: 1px solid rgba(59,34,24,.16) !important;
+    border-radius: 0 !important; box-shadow: none !important;
+  }
+  html body.hx .faq-item summary { padding: 18px 2px; font-size: 17px; }
+  html body.hx .faq-item summary::after, html body.hx .faq-item[open] summary::after {
+    background: transparent !important; border: 0 !important; width: 24px; height: 24px; font-size: 24px; color: #3b2218 !important; -webkit-text-fill-color: #3b2218; width: 24px !important; height: 24px !important; flex: 0 0 24px !important; font-weight: 400;
+  }
+  html body.hx .faq-item p { padding: 0 2px 20px; }
+  /* safety cards: calm neutral tiles instead of pink/yellow blocks */
+  html body.hx .trust-item, html body.hx #trust .trust-item, html body.hx .trust-item:nth-child(even), html body.hx #trust .trust-item:nth-child(even) {
+    background: #fff !important; border: 1px solid rgba(59,34,24,.12) !important; box-shadow: none !important;
+  }
+  html body.hx .trust-icon, html body.hx #trust .trust-icon, html body.hx .trust-item:nth-child(even) .trust-icon, html body.hx #trust .trust-item:nth-child(even) .trust-icon {
+    background: #fbe3e9 !important; color: #b0476a !important;
+  }
+}
