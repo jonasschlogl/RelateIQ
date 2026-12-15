@@ -2365,3 +2365,9 @@ body.wo-pin .hx-sticky#sticky { opacity: 0 !important; pointer-events: none !imp
   .wo-slide.split .wo-chat { left: 0; top: 0; width: 100%; display: flex; flex-direction: column; justify-content: center; height: 100%; gap: .75em; }
   .wo-slide.split .wo-chat .wo-b { align-self: flex-start; max-width: 90%; } .wo-slide.split .wo-chat .wo-b.me { align-self: flex-end; }
 }
+
+/* memory slide: plain white background (fades in with --g2) */
+.wo-stick { background: color-mix(in srgb, #fff calc(var(--g2) * 100%), #fffaf3); }
+.wo-bg .g2 { background: none; }
+.wo-bg::before { opacity: calc(1 - var(--g2)); }
+.wo:not(.wo-live) .wo-slide:nth-of-type(3) { background: none; }
