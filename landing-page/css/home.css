@@ -2380,3 +2380,6 @@ body.wo-pin .hx-sticky#sticky { opacity: 0 !important; pointer-events: none !imp
   .wo-hero img { display: block; height: 11.5em; width: auto; filter: drop-shadow(0 .6em .7em rgba(59, 34, 24, .22)) drop-shadow(0 .1em .15em rgba(59, 34, 24, .2)); }
   .wo-hero.h1 { --bc: #f7d99a; --r: -2deg; margin-left: 1.2em; } .wo-hero.h2 { --bc: #f6c4ce; --r: 2deg; margin-left: .6em; }
 }
+
+/* next section (proof): no blotchy generative background */
+#proof .bx, #proof .pfx { display: none !important; }
