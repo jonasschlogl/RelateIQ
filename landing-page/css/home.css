@@ -2339,6 +2339,7 @@ body.wo-pin .hx-sticky#sticky { opacity: 0 !important; pointer-events: none !imp
   .wo-b { padding: .75em 1.1em; font-size: .96em; }
   .wo-nav { bottom: max(12px, env(safe-area-inset-bottom)); padding: 5px; } .wo-nav button { padding: 9px 13px 11px; font-size: 13.5px; white-space: nowrap; } .wo-nav button::before { left: 13px; width: calc((100% - 26px) * var(--f)); bottom: 4px; }
   .wo-chat { left: 0; top: 0; width: 24em; display: flex; flex-direction: column; row-gap: .6em; }
+  .b2 .wo-chat { row-gap: .45em; } .b2 .wo-b { padding: .6em 1em; }
   .wo-chat .wo-b { max-width: 90%; } .wo-chat .wo-b.me { align-self: flex-end; } .wo-chat .wo-b.ai { align-self: flex-start; }
   .wo-d { display: none; } .b2 .wo-d.fb { display: flex; margin: .2em 0 0 .3em; font-size: .92em; }
   .b3 .wo-ctl { top: 0; margin-left: -10em; font-size: .78em; } .b3 .wo-ctl span { display: none; }
