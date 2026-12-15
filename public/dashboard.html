@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="css/app-theme.css?v=26" />
   <link rel="stylesheet" href="css/app-nav.css?v=2" />
   <link rel="stylesheet" href="css/v2.css?v=2" />
-  <link rel="stylesheet" href="css/home.css?v=6" />
+  <link rel="stylesheet" href="css/home.css?v=7" />
     <script src="js/i18n.js?v=1"></script>
 </head>
 <body>
@@ -27,23 +27,26 @@
   <main class="dashboard dash-simple v2-home">
     <section class="vh-hero">
       <p class="v2-kicker" id="vh-hello">Hello</p>
-      <h1 class="v2-h1" id="vh-title">Let's talk it <em>through</em>.</h1>
-      <p class="v2-small" id="hero-meta" style="margin-top:10px"></p>
       <span id="hero-name" hidden>there</span>
+      <p id="hero-meta" hidden></p>
     </section>
-    <div class="vh-top">
-      <div class="v2-card co vh-today" id="vh-main">
-        <p class="v2-kicker">Together</p>
-        <h2 class="v2-h2">Talk with your <em>partner</em>, with a calm AI mediator.</h2>
-        <p class="v2-p">One of you speaks, the other listens and says it back. You decide together when it is over, and you leave with one small step.</p>
-        <a class="v2-btn" href="together.html?new=1">Start a talk <svg class="v2-ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
+    <div class="vh-checkins v2-hidden" id="vh-checkins" aria-live="polite"></div>
+    <div class="v2-card co vh-today vh-dread" id="vh-main">
+      <p class="v2-kicker">Rehearse it first</p>
+      <h1 class="v2-h2" id="vh-title">What conversation are you <em>dreading</em>?</h1>
+      <p class="v2-p">Say it in one sentence. An AI plays your partner, you practice saying it, and you get honest feedback. Then you say it for real.</p>
+      <form class="vh-dread-form" id="vh-dread-form">
+        <textarea id="vh-dread" aria-label="The conversation you are dreading" rows="2" maxlength="300" placeholder="e.g. Asking him to do his share of the housework without it turning into a fight"></textarea>
+        <div class="vh-chips" id="vh-chips" role="group" aria-label="Ideas"></div>
+        <button class="v2-btn" type="submit">Rehearse it <svg class="v2-ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </form>
     </div>
     <div class="vh-talks v2-hidden" id="vh-talks"></div>
-    <p class="vh-sub">Not ready to talk yet? Start with your coach.</p>
-    <div class="vh-three vh-two">
-      <a class="v2-card pe vh-big" href="chat.html?new=1"><span class="v2-kicker on-col">Coach</span><span class="vh-ic"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></span><b>Talk it through privately</b><small>Say what happened. Get calm, honest advice before you talk to your partner.</small></a>
+    <p class="vh-sub">Not ready to rehearse? Start here instead.</p>
+    <div class="vh-three">
+      <a class="v2-card pe vh-big" href="chat.html?new=1"><span class="v2-kicker on-col">Coach</span><span class="vh-ic"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></span><b>Work out what to say</b><small>Tell your coach what happened. Get calm, honest advice before you talk to your partner.</small></a>
       <a class="v2-card b vh-big" href="chat.html?read=1"><span class="v2-kicker on-col">Coach · upload a chat</span><span class="vh-ic"><svg class="v2-ico" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.6"/><path d="M21 15l-5-5L5 21"/></svg></span><b>What did they mean?</b><small>Upload a chat and see what is really going on, and what to send.</small></a>
+      <a class="v2-card cr vh-big vh-tg" href="together.html?new=1"><span class="v2-kicker on-col">Together</span><span class="vh-ic"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg></span><b>Talk with your partner</b><small>Live, with a calm AI mediator. You each get a turn.</small></a>
     </div>
     <a class="vh-coach vh-upset" href="chat.html?upset=1"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg><span><b>I'm upset right now</b> - tell your coach what just happened</span><svg class="v2-ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <section class="dashboard-card" id="convos-card">
@@ -134,7 +137,7 @@
   </main>
 
   <script src="js/shared.js?v=28"></script>
-  <script src="js/home.js?v=2"></script>
+  <script src="js/home.js?v=3"></script>
   <script src="js/dashboard.js?v=26"></script>
 </body>
 </html>

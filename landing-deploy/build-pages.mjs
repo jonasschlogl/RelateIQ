@@ -23,7 +23,7 @@ function panelHtml(id) {
   h = h.replace(/href="#join"/g, 'href="https://app.relationshipaiadvice.com/register.html"').replace(/href="#faq"/g, 'href="/faq/"').replace(/href="#pricing"/g, 'href="/pricing/"');
   return h;
 }
-const JOIN_CTA = `<section class="sp-end"><div class="hx-wrap"><div class="sp-end-card"><h2>Your next conversation can go <em>better.</em></h2><p>Create a free account and talk it through tonight. No card needed.</p><a class="hx-btn" href="https://app.relationshipaiadvice.com/register.html" data-umami-event="cta-page-end">Try it free</a></div></div></section>`;
+const JOIN_CTA = `<section class="sp-end"><div class="hx-wrap"><div class="sp-end-card"><h2>Your next conversation can go <em>better.</em></h2><p>Create a free account and rehearse the talk you have been putting off. No card needed.</p><a class="hx-btn" href="https://app.relationshipaiadvice.com/register.html" data-umami-event="cta-page-end">Try it free</a></div></div></section>`;
 
 const PAGES = [
   { slug: "coach-chat", panel: "coach", title: "Coach Chat: a relationship coach that remembers your story | RelationshipAI", desc: "Talk it through at 2am. Coach Chat remembers your partner and your past chats, so you never start from zero." },

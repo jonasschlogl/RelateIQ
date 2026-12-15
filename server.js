@@ -1111,6 +1111,10 @@ HARD LIMITS ON USING EARLIER CHATS. They are background, not today's facts. (1) 
     prompt += `\n\nRecurring patterns RelationshipAI's Insights feature has already named for this user, from looking across several of their Coach Chat conversations (titled and more specific than the standing summary above, treat it as another angle on the same continuity, not a separate fact to bring up on its own):\n${insightsContext}`;
   }
 
+  if (memoryOpts.rehearsalOutcomes) {
+    prompt += `\n\nHard talks this user rehearsed in Practice and then told you how the real talk went:\n${memoryOpts.rehearsalOutcomes}\nUse this like a coach who remembers. Bring it up only when it fits what they say now, never as the whole reply and never twice. If a talk went badly, help them make sense of it first and do not push them into another attempt. If it went well, notice what worked. Never quote their words back verbatim.`;
+  }
+
   if (recentCheckinContext) {
     prompt += `\n\nThis user's own recent daily check-in answers, a short, optional prompt they answer on their own, outside any conversation with you, so this is real current signal about how things have actually been between visits:\n${recentCheckinContext}\nUse this the way a coach would remember what a client mentioned last session (to pick up a thread or notice things have changed) but only if it's actually relevant to what they're talking about now, and never quote an answer back verbatim or make them feel monitored.`;
   }
@@ -5279,6 +5283,7 @@ app.post("/api/conversations", authMiddleware, async (req, res) => {
   };
   saveConversation(conv);
   if (isPractice) track("practice_start", req.user.id);
+  if (isPractice) createRehearsalNote(req.user.id, conv, partner);
   if (isPractice && req.user.plan === "free") {
     incrementUserColumn(req.user.id, "lifetimePracticeConversations", 1);
   }
@@ -5346,6 +5351,141 @@ app.patch("/api/conversations/:id", authMiddleware, (req, res) => {
   saveConversation(conv);
   res.json({ id: conv.id, title: conv.title, aboutPartnerId: conv.aboutPartnerId, pinned: conv.pinned, memory: conv.memory || null });
 });
+
+// ------------------------------ after a rehearsal: "did you say it?" ------------------------------
+// Every rehearsal leaves one small note behind. Two days later the person is asked whether they had the
+// real talk and how it went. The answer goes into what Coach knows, and it leads to the next rehearsal.
+const REHEARSAL_FOLLOWUP_MS = 2 * 24 * 60 * 60 * 1000;
+const REHEARSAL_OUTCOME_TEXT = {
+  went_well: "it went well",
+  mixed: "it went so-so",
+  didnt_go_well: "it did not go well",
+};
+
+function createRehearsalNote(userId, conv, partner) {
+  try {
+    saveDoc({
+      id: generateId("rh"),
+      userId,
+      kind: "rehearsal",
+      key: conv.id,
+      title: conv.scenario || "",
+      data: {
+        conversationId: conv.id,
+        withName: partner ? partner.name : "",
+        topic: conv.scenario || "",
+        followUpAt: new Date(Date.now() + REHEARSAL_FOLLOWUP_MS).toISOString(),
+        status: "rehearsed",
+        outcome: null,
+        note: "",
+        snoozes: 0,
+      },
+    });
+  } catch (err) {
+    console.error("Rehearsal note failed:", err.message);
+  }
+}
+
+// Only ask about a rehearsal the person really did (at least two of their own messages, and the chat still exists).
+function rehearsalWasReal(db, d) {
+  const conv = db.conversations.find((c) => c.id === d.data.conversationId && c.userId === d.userId);
+  return !!conv && (conv.messages || []).filter((m) => m.role === "user").length >= 2;
+}
+
+function dueRehearsals(db, userId) {
+  const now = Date.now();
+  return listDocs(userId, "rehearsal")
+    .filter((d) => (d.data.status === "rehearsed" || d.data.status === "not_yet") && d.data.followUpAt && new Date(d.data.followUpAt).getTime() <= now)
+    .filter((d) => rehearsalWasReal(db, d))
+    .sort((a, b) => new Date(a.data.followUpAt) - new Date(b.data.followUpAt));
+}
+
+app.get("/api/rehearsals/due", authMiddleware, (req, res) => {
+  const items = dueRehearsals(req.db, req.user.id)
+    .slice(0, 3)
+    .map((d) => ({ id: d.id, topic: d.data.topic || "", withName: d.data.withName || "", conversationId: d.data.conversationId }));
+  res.json({ items });
+});
+
+app.post("/api/rehearsals/:id/outcome", authMiddleware, (req, res) => {
+  const d = getDoc(req.params.id);
+  if (!d || d.kind !== "rehearsal" || d.userId !== req.user.id) return res.status(404).json({ error: "Not found." });
+  const { outcome, note } = req.body || {};
+  if (!["went_well", "mixed", "didnt_go_well", "not_yet", "skip"].includes(outcome)) {
+    return res.status(400).json({ error: "Pick how it went." });
+  }
+  const data = { ...d.data };
+  if (outcome === "skip") {
+    data.status = "skipped";
+  } else if (outcome === "not_yet") {
+    data.snoozes = (data.snoozes || 0) + 1;
+    if (data.snoozes >= 3) {
+      data.status = "skipped";
+    } else {
+      data.status = "not_yet";
+      data.followUpAt = new Date(Date.now() + REHEARSAL_FOLLOWUP_MS).toISOString();
+    }
+  } else {
+    data.status = "done";
+    data.outcome = outcome;
+    data.note = asStr(note, 600);
+    data.answeredAt = new Date().toISOString();
+  }
+  const open = data.status === "rehearsed" || data.status === "not_yet";
+  saveDoc({ ...d, data, notifiedAt: open ? null : d.notifiedAt || new Date().toISOString() });
+  res.json({ ok: true, status: data.status, outcome: data.outcome || null });
+});
+
+// What the person told us about talks they rehearsed and then had for real, for Coach's background.
+function buildRehearsalOutcomesContext(userId) {
+  const DAY = 24 * 60 * 60 * 1000;
+  const rows = listDocs(userId, "rehearsal")
+    .filter((d) => d.data.status === "done" && d.data.outcome && Date.now() - new Date(d.data.answeredAt || d.updatedAt).getTime() < 60 * DAY)
+    .sort((a, b) => new Date(b.data.answeredAt || 0) - new Date(a.data.answeredAt || 0))
+    .slice(0, 4);
+  if (!rows.length) return "";
+  return rows
+    .map((d) => {
+      const who = d.data.withName ? ` with ${d.data.withName}` : "";
+      const what = d.data.topic ? ` ("${asStr(d.data.topic, 120)}")` : "";
+      const how = REHEARSAL_OUTCOME_TEXT[d.data.outcome] || "";
+      const note = d.data.note ? ` They said: "${asStr(d.data.note, 300)}"` : "";
+      return `- They rehearsed a hard talk${who}${what}, then had the real one: ${how}.${note}`;
+    })
+    .join("\n");
+}
+
+async function runRehearsalFollowUps() {
+  const hour = new Date().getUTCHours();
+  if (hour < 7 || hour >= 20) return;
+  const db = loadDb();
+  const due = getDueDocsByFollowUp("rehearsal", new Date().toISOString());
+  for (const d of due) {
+    saveDoc({ ...d, notifiedAt: new Date().toISOString() });
+    if (!["rehearsed", "not_yet"].includes(d.data.status)) continue;
+    if (!rehearsalWasReal(db, d)) continue;
+    const user = db.users.find((u) => u.id === d.userId);
+    if (!user) continue;
+    const who = d.data.withName ? ` with ${d.data.withName}` : "";
+    try {
+      if (user.email && user.emailCheckinReminders !== false) {
+        const html = emailShell({
+          unsubscribeUrl: unsubscribeLink(user, "checkin"),
+          bodyHtml: `
+            <p>Hey ${escapeForEmail(user.name)},</p>
+            <p>A couple of days ago you rehearsed a hard conversation${escapeForEmail(who)}. Did you have the real one?</p>
+            <p>Tell me how it went. It takes ten seconds, and we pick up from there.</p>
+            <p><a href="${APP_URL}/dashboard.html" style="display:inline-block; margin-top:8px; background:linear-gradient(135deg,#d1a05a,#a8455c); color:#1a1410; text-decoration:none; padding:10px 20px; border-radius:100px; font-weight:600;">Tell me how it went →</a></p>
+          `,
+        });
+        await sendEmail({ to: user.email, subject: "How did the talk go?", html });
+      }
+      await sendPushToUser(user.id, { title: "How did the talk go?", body: "You rehearsed a hard conversation. Did you have it?", url: "/dashboard.html" });
+    } catch (err) {
+      console.error("Rehearsal follow-up failed:", err.message);
+    }
+  }
+}
 
 app.get("/api/conversations/:id", authMiddleware, (req, res) => {
   const conv = req.db.conversations.find((c) => c.id === req.params.id && c.userId === req.user.id);
@@ -5671,7 +5811,7 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
         recentCheckinContext,
         buildPlaybookContext(user.id),
         memMode === "none" ? "" : buildPastChatsContext(db, user.id, conv.id, memMode === "selected" ? conv.memory.chatIds || [] : null),
-        { noInsights: memMode !== "all" }
+        { noInsights: memMode !== "all", rehearsalOutcomes: memMode === "all" ? buildRehearsalOutcomesContext(user.id) : "" }
       );
 
   // Only the very first message of a conversation gets a generated title —
@@ -7201,6 +7341,7 @@ async function runExperimentReminders() {
 }
 
 function emailJobsDueCheck() {
+  runRehearsalFollowUps().catch((err) => console.error("Rehearsal follow-ups failed:", err.message));
   // Switched off: experiment (Playbook) reminders, SOS follow-ups, the weekly focus push, daily
   // check-in reminders and the weekly insights digest all belonged to features that were removed.
   // The functions above stay in the file until the server code is cleaned up.

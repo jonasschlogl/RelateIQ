@@ -178,3 +178,12 @@ html.is-embed #readit-btn { display: none; }
 .mp input[type="radio"], .mp input[type="checkbox"] { width: auto; height: auto; min-height: 0; padding: 0; margin: 3px 0 0; flex: none; border: 0; box-shadow: none; background: none; }
 .partner-form .mp-opt, .partner-form .mp-chat { display: flex; margin: 0; font-weight: 500; }
 .partner-form .mp-opt { margin-bottom: 0; }
+
+/* Rehearse first: Rehearse is the lead action in an empty Coach chat; the partner form shows only the name until opened */
+.eb-pill[data-rehearse] { background: var(--pink); }
+.eb-pill[data-readit] { background: var(--butter); }
+.partner-more { margin: 4px 0 6px; }
+.partner-more > summary { cursor: pointer; font: 600 14px "DM Sans", sans-serif; color: var(--cocoa); padding: 6px 0; list-style-position: inside; }
+.partner-more > summary small { font-weight: 500; color: var(--muted, #6b4a3a); margin-left: 6px; }
+.partner-more[open] > summary { margin-bottom: 8px; }
+.practice-debrief-next { margin: 14px 0 0; font: 600 13.5px/1.4 "DM Sans", sans-serif; color: var(--deep, #8a4a30); }

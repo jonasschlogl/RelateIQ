@@ -24,20 +24,20 @@
     <a href="dashboard.html" class="brand welcome-brand"><img class="brand-mark" src="logo-mark.svg" alt="" width="36" height="36" />Relationship<span>AI</span></a>
 
     <h1>Welcome<span id="welcome-name"></span>.</h1>
-    <p class="welcome-lead">What would help most right now? Pick one, you can try the others anytime.</p>
+    <p class="welcome-lead">Which conversation is the hardest right now? Pick one, you can try the others anytime.</p>
 
     <div class="welcome-options">
+      <a class="welcome-opt" href="dashboard.html?focus=dread" data-umami-event="welcome-rehearse">
+        <span class="welcome-ph"><img src="img/welcome/talk.webp?v=2" alt="" width="700" height="1050" /></span>
+        <span class="welcome-txt"><b>Rehearse a hard talk</b><small>An AI plays your partner. Practice saying it, get honest feedback, then say it for real.</small></span>
+      </a>
       <a class="welcome-opt" href="chat.html?read=1" data-umami-event="welcome-read">
         <span class="welcome-ph"><img src="img/welcome/message.webp?v=2" alt="" width="700" height="1050" /></span>
         <span class="welcome-txt"><b>Read a chat</b><small>Upload a chat and see what is really going on, and what to send.</small></span>
       </a>
-      <a class="welcome-opt" href="chat.html?new=1" data-umami-event="welcome-talk">
-        <span class="welcome-ph"><img src="img/welcome/talk.webp?v=2" alt="" width="700" height="1050" /></span>
-        <span class="welcome-txt"><b>Talk something through</b><small>Tell your coach what happened. You get calm, concrete advice.</small></span>
-      </a>
     </div>
 
-    <a class="welcome-skip" href="dashboard.html" data-umami-event="welcome-skip">Just look around</a>
+    <a class="welcome-skip" href="chat.html?new=1" data-umami-event="welcome-talk">Or talk something through with your coach</a>
     <p class="welcome-note">Private to you. Not a replacement for therapy.</p>
   </main>
 

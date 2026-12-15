@@ -255,8 +255,10 @@ async function renderFromUrl() {
   let params = new URLSearchParams(window.location.search);
   // Rehearsal lives in the side panel next to the Coach chat, so an old ?mode=practice link opens the Coach chat plus that panel.
   let openRehearsal = false;
+  let rehearsalScenario = "";
   if (!IS_EMBED && params.get("mode") === "practice") {
     openRehearsal = true;
+    rehearsalScenario = (params.get("s") || "").slice(0, 300);
     try { history.replaceState(null, "", location.pathname); } catch (_) {}
     params = new URLSearchParams("");
   }
@@ -282,6 +284,18 @@ async function renderFromUrl() {
         try { box.setSelectionRange(box.value.length, box.value.length); } catch (_) {}
       }
     }
+    // Coming back from "how did the talk go?" on Home: the first words are already written.
+    const say = params.get("say");
+    if (say) {
+      const box = document.getElementById("input");
+      if (box && !box.value) {
+        box.value = say.slice(0, 400);
+        box.dispatchEvent(new Event("input", { bubbles: true }));
+        box.focus();
+        try { box.setSelectionRange(box.value.length, box.value.length); } catch (_) {}
+      }
+      try { history.replaceState(null, "", location.pathname); } catch (_) {}
+    }
   } else if (requested) {
     await openConversation(requested);
   } else {
@@ -299,7 +313,7 @@ async function renderFromUrl() {
     if (lastCoach) await openConversation(lastCoach.id);
     else renderEmptyState();
   }
-  if (openRehearsal) openSidePane("practice");
+  if (openRehearsal) openSidePane("practice", null, rehearsalScenario);
 }
 
 // Adds a history entry when the visible mode changes, so the browser's back
@@ -1255,8 +1269,8 @@ function renderEmptyState() {
   // Coach Chat with no conversation yet: no welcome screen at all, just the message box.
   if (currentConvCtx.mode !== "practice") {
     chatDiv.innerHTML = '<div id="empty-state" class="empty-chat empty-blank"><div class="eb-actions">' +
-      '<a class="eb-pill" href="chat.html?read=1" data-readit="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>Upload a whole chat</a>' +
       '<a class="eb-pill" href="chat.html?mode=practice" data-rehearse="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>Rehearse a hard talk</a>' +
+      '<a class="eb-pill" href="chat.html?read=1" data-readit="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>Upload a whole chat</a>' +
       '</div>' +
       '<div class="eb-mem"><button type="button" class="eb-mem-btn" id="eb-mem-btn" aria-expanded="false">Memory: <b id="eb-mem-label"></b></button><div class="eb-mem-panel" id="eb-mem-panel" hidden></div></div></div>';
     wireEmptyMemory();
@@ -1394,7 +1408,9 @@ function openPartnerForm(partner) {
     mslot.appendChild(MemoryPicker.build({ kind: "practice", value: partnerFormMemory, chats: coachChatsForMemory(), onChange: (v) => { partnerFormMemory = v.mode === "all" ? null : v; } }));
   }
   document.getElementById("partner-form-error").style.display = "none";
-  document.getElementById("partner-form-submit").textContent = partner ? "Save changes" : "Save & start practicing";
+  document.getElementById("partner-form-submit").textContent = partner ? "Save changes" : "Start the rehearsal";
+  const moreBox = document.getElementById("partner-more");
+  if (moreBox) moreBox.open = !!partner;
   document.getElementById("partner-form-cancel-btn").style.display = partner ? "block" : "none";
   document.getElementById("partner-form").style.display = "block";
   document.getElementById("show-partner-form-btn").style.display = "none";
@@ -1438,15 +1454,15 @@ async function renderPracticeSetup() {
   chatDiv.innerHTML = `
     <div class="practice-setup" id="practice-setup">
       <div class="practice-setup-intro">
-        <h2>Practice a real conversation</h2>
-        <p class="text-muted">Pick who you want to practice talking to. The AI will roleplay as them, in character, so you can rehearse before the real thing.</p>
+        <h2>Rehearse the talk you are dreading</h2>
+        <p class="text-muted">The AI plays your partner, in character. Say it the way you would for real, then get honest feedback before the real thing.</p>
       </div>
 
       <div class="practice-limit-banner" id="practice-limit-banner" style="display:none;"></div>
 
       <div class="practice-setup-card">
         <div class="practice-setup-field">
-          <label class="practice-setup-field-label" for="practice-scenario">What do you want to practice today? <span class="text-muted">(optional)</span></label>
+          <label class="practice-setup-field-label" for="practice-scenario">What do you need to say? <span class="text-muted">(one sentence is enough)</span></label>
           <input type="text" id="practice-scenario" maxlength="300" placeholder="e.g. asking for more help with the kids without it turning into a fight" autocomplete="off" />
           <button type="button" class="scenario-library-toggle" id="scenario-library-toggle">Need an idea? Browse scenarios</button>
           <div class="scenario-chip-row" id="scenario-chip-row" style="display:none;"></div>
@@ -1511,8 +1527,10 @@ async function renderPracticeSetup() {
         <button class="btn btn-ghost btn-block" id="show-partner-form-btn" type="button">+ Create a new partner profile</button>
       <form class="partner-form" id="partner-form" style="display:none;">
         <div class="form-error" id="partner-form-error" style="display:none;"></div>
-        <label for="partner-name">Name</label>
+        <label for="partner-name">Who is it with?</label>
         <input type="text" id="partner-name" required maxlength="60" placeholder="e.g. Alex" autocomplete="off" />
+        <details class="partner-more" id="partner-more">
+        <summary>Tell me more about them <small>optional, makes it feel more real</small></summary>
         <label for="partner-traits">Personality: how they usually are</label>
         <textarea id="partner-traits" rows="3" maxlength="500" placeholder="e.g. warm but avoids conflict, gets quiet when stressed, jokes to deflect difficult topics"></textarea>
         <label for="partner-context">Context (optional)</label>
@@ -1537,8 +1555,9 @@ async function renderPracticeSetup() {
         <div id="partner-memory-slot"></div>
         <p class="text-muted" style="font-size:12px; margin-top:8px;">When set, RelationshipAI plays them with realistic patterns for that style (like pulling back under pressure, or needing more reassurance) so the practice feels closer to the real thing.</p>
         <p class="text-muted" style="font-size:11.5px; margin-top:6px;">You're entering information about another real person here, not just yourself. Please use this to prepare for a kinder conversation, not to build a case against them. Only you can see this profile.</p>
+        </details>
         <div class="partner-form-actions">
-          <button type="submit" class="btn btn-gradient btn-block" id="partner-form-submit">Save &amp; start practicing</button>
+          <button type="submit" class="btn btn-gradient btn-block" id="partner-form-submit">Start the rehearsal</button>
           <button type="button" class="btn btn-ghost btn-block" id="partner-form-cancel-btn" style="display:none;">Cancel</button>
         </div>
       </form>
@@ -1559,10 +1578,16 @@ async function renderPracticeSetup() {
   showFormBtn.addEventListener("click", () => openPartnerForm(null));
   document.getElementById("partner-form-cancel-btn").addEventListener("click", closePartnerForm);
   resizePartnerTraits = autoGrowTextarea(document.getElementById("partner-traits"));
+  document.getElementById("partner-more")?.addEventListener("toggle", () => { if (resizePartnerTraits) resizePartnerTraits(); });
 
   // Scenario library — a "need an idea?" toggle that reveals a row of chips;
   // clicking one fills the scenario input but leaves it freely editable.
   const scenarioInput = document.getElementById("practice-scenario");
+  // Coming from Home ("what conversation are you dreading?"): the sentence is already written.
+  if (IS_EMBED) {
+    const fromHome = new URLSearchParams(location.search).get("s");
+    if (fromHome) scenarioInput.value = fromHome.slice(0, 300);
+  }
   const chipToggle = document.getElementById("scenario-library-toggle");
   const chipRow = document.getElementById("scenario-chip-row");
   chipToggle.addEventListener("click", () => {
@@ -2908,6 +2933,13 @@ function appendPracticeDebrief(debrief, ctx) {
     card.appendChild(buildDebriefFeedbackButtons(currentConversationId, debrief.feedback || null));
   }
 
+  if (ctx && ctx.mode === "practice") {
+    const nextNote = document.createElement("p");
+    nextNote.className = "practice-debrief-next";
+    nextNote.textContent = "After the real talk, tell me how it went. I will ask you in two days.";
+    card.appendChild(nextNote);
+  }
+
   const footer = document.createElement("div");
   footer.className = "practice-debrief-footer";
 
@@ -3039,12 +3071,12 @@ async function onChatFilesSelected(e) {
 
 // The right-hand panel: the rehearsal (a second chat) or the chat analysis, both next to the Coach chat.
 const SIDE_PANE_INFO = { practice: ["Rehearsal", "Practice the hard talk"] };
-function openSidePane(kind, convId) {
+function openSidePane(kind, convId, scenario) {
   const pane = document.getElementById("side-pane");
   const fr = document.getElementById("side-frame");
   if (!pane || !fr || IS_EMBED) return;
   let url = "";
-  if (kind === "practice") url = convId ? "chat.html?embed=1&c=" + encodeURIComponent(convId) : "chat.html?embed=1&mode=practice";
+  if (kind === "practice") url = convId ? "chat.html?embed=1&c=" + encodeURIComponent(convId) : "chat.html?embed=1&mode=practice" + (scenario ? "&s=" + encodeURIComponent(scenario) : "");
   fr.setAttribute("src", url);
   pane.dataset.kind = kind;
   const info = SIDE_PANE_INFO[kind] || ["", ""];

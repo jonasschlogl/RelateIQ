@@ -66,3 +66,32 @@
 .vh-big { min-height: 190px; }
 .dashboard.v2-home > .vh-talks { margin-top: 16px !important; }
 .dashboard.v2-home > .vh-sub { margin-top: 34px !important; }
+
+/* Rehearse-first Home: the one question, and the "did you say it?" cards */
+.vh-dread { gap: 12px; padding: 34px; margin-top: 0; }
+.vh-dread .v2-h2 { font-size: clamp(28px, 4.2vw, 42px); line-height: 1.1; margin: 4px 0 0; }
+.vh-dread .v2-p { max-width: 38em; }
+.vh-dread-form { display: flex; flex-direction: column; gap: 14px; margin-top: 12px; }
+.vh-dread-form textarea { width: 100%; box-sizing: border-box; resize: none; border: 2px solid transparent; border-radius: 22px; background: var(--cream); color: var(--cocoa); padding: 16px 20px; font: 500 17px/1.4 "DM Sans", sans-serif; }
+.vh-dread-form textarea::placeholder { color: rgba(59, 34, 24, .5); }
+.vh-dread-form textarea:focus { outline: none; border-color: var(--pink); }
+.vh-dread-form .v2-btn { align-self: flex-start; }
+.vh-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.vh-chip { border: 1.5px solid rgba(255, 243, 226, .38); background: transparent; color: var(--cream); border-radius: 999px; padding: 8px 14px; font: 500 13.5px "DM Sans", sans-serif; cursor: pointer; text-align: left; }
+.vh-chip:hover { border-color: var(--butter); color: var(--butter); }
+.vh-checkins { display: flex; flex-direction: column; gap: 14px; margin: 0 0 22px !important; }
+.vh-ck { background: var(--butter); color: var(--cocoa); border-radius: 28px; padding: 24px 26px; display: flex; flex-direction: column; gap: 10px; box-shadow: inset 0 0 0 2px var(--cocoa); }
+.vh-ck .v2-h2 { font-size: clamp(20px, 2.6vw, 26px); line-height: 1.2; margin: 0; }
+.vh-ck .v2-h2 em { color: var(--deep); }
+.vh-ck-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 6px; }
+.vh-ck-actions .v2-btn { height: 46px; padding: 0 22px; font-size: 15px; }
+.vh-ck-skip { background: none; border: 0; color: var(--cocoa); opacity: .7; font: 600 14px "DM Sans", sans-serif; text-decoration: underline; cursor: pointer; padding: 8px 6px; }
+.vh-ck-note { width: 100%; box-sizing: border-box; resize: none; border: 2px solid var(--cocoa); border-radius: 18px; background: #fff; color: var(--cocoa); padding: 12px 16px; font: 500 15.5px/1.4 "DM Sans", sans-serif; }
+.vh-ck-note:focus { outline: none; border-color: var(--rose); }
+.vh-tg { min-height: 190px; }
+@media (max-width: 900px) {
+  .vh-dread { padding: 22px; }
+  .vh-dread-form .v2-btn { align-self: stretch; }
+  .vh-ck { padding: 20px; border-radius: 24px; }
+  .vh-chip { font-size: 13px; }
+}
