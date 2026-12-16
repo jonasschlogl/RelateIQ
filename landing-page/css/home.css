@@ -2536,3 +2536,7 @@ html body.hx .compare-table-wrap, html body.hx #compare .compare-table-wrap { ba
 html body.hx .compare-table, html body.hx .compare-table tbody td:not(.compare-highlight), html body.hx .compare-table thead th:not(.compare-highlight) { background-color: transparent !important; }
 html body.hx .compare-table th, html body.hx .compare-table td { border-color: rgba(59,34,24,.1) !important; }
 html body.hx .price-card .hx-btn.ghost { border: 0 !important; box-shadow: none !important; }
+/* same soft shadow as the review cards */
+html body.hx .price-card, html body.hx .price-card.featured, html body.hx .compare-table-wrap, html body.hx #compare .compare-table-wrap {
+  box-shadow: 0 30px 50px -36px rgba(59,34,24,.45) !important;
+}
