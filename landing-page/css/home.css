@@ -2526,3 +2526,13 @@ body.wo-pin .hx-sticky#sticky { opacity: 0 !important; pointer-events: none !imp
   html body.hx #faq .faq-item[open] p, html body.hx #faq .faq-item[open] p:not(#x) { color: #5a3e32 !important; }
   html body.hx .faq-item::before, html body.hx .faq-item[open]::before { display: none !important; }
 }
+
+/* pricing cards + compare table: no dark outline, like the other cards */
+html body.hx .price-card, html body.hx .price-card.featured, html body.hx .compare-table-wrap, html body.hx #compare .compare-table-wrap {
+  border: 0 !important; box-shadow: none !important;
+}
+html body.hx .price-card:not(.featured) { background: #fff3e2 !important; }
+html body.hx .compare-table-wrap, html body.hx #compare .compare-table-wrap { background: #fff3e2 !important; overflow: hidden; }
+html body.hx .compare-table, html body.hx .compare-table tbody td:not(.compare-highlight), html body.hx .compare-table thead th:not(.compare-highlight) { background-color: transparent !important; }
+html body.hx .compare-table th, html body.hx .compare-table td { border-color: rgba(59,34,24,.1) !important; }
+html body.hx .price-card .hx-btn.ghost { border: 0 !important; box-shadow: none !important; }
