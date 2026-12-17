@@ -44,7 +44,7 @@ source: Roberts & David (2016), *Computers in Human Behavior*; 2025 meta-analysi
 ### Shorter, slower texts
 
 **Could mean:** a busy or stressful period. A shift from "new relationship" texting to normal life. Or genuine disinterest.
-**Look at:** whether they're still engaged when you're actually together. Texting habits change naturally after the first months. In-person attention is the better measure.
+**Look at:** whether they're still engaged when you're actually together. Texting habits change naturally after the first months. In-person attention is the better measure. If slow replies are the main thing worrying you, our guide on [what it means when your boyfriend takes hours to text back](/blog/my-boyfriend-takes-hours-to-text-back/) has a quick self-check.
 
 ### Fewer plans, less initiative
 

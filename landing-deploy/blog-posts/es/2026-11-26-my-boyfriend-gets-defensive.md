@@ -152,6 +152,8 @@ Si pasa siempre, es justo nombrar el patrón, pero no en mitad de una pelea. Eli
 
 Después pregúntale qué se lo pondría más fácil. Hay quien quiere un aviso ("¿Podemos hablar de algo esta noche?"), quien prefiere que se diga en el momento y quien necesita leerlo primero por escrito. Su respuesta puede ser muy útil. Si estas conversaciones se repiten, nuestra guía sobre [problemas de pareja que se repiten](/blog/relationship-problems-that-keep-coming-back/) explica por qué algunos desacuerdos nunca desaparecen del todo y cómo manejarlos.
 
+Antes de la conversación real, puedes probarla en [Partner Practice](/partner-practice/). La IA responde metida en el papel de tu pareja, así que puedes probar varias formas de decirlo y llegar más tranquilo.
+
 ## ¿Cuándo es algo más que ponerse a la defensiva?
 
 Ponerse a la defensiva es protegerse. Se convierte en otra cosa cuando el objetivo es que dejes de sacar temas. Fíjate en esto:
@@ -162,8 +164,6 @@ Ponerse a la defensiva es protegerse. Se convierte en otra cosa cuando el objeti
 - Te da miedo cómo vaya a reaccionar.
 
 Si algo de esto te suena, el problema no son tus palabras, y ningún guion lo va a arreglar.
-
-Antes de la conversación real, puedes probarla en [Partner Practice](/partner-practice/). La IA responde metida en el papel de tu pareja, así que puedes probar varias formas de decirlo y llegar más tranquilo.
 
 ## Respuestas rápidas
 

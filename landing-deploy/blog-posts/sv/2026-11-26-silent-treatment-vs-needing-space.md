@@ -134,6 +134,8 @@ Vad du inte ska göra: skicka tio meddelanden på en timme, be om ursäkt för n
 >
 > *Namn och detaljer i exemplet är påhittade för att visa idén.*
 
+Om orden inte kommer lätt, öva på dem först i [Partner Practice](/partner-practice/), där en AI spelar din partner och ger dig en kort genomgång och ett redo-betyg.
+
 ## Det de flesta råd missar
 
 Många artiklar behandlar all tystnad efter ett bråk som tyst behandling, och tyst behandling som övergrepp per automatik. Det är för trubbigt, och det kan pressa människor som verkligen behöver en paus att fortsätta prata medan de är översvämmade, vilket brukar göra bråken värre.
@@ -143,8 +145,6 @@ Forskningen pekar mot något mer användbart. Weinsteins studier tyder på att d
 Min syn: om du bara ändrar en sak, lägg till tiden för när du kommer tillbaka. "Jag kommer tillbaka klockan åtta" är några få ord, och det gör det mesta av det som känns som tyst behandling till vanligt utrymme.
 
 Om du vill ha hjälp att hitta de orden i stunden kan du beskriva situationen i Coach Chat och reda ut vad du faktiskt behöver innan du säger det.
-
-Om orden inte kommer lätt, öva på dem först i [Partner Practice](/partner-practice/), där en AI spelar din partner och ger dig en kort genomgång och ett redo-betyg.
 
 ## Snabba svar
 

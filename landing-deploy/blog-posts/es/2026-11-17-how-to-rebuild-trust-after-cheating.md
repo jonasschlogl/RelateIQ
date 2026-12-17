@@ -83,6 +83,8 @@ Aquí es donde las parejas construyen algo nuevo, no solo remiendan lo viejo. Ti
 
 Normalmente muchos meses, a menudo un año o más. Depende de cuánto duró la infidelidad, cómo se descubrió, si hubo más mentiras y cuánto compromiso tienen los dos. Las etapas se solapan y vuelven atrás. Es normal.
 
+Si esto siempre termina en la misma discusión, prueba a tener la conversación en [Together](/together/). Habláis por turnos, un mediador de IA repite lo que ha oído y termináis con un pequeño paso en el que estáis de acuerdo.
+
 ## Cuando quedarse no es lo correcto
 
 Recuperar la confianza exige que quien fue infiel asuma toda la responsabilidad y que quien fue traicionado elija, libremente, intentarlo. Si la aventura continúa, si las mentiras siguen o si te presionan o te culpan de la traición, quedarte puede no ser seguro ni sano. Nuestras guías sobre [si deberías dejar a tu pareja](/blog/should-i-break-up-with-my-partner/) y [cómo superar una ruptura](/blog/how-to-get-over-a-breakup/) pueden ayudarte si irte es la decisión correcta.
@@ -90,8 +92,6 @@ Recuperar la confianza exige que quien fue infiel asuma toda la responsabilidad 
 Un terapeuta con experiencia en infidelidades puede ayudar en cualquiera de los dos casos. Si no sabes qué decir, [cómo pedir perdón a tu pareja](/blog/how-to-apologize-to-your-partner/) trata la primera disculpa. Para la duda que queda después, mira los [problemas de confianza en la pareja](/blog/trust-issues-in-a-relationship/).
 
 Mi opinión: decidir irte después de una infidelidad no es fracasar en la recuperación. Reconstruir es un buen desenlace, y un final limpio y sincero es otro.
-
-Si esto siempre termina en la misma discusión, prueba a tener la conversación en [Together](/together/). Habláis por turnos, un mediador de IA repite lo que ha oído y termináis con un pequeño paso en el que estáis de acuerdo.
 
 ## Respuestas rápidas
 

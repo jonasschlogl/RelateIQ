@@ -139,6 +139,8 @@ What not to do: send ten messages in an hour, apologize for something you don't 
 >
 > *Names and details in this example are invented to show the idea.*
 
+If the words don't come easily, practice them first in [Partner Practice](/partner-practice/), where an AI plays your partner and gives you a short debrief and a readiness score.
+
 ## What most advice gets wrong
 
 A lot of articles treat any silence after a fight as the silent treatment, and the silent treatment as abuse by default. That's too blunt, and it can push people who genuinely need a pause to keep talking while flooded, which tends to make fights worse.
@@ -148,8 +150,6 @@ The research points somewhere more useful. Weinstein's studies suggest it's the 
 My take: if you only change one thing, add the return time. "I'll come back at eight" costs four words, and it turns most of what feels like the silent treatment into ordinary space.
 
 If you want help finding those words in the moment, you can describe the situation in Coach Chat and work out what you actually need before you say it.
-
-If the words don't come easily, practice them first in [Partner Practice](/partner-practice/), where an AI plays your partner and gives you a short debrief and a readiness score.
 
 ## Quick answers
 

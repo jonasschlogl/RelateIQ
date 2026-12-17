@@ -134,6 +134,8 @@ Ce să nu faci: să trimiți zece mesaje într-o oră, să-ți ceri scuze pentru
 >
 > *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
 
+Dacă vorbele nu vin ușor, exersează-le mai întâi în [Partner Practice](/partner-practice/), unde un AI joacă rolul partenerului tău și îți oferă un scurt feedback și un scor de pregătire.
+
 ## Ce greșesc majoritatea sfaturilor
 
 Multe articole tratează orice tăcere de după o ceartă ca tratamentul tăcerii, iar tratamentul tăcerii ca abuz, din start. E prea simplist și poate împinge oamenii care chiar au nevoie de o pauză să continue să vorbească deși sunt copleșiți, ceea ce de obicei înrăutățește certurile.
@@ -143,8 +145,6 @@ Cercetările arată spre ceva mai util. Studiile lui Weinstein sugerează că mo
 Părerea mea: dacă schimbi un singur lucru, adaugă momentul de revenire. „Revin la opt” înseamnă doar câteva cuvinte și transformă mare parte din ce pare tratamentul tăcerii în spațiu obișnuit.
 
 Dacă vrei ajutor să găsești acele cuvinte pe loc, poți descrie situația în Coach Chat și poți afla de ce ai nevoie de fapt înainte s-o spui.
-
-Dacă vorbele nu vin ușor, exersează-le mai întâi în [Partner Practice](/partner-practice/), unde un AI joacă rolul partenerului tău și îți oferă un scurt feedback și un scor de pregătire.
 
 ## Răspunsuri rapide
 

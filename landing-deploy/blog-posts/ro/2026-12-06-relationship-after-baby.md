@@ -79,6 +79,8 @@ Partenerii care n-au născut simt adesea că trebuie să fie cei stabili și că
 
 Arată adesea altfel decât se așteaptă oamenii: iritabilitate, retragere în muncă sau în telefon, senzația că ești în plus acasă. Dacă te recunoști, merită să-i spui partenerei și medicului. Să fii sincer despre cum te simți nu înseamnă să adaugi la povară. Face parte din a o duce împreună. Ghidul nostru despre [cum să-ți sprijini partenerul când e stresat](/blog/how-to-support-your-partner-when-stressed/) funcționează în ambele direcții.
 
+Când e greu să vorbiți despre asta fără să ajungeți la ceartă, [Together](/together/) vă poate ajuta. E o discuție live pentru voi doi, cu un mediator AI calm care vă ține pe rând, ca fiecare să se simtă ascultat.
+
 ## Când e mai mult decât o perioadă grea
 
 Oboseala și ciondănelile sunt normale. Unele lucruri nu trebuie așteptate să treacă:
@@ -88,8 +90,6 @@ Oboseala și ciondănelile sunt normale. Unele lucruri nu trebuie așteptate să
 - Frică de partener sau un partener care controlează banii, somnul sau contactul cu alți oameni
 
 Depresia și anxietatea postnatală afectează atât mamele, cât și tații și se pot trata. Medicul de familie, moașa sau medicul pediatru sunt un prim pas bun. Dacă te simți vreodată în nesiguranță, contactează serviciile de urgență sau o linie de ajutor pentru violență domestică.
-
-Când e greu să vorbiți despre asta fără să ajungeți la ceartă, [Together](/together/) vă poate ajuta. E o discuție live pentru voi doi, cu un mediator AI calm care vă ține pe rând, ca fiecare să se simtă ascultat.
 
 ## Răspunsuri rapide
 

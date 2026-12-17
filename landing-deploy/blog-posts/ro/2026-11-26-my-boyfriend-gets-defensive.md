@@ -152,6 +152,8 @@ Dacă se întâmplă de fiecare dată, e corect să numești tiparul, dar nu în
 
 Apoi întreabă-l ce i-ar face lucrurile mai ușoare. Unii vor un avertisment („Putem vorbi despre ceva diseară?"), alții vor să se spună pe loc, alții au nevoie să citească întâi în scris. Răspunsul lui poate fi foarte util. Dacă discuțiile astea se repetă, ghidul nostru despre [problemele de cuplu care revin](/blog/relationship-problems-that-keep-coming-back/) explică de ce unele neînțelegeri nu dispar complet și cum să le gestionați.
 
+Înainte de discuția reală, o poți încerca în [Partner Practice](/partner-practice/). AI-ul răspunde în rolul partenerului tău, așa că poți testa câteva feluri de a spune lucrurile și intri mai calm.
+
 ## Când e mai mult decât defensivă?
 
 Defensiva înseamnă să te protejezi. Devine altceva când scopul e să te facă să nu mai aduci deloc lucrurile în discuție. Fii atentă la:
@@ -162,8 +164,6 @@ Defensiva înseamnă să te protejezi. Devine altceva când scopul e să te fac�
 - Îți e frică de cum va reacționa.
 
 Dacă ceva din toate astea ți se pare cunoscut, problema nu sunt cuvintele tale și niciun scenariu nu o va rezolva.
-
-Înainte de discuția reală, o poți încerca în [Partner Practice](/partner-practice/). AI-ul răspunde în rolul partenerului tău, așa că poți testa câteva feluri de a spune lucrurile și intri mai calm.
 
 ## Răspunsuri rapide
 

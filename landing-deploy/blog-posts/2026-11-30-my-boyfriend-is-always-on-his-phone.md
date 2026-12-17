@@ -1,8 +1,9 @@
 ---
 title: "My boyfriend is always on his phone when we're together: why it hurts more than it looks, and what to say"
-seo_title: "My Boyfriend Is Always on His Phone: What to Say"
+seo_title: "My Boyfriend Is Always on His Phone When We're Together"
 date: 2026-12-02
-description: "My boyfriend is always on his phone when we're together. Why it stings, what research says about phubbing, and what to say without starting a fight."
+updated: 2026-12-18
+description: "Is your boyfriend always on his phone when you're together? Why it stings more than it looks, why he may not notice, and exactly what to say tonight."
 tags: my boyfriend is always on his phone, phubbing in relationships
 ---
 You're telling him about your day. Halfway through the story, his eyes drop to the screen. He says "mm-hm" in the right places, laughs a second too late, and when you stop talking he doesn't notice for a moment. It's a small thing. It's also the fourth time this week.
@@ -97,6 +98,17 @@ And if what bothers you is less the distraction and more the secrecy, a phone th
 If this keeps coming up no matter how you phrase it, it may help to look at [why couples keep having the same fight](/blog/relationship-problems-that-keep-coming-back/). The phone fight is often the visible part of a quieter one about feeling chosen.
 
 If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
+
+## Quick answers
+
+### Is it normal for my boyfriend to be on his phone all the time?
+Checking a phone now and then is normal. It becomes a problem when it happens during the moments that matter to you, like dinner, a talk or time in bed, and you feel second to the screen. That feeling is worth raising, even if he doesn't see it as a big deal.
+
+### How do I tell my boyfriend he's on his phone too much without nagging?
+Pick a calm moment, talk about how it feels to you, and ask for one specific thing. For example: "When we're eating together, can we keep our phones away? I really like having that time with you." One clear request lands better than a running list.
+
+### Is phone addiction a red flag in a relationship?
+Not on its own. It matters more what happens when you bring it up. If he listens and tries, that's a good sign. If he gets secretive, hides the screen, or brushes you off every time, that's worth looking at more closely.
 
 ## Sources
 

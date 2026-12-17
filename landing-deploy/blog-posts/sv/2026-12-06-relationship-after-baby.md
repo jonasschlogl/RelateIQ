@@ -79,6 +79,8 @@ Partner som inte födde känner ofta att de måste vara den stabila och att dera
 
 Den ser ofta annorlunda ut än man tror: irritation, att dra sig undan i jobbet eller mobilen, att känna sig som ett femte hjul hemma. Känner du igen dig är det värt att berätta det för din partner och din läkare. Att vara ärlig om hur du mår är inte att lägga till lasten. Det är en del av att bära den tillsammans. Vår guide om [hur du stöttar din partner när hen är stressad](/blog/how-to-support-your-partner-when-stressed/) fungerar åt båda hållen.
 
+När det är svårt att prata om det här utan att det blir bråk kan [Together](/together/) hjälpa. Det är ett livesamtal för er två, med en lugn AI-medlare som ser till att ni turas om så att båda känner sig hörda.
+
 ## När det är mer än en svacka
 
 Trötthet och tjafs är normalt. Vissa saker ska man inte vänta ut:
@@ -88,8 +90,6 @@ Trötthet och tjafs är normalt. Vissa saker ska man inte vänta ut:
 - Rädsla för din partner, eller en partner som kontrollerar pengar, sömn eller kontakt med andra
 
 Förlossningsdepression och ångest drabbar både mammor och pappor och går att behandla. Vårdcentralen, barnmorskan eller BVC är ett bra första steg. Känner du dig någon gång otrygg, kontakta larmnumret eller en stödlinje mot våld i nära relationer.
-
-När det är svårt att prata om det här utan att det blir bråk kan [Together](/together/) hjälpa. Det är ett livesamtal för er två, med en lugn AI-medlare som ser till att ni turas om så att båda känner sig hörda.
 
 ## Snabba svar
 

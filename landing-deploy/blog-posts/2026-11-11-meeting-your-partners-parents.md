@@ -1,9 +1,9 @@
 ---
 title: "Meeting your partner's parents for the first time: what to say in the 12 most awkward moments"
-seo_title: "Meeting Your Partner's Parents: What to Talk About and Say"
+seo_title: "Meeting His or Her Parents for the First Time: What to Say"
 date: 2026-11-11
-updated: 2026-11-26
-description: "Meeting your partner's parents for the first time? Ready-to-use answers for the 12 moments people dread most, and why research says their approval matters."
+updated: 2026-12-18
+description: "Meeting your boyfriend's or girlfriend's parents for the first time? What to say in the 12 most awkward moments, what to talk about, and tips for him and her."
 tags: meeting your partner's parents, meeting the parents
 ---
 Most advice about meeting your partner's parents says the same things: dress nicely, bring flowers, be yourself. Fine, but that isn't what keeps people awake the night before. What keeps them awake is the *moments*: the silence after "So, what do you do?", the question about marriage, the political comment from Dad.
@@ -174,6 +174,12 @@ Brief both sides. Tell your parents one or two things your partner loves talking
 If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
 
 ## Quick answers
+
+### What should I say when meeting my boyfriend's parents for the first time?
+Start simple: "It's so nice to finally meet you, I've heard a lot about you." Then ask them one easy question about something your boyfriend has told you, like a trip or a hobby. Parents relax when they can see you're curious about them, not performing.
+
+### Any tips for meeting her parents as a guy?
+Be on time, bring a small gift for the host, and offer to help clear the table. Ask your girlfriend beforehand which topics to avoid and what her parents care about. Most parents mainly want to see that you treat their daughter well, so let that show in small ways.
 
 ### What should I talk about when meeting my boyfriend's or girlfriend's parents?
 

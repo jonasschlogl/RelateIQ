@@ -134,6 +134,8 @@ Lo que conviene no hacer: mandar diez mensajes en una hora, pedir perdón por al
 >
 > *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
 
+Si las palabras no te salen fácil, practícalas primero en [Partner Practice](/partner-practice/), donde una IA hace de tu pareja y te da un breve repaso y una puntuación de preparación.
+
 ## Lo que la mayoría de los consejos no cuentan
 
 Muchos artículos tratan cualquier silencio después de una pelea como ley del hielo, y la ley del hielo como maltrato por definición. Es demasiado tajante, y puede empujar a quienes de verdad necesitan una pausa a seguir hablando mientras están desbordados, lo que suele empeorar las peleas.
@@ -143,8 +145,6 @@ La investigación apunta a algo más útil. Los estudios de Weinstein sugieren q
 Mi opinión: si solo cambias una cosa, añade la hora de vuelta. «Vuelvo a las ocho» son cuatro palabras, y convierte la mayor parte de lo que parece ley del hielo en espacio normal y corriente.
 
 Si quieres ayuda para encontrar esas palabras en el momento, puedes describir la situación en Coach Chat y aclarar qué necesitas de verdad antes de decirlo.
-
-Si las palabras no te salen fácil, practícalas primero en [Partner Practice](/partner-practice/), donde una IA hace de tu pareja y te da un breve repaso y una puntuación de preparación.
 
 ## Respuestas rápidas
 

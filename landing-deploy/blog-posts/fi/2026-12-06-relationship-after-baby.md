@@ -79,6 +79,8 @@ Kumppanit, jotka eivät synnyttäneet, tuntevat usein, että heidän pitää oll
 
 Se näyttää usein erilaiselta kuin odotetaan: ärtyisyyttä, vetäytymistä töihin tai puhelimeen, tunnetta olevansa kotona ylimääräinen. Jos tunnistat itsesi, kerro siitä kumppanillesi ja lääkärillesi. Rehellisyys omasta voinnista ei lisää kuormaa. Se on osa sen yhdessä kantamista. Oppaamme [kumppanin tukemisesta stressin keskellä](/blog/how-to-support-your-partner-when-stressed/) toimii kumpaankin suuntaan.
 
+Kun asiasta on vaikea puhua ilman, että siitä tulee riita, [Together](/together/) voi auttaa. Se on live-keskustelu teille kahdelle, ja rauhallinen tekoälysovittelija pitää huolen, että puhutte vuorotellen ja kumpikin tulee kuulluksi.
+
 ## Kun kyse on muusta kuin notkahduksesta
 
 Väsymys ja nahistelu ovat normaaleja. Joitain asioita ei kannata odottaa ohi:
@@ -88,8 +90,6 @@ Väsymys ja nahistelu ovat normaaleja. Joitain asioita ei kannata odottaa ohi:
 - Pelko kumppania kohtaan tai kumppani, joka kontrolloi rahaa, unta tai yhteydenpitoa muihin
 
 Synnytyksen jälkeinen masennus ja ahdistus koskettavat sekä äitejä että isiä, ja niitä voidaan hoitaa. Terveyskeskus, neuvola tai lääkäri on hyvä ensimmäinen askel. Jos koskaan tunnet olosi turvattomaksi, ota yhteyttä hätänumeroon tai lähisuhdeväkivallan auttavaan puhelimeen.
-
-Kun asiasta on vaikea puhua ilman, että siitä tulee riita, [Together](/together/) voi auttaa. Se on live-keskustelu teille kahdelle, ja rauhallinen tekoälysovittelija pitää huolen, että puhutte vuorotellen ja kumpikin tulee kuulluksi.
 
 ## Pikavastaukset
 

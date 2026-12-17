@@ -77,7 +77,7 @@ You might assume he knows. He might be guessing. A short list of things you'd lo
 
 ### 7. He's pulling back from the relationship
 
-Sometimes it really is a sign. If he's stopped planning *and* stopped texting, touching, asking about your day and talking about the future, the dates are one symptom of something bigger. Our guide to [signs your partner is losing interest](/blog/signs-your-partner-is-losing-interest/) helps you look at the whole picture.
+Sometimes it really is a sign. If he's stopped planning *and* stopped texting, touching, asking about your day and talking about the future, the dates are one symptom of something bigger. Our guide to [signs your partner is losing interest](/blog/signs-your-partner-is-losing-interest/) helps you look at the whole picture, and if he's also [always on his phone when you're together](/blog/my-boyfriend-is-always-on-his-phone/), that guide covers what to say about it.
 
 **Try:** "I've noticed we've drifted, and it's not just the dates. Can we talk about how we're both feeling about us?"
 

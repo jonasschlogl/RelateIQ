@@ -1,8 +1,9 @@
 ---
 title: "My girlfriend says I don't care about her feelings: what she usually means, and how to show her you do"
-seo_title: "My Girlfriend Says I Don't Care: What She Really Means"
+seo_title: "My Girlfriend Thinks I Don't Care: What She Really Means"
 date: 2026-11-27
-description: "My girlfriend says I don't care about her feelings, but I do. What she usually means, why fixing things can backfire, and what to say the next time."
+updated: 2026-12-18
+description: "Your girlfriend thinks you don't care about her, but you do? What she usually means, why fixing things can backfire, and what to say the next time."
 tags: my girlfriend says I don't care, feeling unheard
 ---
 You do care. You drove across town when her car broke down. You fixed the thing with her landlord. You remember her sister's birthday. And still, in the middle of an argument or out of nowhere on a quiet evening, she says it: "You don't care about my feelings."
@@ -112,7 +113,7 @@ Most partners find that disarming, not disappointing. And if this keeps coming u
 
 ## When it's not about listening
 
-Sometimes "you don't care" points to something bigger: a broken promise, a pattern of choosing friends or work over her, or a time she needed you and you weren't there. If the complaint comes with a specific example, take the example seriously. Our guide on [how to apologize to your partner sincerely](/blog/how-to-apologize-to-your-partner/) helps with that.
+Sometimes "you don't care" points to something bigger: a broken promise, a pattern of choosing friends or work over her, or a time she needed you and you weren't there. If the complaint comes with a specific example, take the example seriously. If you're married and it has turned into constant anger, see [my wife is always angry at me](/blog/my-wife-is-always-angry-at-me/). Our guide on [how to apologize to your partner sincerely](/blog/how-to-apologize-to-your-partner/) helps with that.
 
 And if this argument feels like the same one on repeat, our article on [why couples keep having the same fight](/blog/relationship-problems-that-keep-coming-back/) explains what usually sits underneath.
 
@@ -121,6 +122,17 @@ And if this argument feels like the same one on repeat, our article on [why coup
 If you're the one who keeps saying "you don't care", it can help to be more specific about what caring looks like to you. "When I tell you about my day, I want you to ask a question before you give advice" is much easier to act on than "you never listen". He may genuinely not know what you're asking for, and telling him isn't a lowering of standards, it's giving him a map.
 
 If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
+
+## Quick answers
+
+### Why does my girlfriend think I don't care about her?
+Usually because she shares something and doesn't feel heard. You might jump to fixing it, change the subject, or go quiet, while she needed you to show you understood how she felt. The care is there, it just isn't reaching her in the moment.
+
+### How do I show my girlfriend I care about her feelings?
+Before you fix anything, say back what you heard: "That sounds really stressful. You felt left out." Then ask: "Do you want ideas, or do you want me to just listen?" Small moments like this, repeated, matter more than one big gesture.
+
+### What do I say when my girlfriend says I don't care?
+Don't argue with the feeling. Try: "I do care, and I'm sorry it hasn't felt that way. Can you tell me about a moment when it felt like I didn't?" That turns an accusation into something you can actually work on together.
 
 ## Sources
 

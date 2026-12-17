@@ -61,6 +61,8 @@ Uneori furia chiar nu ține în primul rând de căsnicie. Stresul de la muncă,
 
 Asta nu face în regulă să fii repezit constant. Dar schimbă discuția. "Pari foarte stresată și cu nervii întinși de ceva vreme și îmi fac griji pentru tine" deschide o ușă pe care "ești mereu supărată pe mine" o închide. Dacă starea proastă sau iritabilitatea durează mai mult de câteva săptămâni, merită s-o încurajezi să vorbească cu un medic.
 
+Dacă asta se termină mereu cu aceeași ceartă, încearcă să purtați discuția în [Together](/together/). Vorbiți pe rând, un mediator AI spune înapoi ce a auzit și încheiați cu un pas mic asupra căruia sunteți amândoi de acord.
+
 ## Când furia trece o limită
 
 Furia într-o căsnicie e normală. Unele lucruri nu sunt:
@@ -71,8 +73,6 @@ Furia într-o căsnicie e normală. Unele lucruri nu sunt:
 - Îți e frică să vii acasă sau să spui ce gândești
 
 Și bărbații trec prin abuz emoțional și fizic, iar asta poate fi mai greu de recunoscut și mai greu de povestit. Ghidul nostru despre [semnele unei relații toxice](/blog/signs-of-a-toxic-relationship/) te poate ajuta să vezi clar. Dacă nu te simți în siguranță, contactează o linie de ajutor pentru violență domestică.
-
-Dacă asta se termină mereu cu aceeași ceartă, încearcă să purtați discuția în [Together](/together/). Vorbiți pe rând, un mediator AI spune înapoi ce a auzit și încheiați cu un pas mic asupra căruia sunteți amândoi de acord.
 
 ## Răspunsuri rapide
 

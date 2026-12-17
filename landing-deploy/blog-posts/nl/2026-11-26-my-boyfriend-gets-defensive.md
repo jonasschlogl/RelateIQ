@@ -152,6 +152,8 @@ Als het elke keer gebeurt, is het terecht om het patroon te benoemen, maar niet 
 
 Vraag hem daarna wat het makkelijker zou maken. Sommige mensen willen een seintje vooraf ("Kunnen we vanavond ergens over praten?"), sommigen willen het meteen horen en sommigen hebben het eerst op papier nodig. Zijn antwoord kan heel nuttig zijn. Als deze gesprekken zich blijven herhalen, legt onze gids over [terugkerende relatieproblemen](/blog/relationship-problems-that-keep-coming-back/) uit waarom sommige meningsverschillen nooit helemaal verdwijnen en hoe je ermee omgaat.
 
+Voor het echte gesprek kun je het uitproberen in [Partner Practice](/partner-practice/). De AI antwoordt in de rol van je partner, zodat je een paar manieren kunt testen en rustiger het gesprek ingaat.
+
 ## Wanneer is het meer dan defensief zijn?
 
 Defensief zijn gaat over jezelf beschermen. Het wordt iets anders als het doel is dat jij helemaal stopt met dingen aankaarten. Let hierop:
@@ -162,8 +164,6 @@ Defensief zijn gaat over jezelf beschermen. Het wordt iets anders als het doel i
 - Je bent bang voor hoe hij zal reageren.
 
 Als iets hiervan bekend klinkt, ligt het probleem niet aan je woorden, en geen enkel script lost het op.
-
-Voor het echte gesprek kun je het uitproberen in [Partner Practice](/partner-practice/). De AI antwoordt in de rol van je partner, zodat je een paar manieren kunt testen en rustiger het gesprek ingaat.
 
 ## Snelle antwoorden
 

@@ -61,6 +61,8 @@ Joskus viha ei oikeasti liity ensisijaisesti avioliittoon. Työstressi, lasten t
 
 Se ei tee jatkuvasta tiuskimisesta hyväksyttävää. Mutta se muuttaa keskustelun. "Olet vaikuttanut jo pitkään tosi stressaantuneelta ja kärsimättömältä, ja olen huolissani sinusta" avaa oven, jonka "olet aina vihainen minulle" sulkee. Jos alakulo tai ärtyisyys kestää yli pari viikkoa, kannattaa kannustaa häntä puhumaan lääkärin kanssa.
 
+Jos tämä päättyy aina samaan riitaan, kokeile käydä keskustelu [Togetherissa](/together/). Puhutte vuorotellen, tekoälysovittelija toistaa, mitä se kuuli, ja lopuksi sovitte yhdestä pienestä askeleesta.
+
 ## Kun viha ylittää rajan
 
 Viha avioliitossa on normaalia. Jotkin asiat eivät ole:
@@ -71,8 +73,6 @@ Viha avioliitossa on normaalia. Jotkin asiat eivät ole:
 - Pelkäät mennä kotiin tai sanoa, mitä ajattelet
 
 Myös miehet kokevat henkistä ja fyysistä väkivaltaa, ja sitä voi olla vaikeampi tunnistaa ja ottaa puheeksi. Oppaamme [myrkyllisen suhteen merkeistä](/blog/signs-of-a-toxic-relationship/) voi auttaa sinua näkemään sen selvästi. Jos tunnet olosi turvattomaksi, ota yhteyttä lähisuhdeväkivallan auttavaan puhelimeen.
-
-Jos tämä päättyy aina samaan riitaan, kokeile käydä keskustelu [Togetherissa](/together/). Puhutte vuorotellen, tekoälysovittelija toistaa, mitä se kuuli, ja lopuksi sovitte yhdestä pienestä askeleesta.
 
 ## Pikavastaukset
 

@@ -79,6 +79,8 @@ Partners die niet bevallen zijn, voelen vaak dat zij de stabiele moeten zijn en 
 
 Het ziet er vaak anders uit dan mensen verwachten: prikkelbaarheid, je terugtrekken in werk of je telefoon, je thuis het vijfde wiel aan de wagen voelen. Herken je dat, vertel het dan aan je partner en je huisarts. Eerlijk zijn over hoe het met je gaat, maakt de last niet zwaarder. Het hoort bij hem samen dragen. Onze gids over [hoe je je partner steunt bij stress](/blog/how-to-support-your-partner-when-stressed/) werkt in beide richtingen.
 
+Als het moeilijk is om hierover te praten zonder dat het ruzie wordt, kan [Together](/together/) helpen. Het is een live gesprek voor jullie twee, met een rustige AI-bemiddelaar die zorgt dat jullie om de beurt praten, zodat jullie je allebei gehoord voelen.
+
 ## Als het meer is dan een dip
 
 Moeheid en gekibbel zijn normaal. Sommige dingen moet je niet afwachten:
@@ -88,8 +90,6 @@ Moeheid en gekibbel zijn normaal. Sommige dingen moet je niet afwachten:
 - Angst voor je partner, of een partner die geld, slaap of contact met anderen controleert
 
 Postnatale depressie en angst komen voor bij moeders en vaders en zijn te behandelen. Je huisarts, verloskundige of het consultatiebureau is een goede eerste stap. Voel je je ooit niet veilig, neem dan contact op met de hulpdiensten of een hulplijn voor huiselijk geweld.
-
-Als het moeilijk is om hierover te praten zonder dat het ruzie wordt, kan [Together](/together/) helpen. Het is een live gesprek voor jullie twee, met een rustige AI-bemiddelaar die zorgt dat jullie om de beurt praten, zodat jullie je allebei gehoord voelen.
 
 ## Snelle antwoorden
 

@@ -61,6 +61,8 @@ Soms gaat de boosheid echt niet vooral over het huwelijk. Werkstress, de zorg vo
 
 Dat maakt het niet oké dat er constant tegen je wordt gesnauwd. Maar het verandert het gesprek. "Je lijkt al een tijd erg gestrest en kort lontje te hebben, en ik maak me zorgen om je" opent een deur die "je bent altijd boos op me" dichtgooit. Duren somberheid of prikkelbaarheid langer dan een paar weken, moedig haar dan aan om met een arts te praten.
 
+Eindigt dit steeds in dezelfde ruzie, voer het gesprek dan eens in [Together](/together/). Jullie praten om de beurt, een AI-bemiddelaar zegt terug wat hij hoorde en jullie sluiten af met één kleine stap waar jullie het allebei over eens zijn.
+
 ## Als boosheid een grens overgaat
 
 Boosheid in een huwelijk is normaal. Sommige dingen niet:
@@ -71,8 +73,6 @@ Boosheid in een huwelijk is normaal. Sommige dingen niet:
 - Je bent bang om naar huis te gaan of om te zeggen wat je denkt
 
 Ook mannen maken emotioneel en fysiek geweld mee, en het kan moeilijker zijn om dat te herkennen en erover te praten. Onze gids over [signalen van een toxische relatie](/blog/signs-of-a-toxic-relationship/) kan je helpen het helder te zien. Voel je je niet veilig, neem dan contact op met een hulplijn voor huiselijk geweld in je land.
-
-Eindigt dit steeds in dezelfde ruzie, voer het gesprek dan eens in [Together](/together/). Jullie praten om de beurt, een AI-bemiddelaar zegt terug wat hij hoorde en jullie sluiten af met één kleine stap waar jullie het allebei over eens zijn.
 
 ## Snelle antwoorden
 

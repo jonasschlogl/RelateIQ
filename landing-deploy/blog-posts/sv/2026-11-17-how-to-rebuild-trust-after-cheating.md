@@ -83,6 +83,8 @@ Det är här par bygger något nytt i stället för att bara laga det gamla. Gem
 
 Oftast många månader, ofta ett år eller mer. Det beror på hur länge otroheten pågick, hur den upptäcktes, om det förekom fler lögner och hur engagerade båda är. Stegen överlappar varandra och går tillbaka. Det är normalt.
 
+Om det här hela tiden slutar i samma gräl, prova att ta samtalet i [Together](/together/). Ni turas om, en AI-medlare säger tillbaka vad den hörde och ni avslutar med ett litet steg som ni båda är överens om.
+
 ## När det inte är rätt att stanna
 
 Att bygga upp förtroendet kräver att den otrogna partnern tar fullt ansvar och att den svikna partnern fritt väljer att försöka. Om affären fortsätter, om lögnerna fortsätter eller om du pressas eller får skulden för sveket kan det vara varken tryggt eller sunt att stanna. Våra guider om [huruvida du ska göra slut](/blog/should-i-break-up-with-my-partner/) och [att komma över ett uppbrott](/blog/how-to-get-over-a-breakup/) kan hjälpa dig om det är rätt att gå.
@@ -90,8 +92,6 @@ Att bygga upp förtroendet kräver att den otrogna partnern tar fullt ansvar och
 En terapeut med erfarenhet av otrohet kan hjälpa i båda fallen. Om du inte vet vad du ska säga tar [hur du ber din partner om ursäkt](/blog/how-to-apologize-to-your-partner/) upp den första ursäkten. För tvivlet som dröjer sig kvar efteråt, läs om [tillitsproblem i förhållandet](/blog/trust-issues-in-a-relationship/).
 
 Min åsikt: att bestämma sig för att gå efter en otrohet är inte att misslyckas med att läka. Att bygga upp igen är ett bra utfall, och ett rent, ärligt avslut är ett annat.
-
-Om det här hela tiden slutar i samma gräl, prova att ta samtalet i [Together](/together/). Ni turas om, en AI-medlare säger tillbaka vad den hörde och ni avslutar med ett litet steg som ni båda är överens om.
 
 ## Snabba svar
 

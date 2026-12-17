@@ -84,6 +84,8 @@ This is where couples build something new, not just patch the old. Shared time, 
 
 Usually many months, often a year or more. It depends on how long the affair lasted, how it was discovered, whether there were further lies, and how committed both people are. Stages overlap and loop back. That's normal.
 
+If this keeps ending in the same argument, try having the talk in [Together](/together/). You and your partner take turns, an AI mediator says back what it heard, and you finish with one small step you both agree on.
+
 ## When staying isn't right
 
 Rebuilding trust requires the unfaithful partner to take full responsibility and the betrayed partner to choose, freely, to try. If the affair continues, if there's ongoing lying, or if you're being pressured or blamed for the betrayal, staying may not be safe or healthy. Our guides on [whether to break up](/blog/should-i-break-up-with-my-partner/) and [how to get over a breakup](/blog/how-to-get-over-a-breakup/) can help you if leaving is the right choice.
@@ -91,8 +93,6 @@ Rebuilding trust requires the unfaithful partner to take full responsibility and
 A therapist experienced with infidelity can help either way. If you're stuck on what to say, [how to apologize to your partner](/blog/how-to-apologize-to-your-partner/) covers the first apology. For the doubt that lingers afterwards, see [trust issues in a relationship](/blog/trust-issues-in-a-relationship/).
 
 My take: deciding to leave after an affair isn't failing at recovery. Rebuilding is one good outcome, and a clean, honest ending is another.
-
-If this keeps ending in the same argument, try having the talk in [Together](/together/). You and your partner take turns, an AI mediator says back what it heard, and you finish with one small step you both agree on.
 
 ## Quick answers
 

@@ -83,6 +83,8 @@ Hier bouwen stellen iets nieuws op, in plaats van alleen het oude op te lappen. 
 
 Meestal vele maanden, vaak een jaar of langer. Het hangt af van hoe lang de affaire duurde, hoe die werd ontdekt, of er nog meer leugens waren en hoe toegewijd jullie allebei zijn. Fases overlappen en lopen terug. Dat is normaal.
 
+Eindigt dit steeds in dezelfde ruzie, voer het gesprek dan eens in [Together](/together/). Jullie praten om de beurt, een AI-bemiddelaar zegt terug wat hij hoorde en jullie sluiten af met één kleine stap waar jullie het allebei over eens zijn.
+
 ## Als blijven niet goed is
 
 Vertrouwen herstellen vraagt dat de partner die vreemdging volledige verantwoordelijkheid neemt en dat de bedrogen partner er vrijwillig voor kiest het te proberen. Gaat de affaire door, blijven de leugens doorgaan of word je onder druk gezet of de schuld gegeven van het bedrog, dan is blijven misschien niet veilig of gezond. Onze gidsen over [of je het moet uitmaken](/blog/should-i-break-up-with-my-partner/) en [over een breuk heen komen](/blog/how-to-get-over-a-breakup/) kunnen je helpen als weggaan de juiste keuze is.
@@ -90,8 +92,6 @@ Vertrouwen herstellen vraagt dat de partner die vreemdging volledige verantwoord
 Een therapeut met ervaring met ontrouw kan in beide gevallen helpen. Weet je niet wat je moet zeggen, dan behandelt [sorry zeggen tegen je partner](/blog/how-to-apologize-to-your-partner/) de eerste excuses. Voor de twijfel die daarna blijft hangen, lees over [vertrouwensproblemen in een relatie](/blog/trust-issues-in-a-relationship/).
 
 Mijn mening: besluiten te gaan na vreemdgaan is geen falen in herstel. Opnieuw opbouwen is één goede uitkomst, een schoon en eerlijk einde is een andere.
-
-Eindigt dit steeds in dezelfde ruzie, voer het gesprek dan eens in [Together](/together/). Jullie praten om de beurt, een AI-bemiddelaar zegt terug wat hij hoorde en jullie sluiten af met één kleine stap waar jullie het allebei over eens zijn.
 
 ## Snelle antwoorden
 

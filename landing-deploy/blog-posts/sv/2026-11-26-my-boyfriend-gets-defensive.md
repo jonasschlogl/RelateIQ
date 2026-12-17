@@ -152,6 +152,8 @@ Om det händer varje gång är det rimligt att sätta ord på mönstret, men int
 
 Fråga honom sedan vad som skulle göra det lättare. Vissa vill ha en förvarning ("Kan vi prata om en sak i kväll?"), vissa vill att det tas upp direkt och vissa behöver läsa det i skrift först. Hans svar kan vara riktigt användbart. Om de här samtalen upprepas förklarar vår guide om [relationsproblem som kommer tillbaka](/blog/relationship-problems-that-keep-coming-back/) varför vissa oenigheter aldrig försvinner helt och hur ni kan hantera dem.
 
+Innan det riktiga samtalet kan du prova det i [Partner Practice](/partner-practice/). AI:n svarar i rollen som din partner, så att du kan testa några sätt att säga det och gå in lugnare.
+
 ## När är det mer än att gå i försvar?
 
 Att gå i försvar handlar om att skydda sig. Det blir något annat när målet är att du ska sluta ta upp saker över huvud taget. Var uppmärksam på det här:
@@ -162,8 +164,6 @@ Att gå i försvar handlar om att skydda sig. Det blir något annat när målet 
 - Du är rädd för hur han ska reagera.
 
 Om något av detta känns igen är problemet inte dina ord, och inget manus kommer att lösa det.
-
-Innan det riktiga samtalet kan du prova det i [Partner Practice](/partner-practice/). AI:n svarar i rollen som din partner, så att du kan testa några sätt att säga det och gå in lugnare.
 
 ## Snabba svar
 

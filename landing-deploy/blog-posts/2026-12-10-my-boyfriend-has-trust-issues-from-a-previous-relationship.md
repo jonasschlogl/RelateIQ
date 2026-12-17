@@ -69,6 +69,8 @@ Some reassurance is normal and kind in any relationship. The problem starts when
 
 If you keep giving things from the right column, it usually makes the anxiety worse, not better. Each "proof" calms him for a day, and then the bar moves. The fear learns that checking works, so it asks for more checking. Our article on [trust issues in a relationship](/blog/trust-issues-in-a-relationship/) explains this loop from his side, and it might be worth sending him.
 
+Before the real conversation, you can try it out in [Partner Practice](/partner-practice/). The AI answers in character as your partner, so you can test a few ways of saying it and walk in calmer.
+
 ## When it's no longer trust issues
 
 Trust issues are painful but workable. Some behavior crosses into something else:
@@ -80,8 +82,6 @@ Trust issues are painful but workable. Some behavior crosses into something else
 - You feel afraid of how he'll react
 
 That isn't a wound you need to heal for him. It's control, and it tends to get worse, not better. Our guide to [signs of a toxic relationship](/blog/signs-of-a-toxic-relationship/) can help you look at it clearly. If you ever feel unsafe, contact a local domestic abuse helpline or emergency services.
-
-Before the real conversation, you can try it out in [Partner Practice](/partner-practice/). The AI answers in character as your partner, so you can test a few ways of saying it and walk in calmer.
 
 ## Quick answers
 

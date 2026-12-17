@@ -79,6 +79,8 @@ Quien no dio a luz suele sentir que tiene que ser el que aguanta y que sus propi
 
 A menudo no se parece a lo que la gente espera: irritabilidad, refugiarse en el trabajo o el móvil, sentirse un estorbo en casa. Si te reconoces, vale la pena contárselo a tu pareja y a tu médico. Ser sincero sobre cómo estás no es añadir carga. Es parte de llevarla juntos. Nuestra guía sobre [cómo apoyar a tu pareja cuando está estresada](/blog/how-to-support-your-partner-when-stressed/) funciona en ambas direcciones.
 
+Cuando cuesta hablar de esto sin que acabe en pelea, [Together](/together/) puede ayudar. Es una conversación en directo para los dos, con un mediador de IA sereno que os mantiene por turnos para que cada uno se sienta escuchado.
+
 ## Cuando es más que un bache
 
 El cansancio y las discusiones son normales. Hay cosas que no conviene esperar a que pasen:
@@ -88,8 +90,6 @@ El cansancio y las discusiones son normales. Hay cosas que no conviene esperar a
 - Miedo a tu pareja, o una pareja que controla el dinero, el sueño o el contacto con otras personas
 
 La depresión y la ansiedad posparto afectan tanto a madres como a padres y tienen tratamiento. Tu médico, tu matrona o el pediatra del bebé son un buen primer paso. Si alguna vez no te sientes a salvo, contacta con los servicios de emergencia o con una línea de ayuda contra la violencia doméstica.
-
-Cuando cuesta hablar de esto sin que acabe en pelea, [Together](/together/) puede ayudar. Es una conversación en directo para los dos, con un mediador de IA sereno que os mantiene por turnos para que cada uno se sienta escuchado.
 
 ## Respuestas rápidas
 

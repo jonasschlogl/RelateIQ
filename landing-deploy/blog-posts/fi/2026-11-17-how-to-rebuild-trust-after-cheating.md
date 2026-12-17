@@ -83,6 +83,8 @@ Tässä parit rakentavat jotain uutta eivätkä vain paikkaa vanhaa. Yhteistä a
 
 Yleensä monta kuukautta, usein vuoden tai enemmän. Se riippuu siitä, kuinka kauan suhde kesti, miten se paljastui, oliko lisää valheita ja kuinka sitoutuneita molemmat ovat. Vaiheet menevät päällekkäin ja palaavat taaksepäin. Se on normaalia.
 
+Jos tämä päättyy aina samaan riitaan, kokeile käydä keskustelu [Togetherissa](/together/). Puhutte vuorotellen, tekoälysovittelija toistaa, mitä se kuuli, ja lopuksi sovitte yhdestä pienestä askeleesta.
+
 ## Kun jääminen ei ole oikea ratkaisu
 
 Luottamuksen palauttaminen vaatii, että pettänyt kumppani ottaa täyden vastuun ja petetty kumppani valitsee vapaasti yrittää. Jos suhde jatkuu, jos valehtelu jatkuu tai jos sinua painostetaan tai syytetään pettämisestä, jääminen ei ehkä ole turvallista eikä tervettä. Oppaamme siitä, [pitäisikö sinun erota](/blog/should-i-break-up-with-my-partner/), ja [erosta toipumisesta](/blog/how-to-get-over-a-breakup/) voivat auttaa, jos lähteminen on oikea ratkaisu.
@@ -90,8 +92,6 @@ Luottamuksen palauttaminen vaatii, että pettänyt kumppani ottaa täyden vastuu
 Pettämiseen perehtynyt terapeutti voi auttaa kummassakin tapauksessa. Jos et tiedä, mitä sanoa, opas [anteeksipyynnöstä kumppanille](/blog/how-to-apologize-to-your-partner/) käsittelee ensimmäistä anteeksipyyntöä. Myöhemmin jäävään epäilyyn auttaa opas [luottamusongelmista parisuhteessa](/blog/trust-issues-in-a-relationship/).
 
 Minun näkemykseni: lähteminen pettämisen jälkeen ei ole epäonnistumista toipumisessa. Uudelleen rakentaminen on yksi hyvä lopputulos, ja siisti, rehellinen loppu on toinen.
-
-Jos tämä päättyy aina samaan riitaan, kokeile käydä keskustelu [Togetherissa](/together/). Puhutte vuorotellen, tekoälysovittelija toistaa, mitä se kuuli, ja lopuksi sovitte yhdestä pienestä askeleesta.
 
 ## Nopeat vastaukset
 

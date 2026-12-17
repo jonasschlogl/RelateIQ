@@ -68,13 +68,13 @@ Not sure what to say? Talk it through first
 
 My take: the most common mistake is waiting until frustration builds up, then raising it all at once. By then, it comes out as criticism. Small, regular check-ins are much easier on both of you.
 
+If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
+
 ## When to get extra help
 
 Talking helps with a lot, but not with everything. If sex is painful, if desire has changed suddenly, or if there are problems like difficulty with arousal or orgasm, it's worth seeing a doctor first, because there may be a medical cause. A certified sex therapist or couples therapist can help if you keep getting stuck in the same conversation.
 
 And sex should never involve pressure. If your partner pushes you into things you don't want, makes you feel guilty for saying no, or you feel unsafe, that isn't a communication problem. Our article on [signs of a toxic relationship](/blog/signs-of-a-toxic-relationship/) can help, and local domestic abuse helplines offer confidential support.
-
-If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
 
 ## Quick answers
 

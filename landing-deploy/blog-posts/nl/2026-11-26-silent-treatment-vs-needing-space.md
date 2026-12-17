@@ -134,6 +134,8 @@ Wat je beter niet doet: tien berichten in een uur sturen, sorry zeggen voor iets
 >
 > *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
 
+Komen de woorden niet makkelijk, oefen ze dan eerst in [Partner Practice](/partner-practice/), waar een AI je partner speelt en je een korte nabespreking en een klaar-score geeft.
+
 ## Wat de meeste adviezen missen
 
 Veel artikelen zien elke stilte na een ruzie als doodzwijgen, en doodzwijgen standaard als misbruik. Dat is te grof, en het kan mensen die echt een pauze nodig hebben ertoe brengen door te blijven praten terwijl ze overspoeld zijn, waardoor ruzies meestal erger worden.
@@ -143,8 +145,6 @@ Het onderzoek wijst een nuttigere kant op. De studies van Weinstein suggereren d
 Mijn mening: als je maar één ding verandert, voeg dan het terugkeermoment toe. "Om acht uur kom ik terug" kost een paar woorden, en het maakt van het meeste wat voelt als doodzwijgen gewone ruimte.
 
 Wil je hulp bij het vinden van die woorden op het moment zelf? Dan kun je de situatie beschrijven in Coach Chat en uitzoeken wat je echt nodig hebt voordat je het zegt.
-
-Komen de woorden niet makkelijk, oefen ze dan eerst in [Partner Practice](/partner-practice/), waar een AI je partner speelt en je een korte nabespreking en een klaar-score geeft.
 
 ## Snelle antwoorden
 

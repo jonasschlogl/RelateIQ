@@ -156,6 +156,8 @@ If it happens every time, it's fair to name the pattern, but not in the middle o
 
 Then ask him what would make it easier. Some people want a heads-up ("Can we talk about something tonight?"), some want it raised right away, some need it said in writing first. His answer can be really useful. If these conversations keep repeating, our guide to [relationship problems that keep coming back](/blog/relationship-problems-that-keep-coming-back/) explains why some disagreements never fully go away and how to handle them.
 
+Before the real conversation, you can try it out in [Partner Practice](/partner-practice/). The AI answers in character as your partner, so you can test a few ways of saying it and walk in calmer.
+
 ## When is it more than defensiveness?
 
 Defensiveness is about protecting yourself. It becomes something else when the goal is to make you stop raising concerns at all. Watch for these:
@@ -166,8 +168,6 @@ Defensiveness is about protecting yourself. It becomes something else when the g
 - You feel afraid of how he'll react.
 
 If any of this sounds familiar, the issue isn't your wording, and no script will fix it.
-
-Before the real conversation, you can try it out in [Partner Practice](/partner-practice/). The AI answers in character as your partner, so you can test a few ways of saying it and walk in calmer.
 
 ## Quick answers
 

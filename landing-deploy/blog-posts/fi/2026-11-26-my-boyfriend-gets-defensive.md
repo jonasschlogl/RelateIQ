@@ -152,6 +152,8 @@ Jos niin käy joka kerta, mallin nimeäminen on reilua, mutta ei kesken riidan. 
 
 Kysy sitten, mikä tekisi siitä hänelle helpompaa. Jotkut haluavat ennakkovaroituksen ("Voidaanko puhua yhdestä asiasta tänä iltana?"), jotkut haluavat asian esiin heti ja jotkut tarvitsevat sen ensin kirjallisena. Hänen vastauksensa voi olla todella hyödyllinen. Jos nämä keskustelut toistuvat, oppaamme [toistuvista parisuhdeongelmista](/blog/relationship-problems-that-keep-coming-back/) kertoo, miksi jotkin erimielisyydet eivät koskaan katoa kokonaan ja miten niitä voi käsitellä.
 
+Ennen oikeaa keskustelua voit kokeilla sitä [Partner Practicessa](/partner-practice/). Tekoäly vastaa kumppanisi roolissa, joten voit testata muutamaa tapaa sanoa asia ja mennä keskusteluun rauhallisempana.
+
 ## Milloin kyse on muusta kuin puolustautumisesta?
 
 Puolustautuminen on itsensä suojaamista. Siitä tulee jotain muuta, kun tavoitteena on saada sinut lopettamaan asioiden puheeksi ottaminen kokonaan. Kiinnitä huomiota näihin:
@@ -162,8 +164,6 @@ Puolustautuminen on itsensä suojaamista. Siitä tulee jotain muuta, kun tavoitt
 - Pelkäät, miten hän reagoi.
 
 Jos jokin tästä kuulostaa tutulta, ongelma eivät ole sanasi, eikä mikään käsikirjoitus korjaa sitä.
-
-Ennen oikeaa keskustelua voit kokeilla sitä [Partner Practicessa](/partner-practice/). Tekoäly vastaa kumppanisi roolissa, joten voit testata muutamaa tapaa sanoa asia ja mennä keskusteluun rauhallisempana.
 
 ## Nopeat vastaukset
 

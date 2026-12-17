@@ -61,6 +61,8 @@ A veces el enfado de verdad no tiene que ver sobre todo con el matrimonio. El es
 
 Eso no hace que esté bien que te contesten mal constantemente. Pero cambia la conversación. "Te veo muy estresada y con poca paciencia desde hace tiempo, y me preocupas" abre una puerta que "siempre estás enfadada conmigo" cierra. Si el bajo ánimo o la irritabilidad duran más de un par de semanas, vale la pena animarla a hablar con un médico.
 
+Si esto siempre termina en la misma discusión, prueba a tener la conversación en [Together](/together/). Habláis por turnos, un mediador de IA repite lo que ha oído y termináis con un pequeño paso en el que estáis de acuerdo.
+
 ## Cuando el enfado cruza una línea
 
 El enfado en un matrimonio es normal. Hay cosas que no lo son:
@@ -71,8 +73,6 @@ El enfado en un matrimonio es normal. Hay cosas que no lo son:
 - Te da miedo volver a casa o decir lo que piensas
 
 Los hombres también sufren maltrato emocional y físico, y puede ser más difícil de reconocer y de contar. Nuestra guía sobre [señales de una relación tóxica](/blog/signs-of-a-toxic-relationship/) puede ayudarte a verlo con claridad. Si no te sientes seguro, contacta con una línea de ayuda contra la violencia doméstica de tu país.
-
-Si esto siempre termina en la misma discusión, prueba a tener la conversación en [Together](/together/). Habláis por turnos, un mediador de IA repite lo que ha oído y termináis con un pequeño paso en el que estáis de acuerdo.
 
 ## Respuestas rápidas
 

@@ -2,7 +2,7 @@
 title: "Holidays with your partner's family: a Thanksgiving and Christmas game plan, from two weeks before to the drive home"
 seo_title: "Christmas & Holidays With Your Partner's Family: A Plan"
 date: 2026-11-07
-updated: 2026-11-26
+updated: 2026-12-18
 description: "Holidays with your partner's family, from Thanksgiving to Christmas: what to agree beforehand, what to say at the table, and how to get home still a team."
 tags: holidays with your partner's family, Thanksgiving with your partner's family
 ---
@@ -118,7 +118,7 @@ When you do debrief, start with what went well, then one thing each of you would
 
 Try: "I'm glad we went. I loved seeing your dad with the kids. Next year, could we stay two nights instead of four?"
 
-## Splitting the holidays fairly
+## How to split the holidays fairly when you're married or dating
 
 There's no single fair way. Couples commonly:
 
@@ -136,6 +136,9 @@ My take: fair doesn't have to mean equal every single year. What matters is that
 If you'd rather not do this alone, you can sit down with your partner in [Together](/together/), a guided live talk where an AI mediator slows things down and helps you agree on one fair next step.
 
 ## Quick answers
+
+### How do married couples split the holidays?
+The most common ways are alternating years, splitting the days (Christmas Eve with one family, Christmas Day with the other), or hosting both families yourselves. Married couples often add one holiday a year that's just for the two of them. Pick together and review it after the season.
 
 ### Do we have to spend every holiday with the same family?
 

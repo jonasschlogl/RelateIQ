@@ -61,6 +61,8 @@ Ibland handlar ilskan verkligen inte främst om äktenskapet. Stress på jobbet,
 
 Det gör det inte okej att ständigt bli fräst åt. Men det ändrar samtalet. "Du har verkat väldigt stressad och kort i tonen ett tag, och jag är orolig för dig" öppnar en dörr som "du är alltid arg på mig" stänger. Om nedstämdhet eller irritation håller i sig mer än ett par veckor är det värt att uppmuntra henne att prata med en läkare.
 
+Om det här hela tiden slutar i samma gräl, prova att ta samtalet i [Together](/together/). Ni turas om, en AI-medlare säger tillbaka vad den hörde och ni avslutar med ett litet steg som ni båda är överens om.
+
 ## När ilskan går över gränsen
 
 Ilska i ett äktenskap är normalt. Vissa saker är det inte:
@@ -71,8 +73,6 @@ Ilska i ett äktenskap är normalt. Vissa saker är det inte:
 - Du är rädd för att gå hem eller för att säga vad du tycker
 
 Även män utsätts för psykiskt och fysiskt våld, och det kan vara svårare att känna igen och svårare att prata om. Vår guide om [tecken på en destruktiv relation](/blog/signs-of-a-toxic-relationship/) kan hjälpa dig att se det tydligt. Om du känner dig otrygg, kontakta en stödlinje mot våld i nära relationer.
-
-Om det här hela tiden slutar i samma gräl, prova att ta samtalet i [Together](/together/). Ni turas om, en AI-medlare säger tillbaka vad den hörde och ni avslutar med ett litet steg som ni båda är överens om.
 
 ## Snabba svar
 

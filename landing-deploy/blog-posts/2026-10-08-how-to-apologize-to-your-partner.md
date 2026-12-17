@@ -74,7 +74,7 @@ If you're on the other side and your partner rarely says sorry, read [my boyfrie
 
 ## A simple 5-step structure for apologizing to your partner
 
-You don't need all six elements every time. Here is a short structure built on the most important ones, with the reason each step matters.
+You don't need all six elements every time. Here is a short structure built on the most important ones, with the reason each step matters. If you're a husband trying to make it right with your wife, our guide on [how to apologize to your wife](/blog/how-to-apologize-to-your-wife/) covers what's different in a marriage.
 
 **1. Name what you did, specifically.** "I'm sorry I was late" is fine. "I'm sorry I said you were overreacting in front of your friends" is better. Being specific shows you actually understand, and that you're not just apologizing to end the tension.
 
@@ -166,7 +166,7 @@ Apologizing is half of the skill. Receiving one is the other half.
 
 ## When sorry isn't enough
 
-If the same thing keeps happening, the apology isn't the missing piece. Change in behavior is. Words matter, and repeated actions matter more. A useful test: has anything actually been different in the weeks after the last apology?
+If the same thing keeps happening, the apology isn't the missing piece. Change in behavior is. Words matter, and repeated actions matter more. A useful test: has anything actually been different in the weeks after the last apology? If your partner seems angry most of the time, our guide for husbands on [why your wife is always angry at you](/blog/my-wife-is-always-angry-at-me/) looks at what usually sits underneath.
 
 For bigger breaches, like lying, cheating or breaking a major promise, one good conversation is the start, not the end. Trust is rebuilt through consistent actions over time. Our guide on [how to rebuild trust after a fight](/blog/how-to-rebuild-trust-after-a-fight/) goes into that process step by step.
 

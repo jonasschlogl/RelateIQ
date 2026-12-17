@@ -134,6 +134,8 @@ Mitä ei kannata tehdä: lähettää kymmentä viestiä tunnissa, pyytää antee
 >
 > *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
 
+Jos sanat eivät tule helposti, harjoittele niitä ensin [Partner Practicessa](/partner-practice/), jossa tekoäly esittää kumppaniasi ja antaa sinulle lyhyen palautteen ja valmiuspisteet.
+
 ## Missä useimmat neuvot menevät vikaan
 
 Monet artikkelit pitävät mitä tahansa riidan jälkeistä hiljaisuutta mykkäkouluna ja mykkäkoulua oletusarvoisesti henkisenä väkivaltana. Se on liian karkeaa, ja se voi painostaa ihmisiä, jotka aidosti tarvitsevat tauon, jatkamaan puhumista tunteiden tulviessa, mikä yleensä pahentaa riitoja.
@@ -143,8 +145,6 @@ Tutkimus osoittaa hyödyllisempään suuntaan. Weinsteinin tutkimusten mukaan ju
 Minun näkemykseni: jos muutat vain yhden asian, lisää paluuaika. "Palaan kahdeksalta" vie pari sanaa, ja se muuttaa suurimman osan siitä, mikä tuntuu mykkäkoululta, tavalliseksi omaksi tilaksi.
 
 Jos haluat apua noiden sanojen löytämiseen hetkessä, voit kuvata tilanteen Coach Chatissa ja selvittää, mitä oikeasti tarvitset, ennen kuin sanot sen.
-
-Jos sanat eivät tule helposti, harjoittele niitä ensin [Partner Practicessa](/partner-practice/), jossa tekoäly esittää kumppaniasi ja antaa sinulle lyhyen palautteen ja valmiuspisteet.
 
 ## Nopeat vastaukset
 

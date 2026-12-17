@@ -83,6 +83,8 @@ Aici cuplurile construiesc ceva nou, nu doar cârpesc ce era vechi. Timp petrecu
 
 De obicei multe luni, adesea un an sau mai mult. Depinde de cât a durat infidelitatea, cum a fost descoperită, dacă au mai existat minciuni și cât de implicați sunt amândoi. Etapele se suprapun și se întorc. E normal.
 
+Dacă asta se termină mereu cu aceeași ceartă, încearcă să purtați discuția în [Together](/together/). Vorbiți pe rând, un mediator AI spune înapoi ce a auzit și încheiați cu un pas mic asupra căruia sunteți amândoi de acord.
+
 ## Când să rămâi nu e alegerea potrivită
 
 Reconstruirea încrederii cere ca partenerul infidel să-și asume întreaga responsabilitate și ca partenerul trădat să aleagă, liber, să încerce. Dacă aventura continuă, dacă minciunile continuă sau dacă ești presat ori învinovățit pentru trădare, să rămâi poate să nu fie nici sigur, nici sănătos. Ghidurile noastre despre [dacă ar trebui să te desparți](/blog/should-i-break-up-with-my-partner/) și [cum să treci peste o despărțire](/blog/how-to-get-over-a-breakup/) te pot ajuta dacă plecarea e alegerea potrivită.
@@ -90,8 +92,6 @@ Reconstruirea încrederii cere ca partenerul infidel să-și asume întreaga res
 Un terapeut cu experiență în infidelitate poate ajuta în ambele cazuri. Dacă nu știi ce să spui, ghidul despre [cum să-ți ceri scuze de la partener](/blog/how-to-apologize-to-your-partner/) tratează prima scuză. Pentru îndoiala care rămâne după, vezi [problemele de încredere în relație](/blog/trust-issues-in-a-relationship/).
 
 Părerea mea: să decizi să pleci după o infidelitate nu înseamnă că ai eșuat în vindecare. Reconstruirea e un final bun, iar o despărțire curată și sinceră e altul.
-
-Dacă asta se termină mereu cu aceeași ceartă, încearcă să purtați discuția în [Together](/together/). Vorbiți pe rând, un mediator AI spune înapoi ce a auzit și încheiați cu un pas mic asupra căruia sunteți amândoi de acord.
 
 ## Răspunsuri rapide
 

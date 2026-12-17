@@ -75,7 +75,7 @@ If you're always the one planning, our article on [what to do when your boyfrien
 
 **What research shows.** In the O'Leary study, the couples who stayed intensely in love thought positively about their partner and thought about them when apart. That sounds passive, but much of it comes from knowing what's going on in each other's inner life. After years together, many couples stop asking because they assume they already know the answers.
 
-**What most advice gets wrong.** The fix isn't more time together. Two hours of logistics and phone scrolling side by side doesn't build attention. Ten minutes of real curiosity does more.
+**What most advice gets wrong.** The fix isn't more time together. Two hours of logistics and phone scrolling side by side doesn't build attention. Ten minutes of real curiosity does more. If one of you is [always on the phone when you're together](/blog/my-boyfriend-is-always-on-his-phone/), start there.
 
 **Try this:** once a week, ask one question you don't know the answer to. "What's been taking up space in your head this week?" works. So does "What would you do with a free year?" Our list of [deep questions to ask your partner](/blog/deep-questions-to-ask-your-partner/) has more, sorted by how deep they go.
 
