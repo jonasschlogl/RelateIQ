@@ -2215,8 +2215,8 @@ body.unveil #approach .apr-head { animation-delay: .12s; } body.unveil #approach
 .of-head.in { opacity: 1; transform: none; }
 .of-k { display: inline-flex; align-items: center; gap: 9px; font-weight: 800; font-size: 14px; letter-spacing: .04em; color: #c0456a; }
 .of-k i { width: 9px; height: 9px; border-radius: 50%; background: var(--rose); box-shadow: 0 0 0 4px rgba(229, 113, 138, .25); }
-.of-head h2 { margin: 12px 0 0; font-size: clamp(32px, 5vw, 60px); line-height: 1.04; letter-spacing: -.035em; max-width: 12em; text-wrap: balance; color: var(--c); }
-.of-head h2 em { font-style: normal; color: inherit; background: linear-gradient(transparent 60%, rgba(245, 143, 171, .62) 60%, rgba(245, 143, 171, .62) 92%, transparent 92%); }
+.of-head :is(h1,h2) { margin: 12px 0 0; font-size: clamp(32px, 5vw, 60px); line-height: 1.04; letter-spacing: -.035em; max-width: 12em; text-wrap: balance; color: var(--c); }
+.of-head :is(h1,h2) em { font-style: normal; color: inherit; background: linear-gradient(transparent 60%, rgba(245, 143, 171, .62) 60%, rgba(245, 143, 171, .62) 92%, transparent 92%); }
 .of-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(14px, 2vw, 26px); }
 .of-card { --bg: #f9d98a; position: relative; display: flex; flex-direction: column; padding: 14px 14px 30px; border-radius: 34px; background: var(--bg); font-size: 16px; opacity: 0; transform: translateY(44px); transition: opacity .8s ease var(--d, 0s), transform .9s cubic-bezier(.2, .8, .2, 1) var(--d, 0s), box-shadow .35s ease; }
 .of-card.in { opacity: 1; transform: none; }
@@ -2285,7 +2285,7 @@ body.unveil #approach .apr-head { animation-delay: .12s; } body.unveil #approach
 /* What we offer: scroll-driven showcase (Tell it / Practice it / Memory) */
 .wo { position: relative; padding: clamp(40px, 5vw, 76px) 0 0; --c: #3b2218; --cream: #fff3e2; --butter: #f7d99a; --pink: #f6c4ce; --peach: #f9cfae; --rose: #e5718a; --wo-fs: clamp(10px, min(calc((100svh - 300px) / 33), calc((100vw - 32px) / 64)), 17px); }
 .wo .hx-head { margin-bottom: clamp(18px, 3vw, 36px); max-width: 760px; }
-.wo .hx-head h2 em, .wo .wo-sh h3 em { font-style: normal; color: inherit; background: linear-gradient(transparent 60%, rgba(245, 143, 171, .62) 60%, rgba(245, 143, 171, .62) 92%, transparent 92%); }
+.wo .hx-head :is(h1,h2) em, .wo .wo-sh h3 em { font-style: normal; color: inherit; background: linear-gradient(transparent 60%, rgba(245, 143, 171, .62) 60%, rgba(245, 143, 171, .62) 92%, transparent 92%); }
 .wo-track { position: relative; }
 .wo-stick { position: relative; background: #fffaf3; overflow: hidden; border-radius: clamp(26px, 4vw, 44px) clamp(26px, 4vw, 44px) 0 0; width: min(100% - 12px, 1560px); margin: 0 auto; --g0: 1; --g1: 0; --g2: 0; }
 .wo-bg { position: absolute; inset: 0; pointer-events: none; }
