@@ -2531,12 +2531,13 @@ body.wo-pin .hx-sticky#sticky { opacity: 0 !important; pointer-events: none !imp
 html body.hx .price-card, html body.hx .price-card.featured, html body.hx .compare-table-wrap, html body.hx #compare .compare-table-wrap {
   border: 0 !important; box-shadow: none !important;
 }
-html body.hx .price-card:not(.featured) { background: #fff3e2 !important; }
-html body.hx .compare-table-wrap, html body.hx #compare .compare-table-wrap { background: #fff3e2 !important; overflow: hidden; }
+html body.hx .price-card:not(.featured) { background: #f8c7a3 !important; }
+html body.hx .compare-table-wrap, html body.hx #compare .compare-table-wrap { background: #f9d98a !important; overflow: hidden; }
 html body.hx .compare-table, html body.hx .compare-table tbody td:not(.compare-highlight), html body.hx .compare-table thead th:not(.compare-highlight) { background-color: transparent !important; }
-html body.hx .compare-table th, html body.hx .compare-table td { border-color: rgba(59,34,24,.1) !important; }
+html body.hx .compare-table th, html body.hx .compare-table td { border-color: rgba(59,34,24,.14) !important; }
 html body.hx .price-card .hx-btn.ghost { border: 0 !important; box-shadow: none !important; }
 /* same soft shadow as the review cards */
 html body.hx .price-card, html body.hx .price-card.featured, html body.hx .compare-table-wrap, html body.hx #compare .compare-table-wrap {
   box-shadow: 0 30px 50px -36px rgba(59,34,24,.45) !important;
 }
+html body.hx .compare-table thead th { color: #3b2218 !important; }
