@@ -2541,3 +2541,18 @@ html body.hx .price-card, html body.hx .price-card.featured, html body.hx .compa
   box-shadow: 0 30px 50px -36px rgba(59,34,24,.45) !important;
 }
 html body.hx .compare-table thead th { color: #3b2218 !important; }
+
+/* FAQ on desktop: same plain list as on mobile */
+@media (min-width: 701px) {
+  html body.hx .faq-item, html body.hx .faq-item:nth-child(n), html body.hx .faq-item:nth-child(even), html body.hx #faq .faq-item:nth-child(n), html body.hx #faq .faq-item[open], html body.hx .faq-item[open] {
+    background: transparent !important; border: 0 !important; border-bottom: 1px solid rgba(59,34,24,.16) !important;
+    border-radius: 0 !important; box-shadow: none !important;
+  }
+  html body.hx .faq-item summary { padding: 20px 4px; font: 600 18px/1.3 "DM Sans", sans-serif !important; font-variation-settings: normal !important; letter-spacing: 0; color: #3b2218 !important; }
+  html body.hx .faq-item summary::after, html body.hx .faq-item[open] summary::after {
+    background: transparent !important; border: 0 !important; width: 28px !important; height: 28px !important; flex: 0 0 28px !important;
+    font-size: 26px; font-weight: 400; color: #3b2218 !important; -webkit-text-fill-color: #3b2218;
+  }
+  html body.hx .faq-item p, html body.hx #faq .faq-item[open] p { padding: 0 4px 22px; color: #5a3e32 !important; opacity: 1 !important; }
+  html body.hx .faq-item::before, html body.hx .faq-item[open]::before { display: none !important; }
+}
