@@ -2627,3 +2627,17 @@ html body.hx .price-card .price-features { margin-top: 20px !important; }
   html body.hx .plan-compare { background: transparent !important; box-shadow: none !important; }
   html body.hx .price-card { padding: 28px 24px 26px; }
 }
+
+/* "Compare every feature" (desktop): bare plus, no circle */
+@media (min-width: 701px) {
+  html body.hx .plan-compare summary::after, html body.hx .plan-compare[open] summary::after {
+    content: "" !important; display: block; flex: 0 0 18px !important; width: 18px !important; height: 18px !important;
+    padding: 0 !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important;
+    background:
+      linear-gradient(#3b2218, #3b2218) center / 100% 2px no-repeat,
+      linear-gradient(#3b2218, #3b2218) center / 2px 100% no-repeat !important;
+    transform: none; transition: transform .35s cubic-bezier(.3, 1.4, .5, 1);
+  }
+  html body.hx .plan-compare summary:hover::after { transform: scale(1.15) rotate(90deg); }
+  html body.hx .plan-compare[open] summary::after { transform: rotate(45deg); }
+}
