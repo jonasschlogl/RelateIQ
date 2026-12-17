@@ -98,8 +98,6 @@ const EN = {
   shareLabel: "Share this article",
   copyLink: "Copy link",
   linkCopied: "Link copied",
-  adCheckTitle: "Check it before you send",
-  adCheckText: "See how your message will land, then get a calmer version.",
   adCoachTitle: "A coach that knows your story",
   adCoachText: "Talk it through any time, even at 2am.",
   adPracticeTitle: "Rehearse the hard talk",
@@ -111,7 +109,7 @@ const EN = {
   sayInstead: "Instead of",
   copy: "Copy",
   copied: "Copied",
-  sayCheck: "Check how it lands",
+  sayPractice: "Practice saying it",
   faqTitle: "Quick answers",
   shareTitle: "Found this useful? Share it",
   authorRole: "Founder of RelationshipAI",
@@ -211,11 +209,11 @@ const SAY_RE = /^(Try|Try saying|Say|Say it simply|Instead of|You could say|Ask|
 const unq = (q) => q.trim().replace(/\.$/, "").replace(/^["\u201c]|["\u201d]$/g, "");
 function sayCard(q, label, actions = true) {
   const t = unq(q);
-  return `<div class="say"><span class="say-k">${esc(label)}</span><p class="say-q">\u201c${inline(t)}\u201d</p>${actions ? `<div class="say-a"><button type="button" class="say-copy" data-copy="${attr(t)}" data-done="${attr(EN.copied)}">${esc(EN.copy)}</button><a class="say-try" href="${APP_SIGNUP}" data-umami-event="blog-say-check">${esc(EN.sayCheck)} \u2192</a></div>` : ""}</div>`;
+  return `<div class="say"><span class="say-k">${esc(label)}</span><p class="say-q">\u201c${inline(t)}\u201d</p>${actions ? `<div class="say-a"><button type="button" class="say-copy" data-copy="${attr(t)}" data-done="${attr(EN.copied)}">${esc(EN.copy)}</button><a class="say-try" href="/partner-practice/" data-umami-event="blog-say-practice">${esc(EN.sayPractice)} \u2192</a></div>` : ""}</div>`;
 }
 function swapCard(a, b) {
   const x = unq(a), y = unq(b);
-  return `<div class="say say-swap"><div class="say-row say-bad"><span class="say-k">${esc(EN.sayInstead)}</span><p class="say-q">\u201c${inline(x)}\u201d</p></div><div class="say-row say-good"><span class="say-k">${esc(EN.sayTry)}</span><p class="say-q">\u201c${inline(y)}\u201d</p><div class="say-a"><button type="button" class="say-copy" data-copy="${attr(y)}" data-done="${attr(EN.copied)}">${esc(EN.copy)}</button><a class="say-try" href="${APP_SIGNUP}" data-umami-event="blog-say-check">${esc(EN.sayCheck)} \u2192</a></div></div></div>`;
+  return `<div class="say say-swap"><div class="say-row say-bad"><span class="say-k">${esc(EN.sayInstead)}</span><p class="say-q">\u201c${inline(x)}\u201d</p></div><div class="say-row say-good"><span class="say-k">${esc(EN.sayTry)}</span><p class="say-q">\u201c${inline(y)}\u201d</p><div class="say-a"><button type="button" class="say-copy" data-copy="${attr(y)}" data-done="${attr(EN.copied)}">${esc(EN.copy)}</button><a class="say-try" href="/partner-practice/" data-umami-event="blog-say-practice">${esc(EN.sayPractice)} \u2192</a></div></div></div>`;
 }
 
 // lines inside a paragraph: 'Try: "..."' or 'Instead of "...", try "..."' are lifted out into cards
@@ -254,9 +252,8 @@ function richBlock(kind, arg, body) {
     return `<figure class="rb rb-stats">${arg ? `<p class="rb-h">${inline(arg)}</p>` : ""}<div class="rb-grid">${rows.map((r) => `<div class="rb-stat"><b>${esc(r[0])}</b><span>${inline(r.slice(1).join(" | "))}</span></div>`).join("")}</div>${srcHtml}</figure>`;
   }
   if (kind === "tool") {
-    const k = TOOL[arg] ? arg : "coach", t = TOOL[k];
-    const title = body[0] ? inline(body[0]) : t.title;
-    return `<aside class="tool-card tc-${k} tc-mid"><div class="tc-copy"><span class="tc-k">${t.k} · Free</span><p class="tc-h">${title}</p><p class="tc-p">${t.text}</p><a class="btn btn-gradient" href="${APP_SIGNUP}" data-umami-event="cta-blog-mid-${k}">Try it free</a><small>No card needed</small></div><div class="tc-demo" aria-hidden="true">${t.demo}</div></aside>`;
+    const k = TOOL[arg] ? arg : "coach";
+    return toolCardHtml(k, "mid", body[0] ? inline(body[0]) : "");
   }
   // read: related articles, placed mid-article
   return `<aside class="rb rb-read"><p class="rb-h">${inline(arg || "Related")}</p><ul>${rows.map((r) => `<li><a href="${attr(r[0])}">${inline(r[1] || r[0])}</a>${r[2] ? `<span>${inline(r[2])}</span>` : ""}</li>`).join("")}</ul></aside>`;
@@ -620,12 +617,31 @@ function blogIndexPage(ctx, all) {
 
 // ----- article enhancements: at-a-glance box, early tool card, FAQ accordion, callouts
 const TOOL = {
-  coach: { k: "Coach Chat", title: "Talk it through with a coach", text: "Tell it what happened and get calm, concrete next steps. Private, any time, even at 2am.",
-    demo: '<div class="tc-b me">We had the same fight again and I don\u2019t know what to say.</div><div class="tc-b ai">Let\u2019s slow it down. What did you most want them to hear?</div>' },
+  coach: { k: "Coach Chat", href: "/coach-chat/", title: "Talk it through with a coach",
+    text: "Tell it what happened and get calm, concrete next steps. Private, any time, even at 2am.",
+    note: "Free: 8 messages a day, no card needed",
+    demo: [["me", "We had the same fight again and I don\u2019t know what to say."], ["ai", "Let\u2019s slow it down. What did you most want them to hear?", "Coach"]] },
+  practice: { k: "Partner Practice", href: "/partner-practice/", title: "Rehearse it before the real talk",
+    text: "An AI plays your partner, in character, so you can try different ways to say it. Then you get a short debrief and a readiness score.",
+    note: "Free: 1 practice talk a month, no card needed",
+    demo: [["me", "I felt hurt when you cancelled again."], ["pt", "Here we go. I have been swamped, okay?", "Alex (AI)"], ["me", "I\u2019m not blaming you. I just miss us."]] },
+  together: { k: "Together", href: "/together/", title: "Have this talk together, with a calm mediator",
+    text: "Invite your partner to a live talk. You take turns, the AI mediator says back what it heard, and you end with one small step.",
+    note: "Free: 1 live talk a month, no card needed",
+    demo: [["me", "I feel alone with the housework. I\u2019m worn out."], ["ai", "I hear: you feel alone with it, and tired. Alex, what comes up for you?", "Mediator (AI)"], ["pt", "I didn\u2019t know. I work late and thought we were fine.", "Alex"]] },
 };
+// mid-article card per post (slug without date); posts not listed keep Coach Chat
+const MID_TOGETHER = ["relationship-problems-that-keep-coming-back", "how-to-fix-a-relationship", "relationship-advice-communication-habits", "deep-questions-to-ask-your-partner", "how-to-rebuild-trust-after-a-fight", "holidays-with-your-partners-family", "how-to-talk-about-money-with-your-partner", "long-distance-relationship-tips", "love-languages", "how-to-rebuild-trust-after-cheating", "how-to-keep-the-spark-alive", "how-to-ask-your-partner-to-move-in-together", "mental-load-in-a-relationship", "relationship-after-baby", "how-to-fight-fair-in-a-relationship", "my-wife-is-always-angry-at-me"];
+const MID_PRACTICE = ["how-to-apologize-to-your-partner", "breadcrumbing", "clear-coding-dating", "meeting-your-partners-parents", "situationship", "signs-your-partner-is-losing-interest", "what-to-say-when-you-hurt-your-partners-feelings", "my-boyfriend-gets-defensive", "silent-treatment-vs-needing-space", "my-girlfriend-says-i-dont-care", "my-boyfriend-takes-hours-to-text-back", "my-boyfriend-never-plans-dates", "my-boyfriend-is-always-on-his-phone", "my-boyfriend-never-apologizes", "my-girlfriend-says-shes-fine", "how-to-talk-to-your-partner-about-sex", "my-boyfriend-has-trust-issues-from-a-previous-relationship"];
+const midKindOf = (key) => { const s = key.replace(/^\d{4}-\d{2}-\d{2}-/, ""); return MID_TOGETHER.includes(s) ? "together" : MID_PRACTICE.includes(s) ? "practice" : ""; };
+// cards are built in English; localizeUi translates them for posts in other languages
+function toolCardHtml(k, where, customTitle = "") {
+  const t = TOOL[k];
+  const demo = t.demo.map(([who, txt, label]) => `<div class="tc-b ${who}">${label ? `<small>${label}</small>` : ""}${txt}</div>`).join("");
+  return `<aside class="tool-card tc-${k}${where === "mid" ? " tc-mid" : ""}"><div class="tc-copy"><span class="tc-k">${t.k}</span><p class="tc-h">${customTitle || t.title}</p><p class="tc-p">${t.text}</p><div class="tc-cta"><a class="btn" href="${APP_SIGNUP}" data-umami-event="cta-blog-${where}-${k}">Try it free \u2192</a><a class="tc-more" href="${t.href}" data-umami-event="blog-${where}-how-${k}">How it works</a></div><small>${t.note}</small></div><div class="tc-demo" aria-hidden="true">${demo}</div></aside>`;
+}
 function toolCard(p) {
-  const kind = AD_BY_POST[p.key] || "coach", t = TOOL[kind];
-  return `<aside class="tool-card tc-${kind}"><div class="tc-copy"><span class="tc-k">${t.k} \u00b7 Free</span><p class="tc-h">${t.title}</p><p class="tc-p">${t.text}</p><a class="btn btn-gradient" href="${APP_SIGNUP}" data-umami-event="cta-blog-inline-${kind}">Try it free</a><small>No card needed</small></div><div class="tc-demo" aria-hidden="true">${t.demo}</div></aside>`;
+  return toolCardHtml(AD_BY_POST[p.key] || "coach", "inline");
 }
 // "Add as preferred source" box: lets readers see our articles first in Google's Top Stories
 const G_LOGO = '<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.7 13.3l7.9 6.1C12.5 13.6 17.8 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.3 5.5-4.8 7.2l7.7 6c4.5-4.2 6.9-10.3 6.9-17.7z"/><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C1 16.6 0 20.2 0 24s.9 7.4 2.6 10.7l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.7-6c-2.2 1.5-5 2.3-8.2 2.3-6.2 0-11.5-4.2-13.4-9.9l-7.9 6.1C6.6 42.6 14.6 48 24 48z"/></svg>';
@@ -654,25 +670,27 @@ function enhance(p) {
   const nums = [...h.matchAll(/<h([23]) id="([^"]+)">\s*(\d+)[.)]\s*([\s\S]*?)<\/h\1>/g)].map((m) => ({ id: m[2], n: m[3], text: stripTags(m[4]) }));
   const glance = nums.length >= 3 ? `<nav class="glance" aria-label="${attr(EN.glance)}"><p class="glance-k">${EN.glance}</p><ol>${nums.map((x) => `<li><a href="#${x.id}">${esc(x.text)}</a></li>`).join("")}</ol></nav>` : "";
   const first = h.search(/<h2[\s>]/);
+  const mk = midKindOf(p.key);
+  if (mk) h = h.replace(/<aside class="tool-card tc-coach tc-mid">[\s\S]*?<\/aside>/, toolCardHtml(mk, "mid"));
   const insert = prefSource() + glance + toolCard(p);
   h = first > 0 ? h.slice(0, first) + insert + "\n" + h.slice(first) : insert + h;
   return { html: h, faq };
 }
 const SHARE_IC = {"fb": "M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z", "x": "M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z", "li": "M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z", "pin": "M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z", "ig": "M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077", "wa": "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z", "tg": "M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z", "rd": "M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z", "gm": "M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"};
-function shareBar(p, url) {
+function shareBar(p, url, T = (x) => x) {
   const u = encodeURIComponent(url), t = encodeURIComponent(p.title);
   const img = hasImgs(p.key) ? encodeURIComponent(`${SITE}${imgFile(p.key, 1)}`) : "";
   const link = '<svg viewBox="0 0 24 24" aria-hidden="true" class="sb-stroke"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>';
   const svg = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${SHARE_IC[k]}"/></svg>`;
   const b = (k, href, label, extra = "") => `<a class="sb-btn sb-${k}" ${href ? `href="${href}" target="_blank" rel="noopener noreferrer"` : 'href="#" role="button"'} aria-label="${label}" title="${label}" ${extra} data-umami-event="share-${k}">${k === "link" ? link : svg(k)}</a>`;
   const mail = `https://mail.google.com/mail/?view=cm&fs=1&su=${t}&body=${encodeURIComponent(p.title + "\n\n")}${u}`;
-  return `<div class="share-bar"><p>${EN.shareTitle}</p><div class="sb-row">${[
-    b("link", "", "Copy link", `data-copy="${attr(url)}" data-done="${attr(EN.linkCopied)}" data-toast="${attr(EN.linkCopied)}"`),
+  return `<div class="share-bar"><p>${T(EN.shareTitle)}</p><div class="sb-row">${[
+    b("link", "", "Copy link", `data-copy="${attr(url)}" data-done="${attr(T(EN.linkCopied))}" data-toast="${attr(T(EN.linkCopied))}"`),
     b("fb", `https://www.facebook.com/sharer/sharer.php?u=${u}`, "Share on Facebook"),
     b("x", `https://x.com/intent/post?url=${u}&text=${t}`, "Share on X"),
     b("li", `https://www.linkedin.com/sharing/share-offsite/?url=${u}`, "Share on LinkedIn"),
     b("pin", `https://www.pinterest.com/pin/create/button/?url=${u}&media=${img}&description=${t}`, "Save on Pinterest"),
-    b("ig", "", "Share on Instagram", `data-copy="${attr(url)}" data-done="${attr(EN.linkCopied)}" data-toast="Link copied. Paste it into your Instagram story or DM."`),
+    b("ig", "", "Share on Instagram", `data-copy="${attr(url)}" data-done="${attr(T(EN.linkCopied))}" data-toast="Link copied. Paste it into your Instagram story or DM."`),
     b("wa", `https://wa.me/?text=${t}%20${u}`, "Share on WhatsApp"),
     b("tg", `https://t.me/share/url?url=${u}&text=${t}`, "Share on Telegram"),
     b("rd", `https://www.reddit.com/submit?url=${u}&title=${t}`, "Share on Reddit"),
@@ -709,10 +727,22 @@ function shareRow(ctx, p, url) {
         </div>`;
 }
 
+// English UI strings inside the article body (cards, labels, buttons) -> the post's language
+function localizeUi(h, ctx) {
+  if (!ctx.dict) return h;
+  const T = ctx.T;
+  h = h.replace(/<aside class="tool-card[\s\S]*?<\/aside>/g, (card) => card.replace(/>([^<>]*\p{L}[^<>]*)</gu, (m, txt) => `>${T(txt)}<`));
+  h = h.replace(/(<span class="say-k">)([^<]+)(<\/span>)/g, (m, a, txt, b) => a + T(txt) + b);
+  h = h.replace(/(class="say-copy"[^>]*data-done=")([^"]*)("[^>]*>)([^<]+)(<)/g, (m, a, d, b, txt, c) => a + T(d) + b + T(txt) + c);
+  h = h.replace(/(class="say-try"[^>]*>)([^<]+?)( \u2192<)/gu, (m, a, txt, b) => a + T(txt) + b);
+  h = h.replace(/(<p class="glance-k">)([^<]+)(<)/g, (m, a, txt, b) => a + T(txt) + b);
+  return h;
+}
+
 function postPage(ctx, p0, all) {
   const { T, posts } = ctx;
   const enh = enhance(p0);
-  const p = { ...p0, html: enh.html };
+  const p = { ...p0, html: localizeUi(enh.html, ctx) };
   const others = posts.filter((x) => x.slug !== p.slug).slice(0, 3);
   const { exact, fallback } = switcherTargets("post", p.key, all);
   const url = `${SITE}${ctx.prefix}/blog/${p.slug}/`;
@@ -748,7 +778,7 @@ ${withChecker(ctx, p, withImages(p))}
           </div>
           ${authorBox(ctx, avatar, p)}
           ${ctaBox(ctx, "cta-blog-article")}
-          ${shareBar(p, url)}
+          ${shareBar(p, url, T)}
           <p class="article-note">${T(EN.articleNote)}</p>
         </div>
         <aside class="article-aside">

@@ -10,7 +10,7 @@ These rules apply to every new article and every refresh. They override the form
 5. **Value, not plain text.** Every article has at least 2 visual value blocks besides the photos: a `:::stats` card with 2 to 3 key numbers, a `:::chart` with real data from a named source, a table, an infographic image (`![alt](/img/blog/...png "caption")`) or an example box. Statistics can come from different sites (Pew, YouGov, APA, Gottman, dating-app reports, peer-reviewed studies), always verified and quoted exactly.
 6. **Front-load the value.** Most readers never reach the end. The short answer box, the most useful numbers and the first ready-to-use lines must be in the first screen or two. Then spread value evenly: every section has something concrete. Never save the best part for the end. Pick the front-loading device that suits the topic (a "read this first" section, a stats card, a quick self-check, a decision table, a single bold example, a chart right after the intro); vary it when several fit.
 8. **One author box, in Jonas's voice.** Under every article there is a single author box (build-blog.mjs `authorBox`, texts `authorBio` / `authorHow` in EN + the 5 language files): first person, who Jonas is and why he built RelationshipAI, then one line on how the guide is made (research, sources checked with the count, invented examples, opinions marked, not a therapist). No second "About this guide" box. Never invent new facts about Jonas; change the bio only with his OK.
-7. **Links throughout, not at the end.** Every article links to 4 to 7 other blog posts and to the app features, spread through the body: inline links in the text, one `:::read` box with 2 to 3 related articles in the first half, and one `:::tool <check|practice|coach>` card in the middle where it fits the section. The ending stays short.
+7. **Links throughout, not at the end.** Every article links to 4 to 7 other blog posts and to the app features, spread through the body: inline links in the text, one `:::read` box with 2 to 3 related articles in the first half, and one `:::tool coach` card in the middle where it fits the section. The ending stays short.
 
 9. **Every article is made on its own, but variety is never forced (Jonas, 26 Nov 2026).** The topic and the reader's search decide the format, blocks and structure first. If the best fit is similar to a recent post, that's fine. What to avoid is one fixed template: the same headings, the same boxes in the same order, the same opening in every post. Glance at the last few lines of `_format-log.md` and, when two options fit equally well, take the one that hasn't been used lately. Variety never overrides rules 1 to 8: Unsplash photos, Jonas's opinion, front-loaded value, real statistics and visual blocks, links spread through the article and the single author box stay in every post. Section names are written for the topic, not copied. After publishing, add one line to `_format-log.md`.
 
@@ -21,6 +21,7 @@ These rules apply to every new article and every refresh. They override the form
 14. **Pace (2 Dec 2026).** At most one new article a day. Quality and something no other page has beat volume.
 15. **No disclaimer line in articles (Jonas, 5 Dec 2026).** Never add "*This article is general information, not therapy...*" or its translations. The site footer already has a disclaimer.
 16. **US first page strategy (Jonas, 9 Dec 2026).** Goal: top positions in Google USA. Search Console (28 days, USA) showed narrow situation posts ("my boyfriend is always on his phone", "my girlfriend says I don't care") reach positions 4-15 within days, while broad head terms (relationship anxiety, trust issues, situationship, toxic relationship quiz) sit at 60-90. So: (a) pick specific, long-tail situations people type as a sentence ("my husband...", "my wife...", "how to apologize to your wife"), checked for real demand; (b) prefer narrow variants of broad topics where Search Console already shows impressions; (c) put the exact query in the title, one H2 and a quick answer; (d) link new posts from the strongest related posts. Next topics are listed in _us-plan.md; tick them off there.
+17. **Mid-article card matches the new product (Jonas, 17 Dec 2026).** Write `:::tool coach` in the post. The build swaps it per post: add the slug to `MID_TOGETHER` in build-blog.mjs for conflict and couple-talk topics (Together card, peach), to `MID_PRACTICE` for "what do I say to him/her" topics (Partner Practice card, yellow); leave it out for anxiety, overthinking, breakup and safety topics (Coach Chat card, pink). Quote cards link to Partner Practice ("Practice saying it").
 
 Rich block syntax (built by build-blog.mjs):
 ```
@@ -40,8 +41,8 @@ source: [Name](https://link), year
 /blog/slug/ | Article title | optional one-line note
 :::
 
-:::tool practice
-Optional custom card title
+:::tool coach
+Optional custom card title (Coach Chat only)
 :::
 ```
 
