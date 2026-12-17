@@ -243,7 +243,6 @@ ${body}
 const cards = [
   ...TOOLS.map((t) => [`/tools/${t.slug}/`, "Free tool", t.card[0], t.card[1]]),
   ["/quiz/", "Free quizzes", "Relationship quizzes", "Attachment style, love language, fight style and more. Two minutes each."],
-  ["/message-check/", "In the app", "Message check", "The full version: tailored to the person, with more checks and rewrites."],
 ];
 write("tools/index.html", page({
   title: "Free Relationship Tools: Text Checkers and Quizzes | RelationshipAI",

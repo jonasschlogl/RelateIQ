@@ -26,7 +26,6 @@ function panelHtml(id) {
 const JOIN_CTA = `<section class="sp-end"><div class="hx-wrap"><div class="sp-end-card"><h2>Your next conversation can go <em>better.</em></h2><p>Create a free account and rehearse the talk you have been putting off. No card needed.</p><a class="hx-btn" href="https://app.relationshipaiadvice.com/register.html" data-umami-event="cta-page-end">Try it free</a></div></div></section>`;
 
 const PAGES = [
-  { slug: "coach-chat", panel: "coach", title: "Coach Chat: a relationship coach that remembers your story | RelationshipAI", desc: "Talk it through at 2am. Coach Chat remembers your partner and your past chats, so you never start from zero." },
   { slug: "contact", panel: "support", title: "Contact RelationshipAI", desc: "Questions, feedback or a bug? Write to us by email or on Instagram and we will get back to you." },
   { slug: "blog/topic/attachment-styles", panel: "blog-attachment", title: "Attachment styles: articles | RelationshipAI", desc: "Articles on attachment style: the pattern you learned for getting close to people, and how you react when closeness feels uncertain." },
   { slug: "blog/topic/communication", panel: "blog-communication", title: "Communication in relationships: articles | RelationshipAI", desc: "Practical articles on communicating in a relationship: how to say hard things, apologise and be heard." },
@@ -63,6 +62,9 @@ for (const [slug, id, title, desc] of [
   write(`${slug}/index.html`, page({ title, description: desc, path: `/${slug}/`, cls: `sp-sec sp-${slug}`, body: sec }));
 }
 console.log(`pages: ${PAGES.length + 1 + Object.keys(LEGAL).length + 3} pages written`);
+
+// feature pages: Coach Chat, Partner Practice, Together
+await import("./build-features.mjs");
 
 // free quizzes (/quiz/)
 await import("./build-quiz.mjs");

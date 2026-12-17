@@ -50,7 +50,7 @@ const CONFIG = {
   domain: "relationshipaiadvice.com",
   siteName: "RelationshipAI",
   umami: "62eda2bd-4092-439e-9668-755fa2ca5aea",
-  staticPages: ["", "coach-chat/", "about/", "contact/", "pricing/", "faq/", "early-access/", "start/", "method/", "privacy/", "terms/", "blog/topic/attachment-styles/", "blog/topic/communication/", "blog/topic/conflict/", "blog/topic/repairing-a-relationship/", "blog/topic/overthinking/", "quiz/", "quiz/attachment-style/", "quiz/love-language/", "quiz/fight-style/", "quiz/overthinker/", "quiz/relationship-needs/", "quiz/comfort-style/", "quiz/apology-style/", "quiz/toxic-relationship/", "quiz/losing-interest/", "quiz/codependency/"],
+  staticPages: ["", "coach-chat/", "partner-practice/", "together/", "about/", "contact/", "pricing/", "faq/", "early-access/", "start/", "method/", "privacy/", "terms/", "blog/topic/attachment-styles/", "blog/topic/communication/", "blog/topic/conflict/", "blog/topic/repairing-a-relationship/", "blog/topic/overthinking/", "quiz/", "quiz/attachment-style/", "quiz/love-language/", "quiz/fight-style/", "quiz/overthinker/", "quiz/relationship-needs/", "quiz/comfort-style/", "quiz/apology-style/", "quiz/toxic-relationship/", "quiz/losing-interest/", "quiz/codependency/"],
   cssVersion: "26",
   jsVersion: "21",
 };
