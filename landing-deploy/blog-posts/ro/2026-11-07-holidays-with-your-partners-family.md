@@ -128,6 +128,8 @@ Dacă îți aduci partenerul acasă pentru prima dată, citește ghidul nostru d
 
 Părerea mea: corect nu trebuie să însemne egal în fiecare an. Contează ca amândoi să simțiți că planul l-ați făcut împreună, nu ca până la ultima zi calendarul să iasă egal.
 
+Dacă preferi să nu faci asta singur, poți sta de vorbă cu partenerul în [Together](/together/), o discuție live ghidată în care un mediator AI încetinește ritmul și vă ajută să cădeți de acord asupra unui pas următor corect.
+
 ## Răspunsuri rapide
 
 ### Trebuie să petrecem fiecare sărbătoare cu aceeași familie?

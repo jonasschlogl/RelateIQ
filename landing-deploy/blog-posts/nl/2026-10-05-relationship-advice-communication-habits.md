@@ -161,6 +161,8 @@ Mijn eigen keuze zou gewoonte 6 zijn, de pauze met de belofte om terug te komen.
 
 Mijn mening: probeer niet alle zeven tegelijk. Kies degene waarbij je even ineenkromp toen je hem las. Dat is meestal degene die het meest zal veranderen.
 
+Wil je dit liever niet alleen doen, ga dan samen met je partner zitten in [Together](/together/), een begeleid live gesprek waarin een AI-bemiddelaar het tempo omlaag brengt en jullie helpt het eens te worden over één eerlijke volgende stap.
+
 ## Snelle antwoorden
 
 ### Wat is de belangrijkste communicatievaardigheid in een relatie?

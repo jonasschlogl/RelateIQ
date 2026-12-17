@@ -72,6 +72,8 @@ Furia într-o căsnicie e normală. Unele lucruri nu sunt:
 
 Și bărbații trec prin abuz emoțional și fizic, iar asta poate fi mai greu de recunoscut și mai greu de povestit. Ghidul nostru despre [semnele unei relații toxice](/blog/signs-of-a-toxic-relationship/) te poate ajuta să vezi clar. Dacă nu te simți în siguranță, contactează o linie de ajutor pentru violență domestică.
 
+Dacă asta se termină mereu cu aceeași ceartă, încearcă să purtați discuția în [Together](/together/). Vorbiți pe rând, un mediator AI spune înapoi ce a auzit și încheiați cu un pas mic asupra căruia sunteți amândoi de acord.
+
 ## Răspunsuri rapide
 
 ### De ce e soția mea supărată pe mine tot timpul?

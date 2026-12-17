@@ -104,6 +104,8 @@ Det som hjälper: att prata igenom det med vänner, att märka skillnaden mellan
 
 Att skriva det där "ska vi satsa på det här eller inte?"-meddelandet är det svåraste.
 
+Innan det riktiga samtalet kan du prova det i [Partner Practice](/partner-practice/). AI:n svarar i rollen som din partner, så att du kan testa några sätt att säga det och gå in lugnare.
+
 ## Snabba svar
 
 ### Vad betyder breadcrumbing?

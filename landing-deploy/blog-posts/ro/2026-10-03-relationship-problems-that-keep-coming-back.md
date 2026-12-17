@@ -130,6 +130,8 @@ O problemă care revine mereu arată de obicei spre o nevoie pe care nimeni n-a 
 
 Dacă ar trebui să păstrez o singură frază din tot articolul, ar fi aceasta: subiectul pe care vă certați e rareori cel care vă supără de fapt. Odată ce îl găsiți pe al doilea, primul devine de obicei mult mai ușor.
 
+Dacă asta se termină mereu cu aceeași ceartă, încearcă să purtați discuția în [Together](/together/). Vorbiți pe rând, un mediator AI spune înapoi ce a auzit și încheiați cu un pas mic asupra căruia sunteți amândoi de acord.
+
 ## Răspunsuri rapide
 
 ### De ce avem mereu aceeași ceartă?

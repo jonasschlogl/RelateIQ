@@ -118,6 +118,8 @@ Replica de evitat e "nu observi niciodată nimic". Chiar dacă pare adevărată,
 
 Dacă nu [v-ați mutat încă împreună](/blog/how-to-ask-your-partner-to-move-in-together/), harta făcută înainte de primul contract vă scutește de multe certuri mai târziu. Iar o scurtă discuție lunară împiedică dezechilibrul să revină: "E ceva în capul tău care ar trebui să fie pe listă?"
 
+Dacă asta se termină mereu cu aceeași ceartă, încearcă să purtați discuția în [Together](/together/). Vorbiți pe rând, un mediator AI spune înapoi ce a auzit și încheiați cu un pas mic asupra căruia sunteți amândoi de acord.
+
 ## Răspunsuri rapide
 
 ### Încărcătura mentală e același lucru cu incompetența strategică?

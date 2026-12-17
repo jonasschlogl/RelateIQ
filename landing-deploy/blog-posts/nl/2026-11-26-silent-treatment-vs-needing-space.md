@@ -144,6 +144,8 @@ Mijn mening: als je maar één ding verandert, voeg dan het terugkeermoment toe.
 
 Wil je hulp bij het vinden van die woorden op het moment zelf? Dan kun je de situatie beschrijven in Coach Chat en uitzoeken wat je echt nodig hebt voordat je het zegt.
 
+Komen de woorden niet makkelijk, oefen ze dan eerst in [Partner Practice](/partner-practice/), waar een AI je partner speelt en je een korte nabespreking en een klaar-score geeft.
+
 ## Snelle antwoorden
 
 ### Is doodzwijgen een vorm van emotioneel misbruik?

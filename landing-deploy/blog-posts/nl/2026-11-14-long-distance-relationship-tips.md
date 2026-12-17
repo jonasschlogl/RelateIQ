@@ -107,6 +107,8 @@ Mijn mening: mensen plannen de verhuizing en vergeten de aanpassing. Ik zou een 
 
 De feestdagen kunnen de zwaarste weken uit elkaar zijn, en de ingewikkeldste samen, zeker met twee families erbij. Onze gids over [de feestdagen met de familie van je partner](/blog/holidays-with-your-partners-family/) laat zien hoe je die als team plant. Voor gespreksideeën als het gesprek stilvalt, probeer onze [diepe vragen voor je partner](/blog/deep-questions-to-ask-your-partner/), of maak van een videocall een spelletjesavond met onze [vragen voor een date night](/blog/date-night-questions-for-couples/).
 
+Als het moeilijk is om hierover te praten zonder dat het ruzie wordt, kan [Together](/together/) helpen. Het is een live gesprek voor jullie twee, met een rustige AI-bemiddelaar die zorgt dat jullie om de beurt praten, zodat jullie je allebei gehoord voelen.
+
 ## Snelle antwoorden
 
 ### Werken relaties op afstand?

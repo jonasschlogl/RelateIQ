@@ -107,6 +107,8 @@ Părerea mea: oamenii plănuiesc mutarea și uită de adaptare. Aș programa o d
 
 Sărbătorile pot fi cele mai grele săptămâni departe și cele mai complicate împreună, mai ales când sunt implicate două familii. Ghidul nostru despre [sărbătorile cu familia partenerului](/blog/holidays-with-your-partners-family/) explică cum să le planificați ca o echipă. Pentru idei de apeluri când conversația se epuizează, încearcă [întrebările noastre profunde pentru partener](/blog/deep-questions-to-ask-your-partner/) sau transformă un apel video într-o seară de jocuri cu [întrebările noastre pentru o seară în doi](/blog/date-night-questions-for-couples/).
 
+Când e greu să vorbiți despre asta fără să ajungeți la ceartă, [Together](/together/) vă poate ajuta. E o discuție live pentru voi doi, cu un mediator AI calm care vă ține pe rând, ca fiecare să se simtă ascultat.
+
 ## Răspunsuri rapide
 
 ### Funcționează relațiile la distanță?

@@ -161,6 +161,8 @@ Mi elección personal sería el hábito 6, la pausa con la promesa de volver. Pa
 
 Mi opinión: no intentes aplicar los siete a la vez. Elige el que te hizo torcer un poco el gesto al leerlo. Suele ser el que más va a cambiar.
 
+Si prefieres no hacerlo solo, puedes sentarte con tu pareja en [Together](/together/), una conversación guiada en directo en la que un mediador de IA baja el ritmo y os ayuda a acordar un siguiente paso justo.
+
 ## Respuestas rápidas
 
 ### ¿Cuál es la habilidad de comunicación más importante en una relación?

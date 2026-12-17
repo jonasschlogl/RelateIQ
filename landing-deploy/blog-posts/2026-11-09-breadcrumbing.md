@@ -109,6 +109,8 @@ What helps: talking it through with friends, noticing the difference between som
 
 Writing that "are we doing this or not?" message is the hardest part.
 
+Before the real conversation, you can try it out in [Partner Practice](/partner-practice/). The AI answers in character as your partner, so you can test a few ways of saying it and walk in calmer.
+
 ## Quick answers
 
 ### What does breadcrumbing mean?

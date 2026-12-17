@@ -115,6 +115,8 @@ Raak je door de onzekerheid in een spiraal, dan kan onze gids over [relatieangst
 
 Het "wat zijn we?"-bericht is het bericht dat mensen tien keer herschrijven.
 
+Voor het echte gesprek kun je het uitproberen in [Partner Practice](/partner-practice/). De AI antwoordt in de rol van je partner, zodat je een paar manieren kunt testen en rustiger het gesprek ingaat.
+
 ## Snelle antwoorden
 
 ### Wat is een situationship?

@@ -128,6 +128,8 @@ Jos olet viemässä kumppaniasi kotiin ensimmäistä kertaa, lue oppaamme [kumpp
 
 Minun näkemykseni: reilu ei tarkoita samaa joka vuosi. Tärkeää on, että kumpikin tuntee suunnitelman tehdyn yhdessä, ei että kalenteri menee päivälleen tasan.
 
+Jos et halua tehdä tätä yksin, voit istua alas kumppanisi kanssa [Togetherissa](/together/). Se on ohjattu live-keskustelu, jossa tekoälysovittelija hidastaa tahtia ja auttaa teitä sopimaan yhdestä reilusta seuraavasta askeleesta.
+
 ## Nopeat vastaukset
 
 ### Pitääkö meidän viettää jokainen juhla saman perheen kanssa?

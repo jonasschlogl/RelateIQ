@@ -70,6 +70,8 @@ Hablar ayuda con mucho, pero no con todo. Si el sexo duele, si el deseo ha cambi
 
 Y el sexo nunca debería implicar presión. Si tu pareja te empuja a cosas que no quieres, te hace sentir culpable por decir que no o no te sientes segura, eso no es un problema de comunicación. Nuestro artículo sobre [señales de una relación tóxica](/blog/signs-of-a-toxic-relationship/) puede ayudarte, y las líneas de ayuda contra la violencia doméstica ofrecen apoyo confidencial.
 
+Si te pone nervioso cómo decirlo, ensáyalo antes en [Partner Practice](/partner-practice/). Una IA hace de tu pareja, reacciona como lo haría una persona real y después te dice qué funcionó y qué tensó la conversación.
+
 ## Respuestas rápidas
 
 ### ¿Es normal que una pareja quiera sexo en cantidades distintas?

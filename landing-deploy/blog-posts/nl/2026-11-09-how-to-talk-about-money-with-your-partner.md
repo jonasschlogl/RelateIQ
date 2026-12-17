@@ -116,6 +116,8 @@ Neem een pauze als een van jullie overspoeld raakt, en kom er later op terug. On
 
 Mijn mening: als jullie het op je eerste geld-date maar over één ding eens worden, laat het dan het bedrag zijn dat je zonder overleg mag uitgeven. Het scheelt verrassend veel kleine ruzies.
 
+Eindigt dit steeds in dezelfde ruzie, voer het gesprek dan eens in [Together](/together/). Jullie praten om de beurt, een AI-bemiddelaar zegt terug wat hij hoorde en jullie sluiten af met één kleine stap waar jullie het allebei over eens zijn.
+
 ## Snelle antwoorden
 
 ### Wanneer moeten stellen over geld praten?

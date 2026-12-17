@@ -164,6 +164,8 @@ My own pick would be habit 6, the break with a promise to come back. It sounds t
 
 My take: don't try all seven at once. Pick the one that made you wince a little when you read it. That's usually the one that will change the most.
 
+If you'd rather not do this alone, you can sit down with your partner in [Together](/together/), a guided live talk where an AI mediator slows things down and helps you agree on one fair next step.
+
 ## Quick answers
 
 ### What is the most important communication skill in a relationship?

@@ -119,6 +119,8 @@ Min åsikt: en person kan ändra tonen i en relation mer än hen tror, men inte 
 
 Det finns ingen fast tidsplan. Många par märker en lugnare stämning inom några veckor efter att de tagit bort ryttarna och lagt till positiva stunder. Djupare problem, som brutet förtroende eller år av bitterhet, tar längre tid. Bedöm riktningen, inte farten: blir det sakta bättre, eller inte alls? Om förtroendet har brutits kan vår guide om [att bygga upp förtroendet igen efter ett bråk](/blog/how-to-rebuild-trust-after-a-fight/) hjälpa.
 
+När det är svårt att prata om det här utan att det blir bråk kan [Together](/together/) hjälpa. Det är ett livesamtal för er två, med en lugn AI-medlare som ser till att ni turas om så att båda känner sig hörda.
+
 ## Snabba svar
 
 ### Hur löser man relationsproblem?

@@ -163,6 +163,8 @@ Puolustautuminen on itsensä suojaamista. Siitä tulee jotain muuta, kun tavoitt
 
 Jos jokin tästä kuulostaa tutulta, ongelma eivät ole sanasi, eikä mikään käsikirjoitus korjaa sitä.
 
+Ennen oikeaa keskustelua voit kokeilla sitä [Partner Practicessa](/partner-practice/). Tekoäly vastaa kumppanisi roolissa, joten voit testata muutamaa tapaa sanoa asia ja mennä keskusteluun rauhallisempana.
+
 ## Nopeat vastaukset
 
 ### Pitäisikö minun vain lakata ottamasta asioita puheeksi?

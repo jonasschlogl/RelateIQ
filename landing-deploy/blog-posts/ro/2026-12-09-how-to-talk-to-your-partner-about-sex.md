@@ -70,6 +70,8 @@ Vorbitul ajută la multe, dar nu la toate. Dacă sexul doare, dacă dorința s-a
 
 Și sexul nu ar trebui să implice niciodată presiune. Dacă partenerul te împinge spre lucruri pe care nu le vrei, te face să te simți vinovat când spui nu sau nu te simți în siguranță, asta nu e o problemă de comunicare. Articolul nostru despre [semnele unei relații toxice](/blog/signs-of-a-toxic-relationship/) te poate ajuta, iar liniile de ajutor pentru violență domestică oferă sprijin confidențial.
 
+Dacă ai emoții în legătură cu cum să o spui, repetă mai întâi în [Partner Practice](/partner-practice/). Un AI joacă rolul partenerului tău, reacționează cum ar face-o o persoană reală și îți spune apoi ce a funcționat și ce a tensionat discuția.
+
 ## Răspunsuri rapide
 
 ### E normal ca partenerii să-și dorească sex în cantități diferite?

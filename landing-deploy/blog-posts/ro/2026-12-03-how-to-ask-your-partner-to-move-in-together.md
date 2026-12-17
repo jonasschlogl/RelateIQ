@@ -68,6 +68,8 @@ Ce nu ajută e să insiști, să te bosumfli sau să aduci vorba în fiecare să
 
 Iar dacă "încă nu" se întinde pe un an fără răspuns, e corect să întrebi din nou, mai direct: "Încă îmi doresc să locuim împreună. E ceva ce îți dorești și tu, cândva?" Un răspuns clar, chiar și unul greu, e mai blând cu amândoi decât încă un an de presupuneri.
 
+Dacă preferi să nu faci asta singur, poți sta de vorbă cu partenerul în [Together](/together/), o discuție live ghidată în care un mediator AI încetinește ritmul și vă ajută să cădeți de acord asupra unui pas următor corect.
+
 ## Surse
 
 - Rhoades, G., & Stanley, S. (2023). Raport pentru Institute for Family Studies despre momentul mutatului împreună și divorț, rezumat de University of Denver: [New DU study highlights risks of living together before engagement](https://www.du.edu/news/new-du-study-highlights-risks-living-together-engagement), eșantion de aproximativ 1.600 de americani căsătoriți prima dată între 2010 și 2019

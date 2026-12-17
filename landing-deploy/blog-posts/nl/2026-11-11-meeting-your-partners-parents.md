@@ -141,6 +141,8 @@ Mijn mening: de nabespreking is belangrijker dan het bezoek. Een ongemakkelijk e
 
 Bereid beide kanten voor. Vertel je ouders een of twee dingen waar je partner graag over praat, en vertel je partner wat hij of zij beter kan vermijden. Betrek je partner tijdens de avond bij het gesprek en grijp in als een vraag te ver gaat: "Mam, laten we hem of haar de eerste avond niet meteen verhoren."
 
+Zie je ertegen op hoe je het moet zeggen, oefen het dan eerst in [Partner Practice](/partner-practice/). Een AI speelt je partner, reageert zoals een echt mens zou kunnen en vertelt je daarna wat goed overkwam en wat spanning gaf.
+
 ## Snelle antwoorden
 
 ### Wat kun je beter niet zeggen als je de ouders van je partner ontmoet?

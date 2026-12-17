@@ -104,6 +104,8 @@ Mikä auttaa: asian läpikäyminen ystävien kanssa, eron huomaaminen johdonmuka
 
 Sen "jatketaanko tätä vai ei?" -viestin kirjoittaminen on vaikeinta.
 
+Ennen oikeaa keskustelua voit kokeilla sitä [Partner Practicessa](/partner-practice/). Tekoäly vastaa kumppanisi roolissa, joten voit testata muutamaa tapaa sanoa asia ja mennä keskusteluun rauhallisempana.
+
 ## Nopeat vastaukset
 
 ### Mitä breadcrumbing tarkoittaa?

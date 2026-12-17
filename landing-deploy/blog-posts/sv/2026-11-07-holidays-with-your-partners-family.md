@@ -128,6 +128,8 @@ Om du ska ta med din partner hem för första gången, läs vår guide om att [t
 
 Min åsikt: rättvist behöver inte betyda lika varje år. Det viktiga är att ni båda känner att planen gjordes tillsammans, inte att kalendern går jämnt ut på dagen.
 
+Om du hellre inte gör det här ensam kan du sätta dig ner med din partner i [Together](/together/), ett guidat livesamtal där en AI-medlare saktar ner tempot och hjälper er att enas om ett rättvist nästa steg.
+
 ## Snabba svar
 
 ### Måste vi fira varje högtid med samma familj?

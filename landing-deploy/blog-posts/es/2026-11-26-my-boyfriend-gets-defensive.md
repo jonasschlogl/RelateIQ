@@ -163,6 +163,8 @@ Ponerse a la defensiva es protegerse. Se convierte en otra cosa cuando el objeti
 
 Si algo de esto te suena, el problema no son tus palabras, y ningún guion lo va a arreglar.
 
+Antes de la conversación real, puedes probarla en [Partner Practice](/partner-practice/). La IA responde metida en el papel de tu pareja, así que puedes probar varias formas de decirlo y llegar más tranquilo.
+
 ## Respuestas rápidas
 
 ### ¿Dejo de sacar temas y ya está?

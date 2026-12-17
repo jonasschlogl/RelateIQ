@@ -116,6 +116,8 @@ Haced una pausa cuando alguno de los dos se sienta desbordado, y retomadlo más 
 
 Mi opinión: si en vuestra primera cita sobre dinero solo os ponéis de acuerdo en una cosa, que sea la cantidad que cada uno puede gastar sin preguntar. Elimina una cantidad sorprendente de pequeñas peleas.
 
+Si esto siempre termina en la misma discusión, prueba a tener la conversación en [Together](/together/). Habláis por turnos, un mediador de IA repite lo que ha oído y termináis con un pequeño paso en el que estáis de acuerdo.
+
 ## Respuestas rápidas
 
 ### ¿Cuándo deberían hablar las parejas de dinero?

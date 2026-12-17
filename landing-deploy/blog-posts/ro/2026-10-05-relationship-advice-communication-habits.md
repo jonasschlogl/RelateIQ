@@ -161,6 +161,8 @@ Alegerea mea ar fi obiceiul 6, pauza cu promisiunea că revii. Pare cel mai puț
 
 Părerea mea: nu încerca toate cele șapte deodată. Alege-l pe cel care te-a făcut să te strâmbi puțin când l-ai citit. De obicei, acela va schimba cel mai mult.
 
+Dacă preferi să nu faci asta singur, poți sta de vorbă cu partenerul în [Together](/together/), o discuție live ghidată în care un mediator AI încetinește ritmul și vă ajută să cădeți de acord asupra unui pas următor corect.
+
 ## Răspunsuri rapide
 
 ### Care e cea mai importantă abilitate de comunicare într-o relație?

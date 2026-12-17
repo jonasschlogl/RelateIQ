@@ -163,6 +163,8 @@ Defensief zijn gaat over jezelf beschermen. Het wordt iets anders als het doel i
 
 Als iets hiervan bekend klinkt, ligt het probleem niet aan je woorden, en geen enkel script lost het op.
 
+Voor het echte gesprek kun je het uitproberen in [Partner Practice](/partner-practice/). De AI antwoordt in de rol van je partner, zodat je een paar manieren kunt testen en rustiger het gesprek ingaat.
+
 ## Snelle antwoorden
 
 ### Moet ik dan maar stoppen met dingen aankaarten?

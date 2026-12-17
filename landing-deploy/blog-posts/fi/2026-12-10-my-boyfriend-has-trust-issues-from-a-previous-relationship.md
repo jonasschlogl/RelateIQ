@@ -75,6 +75,8 @@ Luottamusongelmat sattuvat, mutta niitä voi työstää. Jokin käytös on kuite
 
 Se ei ole haava, joka sinun pitää parantaa hänen puolestaan. Se on kontrollia, ja se yleensä pahenee eikä parane. Oppaamme [myrkyllisen suhteen merkeistä](/blog/signs-of-a-toxic-relationship/) voi auttaa sinua näkemään sen selvästi. Jos joskus tunnet olosi turvattomaksi, ota yhteyttä lähisuhdeväkivallan auttavaan puhelimeen tai hätänumeroon.
 
+Ennen oikeaa keskustelua voit kokeilla sitä [Partner Practicessa](/partner-practice/). Tekoäly vastaa kumppanisi roolissa, joten voit testata muutamaa tapaa sanoa asia ja mennä keskusteluun rauhallisempana.
+
 ## Pikavastaukset
 
 ### Voiko ihminen, jolla on luottamusongelmia edellisestä suhteesta, muuttua?

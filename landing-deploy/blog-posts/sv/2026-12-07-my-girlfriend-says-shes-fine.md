@@ -75,6 +75,8 @@ Så du kan säga något i stil med: "Jag har märkt att när något stör dig ä
 
 Den sista frågan är viktig. Kanske har hon sagt saker förut och känt sig avfärdad. Kanske växte hon upp i en familj där ingen pratade om känslor. Om hon säger att det inte har gått bra att säga vad hon känner till dig förut, ta det på allvar. Vår artikel om [varför din flickvän säger att du inte bryr dig](/blog/my-girlfriend-says-i-dont-care/) handlar om vad som ofta ligger under det.
 
+Om orden inte kommer lätt, öva på dem först i [Partner Practice](/partner-practice/), där en AI spelar din partner och ger dig en kort genomgång och ett redo-betyg.
+
 ## Snabba svar
 
 ### Ska jag fortsätta fråga tills hon berättar?

@@ -109,6 +109,8 @@ Jos luottamuksen rikkoi jokin suurempi, kuten pettäminen, valehtelu tai salaise
 
 Joidenkin on helpompi harjoitella seuraavan aamun keskustelua etukäteen.
 
+Kun asiasta on vaikea puhua ilman, että siitä tulee riita, [Together](/together/) voi auttaa. Se on live-keskustelu teille kahdelle, ja rauhallinen tekoälysovittelija pitää huolen, että puhutte vuorotellen ja kumpikin tulee kuulluksi.
+
 ## Nopeat vastaukset
 
 ### Onko normaalia tuntea itsensä etäiseksi ison riidan jälkeen?

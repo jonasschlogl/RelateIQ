@@ -109,6 +109,8 @@ Om tilliten bröts av något större, som otrohet, lögner eller hemliga utgifte
 
 En del tycker att det är lättare att öva på morgonen-efter-samtalet först.
 
+När det är svårt att prata om det här utan att det blir bråk kan [Together](/together/) hjälpa. Det är ett livesamtal för er två, med en lugn AI-medlare som ser till att ni turas om så att båda känner sig hörda.
+
 ## Snabba svar
 
 ### Är det normalt att känna sig distanserad efter ett stort gräl?

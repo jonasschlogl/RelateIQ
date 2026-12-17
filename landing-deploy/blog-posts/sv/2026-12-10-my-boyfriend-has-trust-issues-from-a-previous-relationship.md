@@ -75,6 +75,8 @@ Tillitsproblem gör ont men går att arbeta med. Vissa beteenden är något anna
 
 Det är inte ett sår du behöver läka åt honom. Det är kontroll, och det brukar bli värre, inte bättre. Vår guide om [tecken på en destruktiv relation](/blog/signs-of-a-toxic-relationship/) kan hjälpa dig att se det tydligt. Om du någon gång känner dig otrygg, kontakta en stödlinje mot våld i nära relationer eller larmnumret.
 
+Innan det riktiga samtalet kan du prova det i [Partner Practice](/partner-practice/). AI:n svarar i rollen som din partner, så att du kan testa några sätt att säga det och gå in lugnare.
+
 ## Snabba svar
 
 ### Kan någon med tillitsproblem från ett tidigare förhållande förändras?

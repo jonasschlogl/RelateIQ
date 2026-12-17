@@ -92,6 +92,8 @@ Y si lo que te molesta no es tanto la distracción como el secretismo, un móvil
 
 Si esto vuelve a salir una y otra vez da igual cómo lo plantees, puede ayudar entender [por qué las parejas tienen siempre la misma pelea](/blog/relationship-problems-that-keep-coming-back/). La pelea por el móvil suele ser la parte visible de otra más silenciosa sobre sentirse elegida.
 
+Si te pone nervioso cómo decirlo, ensáyalo antes en [Partner Practice](/partner-practice/). Una IA hace de tu pareja, reacciona como lo haría una persona real y después te dice qué funcionó y qué tensó la conversación.
+
 ## Fuentes
 
 - Denes, A., Guest, C., Webber, K. T., Gorin, A. A., & Cornelius, T. (2025). Phone or affection?: Assessing dyadic perceptions of partner phubbing, affection deprivation, and relationship satisfaction. *Journal of Social and Personal Relationships*. [Resumen en PsyPost](https://www.psypost.org/affection-deprivation-may-explain-why-phubbing-harms-relationship-satisfaction/)

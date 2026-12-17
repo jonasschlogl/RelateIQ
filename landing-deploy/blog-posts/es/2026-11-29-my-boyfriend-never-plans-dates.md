@@ -121,6 +121,8 @@ Algunos sistemas sencillos funcionan mejor que los recordatorios una y otra vez:
 
 Si se lo has pedido con claridad, ha dicho que sí y nada ha cambiado en unas semanas, es justo nombrar el patrón: "Lo hablamos, y sigo siendo la única que planea. Eso me hace sentir que a mí me importa más nuestro tiempo que a ti. ¿Es así?" Es una pregunta de verdad, no una trampa, y su respuesta dice mucho. Si la conversación vuelve una y otra vez, nuestro artículo sobre [por qué las parejas tienen siempre la misma pelea](/blog/relationship-problems-that-keep-coming-back/) explica qué suele haber debajo.
 
+Si las palabras no te salen fácil, practícalas primero en [Partner Practice](/partner-practice/), donde una IA hace de tu pareja y te da un breve repaso y una puntuación de preparación.
+
 ## Fuentes
 
 - Daminger, A. (2019). The cognitive dimension of household labor. *American Sociological Review*, 84(4), 609-633. [Resumen de la Harvard Kennedy School](https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor)

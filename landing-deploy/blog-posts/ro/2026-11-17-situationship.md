@@ -115,6 +115,8 @@ Dacă nesiguranța te aruncă în spirale, ghidul nostru despre [anxietatea în 
 
 Mesajul "ce suntem noi?" e cel pe care oamenii îl rescriu de zece ori.
 
+Înainte de discuția reală, o poți încerca în [Partner Practice](/partner-practice/). AI-ul răspunde în rolul partenerului tău, așa că poți testa câteva feluri de a spune lucrurile și intri mai calm.
+
 ## Răspunsuri rapide
 
 ### Ce e un situationship?

@@ -106,6 +106,8 @@ Jos selkeys pelottaa sinua, se voi johtua siitä, että "ei" tuntuu todisteelta 
 
 Jumittuuko sanamuoto?
 
+Jos sanat eivät tule helposti, harjoittele niitä ensin [Partner Practicessa](/partner-practice/), jossa tekoäly esittää kumppaniasi ja antaa sinulle lyhyen palautteen ja valmiuspisteet.
+
 ## Nopeat vastaukset
 
 ### Mitä clear coding tarkoittaa deittailussa?

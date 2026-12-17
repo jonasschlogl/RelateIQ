@@ -123,6 +123,8 @@ My take: a hard answer is a sign the question worked. If your partner trusted yo
 
 One deep evening is lovely. A small habit is what actually changes a relationship. Some couples pick one question every Sunday morning, or keep a list on their phone for long drives. For lighter, more playful questions, see our [date night questions for couples](/blog/date-night-questions-for-couples/). If you're far apart, they work beautifully on video calls too, see our [long distance relationship tips](/blog/long-distance-relationship-tips/). And if you're about to meet the family, a few Level 2 questions about their childhood will help you before [meeting your partner's parents](/blog/meeting-your-partners-parents/).
 
+If this keeps ending in the same argument, try having the talk in [Together](/together/). You and your partner take turns, an AI mediator says back what it heard, and you finish with one small step you both agree on.
+
 ## Quick answers
 
 ### What is a good deep question to ask your partner?

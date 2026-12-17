@@ -161,6 +161,8 @@ Dacă scuzele nu duc nicăieri sau tiparul include lipsă de respect, un terapeu
 
 Părerea mea: o scuză urmată de același comportament o săptămână mai târziu îl învață încet pe partener că "îmi pare rău" nu înseamnă nimic. Mai puține scuze cu o schimbare reală valorează mai mult decât multe fără ea.
 
+Dacă ai emoții în legătură cu cum să o spui, repetă mai întâi în [Partner Practice](/partner-practice/). Un AI joacă rolul partenerului tău, reacționează cum ar face-o o persoană reală și îți spune apoi ce a funcționat și ce a tensionat discuția.
+
 ## Răspunsuri rapide
 
 ### E în regulă să-mi cer scuze prin mesaj?

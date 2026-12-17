@@ -115,6 +115,8 @@ Si la incertidumbre te está haciendo entrar en espiral, nuestra guía sobre la 
 
 El mensaje de "¿qué somos?" es el que la gente reescribe diez veces.
 
+Antes de la conversación real, puedes probarla en [Partner Practice](/partner-practice/). La IA responde metida en el papel de tu pareja, así que puedes probar varias formas de decirlo y llegar más tranquilo.
+
 ## Respuestas rápidas
 
 ### ¿Qué es una situationship?

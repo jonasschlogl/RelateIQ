@@ -115,6 +115,8 @@ Jos epävarmuus saa sinut kierteelle, oppaamme [parisuhdeahdistuksesta](/blog/re
 
 "Mitä me olemme?" -viesti on se, jonka ihmiset kirjoittavat uudelleen kymmenen kertaa.
 
+Ennen oikeaa keskustelua voit kokeilla sitä [Partner Practicessa](/partner-practice/). Tekoäly vastaa kumppanisi roolissa, joten voit testata muutamaa tapaa sanoa asia ja mennä keskusteluun rauhallisempana.
+
 ## Nopeat vastaukset
 
 ### Mikä on situationship?

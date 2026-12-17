@@ -76,6 +76,8 @@ Att bråka schysst inkluderar det som händer efteråt. En kort reparation, äve
 
 Min åsikt: reparationen betyder mer än bråket. Par som bråkar ofullkomligt men alltid kommer tillbaka till varandra brukar klara sig bra. Par som aldrig bråkar men inte heller reparerar gör det ofta inte.
 
+Om du hellre inte gör det här ensam kan du sätta dig ner med din partner i [Together](/together/), ett guidat livesamtal där en AI-medlare saktar ner tempot och hjälper er att enas om ett rättvist nästa steg.
+
 ## Om säkerhet
 
 De här reglerna förutsätter att båda känner sig trygga. Om bråken innehåller hot, skrämsel, saker som slås sönder, kontroll över vart du går eller vilka du träffar, eller om du är rädd för hur din partner ska reagera, är det inget kommunikationsproblem som regler för schyssta bråk kan lösa. Kontakta en stödlinje mot våld i nära relationer eller larmnumret.

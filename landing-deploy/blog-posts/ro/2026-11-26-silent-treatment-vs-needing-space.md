@@ -144,6 +144,8 @@ Părerea mea: dacă schimbi un singur lucru, adaugă momentul de revenire. „Re
 
 Dacă vrei ajutor să găsești acele cuvinte pe loc, poți descrie situația în Coach Chat și poți afla de ce ai nevoie de fapt înainte s-o spui.
 
+Dacă vorbele nu vin ușor, exersează-le mai întâi în [Partner Practice](/partner-practice/), unde un AI joacă rolul partenerului tău și îți oferă un scurt feedback și un scor de pregătire.
+
 ## Răspunsuri rapide
 
 ### Este tratamentul tăcerii o formă de abuz emoțional?

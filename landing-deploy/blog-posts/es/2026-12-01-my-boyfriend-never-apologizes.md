@@ -78,6 +78,8 @@ Muchas personas en esta situación empiezan a pedir perdón por cosas que no son
 
 Puedes cortar con eso sin anunciarlo a lo grande. La próxima vez, en lugar de "Perdona, exageré", prueba con "No voy a pedir perdón por estar molesta, pero sí quiero hablarlo cuando estemos los dos tranquilos." Nuestro artículo sobre [por qué las parejas tienen siempre la misma pelea](/blog/relationship-problems-that-keep-coming-back/) explica cómo se forman estos patrones.
 
+Antes de la conversación real, puedes probarla en [Partner Practice](/partner-practice/). La IA responde metida en el papel de tu pareja, así que puedes probar varias formas de decirlo y llegar más tranquilo.
+
 ## Una nota sobre seguridad
 
 Un poco de terquedad de vez en cuando es habitual. Pero si tu pareja nunca asume ninguna responsabilidad, te dice a menudo que eres demasiado sensible o que recuerdas las cosas mal, y te deja pidiendo perdón por lo que hace él, ese patrón merece una mirada más atenta. Nuestras guías sobre [si tu relación es tóxica](/blog/signs-of-a-toxic-relationship/) y [cómo distinguir la luz de gas de un desacuerdo](/blog/gaslighting-in-a-relationship/) pueden ayudarte. Si alguna vez sientes miedo de tu pareja, contacta con una línea de ayuda contra la violencia de género de tu país o con los servicios de emergencia.

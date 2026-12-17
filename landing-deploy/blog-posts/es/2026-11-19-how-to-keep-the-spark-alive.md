@@ -112,6 +112,8 @@ No es terapia, pero es un lugar tranquilo para empezar.
 
 Mi opinión: a veces una chispa que se apaga es solo una etapa cansada: un bebé, un trabajo duro, una mudanza. Yo sería amable con vosotros antes de decidir que significa algo más grande.
 
+Cuando cuesta hablar de esto sin que acabe en pelea, [Together](/together/) puede ayudar. Es una conversación en directo para los dos, con un mediador de IA sereno que os mantiene por turnos para que cada uno se sienta escuchado.
+
 ## Respuestas rápidas
 
 ### ¿Es normal que la chispa se apague?

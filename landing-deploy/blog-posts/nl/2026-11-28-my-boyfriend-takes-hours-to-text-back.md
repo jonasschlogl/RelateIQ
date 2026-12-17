@@ -102,6 +102,8 @@ Niets hiervan bewijst op zichzelf iets. Maar als meerdere dingen kloppen, gaat d
 
 Als je partner heeft gezegd dat je reacties onrustig maken, helpt een kleine moeite veel. Je hoeft geen ander mens te worden. Een snel "druk vandaag, denk aan je" kost vijf seconden en scheelt de ander uren raden. Onze lijst met [wat je stuurt na een ruzie](/blog/what-to-text-after-a-fight/) heeft meer ideeën voor korte berichten die goed landen.
 
+Voor het echte gesprek kun je het uitproberen in [Partner Practice](/partner-practice/). De AI antwoordt in de rol van je partner, zodat je een paar manieren kunt testen en rustiger het gesprek ingaat.
+
 ## Bronnen
 
 - Holtzman, S., Kushlev, K., Wozny, A., & Godard, R. (2021). Long-distance texting: Text messaging is linked with higher relationship satisfaction in long-distance relationships. *Journal of Social and Personal Relationships*, 38(12), 3543-3565. [Volledige tekst op PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC8669216/)

@@ -91,6 +91,8 @@ Pettämiseen perehtynyt terapeutti voi auttaa kummassakin tapauksessa. Jos et ti
 
 Minun näkemykseni: lähteminen pettämisen jälkeen ei ole epäonnistumista toipumisessa. Uudelleen rakentaminen on yksi hyvä lopputulos, ja siisti, rehellinen loppu on toinen.
 
+Jos tämä päättyy aina samaan riitaan, kokeile käydä keskustelu [Togetherissa](/together/). Puhutte vuorotellen, tekoälysovittelija toistaa, mitä se kuuli, ja lopuksi sovitte yhdestä pienestä askeleesta.
+
 ## Nopeat vastaukset
 
 ### Voiko luottamuksen oikeasti palauttaa pettämisen jälkeen?

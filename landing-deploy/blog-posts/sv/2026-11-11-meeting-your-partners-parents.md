@@ -141,6 +141,8 @@ Min åsikt: genomgången efteråt betyder mer än besöket. En pinsam middag är
 
 Förbered båda sidor. Berätta för dina föräldrar om en eller två saker din partner älskar att prata om, och berätta för din partner vad hen ska undvika. Under kvällen, ta med din partner i samtalet och kliv in om en fråga går för långt: "Vi behöver inte förhöra hen första kvällen, mamma."
 
+Om du är nervös för hur du ska säga det, öva först i [Partner Practice](/partner-practice/). En AI spelar din partner, reagerar som en verklig person kan göra och berättar efteråt vad som gick fram och vad som skapade spänning.
+
 ## Snabba svar
 
 ### Vad ska man inte säga när man träffar partnerns föräldrar?

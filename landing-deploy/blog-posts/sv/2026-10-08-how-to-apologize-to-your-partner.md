@@ -161,6 +161,8 @@ Om ursäkterna inte leder någonstans, eller om mönstret innehåller respektlö
 
 Min åsikt: en ursäkt som följs av samma beteende en vecka senare lär sakta din partner att förlåt inte betyder något. Färre ursäkter med verklig förändring slår många ursäkter utan.
 
+Om du är nervös för hur du ska säga det, öva först i [Partner Practice](/partner-practice/). En AI spelar din partner, reagerar som en verklig person kan göra och berättar efteråt vad som gick fram och vad som skapade spänning.
+
 ## Snabba svar
 
 ### Är det okej att be om ursäkt via sms?

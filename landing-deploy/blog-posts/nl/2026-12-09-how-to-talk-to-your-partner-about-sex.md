@@ -70,6 +70,8 @@ Praten helpt bij veel, maar niet bij alles. Doet seks pijn, is je zin plotseling
 
 En seks mag nooit onder druk gebeuren. Duwt je partner je in dingen die je niet wilt, laat hij of zij je je schuldig voelen als je nee zegt of voel je je niet veilig, dan is dat geen communicatieprobleem. Ons artikel over [signalen van een toxische relatie](/blog/signs-of-a-toxic-relationship/) kan helpen, en hulplijnen voor huiselijk geweld bieden vertrouwelijke steun.
 
+Zie je ertegen op hoe je het moet zeggen, oefen het dan eerst in [Partner Practice](/partner-practice/). Een AI speelt je partner, reageert zoals een echt mens zou kunnen en vertelt je daarna wat goed overkwam en wat spanning gaf.
+
 ## Snelle antwoorden
 
 ### Is het normaal dat partners niet even vaak seks willen?

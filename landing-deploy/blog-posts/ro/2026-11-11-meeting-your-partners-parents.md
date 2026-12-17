@@ -141,6 +141,8 @@ Părerea mea: discuția de după contează mai mult decât vizita. O cină stân
 
 Pregătește ambele părți. Spune-le părinților unul sau două lucruri despre care partenerului îi place să vorbească și spune-i partenerului ce să evite. În timpul serii, include-ți partenerul în conversație și intervino dacă o întrebare merge prea departe: „Mamă, hai să nu-l luăm la interogatoriu din prima seară.”
 
+Dacă ai emoții în legătură cu cum să o spui, repetă mai întâi în [Partner Practice](/partner-practice/). Un AI joacă rolul partenerului tău, reacționează cum ar face-o o persoană reală și îți spune apoi ce a funcționat și ce a tensionat discuția.
+
 ## Răspunsuri rapide
 
 ### Ce nu trebuie să spui când cunoști părinții partenerului?

@@ -141,6 +141,8 @@ Mi opinión: el repaso de después importa más que la visita. Una cena incómod
 
 Prepara a las dos partes. Cuéntales a tus padres una o dos cosas de las que a tu pareja le encanta hablar, y dile a tu pareja qué conviene evitar. Durante la noche, incluye a tu pareja en la conversación e intervén si una pregunta se pasa de la raya: «Mamá, no le hagamos un interrogatorio la primera noche».
 
+Si te pone nervioso cómo decirlo, ensáyalo antes en [Partner Practice](/partner-practice/). Una IA hace de tu pareja, reacciona como lo haría una persona real y después te dice qué funcionó y qué tensó la conversación.
+
 ## Respuestas rápidas
 
 ### ¿Qué no se debe decir al conocer a los padres de tu pareja?

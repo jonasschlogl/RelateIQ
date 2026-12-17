@@ -89,6 +89,8 @@ El cansancio y las discusiones son normales. Hay cosas que no conviene esperar a
 
 La depresión y la ansiedad posparto afectan tanto a madres como a padres y tienen tratamiento. Tu médico, tu matrona o el pediatra del bebé son un buen primer paso. Si alguna vez no te sientes a salvo, contacta con los servicios de emergencia o con una línea de ayuda contra la violencia doméstica.
 
+Cuando cuesta hablar de esto sin que acabe en pelea, [Together](/together/) puede ayudar. Es una conversación en directo para los dos, con un mediador de IA sereno que os mantiene por turnos para que cada uno se sienta escuchado.
+
 ## Respuestas rápidas
 
 ### ¿Cuándo mejora la relación después de un bebé?

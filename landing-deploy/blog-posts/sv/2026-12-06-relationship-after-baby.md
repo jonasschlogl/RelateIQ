@@ -89,6 +89,8 @@ Trötthet och tjafs är normalt. Vissa saker ska man inte vänta ut:
 
 Förlossningsdepression och ångest drabbar både mammor och pappor och går att behandla. Vårdcentralen, barnmorskan eller BVC är ett bra första steg. Känner du dig någon gång otrygg, kontakta larmnumret eller en stödlinje mot våld i nära relationer.
 
+När det är svårt att prata om det här utan att det blir bråk kan [Together](/together/) hjälpa. Det är ett livesamtal för er två, med en lugn AI-medlare som ser till att ni turas om så att båda känner sig hörda.
+
 ## Snabba svar
 
 ### När blir relationen bättre efter ett barn?

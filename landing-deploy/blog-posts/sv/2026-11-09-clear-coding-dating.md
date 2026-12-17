@@ -106,6 +106,8 @@ Om tydlighet skrämmer dig kan det vara för att ett "nej" känns som ett bevis 
 
 Fastnar du på formuleringen?
 
+Om orden inte kommer lätt, öva på dem först i [Partner Practice](/partner-practice/), där en AI spelar din partner och ger dig en kort genomgång och ett redo-betyg.
+
 ## Snabba svar
 
 ### Vad betyder clear coding i dejting?

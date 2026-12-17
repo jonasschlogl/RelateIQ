@@ -112,6 +112,8 @@ Nu e terapie, dar e un loc liniștit de unde să începi.
 
 Părerea mea: uneori o scânteie care se stinge e doar o perioadă obositoare: un bebeluș, un job greu, o mutare. Aș fi blândă cu voi înainte să decideți că înseamnă ceva mai mare.
 
+Când e greu să vorbiți despre asta fără să ajungeți la ceartă, [Together](/together/) vă poate ajuta. E o discuție live pentru voi doi, cu un mediator AI calm care vă ține pe rând, ca fiecare să se simtă ascultat.
+
 ## Răspunsuri rapide
 
 ### E normal ca scânteia să se stingă?

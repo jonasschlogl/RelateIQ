@@ -70,6 +70,8 @@ Puhuminen auttaa monessa, mutta ei kaikessa. Jos seksi sattuu, jos halu on muutt
 
 Ja seksiin ei saa koskaan liittyä painostusta. Jos kumppanisi painostaa sinua asioihin, joita et halua, saa sinut tuntemaan syyllisyyttä kieltäytymisestä tai tunnet olosi turvattomaksi, kyse ei ole viestintäongelmasta. Artikkelimme [myrkyllisen suhteen merkeistä](/blog/signs-of-a-toxic-relationship/) voi auttaa, ja lähisuhdeväkivallan auttavat puhelimet tarjoavat luottamuksellista tukea.
 
+Jos jännität, miten sanoisit sen, harjoittele ensin [Partner Practicessa](/partner-practice/). Tekoäly esittää kumppaniasi, reagoi kuten oikea ihminen voisi ja kertoo jälkeenpäin, mikä meni perille ja mikä kiristi tunnelmaa.
+
 ## Pikavastaukset
 
 ### Onko normaalia, että kumppanit haluavat seksiä eri määrän?

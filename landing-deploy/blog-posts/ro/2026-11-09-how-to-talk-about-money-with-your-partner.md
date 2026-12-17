@@ -116,6 +116,8 @@ Luați o pauză când unul dintre voi se simte copleșit și reveniți mai târz
 
 Părerea mea: dacă la prima voastră întâlnire despre bani cădeți de acord asupra unui singur lucru, să fie suma pe care o poate cheltui fiecare fără să întrebe. Elimină un număr surprinzător de certuri mărunte.
 
+Dacă asta se termină mereu cu aceeași ceartă, încearcă să purtați discuția în [Together](/together/). Vorbiți pe rând, un mediator AI spune înapoi ce a auzit și încheiați cu un pas mic asupra căruia sunteți amândoi de acord.
+
 ## Răspunsuri rapide
 
 ### Când ar trebui cuplurile să vorbească despre bani?

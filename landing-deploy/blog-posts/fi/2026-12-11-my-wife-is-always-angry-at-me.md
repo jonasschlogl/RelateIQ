@@ -72,6 +72,8 @@ Viha avioliitossa on normaalia. Jotkin asiat eivät ole:
 
 Myös miehet kokevat henkistä ja fyysistä väkivaltaa, ja sitä voi olla vaikeampi tunnistaa ja ottaa puheeksi. Oppaamme [myrkyllisen suhteen merkeistä](/blog/signs-of-a-toxic-relationship/) voi auttaa sinua näkemään sen selvästi. Jos tunnet olosi turvattomaksi, ota yhteyttä lähisuhdeväkivallan auttavaan puhelimeen.
 
+Jos tämä päättyy aina samaan riitaan, kokeile käydä keskustelu [Togetherissa](/together/). Puhutte vuorotellen, tekoälysovittelija toistaa, mitä se kuuli, ja lopuksi sovitte yhdestä pienestä askeleesta.
+
 ## Pikavastaukset
 
 ### Miksi vaimoni on koko ajan vihainen minulle?

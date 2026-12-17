@@ -78,6 +78,8 @@ Multe persoane în situația asta încep să își ceară scuze pentru lucruri c
 
 Poți renunța la asta fără un anunț mare. Data viitoare, în loc de "Scuze, am exagerat", încearcă "Nu o să îmi cer scuze că sunt supărată, dar vreau să vorbim despre asta când suntem amândoi calmi." Articolul nostru despre [de ce cuplurile au mereu aceeași ceartă](/blog/relationship-problems-that-keep-coming-back/) explică cum se formează aceste tipare.
 
+Înainte de discuția reală, o poți încerca în [Partner Practice](/partner-practice/). AI-ul răspunde în rolul partenerului tău, așa că poți testa câteva feluri de a spune lucrurile și intri mai calm.
+
 ## Despre siguranță
 
 Puțină încăpățânare din când în când e obișnuită. Dar dacă partenerul tău nu își asumă niciodată responsabilitatea, îți spune des că ești prea sensibilă sau că îți amintești greșit și te lasă să îți ceri scuze pentru comportamentul lui, tiparul acesta merită privit mai atent. Ghidurile noastre despre [dacă relația ta e toxică](/blog/signs-of-a-toxic-relationship/) și [cum deosebești gaslightingul de o simplă neînțelegere](/blog/gaslighting-in-a-relationship/) te pot ajuta. Dacă vreodată îți este frică de partener, contactează o linie de sprijin pentru victimele violenței domestice din țara ta sau sună la 112 în caz de pericol.

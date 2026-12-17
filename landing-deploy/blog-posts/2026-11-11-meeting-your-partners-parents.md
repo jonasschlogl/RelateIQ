@@ -171,6 +171,8 @@ My take: the debrief matters more than the visit. One awkward dinner is easy to 
 
 Brief both sides. Tell your parents one or two things your partner loves talking about, and tell your partner what to avoid. During the evening, include your partner in the conversation and step in if a question goes too far: "Let's not grill them on the first night, Mom."
 
+If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
+
 ## Quick answers
 
 ### What should I talk about when meeting my boyfriend's or girlfriend's parents?

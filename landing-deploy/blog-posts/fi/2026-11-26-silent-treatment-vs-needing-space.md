@@ -144,6 +144,8 @@ Minun näkemykseni: jos muutat vain yhden asian, lisää paluuaika. "Palaan kahd
 
 Jos haluat apua noiden sanojen löytämiseen hetkessä, voit kuvata tilanteen Coach Chatissa ja selvittää, mitä oikeasti tarvitset, ennen kuin sanot sen.
 
+Jos sanat eivät tule helposti, harjoittele niitä ensin [Partner Practicessa](/partner-practice/), jossa tekoäly esittää kumppaniasi ja antaa sinulle lyhyen palautteen ja valmiuspisteet.
+
 ## Nopeat vastaukset
 
 ### Onko mykkäkoulu henkistä väkivaltaa?

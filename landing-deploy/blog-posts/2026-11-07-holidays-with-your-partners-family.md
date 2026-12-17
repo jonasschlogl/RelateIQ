@@ -133,6 +133,8 @@ If you're bringing your partner home for the first time, see our guide on [meeti
 
 My take: fair doesn't have to mean equal every single year. What matters is that both of you feel the plan was made together, not that the calendar balances to the day.
 
+If you'd rather not do this alone, you can sit down with your partner in [Together](/together/), a guided live talk where an AI mediator slows things down and helps you agree on one fair next step.
+
 ## Quick answers
 
 ### Do we have to spend every holiday with the same family?

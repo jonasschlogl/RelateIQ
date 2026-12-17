@@ -75,6 +75,8 @@ Así que puedes decir algo como: "He notado que cuando algo te molesta te cuesta
 
 Esa última pregunta importa. Quizá ya te ha dicho cosas antes y sintió que no le hiciste caso. Quizá creció en una familia donde nadie hablaba de sentimientos. Si te dice que expresar lo que siente no le ha ido bien contigo antes, tómatelo en serio. Nuestro artículo sobre [por qué tu novia dice que no te importa](/blog/my-girlfriend-says-i-dont-care/) explica lo que suele haber debajo.
 
+Si las palabras no te salen fácil, practícalas primero en [Partner Practice](/partner-practice/), donde una IA hace de tu pareja y te da un breve repaso y una puntuación de preparación.
+
 ## Respuestas rápidas
 
 ### ¿Debo seguir preguntando hasta que me lo diga?

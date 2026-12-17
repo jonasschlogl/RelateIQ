@@ -104,6 +104,8 @@ Ce ajută: să vorbești despre asta cu prietenii, să observi diferența dintre
 
 Să scrii mesajul acela de tipul „facem asta sau nu?” e partea cea mai grea.
 
+Înainte de discuția reală, o poți încerca în [Partner Practice](/partner-practice/). AI-ul răspunde în rolul partenerului tău, așa că poți testa câteva feluri de a spune lucrurile și intri mai calm.
+
 ## Răspunsuri rapide
 
 ### Ce înseamnă breadcrumbing?

@@ -135,6 +135,8 @@ A problem that keeps returning usually points to a need nobody has said out loud
 
 If I could only keep one line from this whole article, it would be this: the topic you fight about is rarely the topic you're actually upset about. Once you find the second one, the first one usually gets much easier.
 
+If this keeps ending in the same argument, try having the talk in [Together](/together/). You and your partner take turns, an AI mediator says back what it heard, and you finish with one small step you both agree on.
+
 ## Quick answers
 
 ### Why do we keep having the same argument?

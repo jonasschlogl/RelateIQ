@@ -161,6 +161,8 @@ Mitt eget val skulle vara vana 6, pausen med löftet att komma tillbaka. Den lå
 
 Min åsikt: försök inte med alla sju på en gång. Välj den som fick dig att grimasera lite när du läste den. Det är oftast den som kommer att förändra mest.
 
+Om du hellre inte gör det här ensam kan du sätta dig ner med din partner i [Together](/together/), ett guidat livesamtal där en AI-medlare saktar ner tempot och hjälper er att enas om ett rättvist nästa steg.
+
 ## Snabba svar
 
 ### Vilken är den viktigaste kommunikationsfärdigheten i ett förhållande?

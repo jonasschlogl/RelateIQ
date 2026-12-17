@@ -163,6 +163,8 @@ Att gå i försvar handlar om att skydda sig. Det blir något annat när målet 
 
 Om något av detta känns igen är problemet inte dina ord, och inget manus kommer att lösa det.
 
+Innan det riktiga samtalet kan du prova det i [Partner Practice](/partner-practice/). AI:n svarar i rollen som din partner, så att du kan testa några sätt att säga det och gå in lugnare.
+
 ## Snabba svar
 
 ### Ska jag bara sluta ta upp saker?

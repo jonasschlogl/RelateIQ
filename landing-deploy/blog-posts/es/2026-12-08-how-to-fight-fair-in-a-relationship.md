@@ -76,6 +76,8 @@ Discutir de forma justa incluye lo que pasa después. Una reparación breve, aun
 
 Mi opinión: la reparación importa más que la pelea. A las parejas que discuten de forma imperfecta pero siempre vuelven el uno al otro les suele ir bien. A las que nunca discuten pero tampoco reparan, a menudo no.
 
+Si prefieres no hacerlo solo, puedes sentarte con tu pareja en [Together](/together/), una conversación guiada en directo en la que un mediador de IA baja el ritmo y os ayuda a acordar un siguiente paso justo.
+
 ## Una nota sobre seguridad
 
 Estas reglas dan por hecho que las dos personas se sienten seguras. Si las discusiones incluyen amenazas, intimidación, romper cosas, controlar adónde vas o con quién te ves, o si te da miedo cómo reaccionará tu pareja, eso no es un problema de comunicación que se arregle con reglas para discutir mejor. Contacta con una línea de ayuda contra la violencia doméstica o con los servicios de emergencia.

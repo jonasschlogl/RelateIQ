@@ -167,6 +167,8 @@ Defensiveness is about protecting yourself. It becomes something else when the g
 
 If any of this sounds familiar, the issue isn't your wording, and no script will fix it.
 
+Before the real conversation, you can try it out in [Partner Practice](/partner-practice/). The AI answers in character as your partner, so you can test a few ways of saying it and walk in calmer.
+
 ## Quick answers
 
 ### Should I just stop bringing things up?

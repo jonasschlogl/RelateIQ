@@ -130,6 +130,8 @@ Un problema que siempre vuelve suele apuntar a una necesidad que nadie ha dicho 
 
 Si solo pudiera quedarme con una frase de todo el artículo, sería esta: el tema por el que discutís casi nunca es el tema que de verdad os duele. En cuanto encontráis el segundo, el primero suele volverse mucho más fácil.
 
+Si esto siempre termina en la misma discusión, prueba a tener la conversación en [Together](/together/). Habláis por turnos, un mediador de IA repite lo que ha oído y termináis con un pequeño paso en el que estáis de acuerdo.
+
 ## Respuestas rápidas
 
 ### ¿Por qué tenemos siempre la misma discusión?

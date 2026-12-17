@@ -124,6 +124,8 @@ A veces la respuesta sincera es que tu pareja se ha ido alejando, o que no lo ti
 
 Mi opinión: preguntar "¿sigues en esto?" da miedo, pero no preguntarlo suele ser peor. Meses de suposiciones cuestan más que una conversación sincera.
 
+Si las palabras no te salen fácil, practícalas primero en [Partner Practice](/partner-practice/), donde una IA hace de tu pareja y te da un breve repaso y una puntuación de preparación.
+
 ## Respuestas rápidas
 
 ### ¿Cuáles son las señales de que mi pareja está perdiendo el interés?

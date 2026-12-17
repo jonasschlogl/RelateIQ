@@ -75,6 +75,8 @@ Problemele de încredere dor, dar se poate lucra cu ele. Unele comportamente sun
 
 Asta nu e o rană pe care trebuie s-o vindeci tu pentru el. E control și de obicei se înrăutățește, nu se ameliorează. Ghidul nostru despre [semnele unei relații toxice](/blog/signs-of-a-toxic-relationship/) te poate ajuta să vezi clar. Dacă te simți vreodată în nesiguranță, contactează o linie de ajutor pentru violență domestică sau serviciile de urgență.
 
+Înainte de discuția reală, o poți încerca în [Partner Practice](/partner-practice/). AI-ul răspunde în rolul partenerului tău, așa că poți testa câteva feluri de a spune lucrurile și intri mai calm.
+
 ## Răspunsuri rapide
 
 ### Se poate schimba cineva cu probleme de încredere din relația trecută?

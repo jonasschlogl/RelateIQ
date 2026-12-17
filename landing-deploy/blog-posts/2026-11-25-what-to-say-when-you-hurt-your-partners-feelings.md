@@ -149,6 +149,8 @@ If I had to keep only one step from this guide, it would be step 2. Repeating ba
 
 My take: if the same comment keeps hurting them, the apology isn't the fix anymore. Changing the habit is. That's the part that rebuilds trust.
 
+If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
+
 ## Quick answers
 
 ### What should I say when my partner says I hurt their feelings?

@@ -89,6 +89,8 @@ Väsymys ja nahistelu ovat normaaleja. Joitain asioita ei kannata odottaa ohi:
 
 Synnytyksen jälkeinen masennus ja ahdistus koskettavat sekä äitejä että isiä, ja niitä voidaan hoitaa. Terveyskeskus, neuvola tai lääkäri on hyvä ensimmäinen askel. Jos koskaan tunnet olosi turvattomaksi, ota yhteyttä hätänumeroon tai lähisuhdeväkivallan auttavaan puhelimeen.
 
+Kun asiasta on vaikea puhua ilman, että siitä tulee riita, [Together](/together/) voi auttaa. Se on live-keskustelu teille kahdelle, ja rauhallinen tekoälysovittelija pitää huolen, että puhutte vuorotellen ja kumpikin tulee kuulluksi.
+
 ## Pikavastaukset
 
 ### Milloin parisuhde paranee vauvan jälkeen?

@@ -121,6 +121,8 @@ Take a break when either of you feels flooded, and come back to it later. Our gu
 
 My take: if you only agree on one thing in your first money date, make it the no-need-to-ask amount. It removes a surprising number of small fights.
 
+If this keeps ending in the same argument, try having the talk in [Together](/together/). You and your partner take turns, an AI mediator says back what it heard, and you finish with one small step you both agree on.
+
 ## Quick answers
 
 ### When should couples talk about money?

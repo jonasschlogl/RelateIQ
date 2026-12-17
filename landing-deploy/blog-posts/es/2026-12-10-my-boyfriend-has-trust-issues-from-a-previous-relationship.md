@@ -75,6 +75,8 @@ Los problemas de confianza duelen, pero se pueden trabajar. Algunos comportamien
 
 Eso no es una herida que tengas que curarle. Es control, y suele empeorar, no mejorar. Nuestra guía sobre [señales de una relación tóxica](/blog/signs-of-a-toxic-relationship/) puede ayudarte a verlo con claridad. Si alguna vez no te sientes segura, contacta con una línea de ayuda contra la violencia doméstica o con los servicios de emergencia.
 
+Antes de la conversación real, puedes probarla en [Partner Practice](/partner-practice/). La IA responde metida en el papel de tu pareja, así que puedes probar varias formas de decirlo y llegar más tranquilo.
+
 ## Respuestas rápidas
 
 ### ¿Puede cambiar alguien con problemas de confianza por una relación anterior?

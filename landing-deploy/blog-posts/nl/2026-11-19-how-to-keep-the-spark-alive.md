@@ -112,6 +112,8 @@ Vind je het lastig om het aan te kaarten? Het is geen therapie, maar wel een rus
 
 Mijn mening: soms is een dovende vonk gewoon een vermoeide periode: een baby, een zware baan, een verhuizing. Ik zou mild zijn voor jezelf en elkaar voordat je besluit dat het iets groters betekent.
 
+Als het moeilijk is om hierover te praten zonder dat het ruzie wordt, kan [Together](/together/) helpen. Het is een live gesprek voor jullie twee, met een rustige AI-bemiddelaar die zorgt dat jullie om de beurt praten, zodat jullie je allebei gehoord voelen.
+
 ## Snelle antwoorden
 
 ### Is het normaal dat de vonk dooft?

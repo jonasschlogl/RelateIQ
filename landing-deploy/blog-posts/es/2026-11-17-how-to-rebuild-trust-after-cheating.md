@@ -91,6 +91,8 @@ Un terapeuta con experiencia en infidelidades puede ayudar en cualquiera de los 
 
 Mi opinión: decidir irte después de una infidelidad no es fracasar en la recuperación. Reconstruir es un buen desenlace, y un final limpio y sincero es otro.
 
+Si esto siempre termina en la misma discusión, prueba a tener la conversación en [Together](/together/). Habláis por turnos, un mediador de IA repite lo que ha oído y termináis con un pequeño paso en el que estáis de acuerdo.
+
 ## Respuestas rápidas
 
 ### ¿Se puede recuperar de verdad la confianza tras una infidelidad?

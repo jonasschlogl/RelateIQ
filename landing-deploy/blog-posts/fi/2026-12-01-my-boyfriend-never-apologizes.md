@@ -78,6 +78,8 @@ Moni tässä tilanteessa alkaa pyytää anteeksi asioita, jotka eivät ole häne
 
 Voit lopettaa sen ilman suurta ilmoitusta. Seuraavalla kerralla, sen sijaan että sanot "Anteeksi, ylireagoin", kokeile: "En aio pyytää anteeksi sitä, että olen harmissani, mutta haluan puhua tästä, kun olemme molemmat rauhallisia." Artikkelimme [siitä, miksi pariskunnat riitelevät samasta asiasta yhä uudelleen](/blog/relationship-problems-that-keep-coming-back/), selittää, miten tällaiset kaavat syntyvät.
 
+Ennen oikeaa keskustelua voit kokeilla sitä [Partner Practicessa](/partner-practice/). Tekoäly vastaa kumppanisi roolissa, joten voit testata muutamaa tapaa sanoa asia ja mennä keskusteluun rauhallisempana.
+
 ## Turvallisuudesta
 
 Pieni jääräpäisyys silloin tällöin on tavallista. Mutta jos kumppanisi ei koskaan ota vastuuta, sanoo usein, että olet liian herkkä tai muistat väärin, ja jättää sinut pyytämään anteeksi hänen käytöstään, kaava ansaitsee tarkemman katseen. Oppaamme siitä, [onko suhteesi myrkyllinen](/blog/signs-of-a-toxic-relationship/), ja siitä, [miten erotat kaasuvalotuksen tavallisesta erimielisyydestä](/blog/gaslighting-in-a-relationship/), voivat auttaa. Jos koskaan pelkäät kumppaniasi, ota yhteyttä paikalliseen lähisuhdeväkivallan auttavaan puhelimeen tai soita hätätilanteessa 112.

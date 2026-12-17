@@ -92,6 +92,8 @@ A therapist experienced with infidelity can help either way. If you're stuck on 
 
 My take: deciding to leave after an affair isn't failing at recovery. Rebuilding is one good outcome, and a clean, honest ending is another.
 
+If this keeps ending in the same argument, try having the talk in [Together](/together/). You and your partner take turns, an AI mediator says back what it heard, and you finish with one small step you both agree on.
+
 ## Quick answers
 
 ### Can trust really be rebuilt after cheating?

@@ -144,6 +144,8 @@ Mi opinión: si solo cambias una cosa, añade la hora de vuelta. «Vuelvo a las 
 
 Si quieres ayuda para encontrar esas palabras en el momento, puedes describir la situación en Coach Chat y aclarar qué necesitas de verdad antes de decirlo.
 
+Si las palabras no te salen fácil, practícalas primero en [Partner Practice](/partner-practice/), donde una IA hace de tu pareja y te da un breve repaso y una puntuación de preparación.
+
 ## Respuestas rápidas
 
 ### ¿La ley del hielo es una forma de maltrato emocional?

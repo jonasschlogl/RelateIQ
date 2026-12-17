@@ -116,6 +116,8 @@ If trust was broken by something bigger, like cheating, lying or secret spending
 
 Some people find it easier to rehearse the morning-after conversation first.
 
+When it's hard to talk about this without it turning into a fight, [Together](/together/) can help. It's a live talk for the two of you, with a calm AI mediator that keeps you taking turns so each of you feels heard.
+
 ## Quick answers
 
 ### Is it normal to feel distant after a big argument?

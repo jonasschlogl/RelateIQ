@@ -81,6 +81,8 @@ So you can say something like: "I've noticed that when something bothers you, it
 
 That last question matters. Maybe she's said things before and felt brushed off. Maybe she grew up in a family where nobody talked about feelings. If she tells you that saying how she feels hasn't gone well with you before, that's worth taking seriously. Our article on [why your girlfriend says you don't care](/blog/my-girlfriend-says-i-dont-care/) covers what often sits underneath that.
 
+If the words don't come easily, practice them first in [Partner Practice](/partner-practice/), where an AI plays your partner and gives you a short debrief and a readiness score.
+
 ## Quick answers
 
 ### Should I keep asking until she tells me?

@@ -75,6 +75,8 @@ Așa că poți spune ceva de genul: "Am observat că atunci când te deranjează
 
 Ultima întrebare contează. Poate a mai spus lucruri înainte și s-a simțit ignorată. Poate a crescut într-o familie unde nimeni nu vorbea despre sentimente. Dacă îți spune că nu i-a mers bine înainte să-ți spună ce simte, ia asta în serios. Articolul nostru despre [de ce prietena ta spune că nu-ți pasă](/blog/my-girlfriend-says-i-dont-care/) explică ce se află adesea dedesubt.
 
+Dacă vorbele nu vin ușor, exersează-le mai întâi în [Partner Practice](/partner-practice/), unde un AI joacă rolul partenerului tău și îți oferă un scurt feedback și un scor de pregătire.
+
 ## Răspunsuri rapide
 
 ### Ar trebui să tot întreb până îmi spune?

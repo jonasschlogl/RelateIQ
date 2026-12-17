@@ -161,6 +161,8 @@ Als excuses steeds nergens toe leiden, of het patroon gebrek aan respect bevat, 
 
 Mijn mening: een excuus dat een week later gevolgd wordt door hetzelfde gedrag, leert je partner langzaam dat sorry niets betekent. Minder excuses met echte verandering zijn beter dan veel excuses zonder.
 
+Zie je ertegen op hoe je het moet zeggen, oefen het dan eerst in [Partner Practice](/partner-practice/). Een AI speelt je partner, reageert zoals een echt mens zou kunnen en vertelt je daarna wat goed overkwam en wat spanning gaf.
+
 ## Snelle antwoorden
 
 ### Is het oké om sorry te zeggen via een berichtje?

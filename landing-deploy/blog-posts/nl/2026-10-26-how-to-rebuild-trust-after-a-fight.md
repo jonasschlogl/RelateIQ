@@ -109,6 +109,8 @@ Is het vertrouwen beschadigd door iets groters, zoals vreemdgaan, liegen of stie
 
 Sommige mensen vinden het makkelijker om het gesprek van de ochtend erna eerst te oefenen.
 
+Als het moeilijk is om hierover te praten zonder dat het ruzie wordt, kan [Together](/together/) helpen. Het is een live gesprek voor jullie twee, met een rustige AI-bemiddelaar die zorgt dat jullie om de beurt praten, zodat jullie je allebei gehoord voelen.
+
 ## Snelle antwoorden
 
 ### Is het normaal om je afstandelijk te voelen na een grote ruzie?

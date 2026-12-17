@@ -133,6 +133,8 @@ If you're dreading that first conversation, you can plan it in Coach Chat first.
 
 My take: asking "are you still in this?" is scary, but not asking is usually worse. Months of guessing cost more than one honest conversation.
 
+If the words don't come easily, practice them first in [Partner Practice](/partner-practice/), where an AI plays your partner and gives you a short debrief and a readiness score.
+
 ## Quick answers
 
 ### What are the signs my partner is losing interest?

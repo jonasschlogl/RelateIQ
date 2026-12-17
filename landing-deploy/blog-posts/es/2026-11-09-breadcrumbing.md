@@ -104,6 +104,8 @@ Lo que ayuda: hablarlo con amigos, notar la diferencia entre alguien constante y
 
 Escribir ese mensaje de «¿vamos en serio o no?» es lo más difícil.
 
+Antes de la conversación real, puedes probarla en [Partner Practice](/partner-practice/). La IA responde metida en el papel de tu pareja, así que puedes probar varias formas de decirlo y llegar más tranquilo.
+
 ## Respuestas rápidas
 
 ### ¿Qué significa breadcrumbing?

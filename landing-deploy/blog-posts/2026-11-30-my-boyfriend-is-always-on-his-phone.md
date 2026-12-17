@@ -96,6 +96,8 @@ And if what bothers you is less the distraction and more the secrecy, a phone th
 
 If this keeps coming up no matter how you phrase it, it may help to look at [why couples keep having the same fight](/blog/relationship-problems-that-keep-coming-back/). The phone fight is often the visible part of a quieter one about feeling chosen.
 
+If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
+
 ## Sources
 
 - Denes, A., Guest, C., Webber, K. T., Gorin, A. A., & Cornelius, T. (2025). Phone or affection?: Assessing dyadic perceptions of partner phubbing, affection deprivation, and relationship satisfaction. *Journal of Social and Personal Relationships*. [Summary on PsyPost](https://www.psypost.org/affection-deprivation-may-explain-why-phubbing-harms-relationship-satisfaction/)

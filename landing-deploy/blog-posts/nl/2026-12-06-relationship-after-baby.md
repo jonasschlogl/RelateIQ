@@ -89,6 +89,8 @@ Moeheid en gekibbel zijn normaal. Sommige dingen moet je niet afwachten:
 
 Postnatale depressie en angst komen voor bij moeders en vaders en zijn te behandelen. Je huisarts, verloskundige of het consultatiebureau is een goede eerste stap. Voel je je ooit niet veilig, neem dan contact op met de hulpdiensten of een hulplijn voor huiselijk geweld.
 
+Als het moeilijk is om hierover te praten zonder dat het ruzie wordt, kan [Together](/together/) helpen. Het is een live gesprek voor jullie twee, met een rustige AI-bemiddelaar die zorgt dat jullie om de beurt praten, zodat jullie je allebei gehoord voelen.
+
 ## Snelle antwoorden
 
 ### Wanneer wordt een relatie weer beter na een baby?

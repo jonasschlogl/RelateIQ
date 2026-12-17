@@ -107,6 +107,8 @@ Minun näkemykseni: ihmiset suunnittelevat muuton ja unohtavat sopeutumisen. Var
 
 Juhlapyhät voivat olla raskaimpia viikkoja erossa ja monimutkaisimpia yhdessä, varsinkin kun mukana on kaksi perhettä. Oppaamme [juhlapyhistä kumppanin perheen kanssa](/blog/holidays-with-your-partners-family/) kertoo, miten ne suunnitellaan tiiminä. Puheluideoita siihen, kun keskustelu hiipuu, löydät [syvällisistä kysymyksistämme kumppanille](/blog/deep-questions-to-ask-your-partner/), tai tee videopuhelusta peli-ilta [kysymyksillämme treffi-iltaan](/blog/date-night-questions-for-couples/).
 
+Kun asiasta on vaikea puhua ilman, että siitä tulee riita, [Together](/together/) voi auttaa. Se on live-keskustelu teille kahdelle, ja rauhallinen tekoälysovittelija pitää huolen, että puhutte vuorotellen ja kumpikin tulee kuulluksi.
+
 ## Nopeat vastaukset
 
 ### Toimivatko etäsuhteet?

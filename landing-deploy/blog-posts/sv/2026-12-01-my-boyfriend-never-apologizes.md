@@ -78,6 +78,8 @@ Många i den här situationen börjar be om ursäkt för saker som inte är dera
 
 Du kan sluta med det utan något stort tillkännagivande. Nästa gång, i stället för "Förlåt, jag överreagerade", prova "Jag tänker inte be om ursäkt för att jag är upprörd, men jag vill gärna prata om det när vi båda är lugna." Vår artikel om [varför par har samma bråk om och om igen](/blog/relationship-problems-that-keep-coming-back/) förklarar hur sådana mönster uppstår.
 
+Innan det riktiga samtalet kan du prova det i [Partner Practice](/partner-practice/). AI:n svarar i rollen som din partner, så att du kan testa några sätt att säga det och gå in lugnare.
+
 ## Om säkerhet
 
 Lite envishet då och då är vanligt. Men om din partner aldrig tar ansvar, ofta säger att du är för känslig eller minns fel, och låter dig be om ursäkt för hans beteende, då förtjänar mönstret en närmare titt. Våra guider om [huruvida din relation är destruktiv](/blog/signs-of-a-toxic-relationship/) och [hur du skiljer gaslighting från en vanlig oenighet](/blog/gaslighting-in-a-relationship/) kan hjälpa. Om du någon gång känner dig rädd för din partner, kontakta en stödlinje mot våld i nära relationer där du bor, eller ring 112 vid akut fara.

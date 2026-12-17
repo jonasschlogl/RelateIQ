@@ -72,6 +72,8 @@ Boosheid in een huwelijk is normaal. Sommige dingen niet:
 
 Ook mannen maken emotioneel en fysiek geweld mee, en het kan moeilijker zijn om dat te herkennen en erover te praten. Onze gids over [signalen van een toxische relatie](/blog/signs-of-a-toxic-relationship/) kan je helpen het helder te zien. Voel je je niet veilig, neem dan contact op met een hulplijn voor huiselijk geweld in je land.
 
+Eindigt dit steeds in dezelfde ruzie, voer het gesprek dan eens in [Together](/together/). Jullie praten om de beurt, een AI-bemiddelaar zegt terug wat hij hoorde en jullie sluiten af met één kleine stap waar jullie het allebei over eens zijn.
+
 ## Snelle antwoorden
 
 ### Waarom is mijn vrouw altijd boos op me?

@@ -183,6 +183,8 @@ Si las disculpas no llevan a ninguna parte, o el patrón incluye faltas de respe
 
 Mi opinión: una disculpa que llega con el mismo comportamiento una semana después enseña poco a poco a tu pareja que el perdón no significa nada. Menos disculpas con un cambio real valen más que muchas sin él.
 
+Si te pone nervioso cómo decirlo, ensáyalo antes en [Partner Practice](/partner-practice/). Una IA hace de tu pareja, reacciona como lo haría una persona real y después te dice qué funcionó y qué tensó la conversación.
+
 ## Respuestas rápidas
 
 ### ¿Cómo pedirle perdón a mi novio o a mi novia?

@@ -76,6 +76,8 @@ A te certa corect include și ce se întâmplă după. O reparare scurtă, chiar
 
 Părerea mea: repararea contează mai mult decât cearta. Cuplurile care se ceartă imperfect, dar revin mereu unul la celălalt, se descurcă de obicei bine. Cuplurile care nu se ceartă niciodată, dar nici nu repară, adesea nu.
 
+Dacă preferi să nu faci asta singur, poți sta de vorbă cu partenerul în [Together](/together/), o discuție live ghidată în care un mediator AI încetinește ritmul și vă ajută să cădeți de acord asupra unui pas următor corect.
+
 ## Despre siguranță
 
 Aceste reguli presupun că amândoi vă simțiți în siguranță. Dacă în certuri apar amenințări, intimidare, obiecte sparte, control asupra locurilor unde mergi sau a oamenilor pe care îi vezi, sau dacă îți e frică de cum o să reacționeze partenerul, asta nu e o problemă de comunicare pe care regulile pentru certuri corecte o pot rezolva. Contactează o linie de ajutor pentru violență domestică sau serviciile de urgență.

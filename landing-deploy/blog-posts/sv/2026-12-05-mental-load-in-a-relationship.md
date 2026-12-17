@@ -118,6 +118,8 @@ Meningen att undvika är "du märker aldrig något". Även när den känns sann 
 
 Om ni inte har [flyttat ihop](/blog/how-to-ask-your-partner-to-move-in-together/) än sparar den här kartan, gjord innan det första kontraktet skrivs på, många bråk längre fram. Och en kort avstämning varje månad hindrar att det glider tillbaka: "Är det något i ditt huvud som borde stå på listan?"
 
+Om det här hela tiden slutar i samma gräl, prova att ta samtalet i [Together](/together/). Ni turas om, en AI-medlare säger tillbaka vad den hörde och ni avslutar med ett litet steg som ni båda är överens om.
+
 ## Snabba svar
 
 ### Är mental belastning samma sak som strategisk inkompetens?

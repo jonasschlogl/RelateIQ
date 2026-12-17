@@ -106,6 +106,8 @@ Dacă te sperie claritatea, poate e pentru că un „nu” pare dovada că nu me
 
 Te blochezi la formulare?
 
+Dacă vorbele nu vin ușor, exersează-le mai întâi în [Partner Practice](/partner-practice/), unde un AI joacă rolul partenerului tău și îți oferă un scurt feedback și un scor de pregătire.
+
 ## Răspunsuri rapide
 
 ### Ce înseamnă clear coding la întâlniri?

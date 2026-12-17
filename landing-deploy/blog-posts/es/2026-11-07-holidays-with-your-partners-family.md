@@ -128,6 +128,8 @@ Si vas a llevar a tu pareja a casa por primera vez, lee nuestra guía sobre [con
 
 Mi opinión: justo no tiene por qué significar igual cada año. Lo importante es que los dos sintáis que el plan lo hicisteis juntos, no que el calendario cuadre al día.
 
+Si prefieres no hacerlo solo, puedes sentarte con tu pareja en [Together](/together/), una conversación guiada en directo en la que un mediador de IA baja el ritmo y os ayuda a acordar un siguiente paso justo.
+
 ## Respuestas rápidas
 
 ### ¿Tenemos que pasar todas las fiestas con la misma familia?

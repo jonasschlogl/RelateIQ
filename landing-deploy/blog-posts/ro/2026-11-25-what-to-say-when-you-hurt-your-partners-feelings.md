@@ -144,6 +144,8 @@ Dacă ar fi să păstrez un singur pas din ghidul ăsta, ar fi pasul 2. Să repe
 
 Părerea mea: dacă același comentariu continuă să-l rănească, scuzele nu mai sunt soluția. Schimbarea obiceiului este. Asta e partea care reconstruiește încrederea.
 
+Dacă ai emoții în legătură cu cum să o spui, repetă mai întâi în [Partner Practice](/partner-practice/). Un AI joacă rolul partenerului tău, reacționează cum ar face-o o persoană reală și îți spune apoi ce a funcționat și ce a tensionat discuția.
+
 ## Răspunsuri rapide
 
 ### Ce spun când partenerul îmi spune că l-am rănit?

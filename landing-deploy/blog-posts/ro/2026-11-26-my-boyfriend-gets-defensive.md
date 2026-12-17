@@ -163,6 +163,8 @@ Defensiva înseamnă să te protejezi. Devine altceva când scopul e să te fac�
 
 Dacă ceva din toate astea ți se pare cunoscut, problema nu sunt cuvintele tale și niciun scenariu nu o va rezolva.
 
+Înainte de discuția reală, o poți încerca în [Partner Practice](/partner-practice/). AI-ul răspunde în rolul partenerului tău, așa că poți testa câteva feluri de a spune lucrurile și intri mai calm.
+
 ## Răspunsuri rapide
 
 ### Să nu mai aduc nimic în discuție?

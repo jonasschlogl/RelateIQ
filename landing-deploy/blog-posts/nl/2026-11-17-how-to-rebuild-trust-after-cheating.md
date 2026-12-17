@@ -91,6 +91,8 @@ Een therapeut met ervaring met ontrouw kan in beide gevallen helpen. Weet je nie
 
 Mijn mening: besluiten te gaan na vreemdgaan is geen falen in herstel. Opnieuw opbouwen is één goede uitkomst, een schoon en eerlijk einde is een andere.
 
+Eindigt dit steeds in dezelfde ruzie, voer het gesprek dan eens in [Together](/together/). Jullie praten om de beurt, een AI-bemiddelaar zegt terug wat hij hoorde en jullie sluiten af met één kleine stap waar jullie het allebei over eens zijn.
+
 ## Snelle antwoorden
 
 ### Kan vertrouwen echt hersteld worden na vreemdgaan?

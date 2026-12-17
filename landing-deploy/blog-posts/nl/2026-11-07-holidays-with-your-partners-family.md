@@ -128,6 +128,8 @@ Neem je je partner voor het eerst mee naar huis, lees dan onze gids over [de oud
 
 Mijn mening: eerlijk hoeft niet elk jaar precies gelijk te betekenen. Het belangrijkste is dat jullie allebei het gevoel hebben dat het plan samen is gemaakt, niet dat de kalender tot op de dag klopt.
 
+Wil je dit liever niet alleen doen, ga dan samen met je partner zitten in [Together](/together/), een begeleid live gesprek waarin een AI-bemiddelaar het tempo omlaag brengt en jullie helpt het eens te worden over één eerlijke volgende stap.
+
 ## Snelle antwoorden
 
 ### Moeten we elke feestdag bij dezelfde familie doorbrengen?

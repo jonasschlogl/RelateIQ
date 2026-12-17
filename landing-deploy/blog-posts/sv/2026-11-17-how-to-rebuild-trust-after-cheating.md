@@ -91,6 +91,8 @@ En terapeut med erfarenhet av otrohet kan hjälpa i båda fallen. Om du inte vet
 
 Min åsikt: att bestämma sig för att gå efter en otrohet är inte att misslyckas med att läka. Att bygga upp igen är ett bra utfall, och ett rent, ärligt avslut är ett annat.
 
+Om det här hela tiden slutar i samma gräl, prova att ta samtalet i [Together](/together/). Ni turas om, en AI-medlare säger tillbaka vad den hörde och ni avslutar med ett litet steg som ni båda är överens om.
+
 ## Snabba svar
 
 ### Kan förtroendet verkligen byggas upp efter otrohet?

@@ -75,6 +75,8 @@ Vertrouwensproblemen doen pijn, maar je kunt eraan werken. Sommig gedrag is iets
 
 Dat is geen wond die jij voor hem moet helen. Het is controle, en dat wordt meestal erger, niet beter. Onze gids over [signalen van een toxische relatie](/blog/signs-of-a-toxic-relationship/) kan je helpen het helder te zien. Voel je je ooit niet veilig, neem dan contact op met een hulplijn voor huiselijk geweld of de hulpdiensten.
 
+Voor het echte gesprek kun je het uitproberen in [Partner Practice](/partner-practice/). De AI antwoordt in de rol van je partner, zodat je een paar manieren kunt testen en rustiger het gesprek ingaat.
+
 ## Snelle antwoorden
 
 ### Kan iemand met vertrouwensproblemen door een vorige relatie veranderen?

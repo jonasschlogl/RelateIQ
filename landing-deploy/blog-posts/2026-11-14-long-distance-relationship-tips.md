@@ -112,6 +112,8 @@ My take: people plan the move and forget the adjustment. I'd schedule a check-in
 
 Holidays can be the hardest weeks apart, and the most complicated together, especially with two families involved. Our guide on [holidays with your partner's family](/blog/holidays-with-your-partners-family/) covers how to plan it as a team. For call ideas when conversation runs dry, try our [deep questions to ask your partner](/blog/deep-questions-to-ask-your-partner/), or turn a video call into a game night with our [date night questions](/blog/date-night-questions-for-couples/).
 
+When it's hard to talk about this without it turning into a fight, [Together](/together/) can help. It's a live talk for the two of you, with a calm AI mediator that keeps you taking turns so each of you feels heard.
+
 ## Quick answers
 
 ### Do long distance relationships work?

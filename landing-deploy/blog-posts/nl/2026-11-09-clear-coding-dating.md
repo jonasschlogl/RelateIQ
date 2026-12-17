@@ -106,6 +106,8 @@ Als duidelijkheid je bang maakt, kan dat zijn omdat een "nee" voelt als bewijs d
 
 Kom je niet uit de woorden?
 
+Komen de woorden niet makkelijk, oefen ze dan eerst in [Partner Practice](/partner-practice/), waar een AI je partner speelt en je een korte nabespreking en een klaar-score geeft.
+
 ## Snelle antwoorden
 
 ### Wat betekent clear coding bij daten?

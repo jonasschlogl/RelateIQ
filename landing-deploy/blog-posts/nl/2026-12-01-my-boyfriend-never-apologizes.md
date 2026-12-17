@@ -78,6 +78,8 @@ Veel mensen in deze situatie gaan excuses aanbieden voor dingen die niet van hen
 
 Je kunt daarmee stoppen zonder grote aankondiging. Probeer de volgende keer in plaats van "Sorry, ik reageerde overdreven" eens: "Ik ga geen sorry zeggen omdat ik van slag ben, maar ik wil er graag over praten als we allebei rustig zijn." Ons artikel over [waarom stellen steeds dezelfde ruzie hebben](/blog/relationship-problems-that-keep-coming-back/) legt uit hoe zulke patronen ontstaan.
 
+Voor het echte gesprek kun je het uitproberen in [Partner Practice](/partner-practice/). De AI antwoordt in de rol van je partner, zodat je een paar manieren kunt testen en rustiger het gesprek ingaat.
+
 ## Over veiligheid
 
 Af en toe een beetje koppigheid is normaal. Maar als je partner nooit verantwoordelijkheid neemt, je vaak vertelt dat je te gevoelig bent of het verkeerd onthoudt, en je excuses laat aanbieden voor zijn gedrag, dan verdient dat patroon een betere blik. Onze gidsen over [of je relatie toxisch is](/blog/signs-of-a-toxic-relationship/) en [hoe je gaslighting onderscheidt van een meningsverschil](/blog/gaslighting-in-a-relationship/) kunnen helpen. Als je ooit bang bent voor je partner, neem dan contact op met een hulplijn voor huiselijk geweld in je land, of bel 112 bij acuut gevaar.

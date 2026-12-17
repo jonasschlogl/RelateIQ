@@ -124,6 +124,8 @@ Soms is het eerlijke antwoord dat je partner is weggedreven, of dat die twijfelt
 
 Mijn mening: vragen "zit je hier nog in?" is eng, maar het niet vragen is meestal erger. Maanden gissen kost meer dan één eerlijk gesprek.
 
+Komen de woorden niet makkelijk, oefen ze dan eerst in [Partner Practice](/partner-practice/), waar een AI je partner speelt en je een korte nabespreking en een klaar-score geeft.
+
 ## Snelle antwoorden
 
 ### Wat zijn de signalen dat mijn partner interesse verliest?

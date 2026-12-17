@@ -119,6 +119,8 @@ Mijn mening: één persoon kan de toon van een relatie meer veranderen dan hij o
 
 Er is geen vaste termijn. Veel stellen merken binnen een paar weken een rustigere sfeer als ze de ruiters weghalen en positieve momenten toevoegen. Diepere problemen, zoals geschonden vertrouwen of jaren van wrok, duren langer. Beoordeel de richting, niet de snelheid: wordt het langzaam beter, of helemaal niet? Als het vertrouwen geschonden is, kan onze gids over [vertrouwen herstellen na een ruzie](/blog/how-to-rebuild-trust-after-a-fight/) helpen.
 
+Als het moeilijk is om hierover te praten zonder dat het ruzie wordt, kan [Together](/together/) helpen. Het is een live gesprek voor jullie twee, met een rustige AI-bemiddelaar die zorgt dat jullie om de beurt praten, zodat jullie je allebei gehoord voelen.
+
 ## Snelle antwoorden
 
 ### Kun je een kapotte relatie herstellen?

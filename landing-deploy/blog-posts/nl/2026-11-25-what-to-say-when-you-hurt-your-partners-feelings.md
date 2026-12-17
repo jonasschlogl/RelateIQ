@@ -146,6 +146,8 @@ Weet je dat er een moeilijk gesprek aankomt?
 
 Mijn mening: als dezelfde opmerking de ander blijft kwetsen, is het excuus niet langer de oplossing. De gewoonte veranderen wel. Dat is het deel dat vertrouwen herstelt.
 
+Zie je ertegen op hoe je het moet zeggen, oefen het dan eerst in [Partner Practice](/partner-practice/). Een AI speelt je partner, reageert zoals een echt mens zou kunnen en vertelt je daarna wat goed overkwam en wat spanning gaf.
+
 ## Snelle antwoorden
 
 ### Wat zeg ik als mijn partner zegt dat ik hem of haar heb gekwetst?

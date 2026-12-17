@@ -115,6 +115,8 @@ Om osäkerheten får dig att hamna i spiraler kan vår guide om [relationsånges
 
 "Vad är vi?"-meddelandet är det som folk skriver om tio gånger.
 
+Innan det riktiga samtalet kan du prova det i [Partner Practice](/partner-practice/). AI:n svarar i rollen som din partner, så att du kan testa några sätt att säga det och gå in lugnare.
+
 ## Snabba svar
 
 ### Vad är en situationship?

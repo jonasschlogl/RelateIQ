@@ -144,6 +144,8 @@ Jos saisin pitää tästä oppaasta vain yhden vaiheen, se olisi vaihe 2. Kuulem
 
 Minun näkemykseni: jos sama kommentti satuttaa häntä yhä uudelleen, anteeksipyyntö ei ole enää ratkaisu. Tavan muuttaminen on. Se on se osa, joka rakentaa luottamuksen uudelleen.
 
+Jos jännität, miten sanoisit sen, harjoittele ensin [Partner Practicessa](/partner-practice/). Tekoäly esittää kumppaniasi, reagoi kuten oikea ihminen voisi ja kertoo jälkeenpäin, mikä meni perille ja mikä kiristi tunnelmaa.
+
 ## Nopeat vastaukset
 
 ### Mitä sanon, kun kumppani sanoo, että loukkasin häntä?

@@ -119,6 +119,8 @@ Părerea mea: o singură persoană poate schimba tonul unei relații mai mult de
 
 Nu există un termen fix. Multe cupluri observă o atmosferă mai calmă la câteva săptămâni după ce elimină călăreții și adaugă momente pozitive. Problemele mai profunde, ca încrederea pierdută sau anii de resentimente, durează mai mult. Judecă direcția, nu viteza: se îmbunătățește încet sau deloc? Dacă s-a pierdut încrederea, ghidul nostru despre [cum să reconstruiești încrederea după o ceartă](/blog/how-to-rebuild-trust-after-a-fight/) te poate ajuta.
 
+Când e greu să vorbiți despre asta fără să ajungeți la ceartă, [Together](/together/) vă poate ajuta. E o discuție live pentru voi doi, cu un mediator AI calm care vă ține pe rând, ca fiecare să se simtă ascultat.
+
 ## Răspunsuri rapide
 
 ### Se poate repara o relație stricată?

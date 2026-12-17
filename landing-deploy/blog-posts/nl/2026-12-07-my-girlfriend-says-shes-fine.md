@@ -75,6 +75,8 @@ Je kunt dus iets zeggen als: "Ik merk dat als iets je dwarszit, je het moeilijk 
 
 Die laatste vraag is belangrijk. Misschien heeft ze eerder dingen gezegd en voelde ze zich weggezet. Misschien groeide ze op in een gezin waar niemand over gevoelens praatte. Als ze zegt dat zeggen wat ze voelt eerder niet goed ging bij jou, neem dat dan serieus. Ons artikel over [waarom je vriendin zegt dat het je niets kan schelen](/blog/my-girlfriend-says-i-dont-care/) gaat over wat daar vaak onder zit.
 
+Komen de woorden niet makkelijk, oefen ze dan eerst in [Partner Practice](/partner-practice/), waar een AI je partner speelt en je een korte nabespreking en een klaar-score geeft.
+
 ## Snelle antwoorden
 
 ### Moet ik blijven vragen tot ze het vertelt?

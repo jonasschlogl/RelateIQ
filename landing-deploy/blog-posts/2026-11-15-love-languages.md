@@ -110,6 +110,8 @@ For more ideas, see our guide on [how to say "I love you" without words](/blog/h
 
 My take: love languages are a good conversation starter and a bad rulebook. Use them to ask better questions, not to decide what your partner is allowed to need.
 
+If you'd rather not do this alone, you can sit down with your partner in [Together](/together/), a guided live talk where an AI mediator slows things down and helps you agree on one fair next step.
+
 ## Quick answers
 
 ### What are the 5 love languages?

@@ -161,6 +161,8 @@ Oma valintani olisi tapa 6, tauko ja lupaus palata. Se kuulostaa seitsemästä v
 
 Minun näkemykseni: älä yritä kaikkia seitsemää kerralla. Valitse se, joka sai sinut irvistämään vähän lukiessasi. Se on yleensä se, joka muuttaa eniten.
 
+Jos et halua tehdä tätä yksin, voit istua alas kumppanisi kanssa [Togetherissa](/together/). Se on ohjattu live-keskustelu, jossa tekoälysovittelija hidastaa tahtia ja auttaa teitä sopimaan yhdestä reilusta seuraavasta askeleesta.
+
 ## Nopeat vastaukset
 
 ### Mikä on tärkein viestintätaito parisuhteessa?

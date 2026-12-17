@@ -112,6 +112,8 @@ Det är inte terapi, men ett lugnt ställe att börja.
 
 Min åsikt: ibland är en falnande gnista bara en trött period: ett nytt barn, ett tufft jobb, en flytt. Jag skulle vara snäll mot er själva innan ni bestämmer att det betyder något större.
 
+När det är svårt att prata om det här utan att det blir bråk kan [Together](/together/) hjälpa. Det är ett livesamtal för er två, med en lugn AI-medlare som ser till att ni turas om så att båda känner sig hörda.
+
 ## Snabba svar
 
 ### Är det normalt att gnistan falnar?

@@ -116,6 +116,8 @@ Pitäkää tauko, kun jompikumpi tuntee tunteiden tulvivan yli, ja palatkaa asia
 
 Minun näkemykseni: jos sovitte ensimmäisillä rahatreffeillänne vain yhdestä asiasta, olkoon se summa, jonka saa käyttää kysymättä. Se poistaa yllättävän monta pientä riitaa.
 
+Jos tämä päättyy aina samaan riitaan, kokeile käydä keskustelu [Togetherissa](/together/). Puhutte vuorotellen, tekoälysovittelija toistaa, mitä se kuuli, ja lopuksi sovitte yhdestä pienestä askeleesta.
+
 ## Nopeat vastaukset
 
 ### Milloin parien pitäisi puhua rahasta?

@@ -124,6 +124,8 @@ Uneori răspunsul sincer e că partenerul s-a îndepărtat sau că nu e sigur. D
 
 Părerea mea: să întrebi "mai ești implicat în asta?" e înfricoșător, dar să nu întrebi e de obicei mai rău. Lunile de ghicit costă mai mult decât o discuție sinceră.
 
+Dacă vorbele nu vin ușor, exersează-le mai întâi în [Partner Practice](/partner-practice/), unde un AI joacă rolul partenerului tău și îți oferă un scurt feedback și un scor de pregătire.
+
 ## Răspunsuri rapide
 
 ### Care sunt semnele că partenerul își pierde interesul?

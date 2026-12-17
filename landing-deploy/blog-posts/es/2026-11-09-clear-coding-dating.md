@@ -106,6 +106,8 @@ Si la claridad te da miedo, puede ser porque un «no» se siente como la prueba 
 
 ¿Te atascas con las palabras?
 
+Si las palabras no te salen fácil, practícalas primero en [Partner Practice](/partner-practice/), donde una IA hace de tu pareja y te da un breve repaso y una puntuación de preparación.
+
 ## Respuestas rápidas
 
 ### ¿Qué significa clear coding en las citas?

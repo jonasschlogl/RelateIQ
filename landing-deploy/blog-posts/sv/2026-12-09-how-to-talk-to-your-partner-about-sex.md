@@ -70,6 +70,8 @@ Att prata hjälper med mycket, men inte med allt. Om sex gör ont, om lusten har
 
 Och sex ska aldrig handla om press. Om din partner pressar dig till saker du inte vill, får dig att känna skuld när du säger nej, eller om du känner dig otrygg, är det inget kommunikationsproblem. Vår artikel om [tecken på en destruktiv relation](/blog/signs-of-a-toxic-relationship/) kan hjälpa, och stödlinjer mot våld i nära relationer erbjuder konfidentiellt stöd.
 
+Om du är nervös för hur du ska säga det, öva först i [Partner Practice](/partner-practice/). En AI spelar din partner, reagerar som en verklig person kan göra och berättar efteråt vad som gick fram och vad som skapade spänning.
+
 ## Snabba svar
 
 ### Är det normalt att partner vill ha sex olika mycket?

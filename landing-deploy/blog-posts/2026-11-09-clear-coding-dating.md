@@ -111,6 +111,8 @@ If clarity scares you, it may be because a "no" feels like proof you're unlovabl
 
 Stuck on the wording?
 
+If the words don't come easily, practice them first in [Partner Practice](/partner-practice/), where an AI plays your partner and gives you a short debrief and a readiness score.
+
 ## Quick answers
 
 ### What does clear coding mean in dating?

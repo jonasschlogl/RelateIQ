@@ -161,6 +161,8 @@ Jos anteeksipyynnöt eivät johda mihinkään tai kuvioon liittyy epäkunnioitus
 
 Minun näkemykseni: anteeksipyyntö, jota seuraa sama käytös viikkoa myöhemmin, opettaa kumppanillesi hitaasti, ettei anteeksi tarkoita mitään. Harvemmat anteeksipyynnöt todellisen muutoksen kanssa ovat parempia kuin monet ilman sitä.
 
+Jos jännität, miten sanoisit sen, harjoittele ensin [Partner Practicessa](/partner-practice/). Tekoäly esittää kumppaniasi, reagoi kuten oikea ihminen voisi ja kertoo jälkeenpäin, mikä meni perille ja mikä kiristi tunnelmaa.
+
 ## Nopeat vastaukset
 
 ### Voiko anteeksi pyytää viestillä?

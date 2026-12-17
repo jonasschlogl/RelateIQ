@@ -119,6 +119,8 @@ Minun näkemykseni: yksi ihminen voi muuttaa suhteen sävyä enemmän kuin luule
 
 Kiinteää aikataulua ei ole. Monet parit huomaavat rauhallisemman ilmapiirin muutaman viikon kuluttua siitä, kun ratsumiehet on karsittu ja myönteisiä hetkiä lisätty. Syvemmät ongelmat, kuten rikottu luottamus tai vuosien katkeruus, vievät pidempään. Arvioi suuntaa, älä nopeutta: paraneeko tilanne hitaasti vai ei lainkaan? Jos luottamus on rikottu, oppaamme [luottamuksen palauttamisesta riidan jälkeen](/blog/how-to-rebuild-trust-after-a-fight/) voi auttaa.
 
+Kun asiasta on vaikea puhua ilman, että siitä tulee riita, [Together](/together/) voi auttaa. Se on live-keskustelu teille kahdelle, ja rauhallinen tekoälysovittelija pitää huolen, että puhutte vuorotellen ja kumpikin tulee kuulluksi.
+
 ## Nopeat vastaukset
 
 ### Voiko rikkinäisen parisuhteen korjata?

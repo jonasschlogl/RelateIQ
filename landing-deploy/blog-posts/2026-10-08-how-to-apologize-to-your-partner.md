@@ -174,6 +174,8 @@ If apologies keep going nowhere, or the pattern involves disrespect, a couples t
 
 My take: an apology that comes with the same behavior a week later slowly teaches your partner that sorry means nothing. Fewer apologies with real change beat many apologies without it.
 
+If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
+
 ## Quick answers
 
 ### Is it okay to apologize over text?

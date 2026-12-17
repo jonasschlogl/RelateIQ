@@ -149,6 +149,8 @@ My take: if you only change one thing, add the return time. "I'll come back at e
 
 If you want help finding those words in the moment, you can describe the situation in Coach Chat and work out what you actually need before you say it.
 
+If the words don't come easily, practice them first in [Partner Practice](/partner-practice/), where an AI plays your partner and gives you a short debrief and a readiness score.
+
 ## Quick answers
 
 ### Is the silent treatment a form of emotional abuse?

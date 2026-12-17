@@ -107,6 +107,8 @@ Min åsikt: man planerar flytten och glömmer omställningen. Jag skulle boka in
 
 Högtiderna kan vara de tyngsta veckorna isär, och de mest komplicerade tillsammans, särskilt med två familjer inblandade. Vår guide om [högtider med partnerns familj](/blog/holidays-with-your-partners-family/) tar upp hur ni planerar det som ett lag. För samtalsidéer när samtalet tar slut, prova våra [djupa frågor till din partner](/blog/deep-questions-to-ask-your-partner/), eller gör ett videosamtal till en spelkväll med våra [frågor till dejtkvällen](/blog/date-night-questions-for-couples/).
 
+När det är svårt att prata om det här utan att det blir bråk kan [Together](/together/) hjälpa. Det är ett livesamtal för er två, med en lugn AI-medlare som ser till att ni turas om så att båda känner sig hörda.
+
 ## Snabba svar
 
 ### Fungerar distansförhållanden?

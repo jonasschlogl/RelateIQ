@@ -118,6 +118,8 @@ Lause, jota kannattaa välttää, on "et huomaa ikinä mitään". Vaikka se tunt
 
 Jos ette ole vielä [muuttaneet yhteen](/blog/how-to-ask-your-partner-to-move-in-together/), tämän kartan tekeminen ennen ensimmäisen vuokrasopimuksen allekirjoittamista säästää monelta riidalta myöhemmin. Ja lyhyt tarkistus kerran kuussa estää asiaa liukumasta takaisin: "Onko päässäsi jotain, minkä pitäisi olla listalla?"
 
+Jos tämä päättyy aina samaan riitaan, kokeile käydä keskustelu [Togetherissa](/together/). Puhutte vuorotellen, tekoälysovittelija toistaa, mitä se kuuli, ja lopuksi sovitte yhdestä pienestä askeleesta.
+
 ## Pikavastaukset
 
 ### Onko henkinen kuorma sama asia kuin tahallinen osaamattomuus?

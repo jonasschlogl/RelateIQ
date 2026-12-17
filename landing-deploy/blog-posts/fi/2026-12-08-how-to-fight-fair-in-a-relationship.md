@@ -76,6 +76,8 @@ Reiluun riitelyyn kuuluu myös se, mitä tapahtuu jälkeenpäin. Lyhyt korjaus, 
 
 Minun näkemykseni: korjaus on tärkeämpi kuin riita. Parit, jotka riitelevät epätäydellisesti mutta palaavat aina toistensa luo, pärjäävät yleensä hyvin. Parit, jotka eivät koskaan riitele mutta eivät myöskään korjaa, eivät usein pärjää.
 
+Jos et halua tehdä tätä yksin, voit istua alas kumppanisi kanssa [Togetherissa](/together/). Se on ohjattu live-keskustelu, jossa tekoälysovittelija hidastaa tahtia ja auttaa teitä sopimaan yhdestä reilusta seuraavasta askeleesta.
+
 ## Turvallisuudesta
 
 Nämä säännöt olettavat, että molemmat tuntevat olonsa turvalliseksi. Jos riitoihin kuuluu uhkailua, pelottelua, tavaroiden rikkomista, sen kontrollointia, minne menet tai keitä tapaat, tai jos pelkäät, miten kumppanisi reagoi, kyse ei ole viestintäongelmasta, jonka reilun riitelyn säännöt korjaisivat. Ota yhteyttä lähisuhdeväkivallan auttavaan puhelimeen tai hätänumeroon.

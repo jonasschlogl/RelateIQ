@@ -76,6 +76,8 @@ Eerlijk ruziemaken omvat ook wat erna gebeurt. Een kort herstel, zelfs uren late
 
 Mijn mening: het herstel telt meer dan de ruzie. Stellen die onvolmaakt ruziën maar altijd naar elkaar terugkomen, redden het meestal. Stellen die nooit ruziën maar ook nooit herstellen, vaak niet.
 
+Wil je dit liever niet alleen doen, ga dan samen met je partner zitten in [Together](/together/), een begeleid live gesprek waarin een AI-bemiddelaar het tempo omlaag brengt en jullie helpt het eens te worden over één eerlijke volgende stap.
+
 ## Over veiligheid
 
 Deze regels gaan ervan uit dat beide mensen zich veilig voelen. Horen bij ruzies bedreigingen, intimidatie, dingen kapotmaken, controle over waar je heen gaat of wie je ziet, of ben je bang voor hoe je partner reageert, dan is dat geen communicatieprobleem dat je met regels voor eerlijk ruziemaken oplost. Neem contact op met een hulplijn voor huiselijk geweld of de hulpdiensten.

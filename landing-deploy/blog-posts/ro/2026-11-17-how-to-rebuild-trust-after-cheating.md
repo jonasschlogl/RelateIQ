@@ -91,6 +91,8 @@ Un terapeut cu experiență în infidelitate poate ajuta în ambele cazuri. Dac�
 
 Părerea mea: să decizi să pleci după o infidelitate nu înseamnă că ai eșuat în vindecare. Reconstruirea e un final bun, iar o despărțire curată și sinceră e altul.
 
+Dacă asta se termină mereu cu aceeași ceartă, încearcă să purtați discuția în [Together](/together/). Vorbiți pe rând, un mediator AI spune înapoi ce a auzit și încheiați cu un pas mic asupra căruia sunteți amândoi de acord.
+
 ## Răspunsuri rapide
 
 ### Se poate reconstrui cu adevărat încrederea după o infidelitate?

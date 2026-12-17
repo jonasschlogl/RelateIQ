@@ -130,6 +130,8 @@ Een probleem dat steeds terugkomt, wijst meestal op een behoefte die niemand har
 
 Als ik maar één zin uit dit hele artikel mocht houden, zou het deze zijn: het onderwerp waar jullie ruzie over maken, is zelden waar jullie echt van balen. Zodra je dat tweede vindt, wordt het eerste meestal een stuk makkelijker.
 
+Eindigt dit steeds in dezelfde ruzie, voer het gesprek dan eens in [Together](/together/). Jullie praten om de beurt, een AI-bemiddelaar zegt terug wat hij hoorde en jullie sluiten af met één kleine stap waar jullie het allebei over eens zijn.
+
 ## Snelle antwoorden
 
 ### Waarom hebben we steeds dezelfde ruzie?

@@ -104,6 +104,8 @@ Wat helpt: erover praten met vrienden, het verschil opmerken tussen iemand die c
 
 Dat "gaan we hiervoor of niet?"-bericht schrijven is het moeilijkste.
 
+Voor het echte gesprek kun je het uitproberen in [Partner Practice](/partner-practice/). De AI antwoordt in de rol van je partner, zodat je een paar manieren kunt testen en rustiger het gesprek ingaat.
+
 ## Snelle antwoorden
 
 ### Wat betekent breadcrumbing?

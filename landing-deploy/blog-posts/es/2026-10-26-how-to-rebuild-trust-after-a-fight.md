@@ -109,6 +109,8 @@ Si la confianza se rompió por algo más grande, como una infidelidad, mentiras 
 
 A algunas personas les resulta más fácil ensayar antes la conversación de la mañana siguiente.
 
+Cuando cuesta hablar de esto sin que acabe en pelea, [Together](/together/) puede ayudar. Es una conversación en directo para los dos, con un mediador de IA sereno que os mantiene por turnos para que cada uno se sienta escuchado.
+
 ## Respuestas rápidas
 
 ### ¿Es normal sentirse distante después de una gran discusión?

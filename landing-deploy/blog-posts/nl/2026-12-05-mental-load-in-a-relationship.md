@@ -118,6 +118,8 @@ De zin die je beter kunt vermijden, is "je ziet ook nooit iets". Ook als het waa
 
 Wonen jullie nog niet [samen](/blog/how-to-ask-your-partner-to-move-in-together/), dan bespaart deze kaart vóór het eerste huurcontract later veel ruzie. En een korte check-in per maand voorkomt dat het weer scheefgroeit: "Zit er iets in je hoofd dat op de lijst zou moeten staan?"
 
+Eindigt dit steeds in dezelfde ruzie, voer het gesprek dan eens in [Together](/together/). Jullie praten om de beurt, een AI-bemiddelaar zegt terug wat hij hoorde en jullie sluiten af met één kleine stap waar jullie het allebei over eens zijn.
+
 ## Snelle antwoorden
 
 ### Is mental load hetzelfde als weaponized incompetence?

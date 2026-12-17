@@ -118,6 +118,8 @@ La frase que conviene evitar es "nunca te das cuenta de nada". Aunque parezca ve
 
 Si todavía no [os habéis ido a vivir juntos](/blog/how-to-ask-your-partner-to-move-in-together/), hacer este mapa antes de firmar el primer contrato os ahorrará muchas peleas. Y una revisión breve cada mes evita que todo vuelva a desequilibrarse: "¿Tienes algo en la cabeza que debería estar en la lista?".
 
+Si esto siempre termina en la misma discusión, prueba a tener la conversación en [Together](/together/). Habláis por turnos, un mediador de IA repite lo que ha oído y termináis con un pequeño paso en el que estáis de acuerdo.
+
 ## Respuestas rápidas
 
 ### ¿La carga mental es lo mismo que la incompetencia estratégica?

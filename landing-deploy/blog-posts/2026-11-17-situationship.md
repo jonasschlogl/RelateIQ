@@ -120,6 +120,8 @@ If uncertainty is making you spiral, our guide on [relationship anxiety](/blog/r
 
 The "what are we?" message is the one people rewrite ten times. Talking it through in Coach Chat first can help you find words that sound like you.
 
+Before the real conversation, you can try it out in [Partner Practice](/partner-practice/). The AI answers in character as your partner, so you can test a few ways of saying it and walk in calmer.
+
 ## Quick answers
 
 ### What is a situationship?

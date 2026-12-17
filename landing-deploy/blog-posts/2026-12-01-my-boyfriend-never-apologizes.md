@@ -82,6 +82,8 @@ Many people in this situation start apologizing for things that aren't theirs, j
 
 You can stop that without a big announcement. Next time, instead of "Sorry, I overreacted", try "I'm not going to apologize for being upset, but I do want to talk about it when we're both calm." Our article on [why couples keep having the same fight](/blog/relationship-problems-that-keep-coming-back/) explains how these patterns form.
 
+Before the real conversation, you can try it out in [Partner Practice](/partner-practice/). The AI answers in character as your partner, so you can test a few ways of saying it and walk in calmer.
+
 ## A note on safety
 
 An occasional stubborn streak is common. But if your partner never takes responsibility, regularly tells you that you're too sensitive or remembering things wrong, and leaves you apologizing for his behavior, that pattern deserves a closer look. Our guides on [whether your relationship is toxic](/blog/signs-of-a-toxic-relationship/) and [how to tell gaslighting from a disagreement](/blog/gaslighting-in-a-relationship/) can help. If you ever feel afraid of your partner, contact a local domestic violence helpline. In the US, the National Domestic Violence Hotline is available at 1-800-799-7233.

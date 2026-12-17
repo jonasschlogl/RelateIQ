@@ -109,6 +109,8 @@ Dacă încrederea a fost ruptă de ceva mai mare, cum ar fi infidelitatea, minci
 
 Unora le e mai ușor să repete mai întâi discuția de a doua zi.
 
+Când e greu să vorbiți despre asta fără să ajungeți la ceartă, [Together](/together/) vă poate ajuta. E o discuție live pentru voi doi, cu un mediator AI calm care vă ține pe rând, ca fiecare să se simtă ascultat.
+
 ## Răspunsuri rapide
 
 ### E normal să te simți distant după o ceartă mare?

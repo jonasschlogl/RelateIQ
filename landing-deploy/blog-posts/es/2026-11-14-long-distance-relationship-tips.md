@@ -107,6 +107,8 @@ Mi opinión: la gente planifica la mudanza y se olvida de la adaptación. Yo res
 
 Las fiestas pueden ser las semanas más duras separados, y las más complicadas juntos, sobre todo con dos familias de por medio. Nuestra guía sobre [las fiestas con la familia de tu pareja](/blog/holidays-with-your-partners-family/) explica cómo planearlas en equipo. Para ideas de llamada cuando la conversación se agota, prueba nuestras [preguntas profundas para tu pareja](/blog/deep-questions-to-ask-your-partner/), o convierte una videollamada en una noche de juegos con nuestras [preguntas para una cita en pareja](/blog/date-night-questions-for-couples/).
 
+Cuando cuesta hablar de esto sin que acabe en pelea, [Together](/together/) puede ayudar. Es una conversación en directo para los dos, con un mediador de IA sereno que os mantiene por turnos para que cada uno se sienta escuchado.
+
 ## Respuestas rápidas
 
 ### ¿Funcionan las relaciones a distancia?

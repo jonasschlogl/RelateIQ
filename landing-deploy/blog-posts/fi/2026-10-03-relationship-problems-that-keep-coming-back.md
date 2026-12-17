@@ -130,6 +130,8 @@ Ongelma, joka palaa jatkuvasti, viittaa yleensä tarpeeseen, jota kukaan ei ole 
 
 Jos saisin pitää koko artikkelista vain yhden lauseen, se olisi tämä: asia, josta riitelette, on harvoin se, mikä teitä oikeasti harmittaa. Kun löydätte sen toisen, ensimmäinen helpottuu yleensä paljon.
 
+Jos tämä päättyy aina samaan riitaan, kokeile käydä keskustelu [Togetherissa](/together/). Puhutte vuorotellen, tekoälysovittelija toistaa, mitä se kuuli, ja lopuksi sovitte yhdestä pienestä askeleesta.
+
 ## Nopeat vastaukset
 
 ### Miksi riitelemme aina samasta asiasta?

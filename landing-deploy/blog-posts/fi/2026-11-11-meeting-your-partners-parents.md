@@ -141,6 +141,8 @@ Minun näkemykseni: jälkipuinti on tärkeämpi kuin itse vierailu. Kiusallisell
 
 Valmistele molemmat osapuolet. Kerro vanhemmillesi yksi tai kaksi asiaa, joista kumppanisi rakastaa puhua, ja kerro kumppanillesi, mitä kannattaa välttää. Illan aikana ota kumppanisi mukaan keskusteluun ja astu väliin, jos kysymys menee liian pitkälle: "Äiti, ei kuulustella häntä ihan ensimmäisenä iltana."
 
+Jos jännität, miten sanoisit sen, harjoittele ensin [Partner Practicessa](/partner-practice/). Tekoäly esittää kumppaniasi, reagoi kuten oikea ihminen voisi ja kertoo jälkeenpäin, mikä meni perille ja mikä kiristi tunnelmaa.
+
 ## Nopeat vastaukset
 
 ### Mitä ei kannata sanoa, kun tapaa kumppanin vanhemmat?

@@ -116,6 +116,8 @@ Ta en paus när någon av er känner sig översvämmad av känslor, och kom till
 
 Min åsikt: om ni bara blir överens om en sak på er första pengadejt, låt det vara beloppet man inte behöver fråga om. Det tar bort förvånansvärt många småbråk.
 
+Om det här hela tiden slutar i samma gräl, prova att ta samtalet i [Together](/together/). Ni turas om, en AI-medlare säger tillbaka vad den hörde och ni avslutar med ett litet steg som ni båda är överens om.
+
 ## Snabba svar
 
 ### När ska par prata om pengar?

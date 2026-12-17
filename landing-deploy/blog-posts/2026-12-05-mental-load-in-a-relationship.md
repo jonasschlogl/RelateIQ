@@ -122,6 +122,8 @@ The line to avoid is "you never notice anything". Even when it feels true, it tu
 
 If you haven't [moved in together](/blog/how-to-ask-your-partner-to-move-in-together/) yet, doing this map before the first lease is signed saves a lot of fights later. And a short monthly check-in keeps it from drifting back: "Is anything sitting in your head that should be on the list?"
 
+If this keeps ending in the same argument, try having the talk in [Together](/together/). You and your partner take turns, an AI mediator says back what it heard, and you finish with one small step you both agree on.
+
 ## Quick answers
 
 ### Is mental load the same as weaponized incompetence?

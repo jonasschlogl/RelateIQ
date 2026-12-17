@@ -82,6 +82,8 @@ Fighting fair includes what happens after. A short repair, even hours later, kee
 
 My take: the repair matters more than the fight. Couples who fight imperfectly but always come back to each other tend to be fine. Couples who never fight but never repair either often aren't.
 
+If you'd rather not do this alone, you can sit down with your partner in [Together](/together/), a guided live talk where an AI mediator slows things down and helps you agree on one fair next step.
+
 ## A note on safety
 
 These rules assume both people feel safe. If arguments involve threats, intimidation, breaking things, controlling where you go or who you see, or you're afraid of how your partner will react, that isn't a communication problem that fair-fighting rules can fix. Please reach out to a local domestic abuse helpline or emergency services.

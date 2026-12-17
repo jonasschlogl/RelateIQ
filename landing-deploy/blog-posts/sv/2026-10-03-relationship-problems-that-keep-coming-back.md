@@ -130,6 +130,8 @@ Ett problem som hela tiden kommer tillbaka pekar oftast på ett behov som ingen 
 
 Om jag bara fick behålla en mening från hela artikeln skulle det vara den här: ämnet ni bråkar om är sällan det ni egentligen är upprörda över. När ni hittar det andra blir det första oftast mycket lättare.
 
+Om det här hela tiden slutar i samma gräl, prova att ta samtalet i [Together](/together/). Ni turas om, en AI-medlare säger tillbaka vad den hörde och ni avslutar med ett litet steg som ni båda är överens om.
+
 ## Snabba svar
 
 ### Varför har vi samma bråk hela tiden?

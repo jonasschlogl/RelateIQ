@@ -119,6 +119,8 @@ Mi opinión: una sola persona puede cambiar el tono de una relación más de lo 
 
 No hay un plazo fijo. Muchas parejas notan un ambiente más tranquilo a las pocas semanas de quitar los jinetes y añadir momentos positivos. Los problemas más profundos, como la confianza rota o años de resentimiento, llevan más tiempo. Juzga la dirección, no la velocidad: ¿va mejorando poco a poco o nada? Si se rompió la confianza, nuestra guía sobre [cómo recuperar la confianza después de una pelea](/blog/how-to-rebuild-trust-after-a-fight/) puede ayudar.
 
+Cuando cuesta hablar de esto sin que acabe en pelea, [Together](/together/) puede ayudar. Es una conversación en directo para los dos, con un mediador de IA sereno que os mantiene por turnos para que cada uno se sienta escuchado.
+
 ## Respuestas rápidas
 
 ### ¿Se puede arreglar una relación rota?

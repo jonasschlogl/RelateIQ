@@ -144,6 +144,8 @@ Si tuviera que quedarme con un solo paso de esta guía, sería el paso 2. Repeti
 
 Mi opinión: si el mismo comentario le sigue haciendo daño, la disculpa ya no es la solución. Cambiar el hábito, sí. Esa es la parte que reconstruye la confianza.
 
+Si te pone nervioso cómo decirlo, ensáyalo antes en [Partner Practice](/partner-practice/). Una IA hace de tu pareja, reacciona como lo haría una persona real y después te dice qué funcionó y qué tensó la conversación.
+
 ## Respuestas rápidas
 
 ### ¿Qué digo cuando mi pareja me dice que le hice daño?

@@ -102,6 +102,8 @@ Mikään näistä ei yksinään todista mitään. Mutta jos useampi pitää paik
 
 Jos kumppanisi on sanonut, että vastauksesi tekevät hänet levottomaksi, pieni vaiva auttaa paljon. Sinun ei tarvitse muuttua toiseksi ihmiseksi. Nopea "tänään kiirettä, ajattelen sinua" vie viisi sekuntia ja säästää häneltä tunteja arvailua. Listassamme [mitä kirjoittaa riidan jälkeen](/blog/what-to-text-after-a-fight/) on lisää ideoita lyhyisiin viesteihin, jotka menevät perille.
 
+Ennen oikeaa keskustelua voit kokeilla sitä [Partner Practicessa](/partner-practice/). Tekoäly vastaa kumppanisi roolissa, joten voit testata muutamaa tapaa sanoa asia ja mennä keskusteluun rauhallisempana.
+
 ## Lähteet
 
 - Holtzman, S., Kushlev, K., Wozny, A., & Godard, R. (2021). Long-distance texting: Text messaging is linked with higher relationship satisfaction in long-distance relationships. *Journal of Social and Personal Relationships*, 38(12), 3543-3565. [Koko teksti PMC:ssä](https://pmc.ncbi.nlm.nih.gov/articles/PMC8669216/)

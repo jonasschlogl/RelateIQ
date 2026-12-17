@@ -124,6 +124,8 @@ Joskus rehellinen vastaus on, että kumppani on ajautunut kauemmas tai että hä
 
 Minun näkemykseni: kysyminen "oletko vielä mukana tässä?" pelottaa, mutta kysymättä jättäminen on yleensä pahempaa. Kuukausien arvailu maksaa enemmän kuin yksi rehellinen keskustelu.
 
+Jos sanat eivät tule helposti, harjoittele niitä ensin [Partner Practicessa](/partner-practice/), jossa tekoäly esittää kumppaniasi ja antaa sinulle lyhyen palautteen ja valmiuspisteet.
+
 ## Nopeat vastaukset
 
 ### Mitkä ovat merkit siitä, että kumppani menettää kiinnostuksensa?

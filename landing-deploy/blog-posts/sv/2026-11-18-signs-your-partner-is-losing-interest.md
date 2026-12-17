@@ -124,6 +124,8 @@ Ibland är det ärliga svaret att hen har glidit iväg, eller att hen är osäke
 
 Min åsikt: att fråga "är du fortfarande med i det här?" är läskigt, men att låta bli är oftast värre. Månader av gissningar kostar mer än ett ärligt samtal.
 
+Om orden inte kommer lätt, öva på dem först i [Partner Practice](/partner-practice/), där en AI spelar din partner och ger dig en kort genomgång och ett redo-betyg.
+
 ## Snabba svar
 
 ### Vilka är tecknen på att min partner tappar intresset?

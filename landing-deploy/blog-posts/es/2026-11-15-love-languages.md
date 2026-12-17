@@ -107,6 +107,8 @@ Para más ideas, mira nuestra guía sobre [cómo decir "te quiero" sin palabras]
 
 Mi opinión: los lenguajes del amor son un buen comienzo de conversación y un mal reglamento. Úsalos para hacer mejores preguntas, no para decidir qué tiene permitido necesitar tu pareja.
 
+Si prefieres no hacerlo solo, puedes sentarte con tu pareja en [Together](/together/), una conversación guiada en directo en la que un mediador de IA baja el ritmo y os ayuda a acordar un siguiente paso justo.
+
 ## Fuentes
 
 - Impett, E. A., Park, H. G., & Muise, A. (2024). Popular psychology through a scientific lens: Evaluating love languages from a relationship science perspective. *Current Directions in Psychological Science*. [DOI](https://doi.org/10.1177/09637214231217663)

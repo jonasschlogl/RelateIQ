@@ -144,6 +144,8 @@ Min syn: om du bara ändrar en sak, lägg till tiden för när du kommer tillbak
 
 Om du vill ha hjälp att hitta de orden i stunden kan du beskriva situationen i Coach Chat och reda ut vad du faktiskt behöver innan du säger det.
 
+Om orden inte kommer lätt, öva på dem först i [Partner Practice](/partner-practice/), där en AI spelar din partner och ger dig en kort genomgång och ett redo-betyg.
+
 ## Snabba svar
 
 ### Är tyst behandling en form av psykisk misshandel?

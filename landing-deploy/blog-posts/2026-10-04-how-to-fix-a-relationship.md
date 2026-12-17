@@ -131,6 +131,8 @@ My take: one person can change the tone of a relationship more than they think, 
 
 There's no fixed timeline. Many couples notice a calmer atmosphere within a few weeks of removing the horsemen and adding positive moments. Deeper issues, like broken trust or years of resentment, take longer. Judge it by direction, not speed: is it slowly getting better, or not at all? If trust was broken, our guide on [how to rebuild trust after a fight](/blog/how-to-rebuild-trust-after-a-fight/) can help.
 
+When it's hard to talk about this without it turning into a fight, [Together](/together/) can help. It's a live talk for the two of you, with a calm AI mediator that keeps you taking turns so each of you feels heard.
+
 ## Quick answers
 
 ### Can a broken relationship be fixed?

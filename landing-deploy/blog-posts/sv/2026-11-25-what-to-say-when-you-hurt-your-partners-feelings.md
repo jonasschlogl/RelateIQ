@@ -144,6 +144,8 @@ Om jag bara fick behålla ett steg från guiden skulle det vara steg 2. Att säg
 
 Min åsikt: om samma kommentar fortsätter att såra hen är ursäkten inte längre lösningen. Att ändra vanan är det. Det är den delen som bygger upp tilliten igen.
 
+Om du är nervös för hur du ska säga det, öva först i [Partner Practice](/partner-practice/). En AI spelar din partner, reagerar som en verklig person kan göra och berättar efteråt vad som gick fram och vad som skapade spänning.
+
 ## Snabba svar
 
 ### Vad säger jag när min partner säger att jag har sårat hen?

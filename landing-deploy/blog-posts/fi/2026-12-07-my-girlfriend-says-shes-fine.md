@@ -75,6 +75,8 @@ Voit siis sanoa jotain tällaista: "Olen huomannut, että kun jokin vaivaa sinua
 
 Viimeinen kysymys on tärkeä. Ehkä hän on sanonut asioita ennenkin ja tuntenut, että ne ohitettiin. Ehkä hän kasvoi perheessä, jossa kukaan ei puhunut tunteista. Jos hän kertoo, että tunteiden sanominen ei ole ennen sujunut hyvin kanssasi, ota se vakavasti. Artikkelimme siitä, [miksi tyttöystäväsi sanoo, ettet välitä](/blog/my-girlfriend-says-i-dont-care/), käsittelee sitä, mitä sen alla usein on.
 
+Jos sanat eivät tule helposti, harjoittele niitä ensin [Partner Practicessa](/partner-practice/), jossa tekoäly esittää kumppaniasi ja antaa sinulle lyhyen palautteen ja valmiuspisteet.
+
 ## Pikavastaukset
 
 ### Pitäisikö minun kysyä, kunnes hän kertoo?

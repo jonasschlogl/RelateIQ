@@ -118,6 +118,8 @@ Mijn mening: een moeilijk antwoord is een teken dat de vraag werkte. Als je part
 
 Eén diepe avond is mooi. Een kleine gewoonte is wat een relatie echt verandert. Sommige stellen kiezen elke zondagochtend één vraag, of houden een lijstje in hun telefoon bij voor lange autoritten. Voor luchtigere, speelsere vragen, zie onze [vragen voor een date night](/blog/date-night-questions-for-couples/). Zijn jullie ver van elkaar, dan werken ze ook prima tijdens videobellen, zie onze [tips voor een relatie op afstand](/blog/long-distance-relationship-tips/). En sta je op het punt de familie te ontmoeten, dan helpen een paar vragen van niveau 2 over de jeugd van je partner je voordat je [de ouders van je partner ontmoet](/blog/meeting-your-partners-parents/).
 
+Eindigt dit steeds in dezelfde ruzie, voer het gesprek dan eens in [Together](/together/). Jullie praten om de beurt, een AI-bemiddelaar zegt terug wat hij hoorde en jullie sluiten af met één kleine stap waar jullie het allebei over eens zijn.
+
 ## Bronnen
 
 - Kardas, M., Kumar, A., & Epley, N. (2022). Overly shallow? Miscalibrated expectations create a barrier to deeper conversation. *Journal of Personality and Social Psychology*, 122(3), 367-398. Samenvatting van de [American Psychological Association](https://www.apa.org/news/press/releases/2021/09/deep-conversations-strangers)

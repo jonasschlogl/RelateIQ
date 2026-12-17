@@ -89,6 +89,8 @@ Oboseala și ciondănelile sunt normale. Unele lucruri nu trebuie așteptate să
 
 Depresia și anxietatea postnatală afectează atât mamele, cât și tații și se pot trata. Medicul de familie, moașa sau medicul pediatru sunt un prim pas bun. Dacă te simți vreodată în nesiguranță, contactează serviciile de urgență sau o linie de ajutor pentru violență domestică.
 
+Când e greu să vorbiți despre asta fără să ajungeți la ceartă, [Together](/together/) vă poate ajuta. E o discuție live pentru voi doi, cu un mediator AI calm care vă ține pe rând, ca fiecare să se simtă ascultat.
+
 ## Răspunsuri rapide
 
 ### Când se îmbunătățește relația după un copil?

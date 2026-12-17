@@ -112,6 +112,8 @@ Se ei ole terapiaa, mutta rauhallinen paikka aloittaa.
 
 Minun näkemykseni: joskus hiipuva kipinä on vain väsynyt jakso: uusi vauva, raskas työ, muutto. Olisin lempeä itsellenne ennen kuin päätätte sen tarkoittavan jotain isompaa.
 
+Kun asiasta on vaikea puhua ilman, että siitä tulee riita, [Together](/together/) voi auttaa. Se on live-keskustelu teille kahdelle, ja rauhallinen tekoälysovittelija pitää huolen, että puhutte vuorotellen ja kumpikin tulee kuulluksi.
+
 ## Nopeat vastaukset
 
 ### Onko normaalia, että kipinä hiipuu?

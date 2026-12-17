@@ -81,6 +81,8 @@ Trust issues are painful but workable. Some behavior crosses into something else
 
 That isn't a wound you need to heal for him. It's control, and it tends to get worse, not better. Our guide to [signs of a toxic relationship](/blog/signs-of-a-toxic-relationship/) can help you look at it clearly. If you ever feel unsafe, contact a local domestic abuse helpline or emergency services.
 
+Before the real conversation, you can try it out in [Partner Practice](/partner-practice/). The AI answers in character as your partner, so you can test a few ways of saying it and walk in calmer.
+
 ## Quick answers
 
 ### Can someone with trust issues from a past relationship change?

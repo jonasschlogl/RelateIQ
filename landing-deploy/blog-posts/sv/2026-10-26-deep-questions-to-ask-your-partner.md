@@ -118,6 +118,8 @@ Min åsikt: ett svårt svar är ett tecken på att frågan fungerade. Om din par
 
 En djup kväll är fin. En liten vana är det som verkligen förändrar ett förhållande. Vissa par väljer en fråga varje söndagsmorgon, eller har en lista i mobilen för långa bilresor. För lättare och mer lekfulla frågor, se våra [frågor till dejtkvällen för par](/blog/date-night-questions-for-couples/). Om ni är långt ifrån varandra fungerar de jättebra i videosamtal också, se våra [tips för distansförhållanden](/blog/long-distance-relationship-tips/). Och om du snart ska träffa familjen hjälper några frågor från nivå 2 om hens barndom dig inför att [träffa din partners föräldrar](/blog/meeting-your-partners-parents/).
 
+Om det här hela tiden slutar i samma gräl, prova att ta samtalet i [Together](/together/). Ni turas om, en AI-medlare säger tillbaka vad den hörde och ni avslutar med ett litet steg som ni båda är överens om.
+
 ## Källor
 
 - Kardas, M., Kumar, A., & Epley, N. (2022). Overly shallow? Miscalibrated expectations create a barrier to deeper conversation. *Journal of Personality and Social Psychology*, 122(3), 367-398. Sammanfattning från [American Psychological Association](https://www.apa.org/news/press/releases/2021/09/deep-conversations-strangers)

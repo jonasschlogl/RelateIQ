@@ -103,6 +103,9 @@ const EN = {
   adPracticeTitle: "Rehearse the hard talk",
   adPracticeText: "Practice with an AI that plays your partner. Completely private.",
   adNote: "Free to start · No card needed",
+  adTogetherTitle: "Talk it through together",
+  adTogetherText: "A live talk with your partner and a calm AI mediator.",
+  ctaMore: "See how Together works",
   glance: "At a glance",
   updated: "Updated",
   sayTry: "Try saying",
@@ -114,8 +117,8 @@ const EN = {
   shareTitle: "Found this useful? Share it",
   authorRole: "Founder of RelationshipAI",
   authorBio: "I started RelationshipAI after seeing how much a calm second perspective helped in my own relationship. Most of what goes wrong between two people who care about each other isn't a lack of love. It's the wrong words at the wrong moment, and that part can be learned. That's what I build the app for, and what I write about here.",
-  authorHow: "Every guide starts from peer-reviewed research and the methods couples therapists use. Every number is checked against its source ({n} in this guide), the examples are invented to illustrate, and where I add my own opinion, I say so. I'm not a therapist, and when a topic needs one, I'll tell you.",
-  authorHowNoN: "Every guide starts from peer-reviewed research and the methods couples therapists use. Every number is checked against its source, the examples are invented to illustrate, and where I add my own opinion, I say so. I'm not a therapist, and when a topic needs one, I'll tell you.",
+  authorHow: "Every guide starts from peer-reviewed research and the methods couples therapists use. Every number is checked against its source ({n} in this guide), and where I add my own opinion, I say so. I'm not a therapist, and when a topic needs one, I'll tell you.",
+  authorHowNoN: "Every guide starts from peer-reviewed research and the methods couples therapists use. Every number is checked against its source, and where I add my own opinion, I say so. I'm not a therapist, and when a topic needs one, I'll tell you.",
   howWeWrite: "How we write and check our articles",
   aboutAuthor: "About the author",
 };
@@ -571,7 +574,7 @@ const authorBox = (ctx, avatar, p) => {
 const ctaBox = (ctx, event) => `<div class="article-cta">
   <h2>${ctx.T(EN.ctaH2)}</h2>
   <p>${ctx.T(EN.ctaP)}</p>
-  <a href="https://app.relationshipaiadvice.com/register.html" class="btn btn-gradient" data-umami-event="${event}">${ctx.T(EN.cta)}</a>
+  <div class="cta-row"><a href="https://app.relationshipaiadvice.com/register.html" class="btn btn-gradient" data-umami-event="${event}">${ctx.T(EN.cta)} \u2192</a><a class="cta-more" href="/together/" data-umami-event="${event}-together">${ctx.T(EN.ctaMore)}</a></div>
 </div>`;
 
 // -------------------------------------------------------------------- output
@@ -705,17 +708,18 @@ function tocOf(p) {
 }
 function adCard(ctx, p, extra = "") {
   const { T } = ctx;
-  const kind = AD_BY_POST[p.key] || "coach";
-  const title = T(EN[`ad${kind[0].toUpperCase()}${kind.slice(1)}Title`]);
-  const text = T(EN[`ad${kind[0].toUpperCase()}${kind.slice(1)}Text`]);
-  const img = kind === "check" ? "check" : kind === "practice" ? "practice" : "coach";
-  return `<div class="ad-card ${extra}">
+  const kind = midKindOf(p.key) || AD_BY_POST[p.key] || "coach", t = TOOL[kind];
+  const K = kind[0].toUpperCase() + kind.slice(1);
+  const demo = t.demo.slice(0, 2).map(([who, txt, label]) => `<div class="tc-b ${who}">${label ? `<small>${T(label)}</small>` : ""}${T(txt)}</div>`).join("");
+  return `<div class="ad-card ad-${kind} ${extra}">
           <div class="ad-body">
             <span class="ad-ic" aria-hidden="true"></span>
-            <h3>${title}</h3>
-            <p>${text}</p>
-            <a href="https://app.relationshipaiadvice.com/register.html" class="btn btn-gradient" data-umami-event="cta-blog-${extra ? "mobile-bar" : "sidebar"}">${T(EN.cta)}</a>
-            <small>${T(EN.adNote)}</small>
+            <span class="ad-k">${T(t.k)}</span>
+            <h3>${T(EN[`ad${K}Title`])}</h3>
+            <p>${T(EN[`ad${K}Text`])}</p>
+            <div class="ad-demo" aria-hidden="true">${demo}</div>
+            <a href="${APP_SIGNUP}" class="btn btn-gradient" data-umami-event="cta-blog-${extra ? "mobile-bar" : "sidebar"}-${kind}">${T(EN.cta)}</a>
+            <small>${T(t.note)}</small>
           </div>
         </div>`;
 }
@@ -779,7 +783,6 @@ ${withChecker(ctx, p, withImages(p))}
           ${authorBox(ctx, avatar, p)}
           ${ctaBox(ctx, "cta-blog-article")}
           ${shareBar(p, url, T)}
-          <p class="article-note">${T(EN.articleNote)}</p>
         </div>
         <aside class="article-aside">
           ${toc.length > 2 ? `<nav class="toc" aria-label="${attr(T(EN.tocTitle))}"><p class="toc-title">${T(EN.tocTitle)}</p><ol>${tocList}</ol></nav>` : ""}
