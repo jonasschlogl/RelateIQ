@@ -166,6 +166,14 @@ Easy options include a question jar, hot seat, this or that, guess my answer and
 
 Try something new together, as studies link novel shared activities with feeling closer. Change one thing: the place, the activity or the questions. For more ideas, see how to [keep the spark alive](/blog/how-to-keep-the-spark-alive/) and how to show love in your partner's way with [love languages](/blog/love-languages/).
 
+### What questions should I ask my partner to get closer?
+
+Questions about memories, hopes and small preferences work well, like "What's a moment you felt really proud of yourself?" or "What would make next month a good month for you?" Follow-up questions matter more than the first one.
+
+### What should we talk about on date night if we have nothing to say?
+
+Try something new together, like a game, a walk somewhere unfamiliar or a cooking challenge. Shared activity gives you something to talk about without forcing it. The question cards in this guide also work as a simple starting point.
+
 ## Sources
 
 - Wilcox, W. B., & Dew, J. (2012). *The Date Night Opportunity*. National Marriage Project, University of Virginia. Summary from [UVA Today](https://news.virginia.edu/node/133523)

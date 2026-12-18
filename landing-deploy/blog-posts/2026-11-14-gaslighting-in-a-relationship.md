@@ -129,6 +129,14 @@ As a repeated pattern used to control or undermine someone, yes, it's a form of 
 
 Keep notes, spend time with people who know you well, return to activities that are yours, and consider talking to a therapist. Self-trust usually comes back gradually.
 
+### What are examples of gaslighting phrases?
+
+Phrases like "That never happened", "You're too sensitive", "You're remembering it wrong" or "Everyone thinks you're overreacting" are common. One phrase alone isn't gaslighting. A repeated pattern of denying your reality is.
+
+### How do you respond to gaslighting?
+
+Stay with what you know, keep a private record of what happens, and don't keep arguing over the facts. You can say "I remember it differently, and I'm not going to debate my memory." Talking to someone outside the relationship helps you keep perspective.
+
 ## A note on safety
 
 Gaslighting often comes alongside other forms of control. If your partner isolates you, monitors you, controls money, threatens you or makes you afraid, please contact a local domestic abuse helpline or support service. You don't need to be sure it's "abuse" to ask for advice.

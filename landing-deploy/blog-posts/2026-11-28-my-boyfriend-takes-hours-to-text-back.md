@@ -123,13 +123,28 @@ Before the real conversation, you can try it out in [Partner Practice](/partner-
 ## Quick answers
 
 ### Why does a guy take hours to text back?
+
 Most often it's simply how he uses his phone: work, a habit of checking it rarely, or seeing texts as quick logistics rather than connection. It's a worry when the slow replies are new, come with less interest in person, or only happen with you.
 
 ### He takes 12 hours to reply. Is he losing interest?
+
 Not necessarily. Look at the whole picture: does he make plans, show up, and seem glad to see you? If yes, it's likely his texting style. If the slow replies came with fewer plans and less warmth, that's worth a calm conversation.
 
 ### Should I wait as long to text back?
+
 Playing games usually backfires and makes you feel worse. Reply when you want to, and if the gap bothers you, say so directly. One honest conversation tells you more than weeks of mirroring his timing.
+
+### How long is too long to wait for a text back?
+
+There's no universal rule. What matters is the pattern and how it compares with how he acts in person. If he's warm and makes plans but texts slowly, it's likely his style. If slow replies come with less effort overall, it's worth talking about.
+
+### Is it a red flag if he only texts at night?
+
+Not on its own, since some people only have time in the evening. It's a concern if he's only available late at night and never makes daytime plans, because that can mean he isn't taking things seriously.
+
+### How do I tell my boyfriend his slow texting bothers me?
+
+Bring it up calmly in person and focus on what you need, not on what he does wrong: "I don't need constant texts, but a quick 'busy, talk later' would really help me not worry."
 
 ## Sources
 

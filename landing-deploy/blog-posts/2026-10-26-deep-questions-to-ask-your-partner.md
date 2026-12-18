@@ -142,6 +142,14 @@ There is no fixed number, but a small regular habit works better than a rare mar
 
 Start with the lighter levels, or make it playful with a game like the ones in our [date night questions](/blog/date-night-questions-for-couples/). Some people open up more while doing something side by side, like cooking or driving, than face to face.
 
+### What are some deep questions to ask your boyfriend?
+
+Questions like "What did your parents teach you about love, without meaning to?" or "When do you feel most like yourself?" tend to open up real conversation. Ask one, then listen and follow up rather than moving on to the next question.
+
+### How do I get my partner to open up?
+
+Choose a relaxed moment, like a walk or a drive, when you're side by side rather than face to face. Share something about yourself first, and don't rush to fill silences. People open up more when they feel there's no wrong answer.
+
 ## Sources
 
 - Kardas, M., Kumar, A., & Epley, N. (2022). Overly shallow? Miscalibrated expectations create a barrier to deeper conversation. *Journal of Personality and Social Psychology*, 122(3), 367-398. Summary from the [American Psychological Association](https://www.apa.org/news/press/releases/2021/09/deep-conversations-strangers)

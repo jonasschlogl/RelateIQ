@@ -153,6 +153,10 @@ It usually makes trust issues worse, and it can damage trust from your side. Tal
 
 When your distrust is a response to repeated lies, secrecy or inconsistency, it's information, not a flaw. And when a partner's "trust issues" are used to control you, that's a safety issue.
 
+### How do you build trust with someone who has trust issues?
+
+Be consistent, keep small promises, and be open without being asked. Avoid getting defensive when they ask questions, and don't promise more than you can keep. Trust grows from many small, reliable moments over time.
+
 ## A note on safety
 
 Distrust is sometimes used to justify controlling behavior: checking phones, tracking locations, restricting friends. If your partner does this, or makes you afraid, please contact a local domestic abuse helpline or support service.

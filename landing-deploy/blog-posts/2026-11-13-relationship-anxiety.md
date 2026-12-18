@@ -134,6 +134,14 @@ Not necessarily. Many anxious people are in good relationships. But if your part
 
 If it affects your sleep, work or daily life, if it's been going on for months, or if you notice the same pattern in every relationship.
 
+### How do I stop relationship anxiety?
+
+Notice the anxious thought, calm your body first, then separate facts from the story your mind is telling. Asking for reassurance once can help, but asking repeatedly tends to feed the anxiety. If it's affecting your daily life, a therapist can help a lot.
+
+### What triggers relationship anxiety?
+
+Common triggers are slow replies, changes in routine, distance, past hurts and big steps like moving in together. Stress and tiredness make the anxiety stronger, even when nothing in the relationship has changed.
+
 ## Sources
 
 - LaFreniere, L. S., & Newman, M. G. (2020). Exposing worry's deceit: Percentage of untrue worries in generalized anxiety disorder treatment. *Behavior Therapy*, 51(3), 413-423. [Full text on PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC7233480/)

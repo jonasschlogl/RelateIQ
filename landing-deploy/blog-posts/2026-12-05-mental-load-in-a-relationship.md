@@ -139,13 +139,28 @@ If this keeps ending in the same argument, try having the talk in [Together](/to
 ## Quick answers
 
 ### Is mental load the same as weaponized incompetence?
+
 No. Weaponized incompetence is the social media term for doing a task badly on purpose so you won't be asked again. The mental load is usually not deliberate at all. Often the person carrying less genuinely doesn't see it, and assuming bad intent first makes the conversation harder.
 
 ### Is it only a problem for parents?
+
 No. Children add a lot (it's one of the main reasons [relationships get harder after a baby](/blog/relationship-after-baby/)), but couples without kids still have appointments, bills, family and plans to keep track of. The study numbers above come from parents. The pattern of one person becoming the household manager shows up in many couples.
 
 ### What if my partner says I'm too controlling to hand things over?
+
 That's worth hearing. Sometimes the person carrying the load also holds very specific standards. Agree on what "done" means for each area, and let the rest go.
+
+### How do you explain mental load to your partner?
+
+Describe it as the planning and remembering behind tasks, not the tasks themselves: noticing, deciding, planning and following up. Mapping one week together makes it much easier to see than any explanation.
+
+### How do you split the mental load fairly?
+
+Hand over whole areas from start to finish, like all of the kids' doctor visits or all grocery planning, instead of single tasks. The person who owns an area does the remembering too.
+
+### What is an example of mental load?
+
+Remembering a birthday, knowing a present is needed, choosing it, buying it, wrapping it and writing the card. Each step is small, but together they're invisible work.
 
 ## Sources
 

@@ -76,6 +76,32 @@ And if "not yet" stretches into a year of no answer, it's fair to ask again more
 
 If you'd rather not do this alone, you can sit down with your partner in [Together](/together/), a guided live talk where an AI mediator slows things down and helps you agree on one fair next step.
 
+## Quick answers
+
+### When is the right time to move in together?
+
+There's no perfect timeline. It tends to work best when you've seen each other through some stress, talked about money and expectations, and both want it for positive reasons, not just to save rent.
+
+### How do I ask my boyfriend or girlfriend to move in?
+
+Pick a calm moment and say it simply: "I love spending time with you, and I've been thinking about us living together. How would you feel about that?" Leave room for their honest answer.
+
+### What should couples talk about before moving in together?
+
+Money and bills, chores, alone time, guests, and what happens with your current homes. Also talk about why you want to move in and what you each expect it to change.
+
+### What if my partner isn't ready to move in?
+
+Ask what feels unready, without pressure. It may be about timing, money or past experience rather than about you. Agree to revisit it later, and notice whether their reasons are clear.
+
+### Is moving in together after 6 months too soon?
+
+It can work, but it's riskier if it's mainly for convenience. Research on sliding versus deciding suggests that couples who make the choice deliberately tend to do better than those who drift into living together.
+
+### Should we split rent 50/50?
+
+Many couples do, but if your incomes are very different, splitting by percentage can feel fairer. The best split is one you've openly agreed on, not one you assumed.
+
 ## Sources
 
 - Rhoades, G., & Stanley, S. (2023). Report for the Institute for Family Studies on cohabitation timing and divorce, summarized by the University of Denver: [New DU study highlights risks of living together before engagement](https://www.du.edu/news/new-du-study-highlights-risks-living-together-engagement), sample of about 1,600 Americans who first married between 2010 and 2019

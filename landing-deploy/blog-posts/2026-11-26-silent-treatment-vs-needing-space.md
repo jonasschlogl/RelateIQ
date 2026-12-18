@@ -178,6 +178,14 @@ One calm message saying you're open to talking is enough. More messages tend to 
 
 Yes, many people do, especially if they get flooded quickly. What matters is that the space is announced, has an end, and that you come back to finish the conversation. If you're using breaks to avoid ever resolving anything, the issue will keep [coming back](/blog/relationship-problems-that-keep-coming-back/).
 
+### How do you respond to the silent treatment?
+
+Say once, calmly, that you're ready to talk when they are, then get on with your day instead of chasing them. Later, talk about the pattern itself, and be clear that silence as punishment isn't okay with you.
+
+### How do I ask for space without hurting my partner?
+
+Say what you need, why, and when you'll come back: "I need an hour to calm down so I don't say something unfair. Can we talk at eight?" Then come back when you said you would.
+
 ## A note on safety
 
 Silence used occasionally in a hard moment is common. Silence used as punishment, combined with controlling your phone, money, friends or movements, or with you feeling afraid of what comes next, is something else. Our guide to [signs of a toxic relationship](/blog/signs-of-a-toxic-relationship/) can help you think it through, and talking to someone you trust is a good next step.

@@ -87,6 +87,32 @@ Before the real conversation, you can try it out in [Partner Practice](/partner-
 
 An occasional stubborn streak is common. But if your partner never takes responsibility, regularly tells you that you're too sensitive or remembering things wrong, and leaves you apologizing for his behavior, that pattern deserves a closer look. Our guides on [whether your relationship is toxic](/blog/signs-of-a-toxic-relationship/) and [how to tell gaslighting from a disagreement](/blog/gaslighting-in-a-relationship/) can help. If you ever feel afraid of your partner, contact a local domestic violence helpline. In the US, the National Domestic Violence Hotline is available at 1-800-799-7233.
 
+## Quick answers
+
+### Why can't my boyfriend say sorry?
+
+For some people, apologizing feels like admitting they're a bad person, so they avoid it to protect their self-image. Others grew up in homes where nobody apologized. It doesn't make it okay, but it can help you understand it.
+
+### Is it a red flag if my partner never apologizes?
+
+It can be. If he never admits mistakes, turns things around so you apologize, or refuses to change, that's a serious problem. If he shows regret in other ways and does change his behavior, it may be a learnable habit.
+
+### How do I get my boyfriend to apologize?
+
+Be specific about what happened and what you need: "I need you to say you're sorry for missing dinner, not just bring pastries." Keep it calm and short, and acknowledge it when he does say it.
+
+### Can someone learn to apologize?
+
+Yes. Many people learn it as adults, especially when they see that an apology doesn't make them less respected. It helps when the other person responds to an apology with warmth rather than an "I told you so".
+
+### Should I stay with someone who never apologizes?
+
+That depends on the whole picture. If he's otherwise caring and slowly getting better, it may be worth working on. If you always end up apologizing and he never takes responsibility, it's worth thinking hard about whether your needs are being met.
+
+### What do I do when he apologizes with gifts instead of words?
+
+Appreciate the gesture and ask for the words too: "Thank you, it's sweet. I also need to hear you say sorry." Gifts show regret, but words show he understands what went wrong.
+
 ## Sources
 
 - Davison, B., Struthers, C. W., Li, J. S., & Muise, A. (2026). The association between victims' anxious attachment and transgressors' nonapology on conflict resolution in romantic relationships. *The Journal of Social Psychology*. [Summary on PsyPost](https://www.psypost.org/when-a-partner-wont-apologize-anxiously-attached-people-may-hold-bigger-grudges/)

@@ -151,6 +151,14 @@ Level 1 patterns often can, and sometimes Level 2 if both people genuinely want 
 
 Not necessarily. Frequent fights that stay respectful and get repaired are different from fights that involve contempt, fear or punishment.
 
+### How do I know if I'm the toxic one?
+
+Ask yourself whether you often criticize, control, punish with silence or struggle to apologize. Noticing these patterns is a good sign in itself, and changing them is possible, often with the help of a therapist.
+
+### How do you leave a toxic relationship safely?
+
+Talk to someone you trust, make a plan before you leave, and contact a support service if you feel unsafe. In the US, the National Domestic Violence Hotline (1-800-799-7233) can help you plan safely, including with relationships that are controlling but not physically violent.
+
 ## A note on safety
 
 If you're afraid of your partner, are being controlled, threatened or hurt, please contact a local domestic abuse helpline or support service. If you're in immediate danger, call emergency services. If your phone or computer may be monitored, use a friend's device or a safe computer.

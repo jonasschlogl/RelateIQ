@@ -162,6 +162,10 @@ Some people cope by withdrawing. Say you're there, leave the door open, and help
 
 If stress lasts for weeks, affects sleep, eating or work, or they seem hopeless, encourage them to talk to a doctor or counselor. If they mention not wanting to live, contact emergency services or a crisis line right away.
 
+### How can I help my partner with anxiety?
+
+Stay calm, listen without trying to fix everything and ask what helps them in anxious moments. Encourage professional support if the anxiety is affecting daily life, and take care of your own wellbeing too.
+
 ## A note on safety
 
 Stress can explain a bad mood. It never excuses threats, intimidation or violence. If your partner's stress turns into behavior that makes you afraid, please contact a local domestic abuse helpline or support service.

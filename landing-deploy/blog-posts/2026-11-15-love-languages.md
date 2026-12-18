@@ -133,6 +133,10 @@ Ask, and watch. Notice what they thank you for, what they complain is missing an
 
 That is common and workable. Treat it like learning a few phrases in another language: small, regular gestures in their style matter more than big ones. For ideas, see how to [keep the spark alive](/blog/how-to-keep-the-spark-alive/) and our [date night questions](/blog/date-night-questions-for-couples/).
 
+### What is the most common love language?
+
+There's no solid data on which love language is most common, because the five categories come from a popular book rather than from research. What matters more than your type is telling your partner what actually makes you feel loved.
+
 ## Sources
 
 - Impett, E. A., Park, H. G., & Muise, A. (2024). Popular psychology through a scientific lens: Evaluating love languages from a relationship science perspective. *Current Directions in Psychological Science*. [DOI](https://doi.org/10.1177/09637214231217663)

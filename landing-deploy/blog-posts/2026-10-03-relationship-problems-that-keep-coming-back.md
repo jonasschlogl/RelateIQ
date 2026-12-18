@@ -169,6 +169,10 @@ Make the invisible work visible first: list everything it takes to run your home
 
 If the same problem has been going round for months, if talking about it always ends badly, or if one of you has stopped trying, a couples therapist can help you see the pattern from the outside.
 
+### Can a relationship survive the same problem for years?
+
+Yes. Many couples live with a few problems that never fully go away, like different needs for tidiness or time alone. What matters is whether you can talk about them with some humor and without contempt. A problem you manage together is very different from one that keeps hurting you.
+
 ## A note on safety
 
 If a problem involves fear, control or anyone being hurt, it's beyond communication skills. Please reach out to a professional or a support service where you live.

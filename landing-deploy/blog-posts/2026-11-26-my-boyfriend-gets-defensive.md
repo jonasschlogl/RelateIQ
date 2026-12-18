@@ -195,6 +195,18 @@ Text can work for a heads-up or for raising something small, especially if he's 
 
 Notice the moment you start building your case, and try one sentence before you defend yourself: "Okay, tell me more about what happened for you." You can still give your side afterward.
 
+### Why does my boyfriend get defensive over everything?
+
+Defensiveness is usually a reaction to feeling criticized or blamed, even when that wasn't your intent. Stress, past experiences of being criticized and fear of not being good enough can all make it stronger.
+
+### How do you talk to a defensive person?
+
+Start softly, focus on one specific thing, use "I" statements and say what you're not saying, like "I'm not blaming you." Choose a calm moment and keep it short.
+
+### How do I stop my partner from being defensive?
+
+You can't control their reaction, but you can make it less likely. Lead with appreciation, ask for something specific rather than describing what they always do, and give them time to think instead of needing an answer right away.
+
 ## Getting the words right
 
 If you're going to bring it up over text, keep it short and start with how you feel, not with what he did. Someone who reads tone as an attack will hear a long message as a list of charges.

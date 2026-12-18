@@ -164,6 +164,14 @@ Do a bit of both: give space to breathe, but don't go silent. Gently say what yo
 
 Yes. If they've lost interest in many things, not just you, and seem flat or low most days, depression may be part of it. Encourage them to talk to a doctor or counselor.
 
+### How do you rekindle a partner's interest?
+
+Start with curiosity rather than pressure: ask how they're really doing and what they miss in the relationship. Try something new together and bring back small gestures of attention. Interest can't be forced, but it often returns when both people feel seen.
+
+### What does it mean when your partner stops texting you as much?
+
+Often it's a sign of a busier life or a more settled phase of the relationship, not of lost feelings. It's worth paying attention if less texting comes with less warmth and effort in person too.
+
 ## Sources
 
 - Huston, T. L., Caughlin, J. P., Houts, R. M., Smith, S. E., & George, L. J. (2001). The connubial crucible: Newlywed years as predictors of marital delight, distress, and divorce. *Journal of Personality and Social Psychology*, 80(2), 237-252. Summary in [Psychology Today](https://www.psychologytoday.com/us/articles/200001/will-your-marriage-last)

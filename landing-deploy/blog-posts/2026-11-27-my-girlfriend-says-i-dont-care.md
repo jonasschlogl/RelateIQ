@@ -125,13 +125,28 @@ If you're nervous about how to say it, rehearse it first in [Partner Practice](/
 ## Quick answers
 
 ### Why does my girlfriend think I don't care about her?
+
 Usually because she shares something and doesn't feel heard. You might jump to fixing it, change the subject, or go quiet, while she needed you to show you understood how she felt. The care is there, it just isn't reaching her in the moment.
 
 ### How do I show my girlfriend I care about her feelings?
+
 Before you fix anything, say back what you heard: "That sounds really stressful. You felt left out." Then ask: "Do you want ideas, or do you want me to just listen?" Small moments like this, repeated, matter more than one big gesture.
 
 ### What do I say when my girlfriend says I don't care?
+
 Don't argue with the feeling. Try: "I do care, and I'm sorry it hasn't felt that way. Can you tell me about a moment when it felt like I didn't?" That turns an accusation into something you can actually work on together.
+
+### What do I do when my girlfriend feels neglected?
+
+Ask her what would help her feel more cared for, and listen for specific things. Small, regular gestures like checking in during the day, putting your phone away when she talks and remembering details matter more than occasional big ones.
+
+### Why does my girlfriend say I don't listen?
+
+Often because you respond to the facts or try to fix things, while she needs to feel her feelings were heard first. Saying back what you heard before giving your opinion usually changes this quickly.
+
+### Is it a red flag if my girlfriend always says I don't care?
+
+Not necessarily. Usually it's a sign that her needs and your way of showing care don't match yet. It becomes a concern if nothing you do is ever acknowledged, or if it's used to win arguments rather than to be closer.
 
 ## Sources
 

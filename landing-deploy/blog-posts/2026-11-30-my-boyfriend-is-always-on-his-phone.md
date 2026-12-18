@@ -112,13 +112,28 @@ If you're nervous about how to say it, rehearse it first in [Partner Practice](/
 ## Quick answers
 
 ### Is it normal for my boyfriend to be on his phone all the time?
+
 Checking a phone now and then is normal. It becomes a problem when it happens during the moments that matter to you, like dinner, a talk or time in bed, and you feel second to the screen. That feeling is worth raising, even if he doesn't see it as a big deal.
 
 ### How do I tell my boyfriend he's on his phone too much without nagging?
+
 Pick a calm moment, talk about how it feels to you, and ask for one specific thing. For example: "When we're eating together, can we keep our phones away? I really like having that time with you." One clear request lands better than a running list.
 
 ### Is phone addiction a red flag in a relationship?
+
 Not on its own. It matters more what happens when you bring it up. If he listens and tries, that's a good sign. If he gets secretive, hides the screen, or brushes you off every time, that's worth looking at more closely.
+
+### What do you call it when your partner ignores you for their phone?
+
+It's called phubbing, short for phone snubbing. Research has linked frequent partner phubbing with lower relationship satisfaction, mostly because it leaves the other person feeling less important.
+
+### How do I get my boyfriend off his phone?
+
+Ask for specific phone-free moments rather than less phone in general, like during dinner or in bed. Suggest it as a shared experiment, and put your own phone away too.
+
+### Why does my boyfriend scroll on his phone instead of talking to me?
+
+Often it's habit, stress relief or a way to switch off, not a sign he doesn't want to talk. Still, it's fair to say how it feels and ask for some time together without screens.
 
 ## Sources
 

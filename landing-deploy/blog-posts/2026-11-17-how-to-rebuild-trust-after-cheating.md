@@ -113,6 +113,10 @@ Take full responsibility without excuses, answer questions honestly and consiste
 
 For many couples, yes. Approaches built specifically for affair recovery work through the shock, the meaning and the moving on, whether the couple stays together or not.
 
+### What should you not do after being cheated on?
+
+Try not to make big decisions in the first days, avoid confronting the other person involved, and don't blame yourself for your partner's choice. Lean on people you trust and give yourself time before deciding whether to stay or leave.
+
 ## A note on safety
 
 Discovering infidelity can bring intense emotions. If anger turns into threats or violence, or if you're afraid of your partner, please contact a local support service or helpline. And if you're struggling to cope or having thoughts of harming yourself, contact emergency services or a crisis line now.

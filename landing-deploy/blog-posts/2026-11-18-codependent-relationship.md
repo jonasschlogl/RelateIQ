@@ -147,6 +147,14 @@ Often, yes, if both partners are willing. It usually means building a life of yo
 
 They overlap. People with anxious attachment may cling to a partner to feel safe, and a common pairing is one anxious and one [avoidant attachment partner](/blog/avoidant-attachment-partner/). Attachment can explain the pull, but it doesn't make the pattern permanent.
 
+### How do you stop being codependent?
+
+Start small: notice when you swallow a preference, say one of them out loud, and let your partner handle their own problems sometimes. Building a life with your own friends and interests helps a lot. A therapist can help if the pattern runs deep.
+
+### What causes codependency?
+
+It often grows from childhood experiences where you had to manage other people's moods to feel safe, for example in families with addiction or illness. It can also develop in relationships where one partner struggles a lot and the other takes over.
+
 ## A note on safety
 
 If you feel unable to leave, are being threatened or hurt, or your partner controls your money, phone or friendships, please contact a local domestic abuse helpline or support service. You deserve support for yourself, not only for the person you care for.

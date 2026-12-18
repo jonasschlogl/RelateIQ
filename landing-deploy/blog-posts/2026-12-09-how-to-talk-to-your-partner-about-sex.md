@@ -79,13 +79,28 @@ And sex should never involve pressure. If your partner pushes you into things yo
 ## Quick answers
 
 ### Is it normal for couples to want sex at different amounts?
+
 Yes, very. Differences in desire are one of the most common issues couples face, and they often change over time. It's not a sign that something is wrong. What matters is that you can talk about it without blame.
 
 ### How do I start the conversation if I'm embarrassed?
+
 Say that you're embarrassed. "This feels a bit awkward for me to bring up, but it matters to me" is honest and usually makes your partner more gentle in return. You can also start with a question instead of a statement.
 
 ### Should we talk about sex during sex or afterwards?
+
 Both can help. Short, kind words in the moment ("slower", "I like that") work well for small things. Bigger topics are better for a relaxed time outside the bedroom, when neither of you feels exposed.
+
+### How do you tell your partner what you want in bed?
+
+Start with what you already enjoy, then add one wish: "I love it when you... and I'd like to try..." Talking outside the bedroom usually feels less pressured than in the moment.
+
+### How do you talk about sex without hurting your partner's feelings?
+
+Lead with appreciation, use "I" statements and talk about wishes rather than complaints. Keep it short and give them time to respond, instead of expecting a perfect answer right away.
+
+### What do you do if your partner doesn't want to talk about sex?
+
+Respect their pace, but explain why it matters to you. Shorter conversations, writing things down or starting with a light question can help. If it stays hard for a long time, a sex therapist or couples counselor can help.
 
 ## Sources
 

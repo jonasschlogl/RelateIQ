@@ -163,6 +163,10 @@ It can be especially helpful when the same fights keep coming back or you've sto
 
 Ongoing contempt, one partner who has completely checked out, or a relationship where you feel afraid are serious signs. Fear, threats or control are never something to fix with communication skills. Please reach out to a support service.
 
+### How long does it take to fix a relationship?
+
+There's no fixed timeline, but most couples notice small changes within a few weeks of real effort, and deeper trust takes months. Progress usually isn't a straight line. Look for more good days than bad over time, not perfect weeks.
+
 ## A note on safety
 
 All of this assumes two people who feel safe with each other. If you're afraid of your partner, feel controlled, or are being hurt, fixing the relationship isn't the goal. Please contact a local support service or helpline.

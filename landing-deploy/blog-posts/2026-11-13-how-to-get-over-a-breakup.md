@@ -132,6 +132,10 @@ Reduce the triggers (mute, archive, hide), fill your time with people and things
 
 Only if the reasons it ended have really changed, not just because you miss them. Missing someone is normal. It isn't, by itself, a reason to go back.
 
+### Why is it so hard to get over someone?
+
+Brain scan studies of people after a breakup suggest that missing an ex activates reward and attachment systems, which helps explain why it can feel almost physical. Your routines, plans and sense of self were also tied to the relationship, and rebuilding those takes time.
+
 ## A note on safety
 
 If your ex is contacting you after you've asked them to stop, threatening you, or turning up uninvited, that may be harassment. Please contact a local support service or the police. And if you're struggling to cope and having thoughts of harming yourself, contact emergency services or a crisis line now.

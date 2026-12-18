@@ -96,19 +96,28 @@ Men experience emotional and physical abuse too, and it can be harder to recogni
 ## Quick answers
 
 ### Why is my wife angry at me all the time?
+
 Most often, constant anger means something important to her hasn't changed after being raised many times, and she no longer expects to be heard. Stress, exhaustion and health issues can add to it. The best way to find out is to ask, calmly and outside of a fight, and then really listen.
 
 ### Why is my wife always angry and negative?
+
 Constant anger and negativity often go together when someone feels overloaded and unheard for a long time. Stress, exhaustion, an unequal share of the work at home, or her own health can all play a part. Ask her, at a calm moment, what's been weighing on her most, and listen without defending yourself.
 
 ### Why does my wife get angry over small things?
+
 The small thing is usually the last drop, not the real issue. A towel on the floor can stand for a long list of things she feels she carries alone. Responding to the pattern ("I think this is about more than the towel, can we talk about it?") works better than arguing about the detail.
 
 ### Should I just stay quiet until she calms down?
+
 A short break is fine if you say you'll come back. Long silence usually makes things worse, because it reads as not caring and leads her to push harder. Staying in the conversation, even briefly, is better than disappearing.
 
 ### What if nothing I do is ever enough?
+
 Ask her directly what would feel different to her, and agree on one specific thing. If you've changed something real and kept it up for months and nothing improves, it's worth seeing a couples therapist together. Sometimes there's something underneath that neither of you can see from inside.
+
+### How do I talk to my wife when she's always angry?
+
+Pick a calm moment, not right after an argument, and start with curiosity: "I've noticed things feel tense between us a lot lately. What's weighing on you most?" Then listen without defending yourself.
 
 ## Sources
 

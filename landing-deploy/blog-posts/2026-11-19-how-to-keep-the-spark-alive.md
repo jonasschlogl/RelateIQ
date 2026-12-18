@@ -139,6 +139,14 @@ It helps most when it's something you both find new or exciting, not the same re
 
 Talk about it as a shared project, not a complaint. "I'd love us to feel closer. Would you try one new thing with me this month?" is easier to say yes to than "We never do anything anymore."
 
+### What kills the spark in a relationship?
+
+Routine without novelty, constant stress, unresolved resentment and feeling taken for granted are common causes. Very often it fades slowly, without one big reason, which is good news, because small changes can bring it back.
+
+### How do you keep a relationship exciting long term?
+
+Keep doing new things together, stay curious about each other, and make time where you're not just co-managing life. Research on shared novel activities suggests that doing something new together can boost closeness.
+
 ## A note on safety
 
 Wanting more closeness is normal. But nobody should be pressured into intimacy. If a partner pushes, controls or frightens you, that isn't about the spark. Please reach out to a local helpline or support service.

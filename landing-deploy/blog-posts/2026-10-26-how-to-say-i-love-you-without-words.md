@@ -122,6 +122,14 @@ Touch, eye contact, a smile when they walk in, sitting close, and simply listeni
 
 Ask them directly, and notice what they thank you for or ask for more often. Our guide to [love languages](/blog/love-languages/) explains what research says about this, and our guide on how to [keep the spark alive](/blog/how-to-keep-the-spark-alive/) has more everyday ideas.
 
+### How do I show my partner I care when they're busy?
+
+Take something off their plate without being asked, send a short message that doesn't need a reply, or make the evening easier. Small, practical help often says more than a big gesture when someone is stretched thin.
+
+### What are cute ways to say I love you without saying it?
+
+A note in their bag, their favorite snack after a long day, remembering a small detail they mentioned, or a playlist made for them. The best ones show you've been paying attention.
+
 ## Sources
 
 - Debrot, A., Schoebi, D., Perrez, M., & Horn, A. B. (2013). Touch as an interpersonal emotion regulation process in couples' daily lives: The mediating role of psychological intimacy. *Personality and Social Psychology Bulletin*, 39(10), 1373-1385. [Full text (PDF)](https://people.unil.ch/anikdebrot/files/2017/09/Debrot-Schoebi-et-al.-2013-Touch-as-an-Interpersonal-Emotion.pdf)

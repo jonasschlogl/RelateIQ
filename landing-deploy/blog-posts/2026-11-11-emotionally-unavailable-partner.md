@@ -141,6 +141,14 @@ Pick a calm moment, describe what you notice and how you feel, ask a small concr
 
 It depends on whether things are slowly improving, whether they're willing to try, and whether your own needs can be met. Staying for years in loneliness, hoping they'll change, is a high price.
 
+### What are the signs of an emotionally unavailable man?
+
+He avoids talking about feelings or the future, pulls back after close moments, keeps parts of his life separate and changes the subject when things get personal. These signs can apply to anyone, not only men.
+
+### How do you talk to an emotionally unavailable partner?
+
+Use concrete, low-pressure questions instead of "How do you feel?", talk side by side rather than face to face, and give them time to answer. Say clearly what you need, without demanding an emotional reaction on the spot.
+
 ## A note on safety
 
 Emotional distance is not the same as cruelty. If a partner uses silence to punish you, controls you, or makes you afraid, that's a different situation. Please contact a local support service or helpline.

@@ -131,6 +131,14 @@ Many people say the time apart, but research suggests the move to the same city 
 
 When you both want it and can make it work practically. Feeling fairly sure you'll live in the same place one day is linked to happier long-distance relationships.
 
+### How do you keep a long distance relationship interesting?
+
+Mix daily small contact with planned moments, like a weekly video date, watching a film at the same time or sending something by mail. Having the next visit on the calendar gives you both something to look forward to.
+
+### How do you deal with missing your partner in a long distance relationship?
+
+Let yourself feel it without making it a crisis, keep your own routines and friendships strong, and talk openly about the hard days. A shared countdown to the next visit can help on the low days.
+
 ## Sources
 
 - Kelmer, G., Rhoades, G. K., Stanley, S., & Markman, H. J. (2013). Relationship quality, commitment, and stability in long-distance relationships. *Family Process*, 52(2), 257-270. [PubMed](https://pubmed.ncbi.nlm.nih.gov/23763685/)

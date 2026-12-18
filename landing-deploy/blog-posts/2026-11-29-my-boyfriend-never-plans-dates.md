@@ -138,6 +138,32 @@ If you've asked clearly, he agreed, and nothing changed after a few weeks, it's 
 
 If the words don't come easily, practice them first in [Partner Practice](/partner-practice/), where an AI plays your partner and gives you a short debrief and a readiness score.
 
+## Quick answers
+
+### Why doesn't my boyfriend plan dates?
+
+Common reasons are that he never had to, he worries about choosing something you won't like, he's stressed or tired, or he assumes you enjoy planning. Sometimes it's low effort. A direct conversation usually tells you which it is.
+
+### Should the man always plan the date?
+
+No. Planning works best when both partners share it, in whatever way fits you. What matters is that one person doesn't end up carrying all of it and feeling unappreciated.
+
+### How do I get my boyfriend to plan dates without nagging?
+
+Ask once, clearly, and suggest a system, like taking turns or a jar of date ideas where he handles every other one. Appreciate it when he plans something, even if it's not what you would have picked.
+
+### What do I do if my boyfriend doesn't put in effort?
+
+Tell him specifically what effort would mean to you and how it feels when it's missing. Then give it some time and watch what he does. If nothing changes, that's important information about what he wants.
+
+### Is it normal to always be the one planning in a relationship?
+
+It's common, but it shouldn't feel like a burden. If you enjoy it, that's fine. If you resent it, that's a sign to talk about sharing it more fairly.
+
+### What are easy date ideas for a boyfriend who doesn't like planning?
+
+Simple ones he can handle without stress: cooking a new recipe together, a walk to a new place, a movie night where he chooses everything, or booking a table at a restaurant he likes.
+
 ## Sources
 
 - Daminger, A. (2019). The cognitive dimension of household labor. *American Sociological Review*, 84(4), 609-633. [Summary from Harvard Kennedy School](https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor)

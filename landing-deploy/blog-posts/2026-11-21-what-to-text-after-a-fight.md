@@ -140,6 +140,14 @@ For small things, yes. For bigger hurts, a text works best as an opener ("I'm so
 
 Send one calm message that says you're there when they're ready, then wait. Repeated messages usually feel like pressure. If days pass without contact, that silence is information worth talking about when you do speak.
 
+### What do you text someone after an argument to make up?
+
+Keep it short and warm: acknowledge your part, show you still care and suggest talking in person. For example: "I'm sorry for how I reacted. I still want to talk about it, calmly. Can we tonight?"
+
+### Should I apologize first even if it wasn't my fault?
+
+You can apologize for your part without taking all the blame, like the tone you used or walking off. That often makes it easier for your partner to own their part too.
+
 ## A note on safety
 
 Fights happen in healthy relationships. But if texts after an argument include threats, insults, demands to account for where you are, or messages that make you afraid, that's not ordinary conflict. Please talk to someone you trust or contact a local domestic abuse helpline or support service. Our guide to [signs of a toxic relationship](/blog/signs-of-a-toxic-relationship/) may help you see the pattern clearly.

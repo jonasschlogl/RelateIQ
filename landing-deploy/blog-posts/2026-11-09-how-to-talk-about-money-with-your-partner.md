@@ -140,6 +140,14 @@ Choose a calm moment, say it plainly, and come with a plan. For example: "I want
 
 Because money is rarely only about money. It carries feelings about safety, freedom, fairness and control, often shaped by how each person grew up. If the same money fight keeps coming back, our guide to [relationship problems that keep coming back](/blog/relationship-problems-that-keep-coming-back/) can help. And with gifts and travel adding up at the end of the year, it's worth agreeing on a budget before [the holidays with your partner's family](/blog/holidays-with-your-partners-family/).
 
+### How do you split finances in a relationship?
+
+Common options are a 50/50 split, splitting by percentage of income, or pooling everything into joint accounts. Many couples combine them, with a joint account for shared costs and personal money for each. The best split is one that feels fair to both of you.
+
+### How do I bring up money with my partner without a fight?
+
+Pick a calm time, start with what you'd like to build together rather than what's going wrong, and talk about one topic at a time. A short, regular money check-in makes these talks feel normal instead of tense.
+
 ## A note on safety
 
 If your partner controls your access to money, takes your income, prevents you from working or builds up debt in your name, that's financial abuse. Please contact a local domestic abuse helpline or support service. Our guide on [signs of a toxic relationship](/blog/signs-of-a-toxic-relationship/) explains more about control.

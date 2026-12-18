@@ -184,6 +184,10 @@ Ask for a time rather than a talk right now: "Can we find twenty minutes this we
 
 It's a way to open a hard conversation by describing how you feel about a specific situation and asking for something positive, instead of starting with criticism. For example: "I'm stressed about the bills. Could we look at them together on Sunday?"
 
+### How can I communicate better with my partner without fighting?
+
+Start softly, talk about one thing at a time, and describe how you feel instead of what they always do. Pick a calm moment rather than the heat of the argument. Ending with one small, concrete request helps the conversation lead somewhere.
+
 ## A note on safety
 
 These habits are for ordinary conflict between two people who both feel safe. If your conversations regularly become frightening, cruel or controlling, that's a different situation. Please reach out to a professional or a support service in your country.

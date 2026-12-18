@@ -154,6 +154,10 @@ It rarely helps. It tends to feed the worry and can damage trust from your side.
 
 When it is used to control: checking, restricting who your partner sees, demanding passwords, threats or punishment. That is a safety issue, not a sign of love.
 
+### How do I deal with a jealous partner?
+
+Stay calm and open, reassure them once in a clear way, and don't hide things that would make the jealousy worse. At the same time, you don't have to accept checking, restrictions or anger. Healthy jealousy can be talked about. Controlling jealousy needs firm boundaries.
+
 ## A note on safety
 
 Jealousy is one of the most common justifications for controlling and abusive behavior. If a partner monitors your phone, isolates you from friends, threatens you or makes you afraid, please contact a local domestic abuse helpline or support service. Our guides on [signs of a toxic relationship](/blog/signs-of-a-toxic-relationship/) and [gaslighting](/blog/gaslighting-in-a-relationship/) may help you see the pattern clearly.

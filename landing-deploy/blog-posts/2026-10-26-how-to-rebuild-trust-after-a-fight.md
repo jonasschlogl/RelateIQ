@@ -133,6 +133,14 @@ Start with your part: "I'm sorry I said that. It wasn't fair." Then ask how it f
 
 Often, yes. A fight that ends in genuine repair can show both of you that the relationship can handle conflict, which builds a deeper kind of trust.
 
+### How do you reconnect after a bad fight?
+
+Start with a small repair, like a short apology or a hug, before trying to solve the issue. Then, once you're both calm, talk about what happened from the outside, as if describing it to a friend. Doing something ordinary together afterwards helps too.
+
+### How long does it take to get over a big fight?
+
+For most couples, the tension eases within a day or two after a repair. If the distance lasts much longer, or the same fight keeps returning, there's likely an unresolved need underneath that's worth talking about.
+
 ## A note on safety
 
 Arguments happen in every relationship. Threats, intimidation, breaking things or physical harm do not. If you're afraid of your partner, please contact a local domestic abuse helpline or support service.

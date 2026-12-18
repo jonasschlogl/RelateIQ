@@ -139,6 +139,14 @@ Often, yes, especially after a chaotic relationship. Calm can feel unfamiliar at
 
 Yes. What matters is the overall pattern, and whether problems can be talked about and changed.
 
+### What are green flags in a man?
+
+Consistency, respect for your boundaries, the ability to apologize and real interest in your life are some of the clearest. A green flag is less about grand gestures and more about how someone behaves on ordinary days and in disagreements.
+
+### What are green flags in a woman?
+
+The same signs apply to anyone: she keeps her word, respects your time with others, can talk about problems calmly and is happy about your good news. Green flags are about behavior over time, not personality type.
+
 ## A note on safety
 
 If your partner controls you, threatens you or makes you afraid, green flags elsewhere don't cancel that out. Please contact a local domestic abuse helpline or support service.

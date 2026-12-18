@@ -176,9 +176,11 @@ If you're nervous about how to say it, rehearse it first in [Partner Practice](/
 ## Quick answers
 
 ### What should I say when meeting my boyfriend's parents for the first time?
+
 Start simple: "It's so nice to finally meet you, I've heard a lot about you." Then ask them one easy question about something your boyfriend has told you, like a trip or a hobby. Parents relax when they can see you're curious about them, not performing.
 
 ### Any tips for meeting her parents as a guy?
+
 Be on time, bring a small gift for the host, and offer to help clear the table. Ask your girlfriend beforehand which topics to avoid and what her parents care about. Most parents mainly want to see that you treat their daughter well, so let that show in small ways.
 
 ### What should I talk about when meeting my boyfriend's or girlfriend's parents?

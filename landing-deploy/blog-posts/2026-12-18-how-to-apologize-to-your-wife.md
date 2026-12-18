@@ -89,16 +89,28 @@ An apology is for mistakes, not for keeping the peace at any cost. If you feel a
 ## Quick answers
 
 ### How do I apologize to my wife when she's really mad?
+
 Wait until the heat drops a little, then keep it short and specific. Name what you did and how it affected her, without explaining yourself. If she's too angry to talk, say: "I want to apologize properly. Can we talk later tonight?" and then follow through.
 
 ### How do I apologize to my wife by text?
+
 For small things, a text is fine. For anything that really hurt her, use text only to open the door: "I owe you a real apology. Can we talk tonight?" Our guide on [what to text after a fight](/blog/what-to-text-after-a-fight/) has more examples.
 
 ### What if she doesn't accept my apology?
+
 Don't push. Tell her you understand it may take time, and then let your actions do the work. If weeks pass and nothing shifts, ask her directly what she still needs. Sometimes there's an older hurt underneath that needs its own apology.
 
 ### Should I buy her something to say sorry?
+
 A gift can be a nice touch after a real apology, but it can't replace one. Without the words and the change, flowers can feel like you're trying to skip the hard part.
+
+### What do you say to your wife after a fight?
+
+Start with your part, not hers: "I'm sorry for how I spoke to you. That wasn't fair." Then suggest talking about the actual issue once you're both calmer.
+
+### How do I make it up to my wife after hurting her?
+
+A real apology first, then follow through on the change you promised. Small, consistent actions over the next weeks mean more to her than one big gesture.
 
 ## Sources
 

@@ -137,6 +137,7 @@ If you'd rather not do this alone, you can sit down with your partner in [Togeth
 ## Quick answers
 
 ### How do married couples split the holidays?
+
 The most common ways are alternating years, splitting the days (Christmas Eve with one family, Christmas Day with the other), or hosting both families yourselves. Married couples often add one holiday a year that's just for the two of them. Pick together and review it after the season.
 
 ### Do we have to spend every holiday with the same family?
@@ -154,6 +155,10 @@ Talk about it calmly before the next visit, with specific examples. Ask for some
 ### Is it okay to skip a family holiday?
 
 Yes, sometimes. Taking a year off, or limiting the visit, can be a healthy choice, especially if visits are consistently harmful. Agree on it together.
+
+### How do you survive Christmas with your partner's family?
+
+Agree on a plan together beforehand: how long you'll stay, when you'll take breaks and a signal for when one of you needs help. Having a short walk or errand as an escape valve makes long days much easier.
 
 ## A note on safety
 

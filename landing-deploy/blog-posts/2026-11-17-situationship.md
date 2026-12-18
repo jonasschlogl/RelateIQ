@@ -151,6 +151,14 @@ There's no rule, but if months pass without clarity and you want more, it's wort
 
 Keep it calm and short, say what you want rather than demanding what they should feel, and give them room to answer. If honesty scares someone off, that's useful information.
 
+### How do you end a situationship?
+
+Be short and honest, ideally in person or a call: "I've realized I want a real relationship, and I don't think that's what this is. I'm going to step back." You don't need a long explanation, and you don't need their agreement.
+
+### Why do situationships hurt so much?
+
+There's real closeness without the security of commitment, so you invest emotionally while never knowing where you stand. When it ends, the loss is real, but it can feel like you're not allowed to grieve it.
+
 ## Sources
 
 - Langlais, M. R., Podberesky, A., Toohey, L., et al. (2024). Defining and describing situationships: An exploratory investigation. *Sexuality & Culture*. Summary in [Psychology Today](https://psychologytoday.com/za/blog/experimentations/202403/are-you-in-a-situationship)

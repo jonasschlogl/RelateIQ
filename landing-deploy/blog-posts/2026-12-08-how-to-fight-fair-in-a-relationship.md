@@ -91,13 +91,28 @@ These rules assume both people feel safe. If arguments involve threats, intimida
 ## Quick answers
 
 ### Is it normal for couples to fight a lot?
+
 Some couples argue often and stay happy, others rarely argue and stay happy. What matters more is how you fight and whether you repair afterwards. Fights that regularly turn contemptuous or frightening are a different matter.
 
 ### What does fighting fair mean?
+
 It means disagreeing without attacking the other person: raising the issue gently, sticking to one topic, listening, taking breaks when needed, and trying to find a solution together instead of trying to win.
 
 ### Should you go to bed angry?
+
 Sometimes that's the right call. A short break, or even a night's sleep, can be better than a tired 2am argument. The key is to agree that you'll come back to it, and then actually do.
+
+### What are the rules for fighting fair?
+
+Stick to one topic, talk about how you feel instead of attacking their character, don't bring up old fights, take breaks when it gets too heated and come back to finish the conversation.
+
+### How do you stop fighting dirty in a relationship?
+
+Notice your usual moves, like sarcasm, insults or the silent treatment, and agree on a stop signal for when one of you slips. Apologizing for the way you fought, not just the topic, helps break the habit.
+
+### How do you calm down during an argument?
+
+Take a 20 minute break to let your body settle, do something calming like a walk, and avoid replaying the argument in your head. Agree on a time to come back to it.
 
 ## Sources
 

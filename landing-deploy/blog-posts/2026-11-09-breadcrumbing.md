@@ -141,6 +141,14 @@ Usually, yes. It often means the person is not ready or not willing to commit, b
 
 Ask once for what you want, for example a real plan this week. If their actions do not change, stop replying to the crumbs, mute or archive the chat, and put your energy into people who show up consistently.
 
+### Why do people breadcrumb?
+
+Common reasons include enjoying the attention without wanting commitment, keeping options open, or avoiding the discomfort of saying no directly. It's usually more about their own needs than about your worth.
+
+### How do I respond to a breadcrumber?
+
+Ask for clarity once and calmly, for example "I like talking to you. Are you interested in actually meeting up?" If the answer stays vague, it's fine to stop replying or to say you're looking for something more consistent.
+
 ## A note on safety
 
 If someone uses on-and-off attention together with threats, pressure for sexual content, or attempts to control you, that's no longer just breadcrumbing. Please talk to someone you trust or contact a local support service.

@@ -86,13 +86,28 @@ That isn't a wound you need to heal for him. It's control, and it tends to get w
 ## Quick answers
 
 ### Can someone with trust issues from a past relationship change?
+
 Yes, often. Research on attachment suggests that people can become more secure over time in a relationship where they feel understood and cared for, especially if they also work on their own fears. It usually takes months, not weeks, and it goes faster when he's actively working on it, not only waiting for you to make him feel safe.
 
 ### Should I show him my phone to prove I'm not cheating?
+
 Once, in a calm conversation, it may feel like a kind gesture. As a habit, it tends to backfire. The relief lasts a short time, and then the fear needs another check. It's better to talk about what's really scaring him.
 
 ### How long should I wait for his trust issues to get better?
+
 There's no fixed timeline. A better question is direction: is he working on it, and are things slowly getting better? If months go by and the checking and accusations are the same or worse, that's worth taking seriously, for your sake.
+
+### How do I help my boyfriend with trust issues?
+
+Be consistent and open, keep small promises and don't punish him for his worries. At the same time, he needs to work on his side of it too. You can't earn trust that his past keeps taking away.
+
+### How do you date someone who was cheated on?
+
+Be patient, transparent and reliable, and talk openly about what helps him feel safe. Agree on boundaries that feel fair to both of you, so his fear doesn't end up controlling your life.
+
+### Is it my fault he doesn't trust me?
+
+If you haven't given him reasons, no. His trust issues come from his past. You can be understanding, but you're not responsible for fixing hurt someone else caused.
 
 ## Sources
 

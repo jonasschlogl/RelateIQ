@@ -169,6 +169,14 @@ Listen first anyway. Ask what the comment touched for them. Often there's a reas
 
 Notice the urge to explain and give yourself one job instead: make them feel understood. Breathing slowly, sitting down and repeating back what you heard all help. Defensiveness usually fades once you stop treating the conversation as a verdict on you. (If you're usually on the other side of this conversation, see [how to bring something up with a partner who gets defensive](/blog/my-boyfriend-gets-defensive/).)
 
+### How do you fix hurting someone you love?
+
+Listen first, say back what they felt, then apologize for the impact. After that, show change over time. Repair is less about the perfect words and more about them feeling understood and seeing you act differently.
+
+### What do you say to someone you hurt deeply?
+
+Acknowledge what you did and how much it hurt, without excuses, and tell them you'll give them the time and space they need. For example: "I know I hurt you badly. I'm not going to rush you. I'm here when you want to talk."
+
 ## A note on safety
 
 This guide is for ordinary hurts in a relationship where both people feel safe. If you're being blamed for everything, told you're "hurting" your partner whenever you have a need of your own, or you feel afraid, that's a different situation. Please talk to someone you trust or contact a local domestic abuse helpline or support service. Our guide to [signs of a toxic relationship](/blog/signs-of-a-toxic-relationship/) may help.

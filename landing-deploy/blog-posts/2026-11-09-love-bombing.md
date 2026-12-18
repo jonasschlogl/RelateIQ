@@ -129,6 +129,14 @@ Research links it to narcissistic traits, but not everyone who love bombs is a n
 
 Often affection becomes conditional: warmth when you comply, coldness or criticism when you don't. That shift is the clearest warning sign.
 
+### What does love bombing look like over text?
+
+Constant messages from morning to night, intense compliments very early, talk of a shared future within days, and hurt or anger when you don't reply quickly. The pace feels exciting but leaves little room for you to set your own rhythm.
+
+### How do I tell if it's love or love bombing?
+
+Watch what happens when you say no or slow things down. Someone who genuinely likes you can be disappointed and still respect it. In love bombing, the warmth starts to depend on doing what they want.
+
 ## A note on safety
 
 If a partner checks your phone, cuts you off from friends, controls money, threatens you or makes you afraid, this may be coercive control, which is a form of domestic abuse. It's not your fault. Please contact a local domestic abuse helpline or support service. If your phone may be monitored, use a friend's phone or a safe computer.

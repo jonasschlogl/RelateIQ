@@ -98,13 +98,28 @@ If the words don't come easily, practice them first in [Partner Practice](/partn
 ## Quick answers
 
 ### Should I keep asking until she tells me?
+
 No. Asking once or twice, clearly and kindly, is enough. Pushing harder usually makes people close up more. Say that you want to hear it, then give her time and come back to it later.
 
 ### Is "I'm fine" passive-aggressive?
+
 Sometimes, but much less often than people think. It's usually a sign that someone isn't ready to talk or doesn't feel it will help. Treating it as an attack makes it more likely to become one.
 
 ### What if she gets upset that I didn't notice on my own?
+
 Take that seriously without beating yourself up. You can say: "You're right, I missed it, and I'm sorry. I'm not great at reading it, so it really helps when you tell me." Wanting to be noticed and asking for help noticing can both be true.
+
+### What does it mean when a girl says she's fine?
+
+Sometimes exactly that. Other times it means she's upset but not ready to talk, or wants you to notice without having to explain. Her tone and what she does next usually tell you more than the word.
+
+### How do I get my girlfriend to tell me what's wrong?
+
+Ask once, gently, and leave the door open: "Okay. If something's on your mind later, I want to hear it." Pushing hard often makes people close up more.
+
+### What do I text when she says she's fine?
+
+Something calm that doesn't push: "Okay. I'm here if you want to talk later." It shows you noticed without demanding an answer right away.
 
 ## Sources
 
