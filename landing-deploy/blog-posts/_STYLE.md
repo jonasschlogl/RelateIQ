@@ -104,3 +104,7 @@ Where a site quiz fits the topic, add one "**Quick quiz:**" line at the end of t
 - Every made-up example box ends with a line saying names and details are invented.
 - "Quick answers" only when the questions add something the article body doesn't already answer.
 - Vary how sample lines are introduced (not always "Try:").
+
+## Quick check block (added 18 Dec 2026)
+Posts that answer "is it X or Y?" get one `:::check` near the top (before the 2nd H2). 5 to 6 yes/no statements, each ending with `| yes` or `| no` = the answer that counts toward the score. Then 3 result lines `0-1 | Title | text`, `2-3 | ...`, `4-6 | ...` (use `N+` for open-ended). Results are guidance, never a diagnosis; the highest band points to a calm talk or a related guide, not to "leave". Example in my-boyfriend-takes-hours-to-text-back.
+

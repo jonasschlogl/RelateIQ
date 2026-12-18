@@ -24,6 +24,17 @@ source: [Pew Research Center](https://www.pewresearch.org/internet/2020/05/08/da
 
 So about half of people in relationships deal with this. That makes it normal, but not trivial. Small, repeated moments of being half-listened-to add up.
 
+:::check Is his phone use a habit, or a sign?
+He's on his phone a lot with everyone, not just with you. | no
+He puts it down when you ask. | no
+He hides the screen or keeps the phone on him at all times. | yes
+He gets defensive when you mention it. | yes
+It started recently, along with other changes in how he acts. | yes
+0-1 | Most likely a habit | Annoying, but probably not about you. Ask for one phone-free moment, like dinner, and see how he responds.
+2-3 | Worth talking about | Something more than habit may be going on. Bring it up calmly and focus on how it feels to you, not on what he's doing on the phone.
+4-5 | Look at the bigger picture | Several signs point to something he may not want to share. That's worth an honest conversation about trust, not just screen time.
+:::
+
 ## Why it hurts more than it looks
 
 On paper, nothing happened. He was right there. He didn't say anything unkind. So why does it feel like rejection?

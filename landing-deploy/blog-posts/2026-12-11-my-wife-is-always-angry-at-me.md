@@ -23,6 +23,18 @@ That's a useful way to look at your situation. Her anger may not be a personalit
 
 My take: I think this is the most useful way to see it. "Why is she so angry?" is a hard question. "What does she want to be different?" is one you can actually answer.
 
+:::check Is her anger about you, or about overload?
+She does most of the planning and remembering at home. | yes
+Her anger often starts with small, everyday things. | yes
+She's been sleeping badly or is under pressure at work. | yes
+When you help, she says she still has to tell you what to do. | yes
+Her anger is mostly about one specific thing you did. | no
+She's calmer on holidays or when the load is clearly shared. | yes
+0-1 | Probably about specific moments | Her anger seems tied to particular things between you. Ask about the one that matters most to her, and listen without defending yourself.
+2-3 | Probably a mix of both | Some of it is about you, some about how much she's carrying. Ask: "What's weighing on you most right now?"
+4-6 | Overload is likely a big part | Much of her anger may come from carrying too much alone. Our guide on [the mental load](/blog/mental-load-in-a-relationship/) shows how to share the planning, not just the tasks.
+:::
+
 ## Why going quiet makes it worse
 
 Many men handle a partner's anger by going silent: staying calm, saying little, waiting it out. It feels mature. From her side, it often feels like being ignored.

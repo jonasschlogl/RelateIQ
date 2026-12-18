@@ -346,3 +346,30 @@ body.hx.spg .ad-card .tc-b.pt small { color: #8a5a2b !important; }
 /* closing call to action: two actions like the feature pages */
 body.spg .article-cta .cta-row { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 20px; }
 body.spg .article-cta .cta-more { color: #3b2218 !important; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+
+/* Quick check (:::check) */
+.article-body .chk { margin: 10px 0 34px; padding: 26px 26px 22px; border-radius: 30px; background: #fff3e2; color: #3b2218; }
+.article-body .chk-k { display: inline-block; background: #3b2218; color: #fff3e2; font-size: 11.5px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; padding: 6px 12px; border-radius: 99px; }
+.article-body .chk .chk-h { margin: 12px 0 14px !important; font-family: Fraunces, Georgia, serif; font-size: 25px !important; line-height: 1.15 !important; color: #3b2218 !important; font-weight: 500; }
+.article-body .chk ol { list-style: none; counter-reset: chk; margin: 0 !important; padding: 0 !important; display: grid; gap: 8px; }
+.article-body .chk li { counter-increment: chk; display: flex; align-items: center; gap: 14px; justify-content: space-between; background: #fff; border-radius: 18px; padding: 12px 14px 12px 16px; margin: 0 !important; }
+.article-body .chk li::before { content: none !important; }
+.article-body .chk .chk-q { font-size: 15.5px; line-height: 1.4; }
+.article-body .chk .chk-q::before { content: counter(chk) ". "; font-weight: 800; color: #b0476a; }
+.article-body .chk-a { display: flex; gap: 6px; flex-shrink: 0; }
+.article-body .chk-a button { font: 700 14px/1 "DM Sans", sans-serif; padding: 9px 16px; border-radius: 99px; border: 1.5px solid #3b2218; background: transparent; color: #3b2218; cursor: pointer; }
+.article-body .chk-a button[aria-pressed="true"] { background: #3b2218; color: #fff3e2; }
+.article-body .chk .chk-wait { margin: 14px 0 0 !important; font-size: 14px !important; color: rgba(59,34,24,.7) !important; }
+.article-body .chk-r { margin-top: 16px; padding: 18px 20px; border-radius: 22px; background: #f58fab; }
+.article-body .chk-r p { margin: 0 !important; color: #3b2218 !important; font-size: 15.5px !important; line-height: 1.5 !important; }
+.article-body .chk-r .chk-rh { font-family: Fraunces, Georgia, serif; font-size: 21px !important; margin-bottom: 6px !important; }
+.article-body .chk-reset { margin-top: 12px; background: none; border: 0; padding: 0; font: 700 14px "DM Sans", sans-serif; color: #3b2218; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+@media (max-width: 640px) { .article-body .chk { padding: 20px 16px; border-radius: 24px; } .article-body .chk li { flex-direction: column; align-items: flex-start; gap: 10px; } }
+
+/* Ask AI row */
+.ask-ai { margin: 18px 0 0; padding: 18px 22px; border-radius: 24px; background: #fff3e2; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.ask-ai p { margin: 0 !important; font-weight: 700; color: #3b2218; font-size: 15px; }
+.ask-ai .ai-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.ask-ai .ai-btn { display: inline-flex; padding: 9px 16px; border-radius: 99px; background: #fff; color: #3b2218 !important; font-weight: 700; font-size: 14px; text-decoration: none !important; border: 1.5px solid rgba(59,34,24,.15); }
+.ask-ai .ai-btn:hover { border-color: #3b2218; }
+.article-body .chk-r a { color: #3b2218 !important; text-decoration-color: #3b2218 !important; font-weight: 700; }

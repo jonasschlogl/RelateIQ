@@ -72,3 +72,38 @@
     try { if (window.umami) window.umami.track(b.classList.contains('sb-btn') ? (b.classList.contains('sb-ig') ? 'share-instagram' : 'share-copy-link') : 'blog-say-copy'); } catch (_) {}
   });
 })();
+
+/* Quick check blocks in blog posts: yes/no questions, result by score */
+(function () {
+  document.querySelectorAll(".chk").forEach(function (box) {
+    var items = Array.prototype.slice.call(box.querySelectorAll("li"));
+    var wait = box.querySelector(".chk-wait"), reset = box.querySelector(".chk-reset");
+    var results = Array.prototype.slice.call(box.querySelectorAll(".chk-r"));
+    function update() {
+      var answered = 0, score = 0;
+      items.forEach(function (li) {
+        var on = li.querySelector('button[aria-pressed="true"]');
+        if (on) { answered++; if (on.getAttribute("data-v") === li.getAttribute("data-flag")) score++; }
+      });
+      var done = answered === items.length;
+      results.forEach(function (r) {
+        r.hidden = !(done && score >= +r.getAttribute("data-min") && score <= +r.getAttribute("data-max"));
+      });
+      wait.hidden = done; reset.hidden = answered === 0;
+      if (done) { box.classList.add("chk-done"); try { window.umami && umami.track("blog-check-done", { score: score }); } catch (e) {} }
+      else box.classList.remove("chk-done");
+    }
+    items.forEach(function (li) {
+      li.querySelectorAll("button").forEach(function (b) {
+        b.addEventListener("click", function () {
+          li.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+          update();
+        });
+      });
+    });
+    reset.addEventListener("click", function () {
+      box.querySelectorAll("li button").forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+      update();
+    });
+  });
+})();

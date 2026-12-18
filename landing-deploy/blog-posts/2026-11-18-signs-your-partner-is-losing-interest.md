@@ -39,6 +39,18 @@ source: [The Gottman Institute](https://www.gottman.com/blog/turn-toward-instead
 source: Roberts & David (2016), *Computers in Human Behavior*; 2025 meta-analysis cited in the sources below
 :::
 
+:::check Losing interest, or just a busy season?
+They still start conversations with you about their day. | no
+They've stopped making plans with you. | yes
+Affection has dropped, and they pull back when you reach for them. | yes
+There's an obvious stressor in their life right now, like work, family or health. | no
+When you bring up the distance, they shut the conversation down. | yes
+They talk about your future together less than they used to. | yes
+0-1 | Probably a busy season | The connection still seems to be there. Ask what's weighing on them and what would help, then give it a few weeks.
+2-3 | Something has shifted | It's not a verdict, but it's worth naming. Try: "I miss how close we were. Can we talk about how things are between us?"
+4-6 | Time for an honest talk | Several signs point the same way. You deserve a clear answer, so ask directly where they are, and listen to what they do, not only what they say.
+:::
+
 ## The signals, decoded
 
 ### Shorter, slower texts

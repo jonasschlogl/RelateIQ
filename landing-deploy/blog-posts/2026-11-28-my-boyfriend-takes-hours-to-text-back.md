@@ -29,6 +29,18 @@ Before you decide what his slow replies mean, answer these honestly:
 
 My take: I'd judge a relationship by the in-person moments, not the response times. A boyfriend who's lovely at dinner and terrible at texting is a very different situation from one who's distant in both.
 
+:::check Red flag or just his texting style?
+He's been a slow texter since you first met. | no
+He makes plans and shows up when he says he will. | no
+When you're together, he's warm and present. | no
+His replies got slower around the same time he got more distant in person. | yes
+He replies quickly to other people, just not to you. | yes
+When you mentioned it, he got defensive or brushed it off. | yes
+0-1 | Most likely his texting style | The slow replies don't match a bigger change. Tell him what would help you, like a quick "busy, talk later", and judge him by how he shows up in person.
+2-3 | Worth a calm conversation | Some signs point to more than habit. Ask without accusing: "I've noticed we text less lately and it's on my mind. Is everything okay with us?"
+4-6 | Look at the bigger picture | Several signs point to distance, not just texting. That's worth a direct talk about where you two stand. Our guide to [signs your partner is losing interest](/blog/signs-your-partner-is-losing-interest/) can help you sort it out.
+:::
+
 ## What research actually says about texting and relationships
 
 Here's the finding that surprises most people. In a 2021 study of 647 young adults in relationships, Susan Holtzman and colleagues found that more frequent texting was linked to higher relationship satisfaction for couples in long-distance relationships. For couples who lived close to each other, it wasn't. Neither was how responsive their partner was over text.
