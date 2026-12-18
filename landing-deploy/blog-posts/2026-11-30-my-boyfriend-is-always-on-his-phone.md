@@ -25,6 +25,7 @@ source: [Pew Research Center](https://www.pewresearch.org/internet/2020/05/08/da
 So about half of people in relationships deal with this. That makes it normal, but not trivial. Small, repeated moments of being half-listened-to add up.
 
 :::check Is his phone use a habit, or a sign?
+kicker: Habit or sign?
 He's on his phone a lot with everyone, not just with you. | no
 He puts it down when you ask. | no
 He hides the screen or keeps the phone on him at all times. | yes

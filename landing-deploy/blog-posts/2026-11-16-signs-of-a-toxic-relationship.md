@@ -16,6 +16,7 @@ So instead of one long list of red flags, this guide sorts the signs of a toxic 
 **Quick quiz:** Not sure where your relationship falls? The free 2-minute [toxic relationship quiz](/quiz/toxic-relationship/) shows whether it looks healthy, like a rough patch, an unhealthy pattern or signs of control.
 
 :::check A rough patch, or something toxic?
+kicker: Check the pattern
 You feel more anxious than happy around your partner most weeks. | yes
 You both still apologize and make up after fights. | no
 Your partner mocks or belittles you, in private or in public. | yes

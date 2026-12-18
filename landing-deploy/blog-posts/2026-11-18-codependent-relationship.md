@@ -31,6 +31,7 @@ Same act, different engine. That is why lists of "signs" often feel confusing. T
 | After helping | Usually you feel good | Often you feel drained, then guilty for resenting it |
 
 :::check Caring, or codependent?
+kicker: Self-check
 You feel responsible for your partner's moods. | yes
 You can say no to them without feeling guilty for days. | no
 You've given up hobbies or friends to keep them happy. | yes

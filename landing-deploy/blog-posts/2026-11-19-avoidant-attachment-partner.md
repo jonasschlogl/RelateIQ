@@ -34,6 +34,7 @@ My take: the most helpful shift for me was seeing avoidance as protection, not r
 **Quick quiz:** Curious about your own side of the pattern? The free 2-minute [attachment style quiz](/quiz/attachment-style/) shows whether you lean secure, anxious, avoidant or fearful-avoidant.
 
 :::check Avoidant, or just not that into you?
+kicker: Quick check
 They pull back after close moments, then come back. | no
 They avoid commitment talk with everyone, not just you. | no
 They make little effort to see you at all. | yes

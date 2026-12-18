@@ -26,6 +26,7 @@ It's rarely a game. People reach for "fine" for ordinary reasons:
 That last point matters. Before you search your memory for what you did wrong, leave room for the possibility that you didn't do anything.
 
 :::check Is she really fine?
+kicker: Read the signs
 Her tone or face doesn't match the word "fine". | yes
 She's chatty and relaxed a few minutes later. | no
 Something happened today that could have upset her. | yes

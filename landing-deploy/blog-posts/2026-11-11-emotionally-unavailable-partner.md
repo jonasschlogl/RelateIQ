@@ -32,6 +32,7 @@ source: Frye-Cox & Hesse, study of 155 married couples (see sources below)
 **Quick quiz:** Want to see where you both might sit? The 2-minute [attachment style quiz](/quiz/attachment-style/) is a good starting point.
 
 :::check Emotionally unavailable, or just slow to open up?
+kicker: Quick check
 They change the subject when feelings come up. | yes
 They open up a little more over time. | no
 They show care through actions, even if not words. | no

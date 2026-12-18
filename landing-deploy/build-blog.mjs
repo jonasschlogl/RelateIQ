@@ -257,11 +257,12 @@ function richBlock(kind, arg, body) {
   if (kind === "check") {
     // :::check Title / "question | yes|no" (the answer that counts) / "0-1 | Result title | text" / :::
     const RES = /^\d+\s*(-\s*\d+|\+)$/;
-    const qs = rows.filter((r) => !RES.test(r[0]));
+    const kick = rows.find((r) => /^kicker:/i.test(r[0]));
+    const qs = rows.filter((r) => !RES.test(r[0]) && !/^kicker:/i.test(r[0]));
     const rs = rows.filter((r) => RES.test(r[0]));
     const items = qs.map((r, n) => `<li data-flag="${/^n/i.test(r[1] || "yes") ? "no" : "yes"}"><span class="chk-q">${inline(r[0])}</span><span class="chk-a"><button type="button" data-v="yes" aria-pressed="false">Yes</button><button type="button" data-v="no" aria-pressed="false">No</button></span></li>`).join("");
     const results = rs.map((r) => { const m = r[0].match(/^(\d+)\s*(?:-\s*(\d+)|\+)$/); return `<div class="chk-r" data-min="${m[1]}" data-max="${m[2] || 99}" hidden><p class="chk-rh">${inline(r[1] || "")}</p><p>${inline(r.slice(2).join(" | "))}</p></div>`; }).join("");
-    return `<aside class="chk" data-umami-event="blog-check"><span class="chk-k">Quick check</span><p class="chk-h">${inline(arg)}</p><ol>${items}</ol><p class="chk-wait">Answer every question to see your result.</p>${results}<button type="button" class="chk-reset" hidden>Start over</button></aside>`;
+    return `<aside class="chk" data-umami-event="blog-check"><span class="chk-k">${kick ? esc(kick[0].replace(/^kicker:\s*/i, "")) : "Quick check"}</span><p class="chk-h">${inline(arg)}</p><ol>${items}</ol><p class="chk-wait">Answer every question to see your result.</p>${results}<button type="button" class="chk-reset" hidden>Start over</button></aside>`;
   }
   if (kind === "tool") {
     const k = TOOL[arg] ? arg : "coach";

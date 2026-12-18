@@ -24,6 +24,7 @@ That's a useful way to look at your situation. Her anger may not be a personalit
 My take: I think this is the most useful way to see it. "Why is she so angry?" is a hard question. "What does she want to be different?" is one you can actually answer.
 
 :::check Is her anger about you, or about overload?
+kicker: Look underneath
 She does most of the planning and remembering at home. | yes
 Her anger often starts with small, everyday things. | yes
 She's been sleeping badly or is under pressure at work. | yes

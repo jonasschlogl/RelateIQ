@@ -34,6 +34,7 @@ source: [Pew Research Center](https://www.pewresearch.org/internet/2020/05/08/da
 **Quick quiz:** Trust issues are often tied to attachment. The 2-minute [attachment style quiz](/quiz/attachment-style/) can show you your own pattern.
 
 :::check Are your trust issues from the past, or about now?
+kicker: Then or now?
 You've felt the same distrust in earlier relationships. | no
 Your partner has broken a promise or lied recently. | yes
 The distrust gets stronger when you're stressed, whatever they do. | no

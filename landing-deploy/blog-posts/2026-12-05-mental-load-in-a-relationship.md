@@ -27,6 +27,7 @@ Her finding was more specific than "women do more". Women did more of this cogni
 That detail explains a lot of arguments. The partner who joins at the deciding stage often feels like an equal, because they were there for the part that felt important. The partner who anticipates and monitors carried the job for days before that moment and keeps carrying it after. Both are describing the same household honestly. They're just looking at different parts of it.
 
 :::check How unequal is your mental load?
+kicker: Measure the load
 You keep track of birthdays, appointments and what's in the fridge. | yes
 Your partner does tasks when asked, but rarely without asking. | yes
 You plan most of the weekends and holidays. | yes

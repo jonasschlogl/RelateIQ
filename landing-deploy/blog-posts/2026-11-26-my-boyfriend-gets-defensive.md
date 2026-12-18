@@ -26,6 +26,7 @@ The pattern behind all three: one specific thing, no verdict about who he is, an
 My take: most people try to win the argument about whether they're allowed to be upset. I'd skip that fight completely. You don't need him to agree you're right before he can hear you.
 
 :::check A defensive habit, or something bigger?
+kicker: Habit or bigger?
 He gets defensive mainly when he's tired or stressed. | no
 He comes back later and says you had a point. | no
 Any feedback, even small, turns into an argument. | yes

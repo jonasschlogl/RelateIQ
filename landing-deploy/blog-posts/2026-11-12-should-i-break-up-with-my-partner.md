@@ -27,6 +27,7 @@ My take: feeling torn doesn't mean you're bad at deciding. It usually means ther
 **Quick quiz:** Before a big decision, it can help to see what's missing. The free 2-minute [relationship check-up quiz](/quiz/relationship-needs/) shows whether you most need more time together, better talks, more fun or more teamwork.
 
 :::check A bad season, or the wrong relationship?
+kicker: Take a breath first
 The problems started around a big life change. | no
 You still respect each other, even in arguments. | no
 You want fundamentally different things, like children or where to live. | yes

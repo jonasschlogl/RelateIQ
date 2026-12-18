@@ -108,3 +108,6 @@ Where a site quiz fits the topic, add one "**Quick quiz:**" line at the end of t
 ## Quick check block (added 18 Dec 2026)
 Posts that answer "is it X or Y?" get one `:::check` near the top (before the 2nd H2). 5 to 6 yes/no statements, each ending with `| yes` or `| no` = the answer that counts toward the score. Then 3 result lines `0-1 | Title | text`, `2-3 | ...`, `4-6 | ...` (use `N+` for open-ended). Results are guidance, never a diagnosis; the highest band points to a calm talk or a related guide, not to "leave". Example in my-boyfriend-takes-hours-to-text-back.
 
+## Every post its own shape (Jonas, 18 Dec 2026)
+No fixed skeleton. Before writing, decide what this topic needs and leave out what it doesn't: a "what to text" post can be mostly messages, a stage-by-stage topic can follow the stages, a short question gets a short answer. Not every post needs a quick check, a stats block, a related-reading box or 9 H2s. Vary openings, headings and titles (not always "Keyword: subtitle, and what actually helps"). Infographics: pick the layout that fits the content (quote card, spectrum, steps, checklist, flow, timeline, bars, traffic light, comparison), never the same one for consecutive posts. Quick check labels vary (`kicker:` line). Avoid repeated stock phrases such as "It isn't X. It's Y." and use "My take" at most once.
+

@@ -40,6 +40,7 @@ source: Roberts & David (2016), *Computers in Human Behavior*; 2025 meta-analysi
 :::
 
 :::check Losing interest, or just a busy season?
+kicker: Be honest with yourself
 They still start conversations with you about their day. | no
 They've stopped making plans with you. | yes
 Affection has dropped, and they pull back when you reach for them. | yes

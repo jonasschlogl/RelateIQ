@@ -40,6 +40,7 @@ source: The Gottman Institute; Pew Research Center (see sources below)
 :::
 
 :::check A rough patch, or a stuck pattern?
+kicker: Where are you?
 You've argued about the same topic at least three times in the last few months. | yes
 After a fight, you usually make up and feel close again. | no
 The argument tends to follow the same script, with the same words. | yes

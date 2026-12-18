@@ -36,6 +36,7 @@ source: Research by John Gottman and colleagues (see sources below)
 :::
 
 :::check How much repair does your relationship need?
+kicker: Take stock
 You still feel basic respect for each other, even when you argue. | no
 Both of you have said you want things to get better. | no
 You've stopped sharing small things about your day. | yes

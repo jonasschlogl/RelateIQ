@@ -25,6 +25,7 @@ When you replay a conversation or imagine every possible reason for a silence, i
 **Quick quiz:** Do you replay, decode or predict the worst? The free 2-minute [overthinking quiz](/quiz/overthinker/) shows which kind of overthinker you are and one calming thing to try.
 
 :::check Overthinking, or a real red flag?
+kicker: Reality check
 The worry started with something small, like a short text or a look. | no
 You can point to a clear change in how your partner treats you. | yes
 The same worry comes back even when things are going well. | no

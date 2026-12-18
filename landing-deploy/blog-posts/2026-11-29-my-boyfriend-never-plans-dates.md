@@ -24,6 +24,7 @@ Then really don't take over. No suggesting restaurants, no "just checking", no r
 My take: I think a lot of couples get stuck because the person who plans also quietly judges the plans. If his first attempt is a pizza and a walk, that's a win. Celebrate the effort, and the plans tend to get better.
 
 :::check Not a planner, or not invested?
+kicker: Quick check
 He says yes and shows up happily when you plan. | no
 He plans things for his friends or hobbies. | yes
 He's never planned a date, even when you asked. | yes

@@ -30,6 +30,7 @@ Before you decide what his slow replies mean, answer these honestly:
 My take: I'd judge a relationship by the in-person moments, not the response times. A boyfriend who's lovely at dinner and terrible at texting is a very different situation from one who's distant in both.
 
 :::check Red flag or just his texting style?
+kicker: 60-second check
 He's been a slow texter since you first met. | no
 He makes plans and shows up when he says he will. | no
 When you're together, he's warm and present. | no

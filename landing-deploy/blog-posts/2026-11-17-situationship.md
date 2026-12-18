@@ -31,6 +31,7 @@ source: [YouGov](https://yougov.com/en-us/articles/48492-half-of-18-to-34-aged-a
 :::
 
 :::check Situationship, or the start of a relationship?
+kicker: Where do you stand?
 You make plans more than a few days ahead. | no
 You've met each other's friends. | no
 "What are we?" gets dodged or joked away. | yes

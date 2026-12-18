@@ -30,6 +30,7 @@ My take: the most useful thing to remember is that anxiety feels exactly the sam
 :::
 
 :::check Relationship anxiety, or a real problem?
+kicker: Anxiety or alarm?
 You felt similar worries in past relationships. | no
 Your partner has done something specific that broke your trust. | yes
 The worry gets worse when you're tired or stressed. | no

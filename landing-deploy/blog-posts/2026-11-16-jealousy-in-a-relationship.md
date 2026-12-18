@@ -14,6 +14,7 @@ Mixing the two up is behind most of the myths below. Sorting them out is the fas
 > Jealousy in a relationship is normal in small doses, but rumination, phone checking and constant questioning make it worse. Reactive jealousy responds to a real event, while suspicious jealousy grows from fear without evidence. What helps is naming the fear, talking about specific needs and building security rather than surveillance.
 
 :::check Normal jealousy, or controlling jealousy?
+kicker: Where is the line?
 The jealousy comes and goes, and you can talk about it. | no
 One of you checks the other's phone or messages. | yes
 One of you has asked the other to stop seeing certain friends. | yes

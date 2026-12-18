@@ -28,6 +28,7 @@ My take: I don't think the length of the silence is what matters most. It's whet
 **Quick quiz:** Curious what you tend to do when an argument heats up? Try the 2-minute [fight style quiz](/quiz/fight-style/).
 
 :::check Needing space, or the silent treatment?
+kicker: Pause or punishment?
 They say when they need a break and when they'll be back. | no
 The silence lasts days, not hours. | yes
 They come back and talk about it afterwards. | no

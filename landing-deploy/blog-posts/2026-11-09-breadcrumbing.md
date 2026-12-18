@@ -22,6 +22,7 @@ source: Navarro and colleagues, 626 adults in Spain (see sources below)
 **Quick quiz:** Wondering why mixed signals hit you so hard? The 2-minute [attachment style quiz](/quiz/attachment-style/) can help explain it.
 
 :::check Breadcrumbing, or just busy?
+kicker: Gut check
 They reply, but rarely start a conversation themselves. | yes
 Plans with them are usually vague, like "we should hang out soon". | yes
 They show up more when you pull away. | yes

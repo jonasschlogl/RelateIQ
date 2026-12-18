@@ -14,6 +14,7 @@ So instead of another list, this guide walks through the stages people most ofte
 > Love bombing is intense flattery, gifts and constant contact early on, used to create fast attachment and later control. It often turns into criticism, pressure and hot-and-cold behavior once you're invested. The key difference from real enthusiasm is how they react when you set a boundary or say no.
 
 :::check Love bombing, or someone who's just very keen?
+kicker: Slow it down and check
 They said "I love you" or "you're the one" within the first few weeks. | yes
 They respect it when you say no to a plan. | no
 You feel guilty when you spend time with friends. | yes

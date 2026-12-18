@@ -23,6 +23,7 @@ source: [CDC National Intimate Partner and Sexual Violence Survey](https://cdc.g
 :::
 
 :::check Gaslighting, or just a different memory?
+kicker: Trust your notes
 You often end up apologizing after you raised a concern. | yes
 When you show proof, they still say it didn't happen. | yes
 Disagreements about what happened are rare and go both ways. | no
