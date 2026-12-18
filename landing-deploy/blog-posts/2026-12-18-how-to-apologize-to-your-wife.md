@@ -89,6 +89,7 @@ An apology is for mistakes, not for keeping the peace at any cost. If you feel a
 :::read Related guides
 /blog/what-to-say-when-you-hurt-your-partners-feelings/ | What to say when you hurt their feelings | The first five minutes
 /blog/my-boyfriend-never-apologizes/ | My boyfriend never apologizes | When sorry never comes
+/blog/how-to-apologize-to-your-husband/ | How to apologize to your husband | The same question, from her side
 :::
 
 ## Quick answers

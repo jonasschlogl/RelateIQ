@@ -71,7 +71,7 @@ If you're on the other side and your partner rarely says sorry, read [my boyfrie
 
 ## A simple 5-step structure for apologizing to your partner
 
-You don't need all six elements every time. Here is a short structure built on the most important ones, with the reason each step matters. If you're a husband trying to make it right with your wife, our guide on [how to apologize to your wife](/blog/how-to-apologize-to-your-wife/) covers what's different in a marriage.
+You don't need all six elements every time. Here is a short structure built on the most important ones, with the reason each step matters. If you're a husband trying to make it right with your wife, our guide on [how to apologize to your wife](/blog/how-to-apologize-to-your-wife/) covers what's different in a marriage. Apologizing to a husband who tends to shut down? See [how to apologize to your husband](/blog/how-to-apologize-to-your-husband/).
 
 **1. Name what you did, specifically.** "I'm sorry I was late" is fine. "I'm sorry I said you were overreacting in front of your friends" is better. Being specific shows you actually understand, and that you're not just apologizing to end the tension.
 
