@@ -784,7 +784,8 @@ function postPage(ctx, p0, all) {
   const avatar = fs.existsSync(path.join(LANDING, "img", "founder", "jonas-schlogl.webp"))
     ? `<img class="avatar" src="/img/founder/jonas-schlogl-128.webp" alt="${attr(AUTHOR)}" width="64" height="64" style="object-fit:cover" />`
     : `<img class="avatar" src="/logo-tile.svg" alt="" width="64" height="64" />`;
-  const ogPng = imgExt(p.key) === "jpg" && hasImgs(p.key) ? `${SITE}${imgFile(p.key, 1, "jpg")}` : hasImgs(p.key) && fs.existsSync(path.join(IMG_DIR, `${p.key}-1.png`)) ? `${SITE}${imgFile(p.key, 1, "png")}` : null;
+  const ogFile = path.join(IMG_DIR, `${p.key}-og.jpg`);
+  const ogPng = fs.existsSync(ogFile) && !ctx.prefix ? `${SITE}/img/blog/${p.key}-og.jpg?v=${IMG_V}` : imgExt(p.key) === "jpg" && hasImgs(p.key) ? `${SITE}${imgFile(p.key, 1, "jpg")}` : hasImgs(p.key) && fs.existsSync(path.join(IMG_DIR, `${p.key}-1.png`)) ? `${SITE}${imgFile(p.key, 1, "png")}` : null;
   return page(ctx, {
     title: p.seoTitle || `${p.title} | ${CONFIG.siteName}`,
     description: p.description,
