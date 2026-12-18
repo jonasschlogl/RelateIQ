@@ -33,6 +33,18 @@ My take: the most helpful shift for me was seeing avoidance as protection, not r
 
 **Quick quiz:** Curious about your own side of the pattern? The free 2-minute [attachment style quiz](/quiz/attachment-style/) shows whether you lean secure, anxious, avoidant or fearful-avoidant.
 
+:::check Avoidant, or just not that into you?
+They pull back after close moments, then come back. | no
+They avoid commitment talk with everyone, not just you. | no
+They make little effort to see you at all. | yes
+They come back after space and are warm again. | no
+They show interest in other people while keeping you at arm's length. | yes
+They ignore what you've said you need, even small things. | yes
+0-1 | Sounds avoidant, not uninterested | The pulling away follows closeness, which fits avoidant attachment. Small agreements, like a quick text when they need space, can help a lot.
+2-3 | Hard to tell | Some signs point to low interest. Ask clearly for one small thing and see if they follow through.
+4-6 | Probably not that into it | Low effort across the board is less about attachment and more about interest. You deserve someone who meets you halfway.
+:::
+
 ## 8 signs of an avoidant partner
 
 ### 1. They pull away after close moments

@@ -27,6 +27,18 @@ My take: I don't think the length of the silence is what matters most. It's whet
 
 **Quick quiz:** Curious what you tend to do when an argument heats up? Try the 2-minute [fight style quiz](/quiz/fight-style/).
 
+:::check Needing space, or the silent treatment?
+They say when they need a break and when they'll be back. | no
+The silence lasts days, not hours. | yes
+They come back and talk about it afterwards. | no
+The silence feels like a punishment for something you did. | yes
+You end up apologizing just to end it. | yes
+It happens mainly when they feel overwhelmed. | no
+0-1 | Sounds like needing space | They pull away to calm down, then come back. Agreeing on a simple "I need until nine" can make it easier for both of you.
+2-3 | Somewhere in between | Some silences feel like punishment. Say how it affects you, on a calm day.
+4-6 | Sounds like the silent treatment | Using silence to punish is a harmful pattern. It's fair to say clearly that you won't accept it, and to look at the bigger picture.
+:::
+
 ## 6 differences between needing space and the silent treatment
 
 ### 1. Space is announced. The silent treatment just happens.

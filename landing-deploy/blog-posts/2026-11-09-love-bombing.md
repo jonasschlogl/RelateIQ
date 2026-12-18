@@ -13,6 +13,18 @@ So instead of another list, this guide walks through the stages people most ofte
 > **The short answer:**
 > Love bombing is intense flattery, gifts and constant contact early on, used to create fast attachment and later control. It often turns into criticism, pressure and hot-and-cold behavior once you're invested. The key difference from real enthusiasm is how they react when you set a boundary or say no.
 
+:::check Love bombing, or someone who's just very keen?
+They said "I love you" or "you're the one" within the first few weeks. | yes
+They respect it when you say no to a plan. | no
+You feel guilty when you spend time with friends. | yes
+Gifts and attention make you feel like you owe them something. | yes
+They're interested in your life, not just in the two of you. | no
+Their warmth switches off when you disagree. | yes
+0-1 | Probably just keen | Lots of enthusiasm, but your boundaries are respected. Keep your normal life going and enjoy it.
+2-3 | Slow it down | A few signs are worth watching. Say a small, reasonable no and see how they handle it.
+4-6 | Several love bombing signs | Warmth that depends on doing what they want is a serious warning sign. Talk to someone you trust, and read the safety note below.
+:::
+
 ## Week 1: "I've never felt like this"
 
 You meet on an app, and by day three you're talking for hours every night. They remember everything you say, like the same music, share your plans for the future. Within a week you may hear something like "I know this sounds crazy, but I think you might be the one."

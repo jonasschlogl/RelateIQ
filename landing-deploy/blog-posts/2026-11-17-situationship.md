@@ -30,6 +30,18 @@ Situationships have only recently become a research topic, and most of the work 
 source: [YouGov](https://yougov.com/en-us/articles/48492-half-of-18-to-34-aged-americans-have-been-in-a-situationship), 1,110 US adults, January 2024
 :::
 
+:::check Situationship, or the start of a relationship?
+You make plans more than a few days ahead. | no
+You've met each other's friends. | no
+"What are we?" gets dodged or joked away. | yes
+You mostly see each other late at night or last minute. | yes
+They talk about things you'll do together in the future. | no
+You feel anxious about where you stand most weeks. | yes
+0-1 | Looks like a relationship forming | The signs point toward something real. It's still fine to ask what you both want.
+2-3 | In between | It could go either way. Ask directly, once, and listen to what they do next.
+4-6 | A situationship | Things are staying undefined on purpose. If you want more, you're allowed to say so, and to walk away if the answer is no.
+:::
+
 ## Sliding versus deciding
 
 Psychologists Scott Stanley, Galena Rhoades and Howard Markman described the difference between *sliding* and *deciding* in relationships. Sliding is when things just happen: you start sleeping over more, then you're spending holidays together, without ever choosing it. Deciding is when you consciously make a choice together.

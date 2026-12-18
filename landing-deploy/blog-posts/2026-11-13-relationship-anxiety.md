@@ -29,6 +29,18 @@ My take: the most useful thing to remember is that anxiety feels exactly the sam
 91.4% | of the worries people wrote down over a month didn't come true, in a study by Lucas LaFreniere and Michelle Newman
 :::
 
+:::check Relationship anxiety, or a real problem?
+You felt similar worries in past relationships. | no
+Your partner has done something specific that broke your trust. | yes
+The worry gets worse when you're tired or stressed. | no
+Your friends see the same problem you do. | yes
+Reassurance from your partner calms you, at least for a while. | no
+Your partner dismisses your feelings when you raise them. | yes
+0-1 | Mostly anxiety | Your nervous system is on alert more than the relationship is in trouble. The toolkit in this guide can help you calm it before you act.
+2-3 | A mix | Some of it is anxiety, some may need a conversation. Bring up one specific thing, calmly.
+4-6 | Probably a real problem | Your worry may be pointing at something real. It's worth a direct, honest conversation, not more self-soothing.
+:::
+
 ## The next 2 minutes: when the spiral starts
 
 The moment you notice it (the phone check, the tight chest, the urge to send a message), do this:

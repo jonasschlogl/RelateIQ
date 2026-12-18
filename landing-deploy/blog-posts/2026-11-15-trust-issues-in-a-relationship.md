@@ -33,6 +33,18 @@ source: [Pew Research Center](https://www.pewresearch.org/internet/2020/05/08/da
 
 **Quick quiz:** Trust issues are often tied to attachment. The 2-minute [attachment style quiz](/quiz/attachment-style/) can show you your own pattern.
 
+:::check Are your trust issues from the past, or about now?
+You've felt the same distrust in earlier relationships. | no
+Your partner has broken a promise or lied recently. | yes
+The distrust gets stronger when you're stressed, whatever they do. | no
+Your partner is secretive about specific things. | yes
+They answer your questions openly when you ask. | no
+People close to you also have doubts about them. | yes
+0-1 | Mostly from the past | Your partner may not be the cause. Working on the old hurt, alone or with a therapist, can make trusting easier.
+2-3 | A mix | Some of it is old, some may be about now. Talk about the specific thing that worries you.
+4-6 | Probably about now | Your distrust may be pointing at something real. You deserve honest answers, not more self-doubt.
+:::
+
 ## How trust actually grows: small sacrifices
 
 Here's the most practical finding in trust research. In two long-term studies of dating and married couples, Jennifer Wieselquist, Caryl Rusbult and colleagues found that people came to trust their partners when they saw them **put the relationship ahead of their own immediate interests**: staying calm instead of striking back in a fight, giving up something they wanted for the couple's sake.

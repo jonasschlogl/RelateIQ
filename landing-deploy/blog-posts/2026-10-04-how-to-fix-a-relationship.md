@@ -35,6 +35,18 @@ There are two important exceptions. If you're afraid of your partner, feel contr
 source: Research by John Gottman and colleagues (see sources below)
 :::
 
+:::check How much repair does your relationship need?
+You still feel basic respect for each other, even when you argue. | no
+Both of you have said you want things to get better. | no
+You've stopped sharing small things about your day. | yes
+Most conversations turn into criticism or defending. | yes
+You feel more like roommates than partners. | yes
+You can name one thing that would make tomorrow a little better. | no
+0-1 | Small repairs will go far | The foundation is there. Start with one daily habit, like asking about each other's day without phones.
+2-3 | Real work, but very doable | Some distance has built up. A weekly check-in and one honest talk about what each of you misses is a good next step.
+4-6 | Time to work on it together | A lot has worn thin. It's worth a direct conversation about whether you both want to rebuild, and some outside help, like a couples counselor, can make it much easier.
+:::
+
 ## Step 1: Decide what "better" looks like
 
 "Fixing it" is too vague to act on. Before you talk to your partner, get clear on what would feel different if things were better. More affection? A fairer split at home? Feeling listened to? Write it down in a sentence or two. It keeps you from arguing about everything and helps you ask for something specific.

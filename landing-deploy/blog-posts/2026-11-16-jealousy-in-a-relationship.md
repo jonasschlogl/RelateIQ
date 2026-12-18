@@ -13,6 +13,18 @@ Mixing the two up is behind most of the myths below. Sorting them out is the fas
 > **The short answer:**
 > Jealousy in a relationship is normal in small doses, but rumination, phone checking and constant questioning make it worse. Reactive jealousy responds to a real event, while suspicious jealousy grows from fear without evidence. What helps is naming the fear, talking about specific needs and building security rather than surveillance.
 
+:::check Normal jealousy, or controlling jealousy?
+The jealousy comes and goes, and you can talk about it. | no
+One of you checks the other's phone or messages. | yes
+One of you has asked the other to stop seeing certain friends. | yes
+After a jealous moment, you can calm down and talk it through. | no
+Questions about where the other has been feel like interrogations. | yes
+Jealousy comes with anger or threats. | yes
+0-1 | Normal jealousy | It's a feeling, not a problem in itself. Say it out loud, without accusing, and it usually loses its grip.
+2-3 | Starting to control | Jealousy is turning into rules and checking. It's worth an honest conversation about trust before it becomes the norm.
+4-6 | Controlling jealousy | Checking, restricting and threats are signs of control, not love. Read the safety note below and talk to someone you trust.
+:::
+
 ## Myth 1: "Jealousy is one feeling"
 
 Psychologists Robert Rydell and Robert Bringle separated jealousy into two kinds:

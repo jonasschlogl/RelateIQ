@@ -30,6 +30,18 @@ Same act, different engine. That is why lists of "signs" often feel confusing. T
 | Receiving help | You can accept it | You'd rather not be a burden |
 | After helping | Usually you feel good | Often you feel drained, then guilty for resenting it |
 
+:::check Caring, or codependent?
+You feel responsible for your partner's moods. | yes
+You can say no to them without feeling guilty for days. | no
+You've given up hobbies or friends to keep them happy. | yes
+You often know what they want better than what you want. | yes
+They can solve their own problems, and you let them. | no
+You feel anxious when they're upset, even about things unrelated to you. | yes
+0-1 | Healthy caring | You care a lot and still keep yourself. That's a good balance.
+2-3 | Some codependent habits | Notice where you swallow your own preferences. Say one of them out loud this week.
+4-6 | Codependent patterns | Your sense of okay seems tied to theirs. Working on this, alone or with a therapist, can make the relationship better for both of you.
+:::
+
 ## Three tests that cut through the confusion
 
 ### Test 1: The "if I stopped" test

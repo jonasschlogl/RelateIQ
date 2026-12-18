@@ -24,6 +24,18 @@ It's rarely a game. People reach for "fine" for ordinary reasons:
 
 That last point matters. Before you search your memory for what you did wrong, leave room for the possibility that you didn't do anything.
 
+:::check Is she really fine?
+Her tone or face doesn't match the word "fine". | yes
+She's chatty and relaxed a few minutes later. | no
+Something happened today that could have upset her. | yes
+She's short with you but warm with everyone else. | yes
+She tells you directly when something bothers her, usually. | no
+"Fine" has become her answer to most questions. | yes
+0-1 | Probably actually fine | She may just be tired or quiet. Check in once, then take her at her word.
+2-3 | Probably not quite fine | Something may be bothering her. Leave the door open: "Okay. If something's up later, I'm here."
+4-6 | Not fine | Something is likely sitting there. Ask gently, at a good moment: "I get the sense something's bothering you. I'd like to hear it."
+:::
+
 ## Why guessing doesn't work (even when you know her well)
 
 Most people believe that the longer they're with someone, the better they get at reading them. Research suggests that belief is shakier than it feels.

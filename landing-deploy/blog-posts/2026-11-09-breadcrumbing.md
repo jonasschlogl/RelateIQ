@@ -21,6 +21,18 @@ source: Navarro and colleagues, 626 adults in Spain (see sources below)
 
 **Quick quiz:** Wondering why mixed signals hit you so hard? The 2-minute [attachment style quiz](/quiz/attachment-style/) can help explain it.
 
+:::check Breadcrumbing, or just busy?
+They reply, but rarely start a conversation themselves. | yes
+Plans with them are usually vague, like "we should hang out soon". | yes
+They show up more when you pull away. | yes
+When you do meet, they're present and make the next plan. | no
+They've told you honestly that their life is hectic right now. | no
+You often feel confused after talking to them. | yes
+0-1 | Probably just busy | The signs point to a full life, not games. Suggest one concrete plan and see if they take it.
+2-3 | Mixed signals | Some breadcrumbing signs are there. Ask for clarity once: "I like you. Are you looking for something with me?"
+4-6 | Looks like breadcrumbing | Attention in small, unpredictable doses keeps you hooked without going anywhere. You're allowed to stop waiting for more.
+:::
+
 ## 1. "Is this actually breadcrumbing, or am I overthinking?"
 
 A useful test is to look at the *pattern over a month*, not at single messages. Breadcrumbing usually has three features together:

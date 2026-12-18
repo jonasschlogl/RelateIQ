@@ -31,6 +31,18 @@ source: Frye-Cox & Hesse, study of 155 married couples (see sources below)
 
 **Quick quiz:** Want to see where you both might sit? The 2-minute [attachment style quiz](/quiz/attachment-style/) is a good starting point.
 
+:::check Emotionally unavailable, or just slow to open up?
+They change the subject when feelings come up. | yes
+They open up a little more over time. | no
+They show care through actions, even if not words. | no
+They avoid talking about the future together. | yes
+They pull away after moments of closeness. | yes
+They were open with you once and then shut down. | yes
+0-1 | Likely slow to open up | They may just need more time and safer moments. Concrete, low-pressure questions tend to work better than "how do you feel?".
+2-3 | Some unavailability | There's a pattern worth naming. Tell them what you need, and notice whether they make any effort to meet you halfway.
+4-6 | Emotionally unavailable for now | They may not be able to give what you need right now. It's fair to ask yourself how long you're willing to wait.
+:::
+
 ## Reason 1: Avoidant attachment
 
 **What it looks like:** closeness followed by distance. A wonderful weekend, then a quiet week. Strong independence. Discomfort with "where is this going" talks. Often affectionate in practical ways.

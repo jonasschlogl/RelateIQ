@@ -24,6 +24,18 @@ When you replay a conversation or imagine every possible reason for a silence, i
 
 **Quick quiz:** Do you replay, decode or predict the worst? The free 2-minute [overthinking quiz](/quiz/overthinker/) shows which kind of overthinker you are and one calming thing to try.
 
+:::check Overthinking, or a real red flag?
+The worry started with something small, like a short text or a look. | no
+You can point to a clear change in how your partner treats you. | yes
+The same worry comes back even when things are going well. | no
+A friend who knows you both would share your concern. | yes
+Your partner has given direct reassurance, and it helped for only a few hours. | no
+Your partner avoids the topic when you ask calmly. | yes
+0-1 | Most likely overthinking | Your mind is filling gaps, not reacting to facts. Try the 7 steps in this guide before you send a worried message.
+2-3 | A bit of both | Some of it is anxiety, some may be real. Separate the facts from the story, then ask about the facts once, calmly.
+4-6 | Worth taking seriously | This looks like more than overthinking. You deserve a clear conversation about what has changed between you.
+:::
+
 ## How often do our worries actually come true?
 
 In a study published in *Behavior Therapy* in 2020, psychologists Lucas LaFreniere and Michelle Newman asked 29 people with generalized anxiety disorder to write down their worries whenever they were prompted, over ten days. Then the participants tracked what actually happened over the following 30 days.
@@ -138,7 +150,7 @@ Caught in a spiral right now? Talk it through before you text
 
 ## A full example: from spiral to conversation
 
-Here's the five-step reset applied to a common moment: your partner is out and said they'd text, and it's late. Name it ("I'm spiralling"). Calm your body for five minutes. Separate fact (no text yet) from story ("they're having more fun without me"). Name the need (knowing they're safe). Then take one action, and put the phone in another room.
+Here are the steps applied to a common moment: your partner is out and said they'd text, and it's late. Name it ("I'm spiralling"). Calm your body for five minutes. Separate fact (no text yet) from story ("they're having more fun without me"). Name the need (knowing they're safe). Then take one action, and put the phone in another room.
 
 Try saying: "Hope it's a fun night! Text me when you're heading home so I know you got back okay."
 

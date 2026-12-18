@@ -24,6 +24,18 @@ The pattern behind all three: one specific thing, no verdict about who he is, an
 
 My take: most people try to win the argument about whether they're allowed to be upset. I'd skip that fight completely. You don't need him to agree you're right before he can hear you.
 
+:::check A defensive habit, or something bigger?
+He gets defensive mainly when he's tired or stressed. | no
+He comes back later and says you had a point. | no
+Any feedback, even small, turns into an argument. | yes
+He turns it around so you end up apologizing. | yes
+He's defensive with everyone, not only you. | no
+You've stopped bringing things up to keep the peace. | yes
+0-1 | A defensive habit | It's a reflex, not a refusal. A softer start and the timing of your talk can change a lot.
+2-3 | Becoming a pattern | It's costing you openness. Name the pattern itself, on a calm day, not in the middle of a disagreement.
+4-6 | Something bigger | When you can't raise anything without it backfiring on you, that's about more than defensiveness. Look at the bigger picture and talk to someone you trust.
+:::
+
 ## Why does he get defensive about everything?
 
 Defensiveness is what people do when they feel attacked, even when nobody is attacking them. Psychologist John Gottman lists it as one of the four patterns most likely to wear a relationship down, and his Institute describes it as a way of saying "the problem isn't me, it's you."

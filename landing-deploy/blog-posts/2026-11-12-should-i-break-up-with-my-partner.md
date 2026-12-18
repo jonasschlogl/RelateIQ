@@ -26,6 +26,18 @@ My take: feeling torn doesn't mean you're bad at deciding. It usually means ther
 
 **Quick quiz:** Before a big decision, it can help to see what's missing. The free 2-minute [relationship check-up quiz](/quiz/relationship-needs/) shows whether you most need more time together, better talks, more fun or more teamwork.
 
+:::check A bad season, or the wrong relationship?
+The problems started around a big life change. | no
+You still respect each other, even in arguments. | no
+You want fundamentally different things, like children or where to live. | yes
+You feel relief when you imagine life without them. | yes
+You've both tried to fix it and nothing changed. | yes
+You'd still choose them if things got easier. | no
+0-1 | Sounds like a bad season | The core seems intact. Focus on the pressure you're under, and consider some outside help before deciding anything.
+2-3 | Unclear for now | Some signs point each way. Give yourself a set period, like three months of real effort, then check again.
+4-6 | Take these signs seriously | Your answers point to deeper problems. That doesn't make the decision for you, but it's worth talking it through with someone you trust or a counselor.
+:::
+
 ## What research says predicts a breakup
 
 In 2010, Benjamin Le and his colleagues combined 137 studies covering 37,761 participants over 33 years of research to find out what best predicts whether unmarried relationships end. Some of the results are surprising.

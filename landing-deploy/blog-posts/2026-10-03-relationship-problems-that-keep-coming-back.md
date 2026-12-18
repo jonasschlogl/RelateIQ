@@ -39,6 +39,18 @@ My take: I find the 69% figure freeing rather than depressing. If most fights ne
 source: The Gottman Institute; Pew Research Center (see sources below)
 :::
 
+:::check A rough patch, or a stuck pattern?
+You've argued about the same topic at least three times in the last few months. | yes
+After a fight, you usually make up and feel close again. | no
+The argument tends to follow the same script, with the same words. | yes
+One of you usually ends up going quiet or walking away. | yes
+Things got harder after a clear change, like a move, a baby or a new job. | no
+You can still laugh together on an ordinary day. | no
+0-1 | Probably a rough patch | Life is putting pressure on you, but the connection is holding. Name the stress out loud and give each other a little extra slack for a few weeks.
+2-3 | A pattern is forming | You're starting to have the same fight in different clothes. Pick the most repeated topic and talk about the need underneath it on a calm day, not mid-argument.
+4-6 | A stuck pattern | The fight has its own script now. Changing one line of it, like a pause instead of walking away, often helps more than trying to win the next round.
+:::
+
 ## 1. Chores and the mental load
 
 It looks like a fight about the dishes. Most of the time it's about fairness, and about feeling like your effort gets noticed. That's not a small thing: in a 2007 Pew Research Center survey, 62% of American adults said sharing household chores was very important for a successful marriage, up from 47% in 1990.

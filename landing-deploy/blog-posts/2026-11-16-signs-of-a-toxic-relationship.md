@@ -15,6 +15,18 @@ So instead of one long list of red flags, this guide sorts the signs of a toxic 
 
 **Quick quiz:** Not sure where your relationship falls? The free 2-minute [toxic relationship quiz](/quiz/toxic-relationship/) shows whether it looks healthy, like a rough patch, an unhealthy pattern or signs of control.
 
+:::check A rough patch, or something toxic?
+You feel more anxious than happy around your partner most weeks. | yes
+You both still apologize and make up after fights. | no
+Your partner mocks or belittles you, in private or in public. | yes
+You've stopped seeing friends or family because of how your partner reacts. | yes
+Hard times started with outside stress, like work or illness. | no
+You feel afraid of how your partner will react. | yes
+0-1 | Likely a rough patch | Things are hard, but the basics are there. Talk about the stress you're both under.
+2-3 | Unhealthy patterns | Some things here are not okay. Write down what happens over the next few weeks, and talk to someone you trust.
+4-6 | Toxic or controlling signs | Several signs point to something serious. Please read the safety note below, and consider reaching out to a helpline.
+:::
+
 ## Level 1: Unhealthy, but often fixable
 
 These are patterns many couples fall into, especially under stress. They hurt, and they're worth taking seriously, but they're usually two-sided and often change when both people want them to.

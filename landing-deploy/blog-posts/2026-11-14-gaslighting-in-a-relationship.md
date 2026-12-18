@@ -22,6 +22,18 @@ So how do you tell the difference? These five questions help.
 source: [CDC National Intimate Partner and Sexual Violence Survey](https://cdc.gov/nisvs/media/pdfs/intimatepartnerviolence-brief.pdf), data collected 2023 to 2024
 :::
 
+:::check Gaslighting, or just a different memory?
+You often end up apologizing after you raised a concern. | yes
+When you show proof, they still say it didn't happen. | yes
+Disagreements about what happened are rare and go both ways. | no
+They say you're "too sensitive" or "crazy" when you're upset. | yes
+You've started doubting your memory in general, not just with them. | yes
+They sometimes admit they remembered wrong. | no
+0-1 | Probably different memories | Couples remember things differently all the time. Writing down plans and agreements can help you both.
+2-3 | Some worrying signs | Keep a private note of what happens, with dates. Patterns are easier to see on paper than in the moment.
+4-6 | This fits gaslighting | Repeatedly being told your reality is wrong is a serious sign. Talk to someone you trust, and read the safety note below.
+:::
+
 ## Question 1: Is there room for two versions?
 
 In a normal disagreement, both people can say "I remember it differently" and leave it there. Memory is imperfect, and couples misremember things all the time.

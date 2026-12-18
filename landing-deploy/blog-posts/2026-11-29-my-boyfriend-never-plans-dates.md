@@ -22,6 +22,18 @@ Then really don't take over. No suggesting restaurants, no "just checking", no r
 
 My take: I think a lot of couples get stuck because the person who plans also quietly judges the plans. If his first attempt is a pizza and a walk, that's a win. Celebrate the effort, and the plans tend to get better.
 
+:::check Not a planner, or not invested?
+He says yes and shows up happily when you plan. | no
+He plans things for his friends or hobbies. | yes
+He's never planned a date, even when you asked. | yes
+He shows effort in other ways, like help or affection. | no
+He's under unusual pressure right now. | no
+You feel like the relationship runs only on your energy. | yes
+0-1 | Probably just not a planner | He shows up and cares, just not through planning. A shared system, like taking turns, often fixes it.
+2-3 | Worth a conversation | Some signs point to low effort. Tell him how it feels to always be the one planning.
+4-6 | Looks like low investment | When the effort is all yours, it's about more than dates. You deserve a clear talk about what he wants.
+:::
+
 ## How common this really is
 
 :::stats Dating after you're already together

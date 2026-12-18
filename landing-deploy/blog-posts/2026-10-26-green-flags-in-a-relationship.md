@@ -13,6 +13,18 @@ This guide lists nine green flags in a relationship, but with a twist: for each 
 > **The short answer:**
 > The clearest green flags in a relationship are a partner who is genuinely happy about your good news, supports your goals without taking over, tells you calmly when something is wrong, repairs quickly after conflict, respects your need for a pause, and leaves you feeling calmer and more like yourself.
 
+:::check How many green flags does your relationship have?
+Your partner does what they say they'll do, most of the time. | yes
+You can disagree without fearing how they'll react. | yes
+They're happy for you when good things happen. | yes
+They apologize when they get something wrong. | yes
+You feel more like yourself with them, not less. | yes
+They respect your time with friends and family. | yes
+0-2 | A few green flags to build on | Some important things are missing. Notice which ones, and ask yourself whether they've ever been there.
+3-4 | A solid base | Plenty is going well. Pick one missing flag and talk about it, it's often easier to grow than you think.
+5-6 | Lots of green flags | This is what a healthy relationship tends to look like. Tell your partner what you appreciate, it keeps the good things going.
+:::
+
 ## 1. They're genuinely happy about your good news
 
 **Why it matters:** Psychologist Shelly Gable and colleagues found that the way a partner responds when you share something *good* matters a great deal. When partners responded actively and enthusiastically, people reported more intimacy and daily satisfaction. Responses that were flat, dismissive or turned the conversation back to the partner had the opposite effect.
