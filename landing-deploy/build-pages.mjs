@@ -34,10 +34,19 @@ const PAGES = [
   { slug: "blog/topic/overthinking", panel: "blog-overthinking", title: "Overthinking in a relationship: articles | RelationshipAI", desc: "Articles on stopping the spiral: how to stop overthinking in a relationship." },
 ];
 
+// topic pages: intro, where to start and a short FAQ (with FAQPage schema), Dec 2026
+const TOPIC_GUIDES = JSON.parse(fs.readFileSync(path.join(path.dirname(new URL(import.meta.url).pathname), "topic-guides.json"), "utf8"));
+const escT = (x) => String(x).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;");
+function topicGuide(g) {
+  return `<section class="tp-guide"><p class="tp-intro">${escT(g.intro)}</p><h2>Where to start</h2><div class="tp-start">${g.start.map((s) => `<a href="${s[0]}"><b>${escT(s[1])}</b><span>${escT(s[2])}</span></a>`).join("")}</div><h2>Quick answers</h2>${g.faq.map((f) => `<details class="tp-faq"><summary>${escT(f[0])}</summary><p>${escT(f[1])}</p></details>`).join("")}</section>`;
+}
 for (const p of PAGES) {
+  const g = TOPIC_GUIDES[p.panel];
+  if (g) { p.title = g.title; p.desc = g.desc; p.jsonld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: g.faq.map((f) => ({ "@type": "Question", name: f[0], acceptedAnswer: { "@type": "Answer", text: f[1] } })) }; }
   const cls = p.panel.startsWith("blog") ? "sp-topic" : "sp-feature";
   write(`${p.slug}/index.html`, page({ title: p.title, description: p.desc, path: `/${p.slug}/`, cls,
-    body: `<div class="sp-panel">${panelHtml(p.panel)}</div>\n${p.panel.startsWith("blog") || p.panel === "support" ? "" : JOIN_CTA}` }));
+    jsonld: p.jsonld,
+    body: `<div class="sp-panel">${g ? panelHtml(p.panel).replace('<div class="fm-foot">', topicGuide(g) + '<div class="fm-foot">') : panelHtml(p.panel)}</div>\n${p.panel.startsWith("blog") || p.panel === "support" ? "" : JOIN_CTA}` }));
 }
 
 // about

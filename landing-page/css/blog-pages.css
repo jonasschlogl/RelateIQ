@@ -373,3 +373,17 @@ body.spg .article-cta .cta-more { color: #3b2218 !important; font-weight: 700; t
 .ask-ai .ai-btn { display: inline-flex; padding: 9px 16px; border-radius: 99px; background: #fff; color: #3b2218 !important; font-weight: 700; font-size: 14px; text-decoration: none !important; border: 1.5px solid rgba(59,34,24,.15); }
 .ask-ai .ai-btn:hover { border-color: #3b2218; }
 .article-body .chk-r a { color: #3b2218 !important; text-decoration-color: #3b2218 !important; font-weight: 700; }
+
+/* topic pages: intro, where to start, quick answers */
+.tp-guide { max-width: 860px; margin: 8px auto 34px; padding: 0 4px; color: #3b2218; }
+.tp-guide .tp-intro { font-size: 19px; line-height: 1.6; margin: 0 0 26px; }
+.tp-guide h2 { font-family: Fraunces, Georgia, serif; font-size: 30px; font-weight: 500; margin: 30px 0 14px; }
+.tp-start { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.tp-start a { display: block; background: #fff3e2; border-radius: 22px; padding: 18px 20px; text-decoration: none; color: #3b2218; transition: transform .15s ease; }
+.tp-start a:hover { transform: translateY(-2px); }
+.tp-start b { display: block; font-family: Fraunces, Georgia, serif; font-size: 20px; font-weight: 600; margin-bottom: 6px; }
+.tp-start span { font-size: 15px; line-height: 1.45; opacity: .85; }
+.tp-faq { background: #fff; border: 1.5px solid rgba(59,34,24,.12); border-radius: 18px; padding: 14px 18px; margin-bottom: 10px; }
+.tp-faq summary { font-weight: 700; cursor: pointer; font-size: 17px; }
+.tp-faq p { margin: 10px 0 2px; line-height: 1.55; }
+@media (max-width: 760px) { .tp-start { grid-template-columns: 1fr; } .tp-guide h2 { font-size: 25px; } }
