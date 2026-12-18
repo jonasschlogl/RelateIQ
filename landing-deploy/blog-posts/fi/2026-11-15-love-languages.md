@@ -98,11 +98,6 @@ Kun tutkimukset yhdistää, esiin nousee yksinkertaisempi ja hyödyllisempi vers
 | Pidät kirjaa siitä, kuka teki mitä | Tavoittele vaihtelevaa välittämisen "ruokavaliota" ajan mittaan |
 | Pidät erilaisia mieltymyksiä ongelmana | Näe ne syynä olla tarkkaavainen |
 
-> **Esimerkki: astianpesukone ja kohteliaisuus**
-> Noor teki jatkuvasti pieniä kotitöitä osoittaakseen Callumille välittävänsä. Callum kertoi jatkuvasti, kuinka kaunis Noor oli. Kumpikin tunsi itsensä vähän aliarvostetuksi. Kun he lopulta puhuivat asiasta, Callum myönsi, ettei ollut huomannut kotitöitä, koska oli olettanut Noorin vain pitävän siisteydestä, ja Noor sanoi, että kohteliaisuudet saivat hänet vaivautuneeksi, mutta kiitos hänen vaivannäöstään merkitsisi paljon. Mikään heidän "tyypeissään" ei muuttunut. He vain alkoivat sanoa ääneen sen, minkä huomasivat.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 Lisää ideoita löydät oppaastamme [miten sanoa "rakastan sinua" ilman sanoja](/blog/how-to-say-i-love-you-without-words/), ja pysyviä merkkejä siitä, että joku osoittaa rakkautta hyvin, listastamme [vihreistä lipuista parisuhteessa](/blog/green-flags-in-a-relationship/). Jos olette erillään, [etäsuhdevinkkimme](/blog/long-distance-relationship-tips/) käsittelevät rakkautta matkan päästä. Ja jos välittämistä on mutta jännitys puuttuu, katso [miten pitää kipinä hengissä](/blog/how-to-keep-the-spark-alive/).
 
 Oma näkemykseni: rakkauden kielet ovat hyvä keskustelun avaus ja huono sääntökirja. Käytä niitä parempien kysymysten esittämiseen, älä sen päättämiseen, mitä kumppanisi saa tarvita.

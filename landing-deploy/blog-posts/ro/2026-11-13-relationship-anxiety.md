@@ -87,11 +87,6 @@ Un partener care înțelege ce se întâmplă poate ajuta fără să fie de gard
 
 **Cere sprijin dacă te copleșește.** Dacă anxietatea îți afectează somnul, munca sau viața de zi cu zi, sau te simți anxios în majoritatea domeniilor, nu doar în relație, un terapeut te poate ajuta mult. Terapia cognitiv-comportamentală și abordările centrate pe atașament au ambele rezultate bune în anxietate.
 
-> **Exemplu: mesajul de vineri seara**
-> În fiecare vineri, când partenerul lui Elif, Jonah, ieșea cu echipa lui de fotbal, ea își petrecea seara verificând telefonul și trimițând mesaje de tip "te distrezi?". Într-o lună a încercat trusa de instrumente. Când venea impulsul, îl numea, respira două minute și își scria cele trei explicații pe un post-it. I-a spus lui Jonah o dată: "Vinerea devin anxioasă. M-ar ajuta un singur mesaj când ajungi la bar." Lui nu i-a fost greu deloc. În a patra vineri și-a dat seama că văzuse un film întreg fără să se uite la telefon.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 Părerea mea: problema nu e că ceri liniștire, ci felul în care o ceri, iar el trebuie să fie unul pe care partenerul chiar îl poate oferi. "Îmi scrii când aterizezi?" funcționează. "Promite-mi că nu pleci niciodată" nu, pentru că niciun răspuns nu va fi vreodată de ajuns.
 
 ## E anxietate sau chiar e ceva în neregulă?

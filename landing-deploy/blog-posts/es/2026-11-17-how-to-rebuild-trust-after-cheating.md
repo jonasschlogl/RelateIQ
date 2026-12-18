@@ -74,11 +74,6 @@ En la última etapa, las parejas del estudio de Fife describían buscar la recon
 
 Aquí es donde las parejas construyen algo nuevo, no solo remiendan lo viejo. Tiempo compartido, conversaciones de verdad, rituales nuevos. Algunas parejas dicen que su relación mejoró respecto a antes, aunque los investigadores piden cautela con esa afirmación, y nunca es una razón para pensar que la infidelidad "mereció la pena". Nuestras guías sobre [preguntas profundas para hacerle a tu pareja](/blog/deep-questions-to-ask-your-partner/) y las [banderas verdes en una relación](/blog/green-flags-in-a-relationship/) pueden ayudaros a imaginar hacia dónde estáis construyendo.
 
-> **Ejemplo: el segundo año**
-> Cuando Rosa encontró mensajes entre Dan y una compañera de trabajo, estuvo a punto de irse esa misma noche. Los primeros meses apenas hablaban sin pelear. Dan respondió a todas las preguntas, las mismas, una y otra vez, y se cambió a otro equipo en el trabajo. Hacia el octavo mes, Rosa se dio cuenta de que había dejado de mirarle el móvil. En el segundo año empezaron a dar un paseo los jueves, sin móviles, en el que hablaban de todo menos de la infidelidad. "Perdonarle fue una decisión que tomé en el tercer mes", dijo después. "Sentirlo de verdad me llevó casi un año."
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## ¿Cuánto tiempo lleva?
 
 Normalmente muchos meses, a menudo un año o más. Depende de cuánto duró la infidelidad, cómo se descubrió, si hubo más mentiras y cuánto compromiso tienen los dos. Las etapas se solapan y vuelven atrás. Es normal.

@@ -101,10 +101,9 @@ Put the research together and a simpler, more useful version of the idea emerges
 | Keeping score of who did what | Aiming for a varied "diet" of care over time |
 | Treating different preferences as a problem | Seeing them as a reason to pay attention |
 
-> **Example: the dishwasher and the compliment**
-> Noor kept doing small jobs around the house to show Callum she cared. Callum kept telling her how beautiful she looked. Both felt a bit unappreciated. When they finally talked about it, Callum admitted the jobs went unnoticed because he'd assumed she just liked things tidy, and Noor said compliments made her uncomfortable but a thank-you for her effort would mean a lot. Nothing about their "types" changed. They just started saying what they noticed.
->
-> *Names and details in this example are invented to show the idea.*
+Couples often show love in ways the other person doesn't notice. One does small jobs around the house, the other gives compliments, and both feel a bit unappreciated. You don't need to change your types. You need to say what you notice and what you'd like.
+
+Try saying: "I've noticed you do a lot around the house. Thank you. It means more than I've said."
 
 For more ideas, see our guide on [how to say "I love you" without words](/blog/how-to-say-i-love-you-without-words/), and for steady signs that someone shows love well, our list of [green flags in a relationship](/blog/green-flags-in-a-relationship/). If you're apart, our [long distance relationship tips](/blog/long-distance-relationship-tips/) cover love from a distance. And if the care is there but the excitement isn't, see [how to keep the spark alive](/blog/how-to-keep-the-spark-alive/).
 

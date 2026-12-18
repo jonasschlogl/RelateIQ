@@ -109,11 +109,6 @@ Till exempel: "När du blir sen, skulle ett snabbt sms verkligen hjälpa mig att
 
 **Kom överens om vad ni båda tycker är okej.** Mobiler, ex, vänskaper, flört. Par skiljer sig åt, och ett tiominuterssamtal om det tar bort mycket gissande.
 
-> **Exempel: gymkompisen**
-> Maya såg hela tiden meddelanden från en kvinna som Dev kände från gymmet. I stället för att kolla hans mobil sa hon till honom: "Jag har känt mig svartsjuk på din gymkompis. Jag tror inte att något pågår, jag känner mig bara lite utanför." Dev blev förvånad, och sedan lättad över att hon sa det. Veckan efter presenterade han dem för varandra. Svartsjukan försvann inte över en natt, men historien i Mayas huvud fick en verklig person som ersatte den.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## Om det är din partner som är svartsjuk
 
 Var tålmodig med känslan och bestämd när det gäller beteendet. Du kan lugna utan att ge upp ditt privatliv eller dina vänskaper.

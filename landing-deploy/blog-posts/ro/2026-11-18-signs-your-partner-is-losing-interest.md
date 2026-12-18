@@ -113,11 +113,6 @@ Apoi ascultă. Răspunsul poate fi despre muncă, sănătate, ceva ce ai făcut 
 
 Și întoarce-te spre partener, intenționat, în lucruri mici: răspunde-i încercărilor de conectare, lasă-ți propriul telefon deoparte, propune ceva ce vă plăcea amândurora. Cercetările lui Huston sugerează că ocrotirea afecțiunii e ce ține cuplurile împreună, așa că nu aștepta ca el să facă primul pas. Lista noastră de [întrebări profunde pentru partener](/blog/deep-questions-to-ask-your-partner/) vă poate ajuta să reporniți discuțiile adevărate.
 
-> **Exemplu: nu era despre noi**
-> Săptămâni la rând, Hana a simțit că Tom s-a răcit: fără inițiativă, răspunsuri scurte, niciun interes pentru planurile de weekend. Repetase o discuție de tip "încotro merge asta". În schimb, a început cu: "Pari foarte abătut în ultima vreme. Cum ești, sincer?" Tom a tăcut mult, apoi a spus că munca îl strivea de luni de zile și că îi era rușine să recunoască cât de rău se simte. Distanța era reală. Motivul nu era ea. A mers la medic o săptămână mai târziu.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Dacă e într-adevăr relația
 
 Uneori răspunsul sincer e că partenerul s-a îndepărtat sau că nu e sigur. Doare, dar e o informație cu care puteți lucra. Multe cupluri își găsesc drumul înapoi cu efort din ambele părți, uneori cu ajutorul unui terapeut de cuplu. Dacă partenerul spune că nu știe ce simte, dă-i puțin timp, dar nu timp nelimitat. Ghidurile noastre despre [partenerii indisponibili emoțional](/blog/emotionally-unavailable-partner/) și despre [dacă ar trebui să te desparți](/blog/should-i-break-up-with-my-partner/) te pot ajuta să decizi de ce ai nevoie.

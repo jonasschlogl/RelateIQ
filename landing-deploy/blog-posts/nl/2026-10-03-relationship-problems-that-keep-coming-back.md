@@ -46,11 +46,6 @@ Het lijkt een ruzie over de afwas. Meestal gaat het over eerlijkheid, en over he
 
 In veel huishoudens doet één persoon niet alleen het werk maar ook de planning: afspraken onthouden, merken dat de koelkast leeg is, de hele week in het hoofd houden. Dat werk is onzichtbaar, en onzichtbaar werk is waar wrok groeit.
 
-> **Voorbeeld: het verjaardagscadeau**
-> Elk jaar koopt Tessa het verjaardagscadeau voor de moeder van haar partner. Ze onthoudt de datum, vraagt wat ze wil, bestelt het en schrijft de kaart. Dit jaar vergeet ze het, en haar partner zegt: "Waarom heb je niets voor mijn moeder gekocht?" De ruzie die volgt gaat niet over het cadeau. Het gaat over jaren waarin ze een taak droeg waarvan nooit is afgesproken dat die van haar was.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 Wat helpt, is het patroon beschrijven en om één concreet ding vragen. "Je helpt nooit" geeft je partner niets om mee aan de slag te gaan. Een hele taak overdragen, van opmerken tot afronden, werkt veel beter dan om "hulp" vragen.
 
 Bijvoorbeeld: "Ik ben op van alles plannen. Zou jij de avondmaaltijden op dinsdag en donderdag kunnen overnemen, inclusief bedenken wat we eten?"
@@ -84,13 +79,6 @@ Zoiets als: "Als je aan geld denkt, wat geeft het je? Voor mij is het vooral een
 ## 4. Verschillende behoeften aan nabijheid
 
 Als de een meer genegenheid of seks wil dan de ander, wordt het al snel een verhaal. De een voelt zich afgewezen, de ander onder druk gezet, en allebei gaan ze zichzelf beschermen. Daaronder zit vaak een behoefte aan nabijheid aan de ene kant en een behoefte aan ruimte en geen druk aan de andere.
-
-> **Voorbeeld: de nachtzoen**
-> Jake zoekt zijn partner bijna elke avond op en krijgt vaak een nee. Hij voelt zich ongewenst en stopt met proberen. Zijn partner, die zich onder druk gezet voelde, voelt nu opluchting maar ook een vreemde eenzaamheid. Maanden later zijn ze allebei niet gelukkig, en geen van beiden heeft gezegd wat ze echt voelen.
->
-> Wat het verandert, is een rustig gesprek buiten de slaapkamer, waarin ieder zegt waardoor hij of zij zich dichtbij voelt en waardoor onder druk gezet.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
 
 Praat erover op een rustig moment en blijf nieuwsgierig. Zeg wat goed voelt, niet alleen wat er mist. Verschillen in verlangen komen heel vaak voor en betekenen niet dat jullie niet bij elkaar passen. Onze gids over [hechtingsstijlen](/blog/how-attachment-styles-work-in-relationships/) legt uit waarom nabijheid en ruimte voor sommige mensen zo beladen kunnen voelen.
 

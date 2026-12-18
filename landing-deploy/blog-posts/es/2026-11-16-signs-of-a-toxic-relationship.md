@@ -102,11 +102,6 @@ Si reconoces el nivel 2 o 3, puede que también notes unas ganas fuertes de just
 
 En otras palabras, quedarse suele tener más que ver con el dinero, los hijos, la vivienda y la historia compartida que con cuánto alguien se "deja" tratar mal. Por eso los servicios de apoyo se centran en opciones prácticas, no solo en sentimientos. Y el cariño impredecible, la calidez después de la frialdad, puede hacer que los buenos momentos se sientan aún más intensos, que es parte de por qué los ciclos de [love bombing](/blog/love-bombing/) confunden tanto.
 
-> **Ejemplo: el punto de inflexión**
-> Durante dos años, Yuki se dijo que Ben estaba "solo estresado" cuando se burlaba de su comida delante de amigos. Cuando empezó a leer sus mensajes y a preguntarle por qué había escrito a su hermana, ella apuntó un mes de lo que pasaba, como le había sugerido una orientadora de una línea de ayuda. Verlo en papel cambió algo. "Había estado tratando cada incidente por separado", dijo después. "Escrito, era claramente una sola cosa."
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 Mi opinión: si llevas meses explicándote a ti misma el comportamiento de tu pareja, ese esfuerzo también es información. Las relaciones sanas rara vez necesitan tanta defensa.
 
 :::tool coach

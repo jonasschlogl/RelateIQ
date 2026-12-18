@@ -98,11 +98,6 @@ Voisit sanoa: "Olen tajunnut haluavani jotain sitoutuneempaa kuin tämä, enkä 
 
 Et tarvitse hänen hyväksyntäänsä etkä pitkää selitystä. Ota sitten itsellesi todellista etäisyyttä: mykistä, arkistoi, älä vastaa "moi, mitä kuuluu" -viestiin kahden viikon päästä. Se viesti on usein [breadcrumbingia](/blog/breadcrumbing/), ja vastaaminen käynnistää kierteen uudelleen. Oppaamme [erosta toipumisesta](/blog/how-to-get-over-a-breakup/) pätee myös situationshipeihin. Suru on todellista, vaikka suhteella ei olisi nimeä.
 
-> **Esimerkki: puolen vuoden viikonloput**
-> Puolen vuoden ajan Jules ja Ari viettivät useimmat viikonloput yhdessä, mutta Ari vaihtoi puheenaihetta aina, kun "me" tuli puheeksi. Lopulta Jules kysyi rauhallisesti kahvin äärellä. Ari sanoi, ettei "halunnut pilata tätä nimeämällä". Jules meni kotiin ja kävi läpi kolme kysymystä. Mitä hän halusi: suhteen. Miltä tuntui: ahdistuneelta useimpina viikkoina. Arin käytös: ei suunnitelmia lauantaita pidemmälle, Jules ei ollut koskaan tavannut hänen ystäviään. Taulukko sanoi lähde. Kesti vielä kaksi viikkoa ennen kuin hän oikeasti teki sen, ja kuukauden ennen kuin hän lakkasi katsomasta Arin tarinoita. Kolmen kuukauden päästä Jules sanoi, että vaikeinta oli ollut päättäminen, ei lähteminen.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 Minun näkemykseni: määrittelemättömästä lähteminen on silti ero, ja se saa sattua kuin ero. Älä anna kenenkään sanoa, ettei se "ollut edes oikea suhde".
 
 ## Jos sinä olet se, joka ei halua enempää

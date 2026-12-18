@@ -87,11 +87,6 @@ Let op wat ontbreekt: geen "maar". Jouw kant kun je later uitleggen, als ze zich
 Weet je niet wat je vanavond tegen haar moet zeggen? Denk het eerst door
 :::
 
-> **Voorbeeld: de slechte dag op het werk**
-> Leah kwam thuis en vertelde dat haar leidinggevende haar presentatie waar iedereen bij was had afgekraakt. Marco begon meteen voor te stellen hoe ze met HR kon praten. Leah werd stil en zei toen: "Het kan je eigenlijk nooit schelen hoe ik me voel." Marco's eerste gedachte was dat hij letterlijk probeerde te helpen. In plaats van dat te zeggen, stopte hij en zei: "Sorry, ik schoot meteen in oplossingen. Dat moet vernederend zijn geweest. Hoe voelde het?" Ze praatte tien minuten. Aan het eind vroeg ze wat hij vond dat ze moest doen, en ze hadden het toch over HR.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te illustreren.*
-
 ## De stille hulp die je geeft telt nog steeds, alleen lost het dit niet op
 
 Hier is een nuance die de meeste artikelen overslaan. Een deel van de beste steun is steun die je partner nauwelijks opmerkt. In een studie met 85 stellen ontdekten Marjorie Howland en Jeffry Simpson dat goed gegeven "onzichtbare" steun, hulp zonder er een punt van te maken, samenhing met mensen die zich daarna minder boos en angstig voelden.

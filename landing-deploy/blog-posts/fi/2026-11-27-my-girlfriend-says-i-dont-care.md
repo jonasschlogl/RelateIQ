@@ -87,11 +87,6 @@ Huomaa, mitä puuttuu: ei yhtään "mutta". Oman puolesi voit selittää myöhem
 Etkö tiedä, mitä sanoa hänelle tänä iltana? Mieti se ensin läpi
 :::
 
-> **Esimerkki: huono päivä töissä**
-> Leah tuli kotiin ja kertoi, että hänen esihenkilönsä oli kritisoinut hänen esitystään kaikkien edessä. Marco alkoi heti ehdottaa, miten Leah voisi puhua HR:n kanssa. Leah hiljeni ja sanoi sitten: "Sinä et oikeasti koskaan välitä siitä, miltä minusta tuntuu." Marcon ensimmäinen ajatus oli, että hän nimenomaan yritti auttaa. Sen sijaan että olisi sanonut niin, hän pysähtyi ja sanoi: "Anteeksi, hyppäsin suoraan ratkaisemaan. Se on täytynyt olla nöyryyttävää. Miltä se tuntui?" Leah puhui kymmenen minuuttia. Lopuksi hän kysyi, mitä Marco ajatteli hänen pitävän tehdä, ja he puhuivat HR:stä kuitenkin.
->
-> *Esimerkin nimet ja yksityiskohdat ovat keksittyjä havainnollistamaan ajatusta.*
-
 ## Hiljainen apu on yhä tärkeää, se ei vain ratkaise tätä
 
 Tässä vivahde, jonka useimmat artikkelit ohittavat. Osa parhaasta tuesta on sellaista, jota kumppani tuskin huomaa. Tutkimuksessa, jossa oli 85 paria, Marjorie Howland ja Jeffry Simpson havaitsivat, että taitavasti annettu "näkymätön" tuki, apu, josta ei tehdä numeroa, liittyi siihen, että ihmiset tunsivat itsensä jälkeenpäin vähemmän vihaisiksi ja ahdistuneiksi.

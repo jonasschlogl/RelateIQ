@@ -97,11 +97,6 @@ Voisit sanoa: "Kuulostaa siltä, että se sattui oikeasti. Huomasitko sen silloi
 
 **Anna hiljaisuuden olla.** Tauko haavoittuvan kysymyksen jälkeen on yleensä miettimistä, ei kieltäytymistä.
 
-> **Esimerkki: jatkokysymys, joka muutti illan**
-> Pitkällä automatkalla Amara kysyi Theolta kysymyksen 9: kuka opetti sinulle eniten rakkaudesta? Theo sanoi "mummoni" ja hiljeni. Yleensä Amara olisi hypännyt mukaan omalla tarinallaan. Tällä kertaa hän kysyi: "Mitä hän teki, mikä opetti sinulle sen?" Theo puhui kaksikymmentä minuuttia viikonlopuista mummonsa asunnossa, asioista, joita Amara ei ollut koskaan kuullut. "Olin kysynyt oikeita kysymyksiä vuosia", Amara sanoi myöhemmin. "En vain ollut koskaan odottanut tarpeeksi kauan oikeaa vastausta."
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 Jos muistat tästä listasta vain yhden asian, olkoon se jatkokysymys. Syvällisen kysymyksen esittäminen on helppoa. Uteliaana pysyminen vastauksen suhteen on se, mistä läheisyys oikeasti syntyy.
 
 ## Kun vastausta on vaikea kuulla

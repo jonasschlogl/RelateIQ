@@ -78,11 +78,6 @@ Steun voedt zichzelf ook als die wordt opgemerkt. In een studie uit 2024 onder 1
 
 **Zo herken je het:** Voel je je na een gesprek over iets moeilijks lichter of angstiger? Voel je je steeds slechter, verward of gespannen, dan is dat het waard om op te letten.
 
-> **Voorbeeld: de saaie dinsdag**
-> Na een relatie vol drama begon Leila te daten met Ravi en bleef ze wachten op "het addertje". Hij antwoordde wanneer hij zei dat hij zou antwoorden. Hij vroeg naar haar tentamen en wist de uitslag nog. Als hem iets dwarszat, zei hij het, en ze praatten het uit tijdens het eten. "De eerste twee maanden dacht ik dat er iets ontbrak", zei ze. "Toen besefte ik dat wat ontbrak de angst was."
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 :::tool coach
 Weet je niet zeker wat je ziet in je relatie? Praat het door
 :::

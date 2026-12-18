@@ -75,7 +75,7 @@ One way to put it: "You don't have to explain it perfectly. Even 'today was roug
 
 ## Reason 5: They're unavailable *to you*
 
-**What it looks like:** they can be open and emotional with others, or have been in past relationships, but keep you at arm's length. Plans stay vague. The relationship never quite becomes a priority. Sometimes they're still attached to an ex or someone else.
+**What it looks like:** they can be open and emotional with others, or have been in past relationships, but keep you at arm's length. Plans stay vague. The relationship never quite becomes a priority. Sometimes they're still attached to an ex or someone else. If your partner's guardedness comes from being hurt before, see [my boyfriend has trust issues from a previous relationship](/blog/my-boyfriend-has-trust-issues-from-a-previous-relationship/).
 
 **What's underneath:** not a capacity problem, but a commitment problem. They may not want the relationship you want.
 
@@ -97,10 +97,9 @@ Trying to work out which one fits? Talk it through
 
 Many people are a mix. The table is a starting point for a conversation, not a diagnosis.
 
-> **Example: the wrong question**
-> For a year, Priyanka kept asking Marco how he felt about his father's illness, and he kept saying "fine". She took it as shutting her out. When a counselor suggested he might simply struggle to name emotions, she tried a different question: "What's the hardest part of visiting him?" He answered straight away: "Seeing him not recognize the dog." It was the most open he'd been in months. He hadn't been hiding. He'd been missing the words.
->
-> *Names and details in this example are invented to show the idea.*
+Some partners who seem closed off aren't hiding feelings. They struggle to name them. "How do you feel about it?" gets "fine". A concrete question about one part of the situation often gets a real answer.
+
+Instead of "How do you feel about it?", try "What's the hardest part of it for you?"
 
 My honest take: reason 5 is the one people least want to consider, and the one worth ruling out first. It hurts, but it saves a lot of time spent fixing the wrong problem.
 

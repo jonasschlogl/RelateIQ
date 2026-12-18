@@ -84,11 +84,6 @@ Dit is het deel van clear coding dat mensen overslaan, en het deel dat het meest
 19. *Als ze blijven berichten nadat je nee hebt gezegd:* "Ik meende wat ik zei. Ik ga niet meer reageren, maar ik wens je het beste."
 20. *Als je helemaal niet klaar bent om te daten:* "Ik besef dat ik nu niet in de juiste gemoedstoestand ben om te daten. Het ligt niet aan jou, en het spijt me van de timing."
 
-> **Voorbeeld: het bericht dat drie maanden bespaarde**
-> Na vier dates stuurde Kemal bericht 14. Ana, met wie hij datete, antwoordde de volgende ochtend: ze kwam net uit een lange relatie en was niet klaar voor iets serieus. Kemal was een dag teleurgesteld. "Maar anders had ik me de hele winter afgevraagd hoe het zat", zei hij. "Nu wist ik het binnen twaalf uur." Zes weken later ontmoette hij iemand die "op zoek naar iets voor de lange termijn" in haar bio had gezet. Ze zijn nog steeds samen.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 Dit is de fase waarvan ik het liefst zou willen dat mensen hem serieus nemen. Een "ik denk niet dat we bij elkaar passen" van twee regels kost je een minuut en bespaart de ander dagen van twijfel.
 
 Mijn mening: een vriendelijk nee is een van de gulste dingen die je kunt geven aan iemand met wie je hebt gedate. Het kost jou een minuut en bespaart die ander dagen van twijfel.

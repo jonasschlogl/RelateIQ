@@ -105,11 +105,6 @@ Benoem het verschil zonder de persoon een etiket te geven.
 Begin met het gevoel, niet met de beschuldiging.
 "Ik zag de afschrijving voor de nieuwe fiets, en het deed me pijn dat je het niet had gezegd. De fiets vind ik niet erg. Wat ik belangrijk vind, is dat we niets voor elkaar verbergen. Kunnen we het erover hebben waarom het makkelijker voelde om het niet te vertellen?"
 
-> **Voorbeeld: het percentage dat een jaar spanning beëindigde**
-> Nadia verdiende ongeveer twee keer zoveel als Will, en ze deelden alles 50/50. Will zat altijd krap en was in stilte wrokkig, en Nadia begreep niet waarom hij nooit uit wilde. Tijdens hun eerste geld-date zei Will het hardop. Ze gingen over op verdelen naar inkomen en hielden allebei een klein eigen budget. "We hadden een jaar lang ruzie over restaurants", zei Nadia. "Het ging nooit over restaurants."
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## Als het gesprek toch ruzie wordt
 
 Neem een pauze als een van jullie overspoeld raakt, en kom er later op terug. Onze gids over [communicatiegewoontes](/blog/relationship-advice-communication-habits/) heeft manieren om te voorkomen dat ruzies escaleren, en als er iets kwetsends is gezegd, kan [sorry zeggen tegen je partner](/blog/how-to-apologize-to-your-partner/) helpen. Is geld onderdeel van een grotere stress, lees dan onze gids over [je partner steunen bij stress](/blog/how-to-support-your-partner-when-stressed/). En gaan jullie na een relatie op afstand samenwonen, dan is geld een van de grote onderwerpen om eerst te bespreken, lees onze [tips voor een relatie op afstand](/blog/long-distance-relationship-tips/).

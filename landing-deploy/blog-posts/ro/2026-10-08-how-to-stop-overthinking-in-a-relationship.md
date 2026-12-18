@@ -60,13 +60,6 @@ Cele mai multe spirale urmează aceiași patru pași. Să-i vezi așezați te aj
 
 Comportamentul de la pasul patru aduce o clipă de ușurare, ceea ce îl învață pe creier să-l repete data viitoare. De aceea cercul devine mai puternic cu cât îl hrănești mai mult. Când povestea e despre altcineva care i-a atras atenția partenerului, același cerc apare adesea sub formă de [gelozie în relație](/blog/jealousy-in-a-relationship/).
 
-> **Exemplu: mesajul "ok"**
-> Paige îi trimite prietenului ei un mesaj lung despre o zi grea la serviciu. El răspunde "ok". În zece minute, ea a recitit mesajul de două ori, a verificat când a fost el ultima dată online și a scris trei variante de răspuns. Când el o sună o oră mai târziu (conducea), ea e convinsă că nu-i pasă, iar discuția începe cu "De ce te mai obosești să răspunzi?"
->
-> Nimic din fapte nu se schimbase. Doar povestea crescuse.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## 7 pași ca să nu te mai gândești prea mult
 
 ### 1. Numește cercul
@@ -139,17 +132,6 @@ Ești prinsă într-o spirală chiar acum? Vorbește despre asta înainte să-i 
 :::
 
 ## Un exemplu complet: de la spirală la discuție
-
-> **Exemplu: vinerea seara a lui Jacob**
-> Prietena lui Jacob e la o petrecere de la serviciu. A spus că îi scrie când pleacă. La 23:30 nu e nimic. El simte tensiunea cunoscută și se prinde că îi tot reîncarcă Instagramul.
->
-> Numește: "Intru în spirală." Corpul: cinci minute de suspin ciclic pe balcon. Fapte și poveste: faptul e că încă nu a venit niciun mesaj. Povestea e "se distrează mai bine fără mine". Ce altceva ar putea fi adevărat? Petrecerea e gălăgioasă și ea încă n-a plecat. Nevoia: vrea să știe că ajunge acasă în siguranță. Acțiunea: un mesaj, apoi telefonul merge în altă cameră.
->
-> Încearcă: "Sper că e o seară faină! Scrie-mi când pleci spre casă, ca să știu că ai ajuns cu bine."
->
-> A doua zi, într-o dimineață liniștită, îi spune că serile lungi fără vești îl fac anxios și stabilesc un simplu mesaj "plec acum".
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
 
 ## Și dacă grija ta e corectă?
 

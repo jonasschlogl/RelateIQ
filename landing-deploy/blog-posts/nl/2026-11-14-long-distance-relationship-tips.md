@@ -94,11 +94,6 @@ Je zou kunnen zeggen: "Dit is moeilijker dan ik dacht. Ik denk niet dat het bete
 
 **Houd een paar afstandsgewoontes vast.** Het echte gesprek elke week, de kleine gedeelde rituelen. Die hoeven niet te stoppen alleen omdat jullie nu dezelfde postcode hebben.
 
-> **Voorbeeld: de eerste winter**
-> Na twee jaar tussen Manchester en Lissabon trok Inês in bij Daniel. Ze hadden het maandenlang gepland, en de eerste weken waren heerlijk. In december voelde ze zich vlak. Ze had nog geen baan en geen eigen vrienden, en ze kregen ruzie over de afwas. Daniel dacht dat het betekende dat ze spijt had van de verhuizing. Op een avond zei ze: "Ik heb geen spijt van ons. Ik heb hier alleen nog geen leven." Ze spraken af dat zij een avondcursus zou gaan doen en dat hij haar zou voorstellen aan de partners van zijn collega's. Tegen de lente waren de ruzies weer terug op normaal stelformaat.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 Ik denk dat dit het meest onderschatte deel van een relatie op afstand is. Stellen plannen jarenlang om in dezelfde stad te wonen, en besteden daarna bijna geen tijd aan plannen hoe dat er echt uit gaat zien.
 
 Mijn mening: mensen plannen de verhuizing en vergeten de aanpassing. Ik zou een maand nadat jullie dicht bij elkaar zijn gaan wonen een gesprekje inplannen, gewoon om elkaar te vragen wat anders is dan jullie verwachtten.

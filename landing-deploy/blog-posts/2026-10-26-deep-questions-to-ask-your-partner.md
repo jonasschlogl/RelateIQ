@@ -102,10 +102,9 @@ You could say: "That sounds like it really hurt. Did you notice it at the time, 
 
 **Let silence happen.** A pause after a vulnerable question is usually thinking, not refusal.
 
-> **Example: the follow-up that changed the evening**
-> On a long drive, Amara asked Theo question 9: who taught you the most about love? He said "my gran" and went quiet. Normally she'd have jumped in with her own story. This time she asked: "What did she do that taught you that?" He talked for twenty minutes about weekends at his gran's flat, things she'd never heard. "I'd been asking the right questions for years," Amara said later. "I'd just never waited long enough for the real answer."
->
-> *Names and details in this example are invented to show the idea.*
+The question matters less than the follow-up. When your partner gives a short answer to something deep, resist jumping in with your own story. One more question usually gets you the real answer.
+
+Try saying: "What did they do that taught you that?"
 
 If you remember one thing from this list, make it the follow-up question. Asking a deep question is easy. Staying curious about the answer is where the closeness actually comes from.
 

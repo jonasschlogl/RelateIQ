@@ -112,11 +112,6 @@ Iets als: "Ik merk dat je je onzeker voelt. Ik wil dat je je veilig voelt bij mi
 
 Is er echt verraad geweest, dan is de cirkel hierboven niet het hoofdprobleem. Vertrouwen moet dan opnieuw worden opgebouwd met openheid, consistentie en tijd. Onze gidsen over [vertrouwen herstellen na vreemdgaan](/blog/how-to-rebuild-trust-after-cheating/) en [na een ruzie](/blog/how-to-rebuild-trust-after-a-fight/) lopen dat proces door, en [sorry zeggen tegen je partner](/blog/how-to-apologize-to-your-partner/) behandelt de eerste stap.
 
-> **Voorbeeld: drie dingen per week**
-> Lena vroeg Mateo steeds of hij wel "zeker" was van hen, en zijn antwoorden werkten binnen een paar uur al niet meer. Ze probeerde iets anders: elke zondag schreef ze drie momenten van die week op waarop hij hen op de eerste plaats had gezet. Hij had een voetbalavond afgezegd toen zij ziek was. Hij had haar moeder naar het vliegveld gebracht. Hij had haar de vakantie laten kiezen. Na een maand merkte ze dat ze minder vroeg. Aan Mateo was niets veranderd. Wat veranderde, was waar zij naar keek.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 Als er 's avonds laat een golf van twijfel toeslaat, kan het helpen om het eerst op te schrijven, in een dagboek of in Coach Chat, om de cirkel even stil te zetten. Zijn de patronen hardnekkig of hangen ze samen met oude pijn, dan kan een therapeut veel helpen.
 
 Mijn mening: zijn of haar telefoon checken voelt alsof het de twijfel zal wegnemen, en dat doet het bijna nooit. Eerder leert het je brein dat de twijfel gecontroleerd moest worden.

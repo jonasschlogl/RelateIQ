@@ -98,11 +98,6 @@ Du kan säga: "Jag har insett att jag vill ha något mer engagerat än det här,
 
 Du behöver inte hens medgivande och ingen lång förklaring. Ge dig sedan verkligt avstånd: tysta, arkivera, svara inte på "hej främling" två veckor senare. Det meddelandet är ofta [breadcrumbing](/blog/breadcrumbing/), och att svara startar om cykeln. Vår guide om att [komma över ett uppbrott](/blog/how-to-get-over-a-breakup/) gäller även situationships. Sorgen är verklig även utan etikett.
 
-> **Exempel: helgerna i sex månader**
-> I sex månader tillbringade Jules och Ari de flesta helger tillsammans, men Ari bytte ämne så fort "vi" kom på tal. Till slut frågade Jules, lugnt, över en kaffe. Ari sa att han "inte ville förstöra det med etiketter". Jules gick hem och gick igenom de tre frågorna. Det hon ville: ett förhållande. Hur hon kände sig: orolig de flesta veckor. Hans beteende: inga planer bortom lördagen, hon hade aldrig träffat hans vänner. Tabellen sa gå. Det tog två veckor till innan hon faktiskt gjorde det, och en månad innan hon slutade kolla hans stories. Tre månader senare sa Jules att det svåraste hade varit att bestämma sig, inte att gå.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 Min åsikt: att lämna något odefinierat räknas också som ett uppbrott, och det får göra lika ont. Låt ingen säga till dig att det "inte ens var en riktig relation".
 
 ## Om det är du som inte vill ha mer

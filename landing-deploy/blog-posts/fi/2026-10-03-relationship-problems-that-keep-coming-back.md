@@ -46,11 +46,6 @@ Se näyttää riidalta tiskeistä. Useimmiten se kertoo reiluudesta ja siitä, h
 
 Monessa kodissa yksi ihminen hoitaa suunnittelun eikä vain tekemistä: muistaa ajanvaraukset, huomaa tyhjän jääkaapin, pitää koko viikon päässään. Se työ on näkymätöntä, ja näkymättömässä työssä katkeruus kasvaa.
 
-> **Esimerkki: syntymäpäivälahja**
-> Joka vuosi Tessa ostaa syntymäpäivälahjan kumppaninsa äidille. Hän muistaa päivän, kysyy toiveita, tilaa lahjan ja kirjoittaa kortin. Tänä vuonna hän unohtaa, ja kumppani kysyy: "Miksi et ostanut äidilleni mitään?" Sitä seuraava riita ei koske lahjaa. Se koskee vuosia, joina hän on kantanut tehtävää, josta kukaan ei koskaan sopinut.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 Auttaa, kun kuvaat kuvion ja pyydät yhtä konkreettista asiaa. "Et koskaan auta" ei anna kumppanillesi mitään, minkä perusteella toimia. Kokonaisen tehtävän luovuttaminen, huomaamisesta loppuun asti, toimii paljon paremmin kuin "avun" pyytäminen.
 
 Esimerkiksi: "Olen uupunut siihen, että suunnittelen kaiken. Voisitko ottaa tiistain ja torstain illalliset, myös sen päättämisen, mitä syödään?"
@@ -84,13 +79,6 @@ Jotain tällaista: "Kun ajattelet rahaa, mitä se sinulle antaa? Minulle se on l
 ## 4. Erilaiset läheisyyden tarpeet
 
 Kun toinen haluaa enemmän hellyyttä tai seksiä kuin toinen, siitä tulee nopeasti tarina. Toinen tuntee itsensä torjutuksi, toinen painostetuksi, ja kumpikin alkaa suojata itseään. Pinnan alla on usein läheisyyden tarve toisella puolella ja tilan ja paineettomuuden tarve toisella.
-
-> **Esimerkki: hyvänyönsuukko**
-> Jake tekee lähestymisen kumppaniaan kohti lähes joka ilta ja saa usein kieltävän vastauksen. Hän alkaa tuntea itsensä ei-halutuksi ja lakkaa yrittämästä. Kumppani, joka oli tuntenut itsensä painostetuksi, tuntee nyt helpotusta mutta myös oudon yksinäisyyden. Kuukausia myöhemmin kumpikaan ei voi hyvin, eikä kumpikaan ole sanonut, mitä oikeasti tuntee.
->
-> Tilanteen muuttaa rauhallinen keskustelu muualla kuin makuuhuoneessa, jossa kumpikin kertoo, mikä saa olon tuntumaan läheiseltä ja mikä painostavalta.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
 
 Puhukaa siitä rauhallisella hetkellä ja uteliaasti. Kertokaa, mikä tuntuu hyvältä, eikä vain sitä, mitä puuttuu. Erot halussa ovat hyvin yleisiä eivätkä tarkoita, että olisitte yhteensopimattomia. Oppaamme [kiintymystyyleistä](/blog/how-attachment-styles-work-in-relationships/) selittää, miksi läheisyys ja tila voivat olla joillekin niin latautuneita asioita.
 

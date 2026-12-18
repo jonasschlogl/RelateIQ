@@ -135,11 +135,6 @@ Las preguntas funcionan mejor cuando el ambiente es distinto al de un martes cua
 
 Si las citas os parecen sosas aunque pongáis empeño, nuestra guía sobre [cómo mantener viva la chispa](/blog/how-to-keep-the-spark-alive/) os ayuda a descubrir qué tipo de chispa se está apagando.
 
-> **Ejemplo: la sorpresa de adivina mi respuesta**
-> Dana y Mo llevaban ocho años juntos y estaban seguros de arrasar en "adivina mi respuesta". Mo dijo que las vacaciones soñadas de Dana eran una playa. Eran un curso de cocina en Japón, algo que ella había mencionado una vez, hacía años. "Me sentí un poco avergonzado y luego completamente encantado", dijo Mo. Al mes siguiente reservaron una clase de cocina en su ciudad, como primer paso.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Si a uno de los dos no le apetece
 
 No a todo el mundo le encantan las preguntas. Empezad con "esto o aquello", que casi no requiere esfuerzo, y dejad que tu pareja elija el juego. Si prefiere hacer cosas a hablar, combinad las dos: preguntas durante un paseo, un juego de mesa o mientras cocináis. Las actividades codo con codo suelen facilitar la conversación más que estar sentados cara a cara.

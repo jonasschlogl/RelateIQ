@@ -105,11 +105,6 @@ Nimeä ero leimaamatta ihmistä.
 Aloita tunteesta, älä syytöksestä.
 "Näin veloituksen uudesta pyörästä, ja minua satutti, ettet maininnut siitä. Pyörä ei haittaa minua. Minulle tärkeää on, ettemme salaa asioita toisiltamme. Voidaanko puhua siitä, miksi tuntui helpommalta olla kertomatta?"
 
-> **Esimerkki: prosentti, joka lopetti vuoden kireyden**
-> Nadia tienasi noin kaksi kertaa niin paljon kuin Will, ja he jakoivat kaiken puoliksi. Will oli aina rahaton ja hiljaa katkera, eikä Nadia ymmärtänyt, miksi Will ei koskaan halunnut lähteä ulos. Ensimmäisillä rahatreffeillään Will sanoi asian ääneen. He siirtyivät jakamaan kulut tulojen suhteessa ja pitivät kumpikin pienen oman budjetin. "Olimme riidelleet ravintoloista vuoden", Nadia sanoi. "Kyse ei koskaan ollut ravintoloista."
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## Jos keskustelu silti muuttuu riidaksi
 
 Pitäkää tauko, kun jompikumpi tuntee tunteiden tulvivan yli, ja palatkaa asiaan myöhemmin. Oppaassamme [viestintätavoista](/blog/relationship-advice-communication-habits/) on keinoja estää riitojen kärjistyminen, ja jos jotain loukkaavaa sanottiin, [anteeksipyyntö kumppanille](/blog/how-to-apologize-to-your-partner/) voi auttaa. Jos raha on osa suurempaa stressiä, katso oppaamme siitä, [miten tukea stressaantunutta kumppania](/blog/how-to-support-your-partner-when-stressed/). Ja jos olette muuttamassa yhteen etäsuhteen jälkeen, raha on yksi isoista aiheista, joista kannattaa puhua ensin, katso [vinkit etäsuhteeseen](/blog/long-distance-relationship-tips/).

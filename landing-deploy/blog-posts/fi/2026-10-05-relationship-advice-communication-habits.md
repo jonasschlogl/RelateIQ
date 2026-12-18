@@ -75,13 +75,6 @@ Näin vältät myös sen, mitä Gottman kutsuu arvosteluksi: kumppanin luonteese
 
 Useimpien valitusten takana on tarve: tuntea itsensä kunnioitetuksi, tuetuksi, läheiseksi tai vapaaksi. "Olen raivoissani, että tiskit ovat yhä siinä" tarkoittaa usein "Tarvitsen tiedon, etten kanna tätä yksin." Kun sanot tarpeen ääneen, kumppanillasi on jotain, mihin hän voi oikeasti vastata.
 
-> **Esimerkki: tiskiriita, joka ei koskenut tiskejä**
-> Muutaman päivän välein Eva ja Luke riitelevät keittiöstä. Eva sanoo, ettei Luke koskaan siivoa. Luke luettelee kerrat, jolloin siivosi. Mihinkään ei päästä.
->
-> Eräänä iltana Eva kokeilee jotain muuta: "Luulen, että tiskit ovat vain se osa, jonka näen. Oikeasti tarvitsen tunteen, että pyöritämme tätä kotia yhdessä, koska viime aikoina olen tuntenut itseni esihenkilöksi." Luke lakkaa puolustautumasta ja kysyy, mikä auttaisi. He jakavat illat, ja tiskeistä lakataan puhumasta.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## 4. Esitä yksi selkeä pyyntö
 
 Valitukset on helppo sivuuttaa, ja pyyntöihin on helppo vastata. Vaihda "Sinun pitää olla enemmän läsnä" lauseeseen "Voitaisiinko olla tänään puoli tuntia ilman ruutuja?"
@@ -122,11 +115,6 @@ Vetäytyminen myös vetää toisen yleensä vastakkaiseen rooliin. Vuonna 2022 t
 Hyvin viestivätkin parit sanovat joskus väärän asian. Heidät erottaa korjausyritys: vitsi oikealla hetkellä, hellä kosketus, "Voidaanko aloittaa alusta?" tai pelkkä "Anteeksi, tuo tuli väärin ulos." Gottman havaitsi, että kun korjausyritykset epäonnistuvat yhä uudelleen, se on tarkka merkki onnettomasta tulevaisuudesta. Siksi korjauksia kannattaa ottaa vakavasti, sekä tehdä niitä että ottaa niitä vastaan.
 
 Korjaukset toimivat parhaiten, kun ne tulevat nopeasti ja kun toinen ottaa ne vastaan, vaikka korjaus olisi vähän kömpelö.
-
-> **Esimerkki: korjaus kesken riidan**
-> Kesken kireän keskustelun lomasuunnitelmista Sofia tiuskaisee: "Teet aina niin kuin äitisi haluaa." Hän näkee Martinin ilmeen putoavan. Jatkamisen sijaan hän pysähtyy: "Odota. Tuo oli epäreilua, enkä tarkoita sitä. Saanko yrittää uudelleen?" Martin vetää henkeä ja nyökkää. Toinen versio ("Haluaisin, että päätämme yhdessä ennen kuin kerromme perheellesi") johtaa oikeaan suunnitelmaan.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
 
 ## Neljä ratsumiestä ja niiden vastalääkkeet
 

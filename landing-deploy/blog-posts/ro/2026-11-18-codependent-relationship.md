@@ -84,11 +84,6 @@ Nu trebuie să-ți refaci toată relația. Schimbarea începe aici foarte mic, p
 
 **Pune în calendar un lucru care e doar al tău.** Un curs, o alergare, un prieten. Păstrează-l chiar dacă partenerul pare puțin abătut în seara aceea.
 
-> **Exemplu: planurile de vacanță**
-> Priya plănuia mereu vacanțele lor după ce voia Sam, apoi simțea un resentiment tăcut pe toată durata călătoriei. Anul acesta a încercat testul 3 și a numărat de câte ori și-a înghițit o preferință. De unsprezece ori într-un singur weekend de planificare. Așa că a spus, cu vocea puțin tremurândă: „Mi-am dat seama că mereu accept ce alegi tu și apoi mă bosumflu, ceea ce nu e corect pentru niciunul dintre noi. De data asta mi-ar plăcea mult o vacanță într-un oraș.” Sam a râs și a spus că presupusese că ea iubește plajele. Vacanța nu era ideea. Ideea era că ea era prezentă în ea.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 Părerea mea: începe mai mic decât crezi. Să spui o dată săptămâna asta "pe asta te las pe tine s-o rezolvi" face mai mult decât o promisiune mare că schimbi totul.
 
 ## Cuvinte pentru când e greu

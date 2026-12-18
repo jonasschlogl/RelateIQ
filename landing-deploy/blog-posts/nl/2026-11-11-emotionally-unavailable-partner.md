@@ -96,11 +96,6 @@ Probeer je uit te zoeken welke past? Praat het door
 
 Veel mensen zijn een mix. De tabel is een startpunt voor een gesprek, geen diagnose.
 
-> **Voorbeeld: de verkeerde vraag**
-> Een jaar lang vroeg Priyanka aan Marco hoe hij zich voelde over de ziekte van zijn vader, en hij zei steeds "prima". Zij voelde het als buitengesloten worden. Toen een therapeut opperde dat hij het misschien gewoon moeilijk vond om emoties te benoemen, probeerde ze een andere vraag: "Wat is het moeilijkste aan bij hem op bezoek gaan?" Hij antwoordde meteen: "Zien dat hij de hond niet herkent." Het was het meest open dat hij in maanden was geweest. Hij had zich niet verstopt. Hij had de woorden gemist.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 Mijn eerlijke mening: reden 5 is degene waar mensen het minst aan willen denken, en degene die je het best als eerste kunt uitsluiten. Het doet pijn, maar het bespaart veel tijd die je anders steekt in het oplossen van het verkeerde probleem.
 
 ## Zorg ook voor jezelf

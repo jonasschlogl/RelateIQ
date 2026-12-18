@@ -98,11 +98,6 @@ Si juntas la investigación, aparece una versión de la idea más sencilla y má
 | Llevar la cuenta de quién hizo qué | Buscar una "dieta" variada de cuidados con el tiempo |
 | Ver las preferencias distintas como un problema | Verlas como una razón para prestar atención |
 
-> **Ejemplo: el lavavajillas y el cumplido**
-> Noor no paraba de hacer pequeñas tareas en casa para demostrarle a Callum que le importaba. Callum no paraba de decirle lo guapa que estaba. Los dos se sentían un poco infravalorados. Cuando por fin lo hablaron, Callum admitió que no se fijaba en las tareas porque daba por hecho que a ella simplemente le gustaba el orden, y Noor dijo que los cumplidos la incomodaban, pero que un gracias por su esfuerzo significaría mucho. Nada de sus "tipos" cambió. Simplemente empezaron a decir lo que notaban.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 Para más ideas, mira nuestra guía sobre [cómo decir "te quiero" sin palabras](/blog/how-to-say-i-love-you-without-words/), y para señales constantes de que alguien demuestra bien el amor, nuestra lista de [banderas verdes en una relación](/blog/green-flags-in-a-relationship/). Si estáis separados, nuestros [consejos para relaciones a distancia](/blog/long-distance-relationship-tips/) tratan el amor desde lejos. Y si el cariño está pero la emoción no, mira [cómo mantener viva la chispa](/blog/how-to-keep-the-spark-alive/).
 
 Mi opinión: los lenguajes del amor son un buen comienzo de conversación y un mal reglamento. Úsalos para hacer mejores preguntas, no para decidir qué tiene permitido necesitar tu pareja.

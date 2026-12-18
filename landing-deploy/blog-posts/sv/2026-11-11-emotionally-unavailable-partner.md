@@ -96,11 +96,6 @@ Försöker du lista ut vilken som passar? Prata igenom det
 
 Många är en blandning. Tabellen är en startpunkt för ett samtal, inte en diagnos.
 
-> **Exempel: fel fråga**
-> I ett år frågade Priyanka Marco hur han kände inför sin pappas sjukdom, och han svarade alltid "bra". Hon tog det som att han stängde ute henne. När en terapeut föreslog att han kanske helt enkelt hade svårt att sätta namn på känslor provade hon en annan fråga: "Vad är det svåraste med att hälsa på honom?" Han svarade direkt: "Att se att han inte känner igen hunden." Det var det mest öppna han hade varit på flera månader. Han hade inte gömt sig. Han hade saknat orden.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 Min ärliga åsikt: orsak 5 är den folk minst vill överväga, och den som är värd att utesluta först. Det gör ont, men det sparar mycket tid som annars går åt till att laga fel problem.
 
 ## Ta hand om dig själv

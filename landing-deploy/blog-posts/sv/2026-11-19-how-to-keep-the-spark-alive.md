@@ -97,11 +97,6 @@ Välj ditt lägsta område och ge det fyra veckor. En förändring åt gången f
 - **Vecka 3: upprepa och justera.** Gör det igen. Fråga varandra vad som kändes bra och vad som kändes krystat.
 - **Vecka 4: stäm av.** Gör gnisttestet igen. Om ditt område har gått upp med ens en poäng, fortsätt. Om inte, prova en annan handling inom samma område eller gå vidare till det näst lägsta.
 
-> **Exempel: dumplingskvällen**
-> Hannah och Ines hade varit tillsammans i elva år. Deras gnisttest visade hög värme och uppmärksamhet men 0 för nyhet: varje lördag var marknad, lunch och film. Ines valde "lära oss göra dumplings" från Hannahs lista. De stökade ner hela köket, saltade fyllningen för mycket och skrattade hela kvällen. Veckan efter valde Hannah ett nattbad från Ines lista. "Inget stort förändrades", sa Hannah en månad senare. "Men jag började längta till lördagarna igen."
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## När gnistan inte är det egentliga problemet
 
 Ibland är en falnande gnista ett symptom. Bitterhet efter bråk som aldrig löses, att den ena bär det mesta av hushållet eller ett stressigt år med en ny bebis kan tömma både lust och värme. Det löser inga dejtkvällar. Om samma bråk kommer tillbaka gång på gång, börja med vår guide om att [lösa relationsproblem som ständigt kommer tillbaka](/blog/relationship-problems-that-keep-coming-back/). Om du är orolig att din partner drar sig undan kan [tecken på att din partner tappar intresset](/blog/signs-your-partner-is-losing-interest/) hjälpa dig att se på det lugnt.

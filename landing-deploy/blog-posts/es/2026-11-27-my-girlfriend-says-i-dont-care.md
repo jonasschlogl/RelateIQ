@@ -87,11 +87,6 @@ Fíjate en lo que falta: ningún "pero". Tu versión puedes explicarla más tard
 ¿No sabes qué decirle esta noche? Piénsalo antes
 :::
 
-> **Ejemplo: el mal día en el trabajo**
-> Leah llegó a casa y contó que su jefe había criticado su presentación delante de todos. Marco empezó enseguida a sugerirle cómo hablar con recursos humanos. Leah se quedó callada y luego dijo: "En realidad nunca te importa cómo me siento". Lo primero que pensó Marco fue que literalmente estaba intentando ayudar. En vez de decirlo, se paró y dijo: "Perdona, me he ido directo a arreglarlo. Tuvo que ser humillante. ¿Cómo te sentiste?" Ella habló diez minutos. Al final le preguntó qué creía que debía hacer, y acabaron hablando de recursos humanos de todos modos.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## La ayuda silenciosa sigue importando, pero no resuelve esto
 
 Hay un matiz que casi todos los artículos se saltan. Parte del mejor apoyo es el que tu pareja apenas nota. En un estudio con 85 parejas, Marjorie Howland y Jeffry Simpson encontraron que el apoyo "invisible" bien dado, ayudar sin darle mucha importancia, se asociaba con que la persona se sintiera menos enfadada y ansiosa después.

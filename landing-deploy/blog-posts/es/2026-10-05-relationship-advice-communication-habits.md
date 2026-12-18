@@ -75,13 +75,6 @@ Esto también evita lo que Gottman llama crítica: atacar el carácter de tu par
 
 Detrás de la mayoría de las quejas hay una necesidad: sentirte respetado, apoyado, cerca o libre. "Me pone furiosa que los platos sigan ahí" a menudo significa "Necesito saber que no llevo esto yo sola". Cuando dices la necesidad en voz alta, tu pareja tiene algo a lo que puede responder de verdad.
 
-> **Ejemplo: la discusión de los platos que no iba de platos**
-> Cada pocos días, Eva y Luke discuten por la cocina. Eva dice que él nunca recoge. Luke enumera las veces que sí lo hizo. No lleva a ninguna parte.
->
-> Una noche Eva prueba algo distinto: "Creo que los platos son solo la parte que veo. Lo que de verdad necesito es sentir que llevamos esta casa juntos, porque últimamente me siento la encargada." Luke deja de defenderse y pregunta qué ayudaría. Se reparten las noches, y los platos dejan de ser un tema.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## 4. Haz una petición clara
 
 Las quejas son fáciles de ignorar y las peticiones son fáciles de responder. Cambia "Tienes que estar más presente" por "¿Podemos tener treinta minutos sin pantallas esta noche?".
@@ -122,11 +115,6 @@ La retirada también tiende a empujar a la otra persona al papel contrario. En u
 Incluso las parejas que se comunican bien dicen a veces lo que no deben. Lo que las distingue es el intento de reparación: una broma en el momento adecuado, un gesto cariñoso, "¿Podemos empezar de nuevo?" o un simple "Perdona, me ha salido mal". Gottman encontró que cuando los intentos de reparación fallan una y otra vez, es una señal fiable de un futuro infeliz. Así que merece la pena tomarse en serio las reparaciones, tanto hacerlas como aceptarlas.
 
 Las reparaciones funcionan mejor cuando llegan pronto y cuando la otra persona las acepta, aunque sean un poco torpes.
-
-> **Ejemplo: una reparación en mitad de una discusión**
-> A mitad de una conversación tensa sobre los planes de vacaciones, Sofía suelta: "Siempre haces lo que quiere tu madre." Ve cómo a Martín le cambia la cara. En lugar de seguir, se para: "Espera. Eso ha sido injusto, y no es lo que quiero decir. ¿Puedo intentarlo otra vez?" Martín respira y asiente. La segunda versión ("Me gustaría que lo decidiéramos juntos antes de decírselo a tu familia") lleva a un plan de verdad.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
 
 ## Los cuatro jinetes y sus antídotos
 

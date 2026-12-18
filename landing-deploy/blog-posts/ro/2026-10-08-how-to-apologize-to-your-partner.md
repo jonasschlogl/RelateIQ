@@ -58,13 +58,6 @@ Oameni diferiți au pus preț pe părți diferite. Cei care se văd mai mult ca 
 | "Nici nu-ți dai seama cum m-am simțit." | Empatie | "Te-ai simțit jenată și singură în camera aia." |
 | "Ne-am înțeles asupra asta." | Recunoașterea regulii încălcate | "Ne-am înțeles să te întreb întâi, și n-am făcut-o." |
 
-> **Exemplu: scuzele care n-au nimerit**
-> Jane e supărată că Mark și-a invitat prietenii în weekend fără să o întrebe. Mark își cere scuze și se oferă să anuleze (compensare). Jane tot se simte rănită. Avea nevoie să audă că el a încălcat o înțelegere pe care o făcuseră despre apartament și că înțelege de ce asta a făcut-o să se simtă musafir în propria casă.
->
-> Când Mark încearcă din nou ("Ne-am înțeles să ne întrebăm unul pe altul înainte să invităm pe cineva, și n-am făcut-o. Înțeleg de ce te-ai simțit dată la o parte"), discuția se schimbă.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## 5 pași simpli ca să-ți ceri scuze de la partener
 
 Nu ai nevoie de toate cele șase elemente de fiecare dată. Iată o structură scurtă, construită pe cele mai importante, cu motivul pentru care contează fiecare pas.
@@ -85,15 +78,6 @@ Nu ai nevoie de toate cele șase elemente de fiecare dată. Iată o structură s
 ## Un exemplu complet, de la început până la sfârșit
 
 Iată cum arată structura într-o situație reală, comparat cu felul în care se întâmplă adesea.
-
-> **Exemplu: cina uitată**
-> Alex a promis că ajunge acasă până la 7 pentru o cină pe care partenerul lui o gătise toată după-amiaza. S-a lăsat prins cu colegii, nu s-a uitat la telefon și a intrat pe ușă la 9.
->
-> În loc de: "Îmi pare rău, bine? A fost nebunie la muncă, știi cum e. E doar o cină."
->
-> Încearcă: "Îmi pare rău că am venit acasă cu două ore mai târziu și nici măcar nu ți-am scris. Ai stat toată după-amiaza în bucătărie și apoi ai așteptat aici, întrebându-te unde sunt. Nu e în regulă. De acum înainte, dacă o să întârzii, îți scriu înainte să întârzii, nu după. Pot să repar vineri? Și înțeleg dacă ești încă supărat în seara asta."
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
 
 Prima variantă explică, minimizează și îi cere partenerului să treacă peste. A doua numește fapta, arată efectul, oferă o soluție concretă și lasă spațiu. Durează cam douăzeci de secunde în plus.
 

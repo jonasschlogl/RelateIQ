@@ -86,11 +86,6 @@ Seitsemän minuuttia. Valmista.
 
 Riidan jälkeen parit usein välttelevät toisiaan vähän, vaikka asia olisi jo selvitetty. Tehkää tarkoituksella jotain lämmintä yhdessä: kävely, ateria, elokuva sohvalla. Pienet hetket, joissa käännytte toisianne kohti, vastaatte kommenttiin, kosketukseen, kysymykseen, rakentavat läheisyyttä nopeammin kuin mikään iso keskustelu. Oppaassamme [miten sanoa "rakastan sinua" ilman sanoja](/blog/how-to-say-i-love-you-without-words/) on ideoita.
 
-> **Esimerkki: sunnuntain automatka**
-> Elenalla ja Matteolla oli sama riita muutaman viikon välein: Matteon puhelin illallispöydässä. Erään huonon illan jälkeen he kokeilivat 21 minuutin harjoitusta kumpikin erikseen. Elena kirjoitti, että puolueeton tarkkailija näkisi "kaksi väsynyttä ihmistä, jotka kumpikin tuntevat, ettei heitä kuulla". Matteo kirjoitti, että tarkkailija huomaisi hänen tarttuvan puhelimeen, kun hän tunsi itsensä arvostelluksi. Kun he vertasivat muistiinpanojaan sunnuntain automatkalla, riita tuntui erilaiselta. "Olemme yhä samat ihmiset", Elena sanoi. "Lakkasimme vain näkemästä toisiamme vihollisina."
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## Jos sinä olet se, joka loukkaantui
 
 Saat tarvita aikaa. Luottamus loukkaavan riidan jälkeen ei palaa siksi, että joku pyysi anteeksi kerran. Se palaa sitä mukaa, kun hänen käytöksensä vastaa hänen sanojaan. Kerro kumppanillesi, mikä auttaisi sinua.

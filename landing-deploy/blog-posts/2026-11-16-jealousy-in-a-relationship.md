@@ -110,10 +110,9 @@ For example: "When you're going to be out late, a quick text would really help m
 
 **Agree on what you both consider okay.** Phones, exes, friendships, flirting. Couples differ, and a ten-minute conversation about it removes a lot of guesswork.
 
-> **Example: the gym friend**
-> Maya kept noticing messages from a woman Dev knew from the gym. Instead of checking his phone, she told him: "I've been feeling jealous about your gym friend. I don't think anything's going on, I just feel a bit outside of it." Dev was surprised, then relieved she'd said it. He introduced them the next week. The jealousy didn't vanish overnight, but the story in Maya's head had a real person to replace it.
->
-> *Names and details in this example are invented to show the idea.*
+Jealousy about a specific person is easier to handle out loud than in your head. Saying what you feel, without accusing, gives your partner a chance to include you instead of defending themselves.
+
+Try saying: "I've been feeling a bit jealous about your friend from the gym. I don't think anything's going on, I just feel a little outside of it."
 
 ## If your partner is the jealous one
 

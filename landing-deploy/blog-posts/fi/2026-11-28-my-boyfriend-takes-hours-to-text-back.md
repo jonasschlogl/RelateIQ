@@ -82,11 +82,6 @@ Kysy sitten hänen näkökulmaansa. Joitakin jatkuva viestittely uuvuttaa. Jotku
 
 Yksinkertainen sopimus korjaa usein suurimman osan: "huomenta" tai nopea viesti lounaalla, ja ennakkovaroitus, kun hän ei ole tavoitettavissa vähään aikaan. Pieni, konkreettinen ja helppo pitää.
 
-> **Esimerkki: "kiireinen, puhutaan myöhemmin" -sopimus**
-> Priya vietti iltapäivänsä päivittäen keskusteluaan Danielin kanssa. Kun hän lopulta otti asian puheeksi, hän odotti Danielin menevän puolustuskannalle. Sen sijaan Daniel kertoi pitävänsä puhelinta töissä näyttö alaspäin, koska ilmoitukset pilasivat hänen keskittymisensä, eikä hänellä ollut aavistustakaan, että Priya huomasi sen. He sopivat, että Daniel lähettää viestin lounaalla, vaikka vain emojin, ja "lähden kotiin" -viestin. "Kyse ei ollut siitä, että viestittelisimme enemmän", Priya sanoi. "Kyse oli siitä, ettei tarvitse arvailla."
->
-> *Esimerkin nimet ja yksityiskohdat ovat keksittyjä havainnollistamaan ajatusta.*
-
 ## Kun hitaat vastaukset ovat osa jotain isompaa
 
 Joskus viestit ovat oikeasti merkki. Kannattaa kiinnittää enemmän huomiota, jos:

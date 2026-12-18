@@ -127,13 +127,6 @@ Et voi pakottaa ketään puhumaan. Voit tehdä paluun hänelle helpoksi ja kerto
 
 Mitä ei kannata tehdä: lähettää kymmentä viestiä tunnissa, pyytää anteeksi jotain, mitä et usko tehneesi, vain lopettaaksesi kylmyyden, tai vastata hänen hiljaisuuteensa omallasi. Oppaassamme siitä, [mitä kirjoittaa riidan jälkeen](/blog/what-to-text-after-a-fight/), on lisää sanamuotoja väliin jääviin tunteihin.
 
-> **Esimerkki: sunnuntai-illan sulkeutuminen**
-> Dana ja Priya olivat riidelleet siitä, viettäisivätkö he joulun taas Priyan perheen kanssa. Kesken lauseen Priya nousi ja lähti huoneesta. Danalle tämä oli ennen tarkoittanut kahden päivän jäätä, ja hän oli viettänyt illan käyden riitaa yhä uudelleen läpi päässään.
->
-> Tällä kertaa Priya palasi ovensuuhun minuutin päästä. "En jätä sinua. Olen sanomassa jotain ilkeää, enkä halua sanoa sitä. Annatko minulle aikaa yhdeksään?" Yhdeksältä hän koputti makuuhuoneen oveen kaksi teekuppia käsissään. Riita ei ratkennut sinä iltana. Mutta ensimmäistä kertaa Dana ei viettänyt iltaa miettien, oliko Priya yhä vihainen hänelle.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 Jos sanat eivät tule helposti, harjoittele niitä ensin [Partner Practicessa](/partner-practice/), jossa tekoäly esittää kumppaniasi ja antaa sinulle lyhyen palautteen ja valmiuspisteet.
 
 ## Missä useimmat neuvot menevät vikaan

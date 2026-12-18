@@ -113,10 +113,7 @@ Something like: "I can tell you've been feeling unsure. I want you to feel safe 
 
 When there's been a real betrayal, the loop above isn't the main issue. Trust needs to be rebuilt through transparency, consistency and time. Our guides on [rebuilding trust after cheating](/blog/how-to-rebuild-trust-after-cheating/) and [after a fight](/blog/how-to-rebuild-trust-after-a-fight/) walk through that process, and [how to apologize to your partner](/blog/how-to-apologize-to-your-partner/) covers the first step.
 
-> **Example: three things a week**
-> Lena kept asking Mateo whether he was "sure" about them, and his answers stopped working within hours. She tried something different: every Sunday she wrote down three moments from the week when he'd put them first. He'd canceled a football night when she was sick. He'd driven her mother to the airport. He'd let her pick the holiday. After a month, she noticed she was asking less. Nothing about Mateo had changed. What changed was what she was looking at.
->
-> *Names and details in this example are invented to show the idea.*
+When reassurance stops working within hours, change what you're looking at instead of asking again. Once a week, write down three moments when your partner put you first. Over a month, this often reduces the urge to ask, even though nothing about your partner has changed.
 
 When a wave of doubt hits late at night, writing it out first, in a journal or in Coach Chat, can help you pause the loop. If the patterns are long-standing or connected to past hurt, a therapist can help a lot.
 

@@ -58,13 +58,6 @@ Oricine poate spune ceva nedrept o dată, la nervi. Gaslightingul e un tipar în
 
 Studiul lui Klein a găsit un parcurs comun. Cele mai multe relații începeau cu afecțiune intensă, gesturi mari și planuri mărețe, foarte asemănător cu [love bombing](/blog/love-bombing/). Apoi veneau acuzațiile pentru lucruri care nu erau vina participantului și un comportament care oscila imprevizibil între furie și afecțiune, sau între țipete și tăcere rece.
 
-> **Exemplu: ziua de naștere**
-> Partenerul lui Kate a promis că vine la ziua surorii ei. În ziua respectivă spune că n-a fost niciodată de acord. Ea îi arată mesajul lui: "sigur, vin". El râde și spune că ea "a fost foarte stresată în ultima vreme" și că "își amintește lucrurile ciudat". Ea ajunge să-și ceară scuze.
->
-> O dată, e o seară frustrantă. La câteva săptămâni, mereu încheiată cu scuzele ei, e un tipar.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Întrebarea 4: Cum te simți după ce vorbiți?
 
 Fii atent la starea în care te lasă discuțiile. După o neînțelegere obișnuită poți fi enervat, trist sau cu senzația că ceva a rămas nerezolvat. După gaslighting, oamenii descriu altceva: confuzie, o ceață, senzația că nu se pot încrede în propria memorie și obiceiul de a repeta conversațiile dinainte ca să nu "greșească".

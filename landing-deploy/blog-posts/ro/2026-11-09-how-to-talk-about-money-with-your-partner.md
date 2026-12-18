@@ -105,11 +105,6 @@ Numește diferența fără să pui o etichetă persoanei.
 Începe cu sentimentul, nu cu acuzația.
 „Am văzut plata pentru bicicleta nouă și m-a durut că nu mi-ai spus. Nu mă deranjează bicicleta. Pentru mine contează să nu ne ascundem lucruri. Putem vorbi despre de ce ți s-a părut mai ușor să nu-mi spui?”
 
-> **Exemplu: procentul care a pus capăt unui an de tensiune**
-> Nadia câștiga cam dublu față de Will și împărțeau totul 50/50. Will era mereu strâmtorat și resentimentar în tăcere, iar Nadia nu înțelegea de ce el nu voia niciodată să iasă. La prima lor întâlnire despre bani, Will a spus-o cu voce tare. Au trecut la împărțirea în funcție de procentul din venit și au păstrat fiecare un mic buget personal. „Ne-am certat un an întreg pe restaurante”, a spus Nadia. „N-a fost niciodată vorba de restaurante.”
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Dacă discuția tot se transformă în ceartă
 
 Luați o pauză când unul dintre voi se simte copleșit și reveniți mai târziu. Ghidul nostru despre [obiceiurile de comunicare](/blog/relationship-advice-communication-habits/) are metode prin care certurile să nu escaladeze, iar dacă s-a spus ceva rănitor, [cum să-ți ceri scuze de la partener](/blog/how-to-apologize-to-your-partner/) te poate ajuta. Dacă banii fac parte dintr-un stres mai mare, citește ghidul nostru despre [cum să-ți sprijini partenerul când e stresat](/blog/how-to-support-your-partner-when-stressed/). Iar dacă urmează să vă mutați împreună după o relație la distanță, banii sunt unul dintre marile subiecte de discutat primele, citește [sfaturile noastre pentru o relație la distanță](/blog/long-distance-relationship-tips/).

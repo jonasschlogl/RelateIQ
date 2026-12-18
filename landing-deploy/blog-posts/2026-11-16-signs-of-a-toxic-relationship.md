@@ -105,10 +105,7 @@ If you recognize Level 2 or 3, you may also notice a strong urge to explain it a
 
 In other words, staying often has more to do with money, children, housing and shared history than with how much someone "lets" themselves be treated badly. That's why support services focus on practical options, not just feelings. And unpredictable affection, warmth after coldness, can make the good moments feel even more intense, which is part of why [love bombing](/blog/love-bombing/) cycles are so confusing.
 
-> **Example: the tipping point**
-> For two years, Yuki told herself Ben was "just stressed" when he mocked her cooking in front of friends. When he started reading her messages and asking why she'd texted her sister, she wrote down a month of what happened, as a counselor at a helpline had suggested. Seeing it on paper changed something. "I'd been treating every incident as separate," she said later. "Written down, it was obviously one thing."
->
-> *Names and details in this example are invented to show the idea.*
+One step that helps many people see a pattern clearly is writing down what happens over a few weeks, as helplines often suggest. Incidents that felt separate, like being mocked in front of friends or having your messages read, can look very different written down together.
 
 My take: if you've been explaining your partner's behavior to yourself for months, that effort is information too. Healthy relationships rarely need that much defending.
 

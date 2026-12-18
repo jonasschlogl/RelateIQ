@@ -67,38 +67,17 @@ Ansiedad baja, evitación baja. Las personas seguras suelen sentirse cómodas ta
 
 Ser seguro no significa no sentir nunca celos, dolor o inseguridad. Significa que esos sentimientos pasan sin apoderarse de la noche, y que confías lo bastante en la relación como para sacarlos.
 
-> **Ejemplo: una pareja segura en una tarde tranquila**
-> Sam le escribe a su novia a las 6 de la tarde y no recibe respuesta hasta las 10. Nota un pequeño "vaya", le escribe una vez ("¡Espero que tu día vaya bien!") y sigue con su tarde. Cuando ella responde explicando lo de la entrega en el trabajo, él le dice que no pasa nada y quedan en llamarse al día siguiente.
->
-> Lo que hace que esto sea seguro no es que Sam no sintiera nada. Es que el sentimiento no se convirtió en una historia sobre la relación.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ### Apego ansioso (preocupado)
 
 Ansiedad alta, evitación baja. Las personas con un estilo de apego ansioso quieren mucha cercanía y que las tranquilicen, y detectan enseguida cualquier señal de distancia. Cuando la pareja se queda callada, el pensamiento "¿he hecho algo mal?" llega rápido. Puede que escriban varias veces, miren cuándo estuvo conectada la otra persona por última vez o necesiten hablarlo en ese mismo momento.
 
 La fortaleza aquí es real: las parejas ansiosas suelen ser cálidas, atentas y emocionalmente sintonizadas. El reto es que la preocupación puede sentirse exactamente como un hecho, y el comportamiento que nace de ella (más mensajes, más preguntas, más comprobaciones) puede alejar justo a la persona con la que quieren sentirse cerca.
 
-> **Ejemplo: la noche de los tres mensajes**
-> El novio de Lena responde "ok" a un mensaje largo sobre su día. En menos de una hora ella le ha enviado "¿Va todo bien?", después "Te noto raro" y después "Nada, olvídalo". Él estaba en el gimnasio y no había visto ninguno. Cuando por fin la llama, ella ya está dolida y él se siente acusado de algo que no ha hecho.
->
-> Prueba: "Oye, me he dado cuenta de que me he puesto un poco ansiosa cuando no contestabas. ¿Todo bien por ahí?"
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ### Apego evitativo (desvalorizador)
 
 Ansiedad baja, evitación alta. Las personas evitativas valoran la independencia y suelen sentirse incómodas cuando una relación se vuelve muy cercana o emocional. Pueden retirarse cuando las cosas se intensifican, cambiar de tema, contestar despacio o decir "solo necesito un poco de espacio".
 
 Normalmente no es que no les importe, sino que se sienten más seguras con espacio para respirar. Muchas personas evitativas se preocupan mucho. Simplemente aprendieron que necesitar a alguien era arriesgado, así que se volvieron muy buenas en no necesitar a nadie. El reto es que la distancia se siente como rechazo para la pareja, y el silencio se lee fácilmente como "no me importa". Si estás con alguien así, nuestra guía sobre [querer a una pareja evitativa](/blog/avoidant-attachment-partner/) explica las señales y lo que ayuda.
-
-> **Ejemplo: el fin de semana en que desaparece**
-> Después de una conversación larga y emocional sobre irse a vivir juntos, Daniel se queda callado durante dos días. No está enfadado. Se siente saturado y todavía no sabe qué decir, así que no dice nada. Su pareja interpreta el silencio como dudas sobre toda la relación.
->
-> Prueba: "Esa conversación fue mucho para mí. Quiero seguir hablándolo, solo necesito hasta el domingo para pensar."
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
 
 ### Apego temeroso-evitativo (también llamado temeroso)
 
@@ -119,13 +98,6 @@ Uno de los patrones más estudiados en la investigación sobre parejas se llama 
 No es poca cosa. En un metaanálisis de 2014, el investigador de comunicación Paul Schrodt y sus colegas combinaron 74 estudios con más de 14.000 participantes. Las parejas atrapadas en el patrón de exigencia y retirada decían estar menos satisfechas con la relación, sentir menos intimidad y comunicarse peor. El patrón también se asociaba con ansiedad y agresividad. Y no importaba mucho quién exigía y quién se retiraba. El problema era el círculo en sí.
 
 Una pareja ansiosa con una evitativa puede caer en este círculo con mucha facilidad, porque la forma en que cada uno se calma dispara la alarma del otro. Nuestra guía sobre el [apego evitativo en la pareja](/blog/avoidant-attachment-partner/) muestra cómo crear cercanía sin perseguir.
-
-> **Ejemplo: la discusión del domingo de Mia y Tom**
-> Mia saca el tema de que Tom ha estado con el móvil todo el fin de semana. Tom dice "¿Podemos no hacer esto ahora?" y se va a la cocina. Mia lo sigue: "¿Ves? Esto es justo lo que digo." Tom se queda callado. Mia levanta la voz. Tom coge las llaves y se va a dar una vuelta en coche. Los dos acaban el día sintiéndose solos, y los dos creen que empezó el otro.
->
-> Lo que cambiaría el círculo: Mia nombra su necesidad en lugar del problema ("Te echo de menos este fin de semana"), y Tom nombra su pausa en lugar de desaparecer ("Me estoy saturando. Dame 20 minutos y vuelvo").
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
 
 > **Sacar la culpa de la habitación**
 > Nombrar el círculo como algo que hacéis los dos saca la culpa de la habitación. Quien persigue suele suavizarse cuando sabe que quien se retira va a volver, porque lo que le asustaba era la desaparición, no la pausa. Y quien se retira suele poder volver cuando no le persiguen, porque lo que le saturaba era la presión, no el tema. Una promesa corta y concreta ("20 minutos y vuelvo") responde a las dos alarmas a la vez.

@@ -67,38 +67,17 @@ Låg ångest, lågt undvikande. Trygga personer är oftast bekväma med både n�
 
 Att vara trygg betyder inte att aldrig känna svartsjuka, sårad eller osäker. Det betyder att känslorna går över utan att ta över kvällen, och att du litar tillräckligt på förhållandet för att ta upp dem.
 
-> **Exempel: en trygg partner en lugn kväll**
-> Sam skickar ett sms till sin flickvän klockan sex och får inget svar förrän tio. Han märker ett litet "jaha", hör av sig en gång ("Hoppas din dag är okej!") och fortsätter med sin kväll. När hon svarar och förklarar deadlinen på jobbet säger han att det är lugnt och de bestämmer att ringas nästa dag.
->
-> Det som gör det här tryggt är inte att Sam inte kände något. Det är att känslan inte blev en historia om förhållandet.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ### Ängslig anknytning (upptagen)
 
 Hög ångest, lågt undvikande. Personer med ängslig anknytningsstil vill ha mycket närhet och bekräftelse, och de märker snabbt minsta tecken på avstånd. När en partner blir tyst kommer tanken "har jag gjort något fel?" fort. De kanske sms:ar flera gånger, kollar när den andra senast var online eller behöver prata igenom det direkt.
 
 Styrkan här är verklig: ängsliga partner är ofta varma, uppmärksamma och känslomässigt lyhörda. Utmaningen är att oro kan kännas precis som fakta, och beteendet som kommer ur oron (fler sms, fler frågor, mer kollande) kan stöta bort just den person de vill känna sig nära.
 
-> **Exempel: kvällen med tre meddelanden**
-> Lenas pojkvän svarar "ok" på ett långt meddelande om hennes dag. Inom en timme har hon skickat "Är allt okej?", sedan "Du verkar konstig" och sedan "Strunt samma, glöm det." Han var på gymmet och hade inte sett något av dem. När han till slut ringer är hon redan sårad och han känner sig anklagad för något han inte har gjort.
->
-> Testa: "Du, jag märkte att jag blev lite orolig när det blev tyst. Allt bra med dig?"
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ### Undvikande anknytning (avvisande)
 
 Låg ångest, högt undvikande. Undvikande personer värdesätter självständighet och brukar känna sig obekväma när ett förhållande blir väldigt nära eller känslosamt. De kanske drar sig undan när det blir intensivt, byter ämne, svarar långsamt eller säger "jag behöver bara lite utrymme."
 
 Det handlar oftast mindre om att inte bry sig och mer om att känna sig tryggare med andrum. Många undvikande personer bryr sig mycket. De lärde sig bara att det var riskabelt att behöva någon, så de blev väldigt bra på att inte behöva någon. Utmaningen är att avstånd känns som avvisning för en partner, och tystnad läses lätt som "jag bryr mig inte". Om du är tillsammans med någon sådan tar vår guide om att [älska en undvikande partner](/blog/avoidant-attachment-partner/) upp tecknen och vad som hjälper.
-
-> **Exempel: helgen då han försvinner**
-> Efter ett stort, känslosamt samtal om att flytta ihop blir Daniel tyst i två dagar. Han är inte arg. Han känner sig överbelastad och vet inte vad han ska säga än, så han säger ingenting. Hans partner tolkar tystnaden som tvivel på hela förhållandet.
->
-> Testa: "Det samtalet var mycket för mig. Jag vill fortsätta prata om det, jag behöver bara fram till söndag för att tänka."
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
 
 ### Rädd-undvikande anknytning (även kallad rädd)
 
@@ -119,13 +98,6 @@ Ett av de mest studerade mönstren i parforskningen kallas krav och tillbakadrag
 Det är ingen liten sak. I en metaanalys från 2014 slog kommunikationsforskaren Paul Schrodt och kollegor ihop 74 studier med mer än 14 000 deltagare. Par som fastnat i mönstret med krav och tillbakadragande rapporterade lägre nöjdhet med förhållandet, mindre intimitet och sämre kommunikation. Mönstret hängde också ihop med ångest och aggressivitet. Och det spelade inte så stor roll vem som ställde krav och vem som drog sig undan. Själva loopen var problemet.
 
 En ängslig partner tillsammans med en undvikande kan hamna i den här loopen väldigt lätt, eftersom varje persons sätt att lugna sig utlöser den andras larm. Vår guide om [undvikande anknytning hos en partner](/blog/avoidant-attachment-partner/) visar hur ni skapar närhet utan att jaga.
-
-> **Exempel: Mias och Toms söndagsgräl**
-> Mia tar upp att Tom har suttit med mobilen hela helgen. Tom säger "Kan vi inte göra det här nu?" och går till köket. Mia följer efter: "Ser du, det är precis det här jag menar." Tom blir tyst. Mia höjer rösten. Tom tar bilnycklarna och åker iväg. Båda avslutar dagen med att känna sig ensamma, och båda tror att det var den andra som började.
->
-> Det som skulle ändra loopen: Mia sätter ord på sitt behov i stället för problemet ("Jag saknar dig den här helgen"), och Tom sätter ord på sin paus i stället för att försvinna ("Jag håller på att bli överväldigad. Ge mig 20 minuter så kommer jag tillbaka").
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
 
 > **Att ta skulden ur rummet**
 > Att kalla loopen för något ni båda gör tar skulden ur rummet. Den som jagar kan oftast mjukna när hen vet att den som drar sig undan kommer tillbaka, för det som skrämde var försvinnandet, inte pausen. Och den som drar sig undan kan oftast komma tillbaka när hen inte blir jagad, för det som överväldigade var pressen, inte ämnet. Ett kort, konkret löfte ("20 minuter, sen är jag tillbaka") svarar på båda larmen på en gång.

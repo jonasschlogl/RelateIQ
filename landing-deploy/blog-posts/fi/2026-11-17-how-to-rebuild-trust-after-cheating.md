@@ -74,11 +74,6 @@ Viimeisessä vaiheessa Fifen tutkimuksen parit kuvasivat hakevansa uutta yhteytt
 
 Tässä parit rakentavat jotain uutta eivätkä vain paikkaa vanhaa. Yhteistä aikaa, oikeita keskusteluja, uusia rituaaleja. Jotkut parit kertovat suhteensa muuttuneen paremmaksi kuin ennen, vaikka tutkijat kehottavat varovaisuuteen tämän väitteen kanssa, eikä se ole koskaan syy pitää pettämistä "sen arvoisena". Oppaamme [syvällisistä kysymyksistä kumppanille](/blog/deep-questions-to-ask-your-partner/) ja [vihreistä lipuista parisuhteessa](/blog/green-flags-in-a-relationship/) voivat auttaa hahmottamaan, mitä kohti rakennatte.
 
-> **Esimerkki: toinen vuosi**
-> Kun Rosa löysi Danin ja tämän työkaverin välisiä viestejä, hän oli lähteä samana iltana. Ensimmäisinä kuukausina he tuskin pystyivät puhumaan riitelemättä. Dan vastasi jokaiseen kysymykseen, samoihin kysymyksiin, yhä uudelleen, ja siirtyi töissä toiseen tiimiin. Kahdeksannen kuukauden tienoilla Rosa huomasi lakanneensa tarkistamasta Danin puhelinta. Toisena vuonna he alkoivat käydä torstaisin kävelyllä ilman puhelimia ja puhuivat kaikesta muusta paitsi pettämisestä. "Anteeksiantaminen oli päätös, jonka tein kolmantena kuukautena", Rosa sanoi myöhemmin. "Sen todellinen tunteminen vei melkein vuoden."
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## Kuinka kauan se kestää?
 
 Yleensä monta kuukautta, usein vuoden tai enemmän. Se riippuu siitä, kuinka kauan suhde kesti, miten se paljastui, oliko lisää valheita ja kuinka sitoutuneita molemmat ovat. Vaiheet menevät päällekkäin ja palaavat taaksepäin. Se on normaalia.

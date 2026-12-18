@@ -98,11 +98,6 @@ Je zou kunnen zeggen: "Ik besef dat ik iets met meer toewijding wil dan dit, en 
 
 Je hebt geen toestemming van de ander nodig en geen lange uitleg. Geef jezelf daarna echte afstand: dempen, archiveren, niet reageren op het "hé vreemdeling" van twee weken later. Dat bericht is vaak [breadcrumbing](/blog/breadcrumbing/), en reageren start de cyclus opnieuw. Onze gids over [over een breuk heen komen](/blog/how-to-get-over-a-breakup/) geldt ook voor situationships. Het verdriet is echt, ook zonder label.
 
-> **Voorbeeld: zes maanden weekenden**
-> Zes maanden lang brachten Jules en Ari de meeste weekenden samen door, maar Ari begon over iets anders zodra "wij" ter sprake kwam. Uiteindelijk vroeg Jules het, rustig, bij een kop koffie. Ari zei dat hij "het niet wilde verpesten met labels". Jules ging naar huis en liep de drie vragen door. Wat ze wilde: een relatie. Hoe ze zich voelde: de meeste weken angstig. Zijn gedrag: geen plannen verder dan zaterdag, ze had zijn vrienden nooit ontmoet. De tabel zei weggaan. Het duurde nog twee weken voordat ze het echt deed, en een maand voordat ze stopte met zijn stories bekijken. Drie maanden later zei Jules dat het beslissen het moeilijkste was geweest, niet het weggaan.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 Mijn mening: weggaan uit iets wat nooit benoemd is, telt ook als een breuk, en het mag net zoveel pijn doen. Laat niemand je vertellen dat het "niet eens een echte relatie was".
 
 ## Als jij degene bent die niet meer wil

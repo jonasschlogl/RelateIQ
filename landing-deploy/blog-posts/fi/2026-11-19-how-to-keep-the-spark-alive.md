@@ -97,11 +97,6 @@ Valitse heikoin alueesi ja anna sille neljä viikkoa. Yksi muutos kerrallaan toi
 - **Viikko 3: toista ja säädä.** Tee se uudelleen. Kysykää toisiltanne, mikä tuntui hyvältä ja mikä väkinäiseltä.
 - **Viikko 4: tarkista.** Tee kipinätesti uudelleen. Jos alueesi nousi edes yhden pisteen, jatka. Jos ei, kokeile toista tekoa samalla alueella tai siirry seuraavaksi heikoimpaan.
 
-> **Esimerkki: dumplingilta**
-> Hannah ja Ines olivat olleet yhdessä yksitoista vuotta. Kipinätesti näytti paljon lämpöä ja huomiota mutta uutuudesta 0: jokainen lauantai oli tori, lounas ja elokuva. Ines valitsi Hannahin listalta "opetellaan tekemään dumplingeja". He sotkivat keittiön, suolasivat täytteen liikaa ja nauroivat koko illan. Seuraavalla viikolla Hannah valitsi Inesin listalta yöuinnin. "Mikään suuri ei muuttunut", Hannah sanoi kuukautta myöhemmin. "Mutta aloin taas odottaa lauantaita."
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## Kun kipinä ei ole varsinainen ongelma
 
 Joskus hiipuva kipinä on oire. Katkeruus riidoista, jotka eivät koskaan ratkea, se että toinen kantaa suurimman osan kotitöistä, tai stressaava vuosi vauvan kanssa voivat kuluttaa sekä halua että lämpöä. Treffi-illat eivät korjaa niitä. Jos sama riita palaa yhä uudelleen, aloita oppaastamme [toistuvat parisuhdeongelmat](/blog/relationship-problems-that-keep-coming-back/). Jos pelkäät kumppanisi etääntyvän, [merkit siitä, että kumppani menettää kiinnostuksensa](/blog/signs-your-partner-is-losing-interest/) auttavat katsomaan tilannetta rauhallisesti.

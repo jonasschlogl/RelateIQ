@@ -100,11 +100,6 @@ Tämä on kumppanisi tehtävä. Jälkeenpäin kahden kesken: "Kun äitisi sanoi 
 **Kumppanisi ei puolusta sinua:**
 Älkää riidelkö asiasta perheen edessä. Käyttäkää merkkiänne, pitäkää tauko yhdessä ja puhukaa kahden kesken. Bryantin tutkimus on hyvä syy ottaa tämä vakavasti: se, miten pari käsittelee jännitteitä appivanhempien kanssa, valuu helposti siihen, mitä he tuntevat toisiaan kohtaan.
 
-> **Esimerkki: istumajärjestys**
-> Joka joulu Sofia istutettiin pöydän toiseen päähän, kauas Nikhilistä, tämän sedän viereen, joka tykkäsi kuulustella häntä hänen "oikeista suunnitelmistaan". Tänä vuonna Sofia otti asian puheeksi suunnittelukeskustelussa kaksi viikkoa ennen. Nikhil pyysi hiljaa äitiään istuttamaan heidät vierekkäin. "Kuulostaa pikkuasialta", Sofia sanoi. "Mutta se oli ensimmäinen joulu, jolloin tunsin, että olimme siinä talossa tiimi, enkä minä vain vieras."
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## Kotimatka: lempeä läpikäynti
 
 Automatka kotiin on paikka, jossa moni pari käy juhlapyhien pahimman riidan, koska molemmat ovat väsyneitä ja täynnä tunteita. Sopikaa etukäteen: ei syvällistä läpikäyntiä matkalla. Laittakaa musiikkia, hakekaa ruokaa, puhukaa huomenna.

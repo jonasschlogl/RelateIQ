@@ -112,27 +112,6 @@ Jos minun pitäisi valita yksi kysymys kymmenestä, se olisi numero 7. Ei "onko 
 
 Nämä esimerkit ovat havainnollistuksia eivätkä oikeita ihmisiä, mutta ne näyttävät, miten samaan kysymykseen ("pitäisikö minun lähteä?") voi olla hyvin erilaisia vastauksia.
 
-> **Esimerkki: huono vaihe**
-> Anna ja Peter ovat riidelleet jatkuvasti siitä asti, kun heidän tyttärensä syntyi kahdeksan kuukautta sitten. Anna tuntee itsensä näkymättömäksi ja uupuneeksi. Mutta kun hän ajattelee taaksepäin, kolme ensimmäistä vuotta olivat lämpimiä ja helppoja, ja Peter saa hänet yhä nauramaan niinä harvoina iltoina, kun he ovat kahden.
->
-> Hänen vastauksensa viittaavat huonoon vaiheeseen: kunnioitus on tallella, ongelmat alkoivat valtavan elämänmuutoksen myötä, eivätkä he ole koskaan keskustelleet rauhallisesti siitä, miten vauva muutti kaiken. Hänen seuraava askeleensa ei ole ero. Se on oikea keskustelu, vähän käytännön apua ja ehkä muutama käynti pariterapeutilla.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
-> **Esimerkki: elämäntavoitteiden törmäys**
-> Chris on 34 ja haluaa lapsia. Hänen viiden vuoden kumppaninsa on aina sanonut, ettei halua, ja sanoi sen hiljattain entistä painokkaammin. He rakastavat toisiaan, riitelevät harvoin ja heillä on hyvä yhteinen elämä.
->
-> Kummassakaan ei ole mitään "vikaa". Mutta kysymykseen 6 on selvä vastaus, ja kysymys 7 herättää Chrisissä hiljaista ahdistusta. Joskus vaikeimmat erot tapahtuvat kahden hyvän ihmisen välillä, jotka haluavat erilaiset elämät.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
-> **Esimerkki: kunnioituksen hidas hiipuminen**
-> Lucia huomaa pyörittelevänsä silmiään, kun hänen kumppaninsa puhuu työstään. Kumppani heittää sarkastisia kommentteja Lucian ystävistä. Kumpikin pyytää anteeksi harvemmin kuin ennen, ja illat tuntuvat kuin asuisi kämppiksen kanssa, joka on sinulle vähän ärtynyt.
->
-> Tästä kuviosta Gottman varoittaa eniten. Se ei automaattisesti tarkoita loppua, mutta se on vakavaa. Jos molemmat haluavat yrittää, se vaatii todellista työtä, mieluiten terapeutin kanssa, ja pian. Jos vain toinen haluaa yrittää, sekin on vastaus.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## Pisteytystä ei ole
 
 Moni artikkeli käsittelee eroa kokeena, jonka joko läpäisee tai ei. Lasketaan punaiset liput, summataan pisteet, valmis. Oikea elämä on sotkuisempaa. Voit rakastaa jotakuta etkä silti sopia hänen kanssaan yhteen. Voi olla todellisia ongelmia ja silti suhde, jonka puolesta kannattaa taistella.

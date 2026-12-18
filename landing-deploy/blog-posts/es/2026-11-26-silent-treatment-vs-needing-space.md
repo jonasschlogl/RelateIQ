@@ -127,13 +127,6 @@ No puedes obligar a nadie a hablar. Sí puedes ponerle fácil volver y dejar cla
 
 Lo que conviene no hacer: mandar diez mensajes en una hora, pedir perdón por algo que no crees haber hecho solo para que se acabe la frialdad, o responder a su silencio con el tuyo. Nuestra guía sobre [qué escribirle a tu pareja después de una pelea](/blog/what-to-text-after-a-fight/) tiene más frases para las horas intermedias.
 
-> **Ejemplo: el bloqueo del domingo por la noche**
-> Dana y Priya estaban discutiendo sobre si volver a pasar la Navidad con la familia de Priya. A mitad de una frase, Priya se levantó y salió de la habitación. Para Dana, eso solía significar dos días de frialdad, y se había pasado la tarde repasando la pelea en su cabeza.
->
-> Esta vez Priya volvió a la puerta un minuto después. «No te estoy dejando plantada. Estoy a punto de decir algo feo y no quiero. ¿Me das hasta las nueve?» A las nueve, llamó a la puerta del dormitorio con dos tazas de té. La discusión no se resolvió esa noche. Pero por primera vez, Dana no la pasó preguntándose si Priya seguía enfadada con ella.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 Si las palabras no te salen fácil, practícalas primero en [Partner Practice](/partner-practice/), donde una IA hace de tu pareja y te da un breve repaso y una puntuación de preparación.
 
 ## Lo que la mayoría de los consejos no cuentan

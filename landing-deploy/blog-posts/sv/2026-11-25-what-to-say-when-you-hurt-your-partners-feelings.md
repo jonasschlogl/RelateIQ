@@ -131,11 +131,6 @@ Du får fortfarande säga det i vänstra kolumnen, eller den ärliga versionen a
 - **En lång förklaring innan du bekräftat något.** Även ett bra skäl låter som en ursäkt om det kommer först.
 - **Tystnad.** Att inte säga något "för att inte göra det värre" läses oftast som att du inte bryr dig.
 
-> **Exempel: kommentaren på festen**
-> På väg hem från en väns födelsedag berättade Leah för Omar att hans kommentar om att hon "alltid är sen", inför alla, hade gjort henne generad. Hans första tanke var att han sagt det med ett leende, och att hon faktiskt varit sen. Det sa han inte. Han sa: "Så det kändes som att jag gjorde narr av dig inför våra vänner." Hon nickade. Han frågade vad det värsta var. "Att de skrattade, och att du skrattade med." Han sa att hon betydde mer för honom än skämtet, och först då att han menat det lättsamt, men att han såg att det inte landade lättsamt. Hela samtalet tog fyra minuter. De stannade och köpte glass på vägen hem.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## Om det fortsätter hända
 
 En sårad känsla är ett samtal. Samma sårade känsla om och om igen är ett mönster som är värt att titta på tillsammans. Vår guide om [relationsproblem som kommer tillbaka](/blog/relationship-problems-that-keep-coming-back/) kan hjälpa er att se vad som ligger under, och [kommunikationsvanor](/blog/relationship-advice-communication-habits/) handlar om vardagen.

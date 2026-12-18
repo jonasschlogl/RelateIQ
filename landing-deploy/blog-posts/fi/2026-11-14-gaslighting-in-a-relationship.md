@@ -58,13 +58,6 @@ Kuka tahansa voi sanoa jotain epäreilua kerran, kiihtyneessä hetkessä. Gaslig
 
 Kleinin tutkimus löysi yhteisen kaaren. Useimmat suhteet alkoivat voimakkaalla kiintymyksellä, suurilla eleillä ja suurilla suunnitelmilla, hyvin samaan tapaan kuin [love bombing](/blog/love-bombing/). Sitten tuli syyttelyä asioista, jotka eivät olleet osallistujan vikaa, ja käytöstä, joka heilahteli arvaamattomasti vihan ja hellyyden tai huutamisen ja kylmän hiljaisuuden välillä.
 
-> **Esimerkki: syntymäpäivä**
-> Katen kumppani lupasi tulla hänen siskonsa syntymäpäiville. Sinä päivänä hän sanoo, ettei ole koskaan suostunut. Kate näyttää hänen viestinsä: "tottakai, tulen". Hän nauraa ja sanoo, että Kate "on ollut viime aikoina tosi stressaantunut" ja "muistaa asioita oudosti". Kate päätyy pyytämään anteeksi.
->
-> Kerran se on turhauttava ilta. Muutaman viikon välein, aina Katen anteeksipyyntöön päättyen, se on kaava.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## Kysymys 4: Miltä sinusta tuntuu keskustelun jälkeen?
 
 Kiinnitä huomiota siihen, millaiseksi keskustelut jättävät sinut. Tavallisen erimielisyyden jälkeen voit olla ärtynyt, surullinen tai tuntea, että jokin jäi kesken. Gaslightingin jälkeen ihmiset kuvaavat jotain muuta: hämmennystä, sumua, tunnetta, ettei voi luottaa omaan muistiinsa, ja tapaa harjoitella keskusteluja etukäteen, jottei "menisi väärin".

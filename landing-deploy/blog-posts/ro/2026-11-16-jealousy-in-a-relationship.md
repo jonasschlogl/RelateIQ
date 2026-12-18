@@ -109,11 +109,6 @@ De exemplu: "Când întârzii, un mesaj scurt m-ar ajuta mult să mă relaxez."
 
 **Stabiliți ce considerați amândoi că e în regulă.** Telefoane, foști, prietenii, flirt. Cuplurile diferă, iar o discuție de zece minute despre asta elimină multe presupuneri.
 
-> **Exemplu: prietena de la sală**
-> Maya tot vedea mesaje de la o femeie pe care Dev o știa de la sală. În loc să-i verifice telefonul, i-a spus: "Am fost geloasă pe prietena ta de la sală. Nu cred că se întâmplă ceva, doar mă simt puțin pe dinafară." Dev a fost surprins, apoi ușurat că i-a spus. Săptămâna următoare le-a făcut cunoștință. Gelozia n-a dispărut peste noapte, dar povestea din capul Mayei avea acum o persoană reală care s-o înlocuiască.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Dacă partenerul e cel gelos
 
 Ai răbdare cu emoția și fii ferm în privința comportamentului. Poți liniști fără să renunți la intimitatea sau la prieteniile tale.

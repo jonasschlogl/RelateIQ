@@ -97,11 +97,6 @@ Kan du säga: "Det låter som att det verkligen gjorde ont. Märkte du det då, 
 
 **Låt tystnaden finnas.** En paus efter en sårbar fråga är oftast eftertanke, inte en vägran.
 
-> **Exempel: följdfrågan som förändrade kvällen**
-> På en lång bilresa ställde Amara fråga 9 till Theo: vem lärde dig mest om kärlek? Han sa "min mormor" och blev tyst. Vanligtvis skulle hon ha hoppat in med sin egen historia. Den här gången frågade hon: "Vad gjorde hon som lärde dig det?" Han pratade i tjugo minuter om helger i mormors lägenhet, saker hon aldrig hade hört. "Jag hade ställt rätt frågor i flera år", sa Amara senare. "Jag hade bara aldrig väntat tillräckligt länge på det riktiga svaret."
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 Om du bara kommer ihåg en sak från den här listan, låt det vara följdfrågan. Att ställa en djup fråga är lätt. Att förbli nyfiken på svaret är där närheten faktiskt kommer ifrån.
 
 ## När svaret är svårt att höra

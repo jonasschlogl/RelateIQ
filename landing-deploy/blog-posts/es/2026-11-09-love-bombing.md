@@ -7,14 +7,14 @@ tags: love bombing, banderas rojas
 ---
 El love bombing (bombardeo de amor) es difícil de detectar por una razón sencilla: al principio se siente exactamente como el romance que la gente desea. Una lista de banderas rojas es fácil de leer a posteriori. En el momento, las banderas parecen flores.
 
-Así que, en lugar de otra lista, esta guía sigue una relación ficticia pero muy típica desde la primera semana hasta el tercer mes, tal como la gente la describe después. En cada etapa verás cómo se siente, qué está pasando en realidad y qué puedes hacer. Después veremos cómo distinguirlo de alguien que simplemente está muy ilusionado.
+Así que, en lugar de otra lista, esta guía recorre las etapas que la gente describe con más frecuencia después, desde la primera semana hasta el tercer mes. En cada etapa verás cómo suele verse, cómo se siente, qué está pasando en realidad y qué puedes hacer. Después veremos cómo distinguirlo de alguien que simplemente está muy ilusionado.
 
 > **La respuesta corta:**
 > El love bombing son halagos intensos, regalos y contacto constante al principio, usados para crear un apego rápido y, más tarde, control. A menudo se convierte en críticas, presión y un comportamiento de frío y calor cuando ya estás implicado. La clave para distinguirlo del entusiasmo real es cómo reacciona la otra persona cuando pones un límite o dices que no.
 
 ## Semana 1: "Nunca había sentido algo así"
 
-Sam conoce a Alex en una app. Al tercer día ya hablan durante horas cada noche. Alex recuerda todo lo que dice Sam, le gusta la misma música, tiene los mismos planes de futuro. Al final de la semana, Alex dice: "Sé que suena a locura, pero creo que podrías ser la persona."
+Os conocéis en una app y al tercer día ya habláis durante horas cada noche. Recuerda todo lo que dices, le gusta la misma música, comparte tus planes de futuro. En una semana puedes oír algo como: "Sé que suena a locura, pero creo que podrías ser la persona."
 
 **Cómo se siente:** como si por fin alguien te viera de verdad.
 
@@ -26,9 +26,9 @@ Sam conoce a Alex en una app. Al tercer día ya hablan durante horas cada noche.
 
 ## Semanas 2 a 4: los regalos y el contacto constante
 
-Llegan flores al trabajo de Sam. Alex reserva un viaje de fin de semana "por sorpresa". Le escribe buenos días, buenas noches y muchas veces entre medias, y parece dolido cuando Sam tarda unas horas en contestar.
+Llegan flores a tu trabajo. Reserva un viaje de fin de semana "por sorpresa". Te escribe buenos días, buenas noches y muchas veces entre medias, y parece dolido cuando tardas unas horas en contestar.
 
-**Cómo se siente:** halagador y un poco abrumador. Los amigos de Sam le dicen "qué suerte tienes".
+**Cómo se siente:** halagador y un poco abrumador. Tus amigos te dicen "qué suerte tienes".
 
 **Lo que puede estar pasando:** hay dos cosas que conviene separar. La generosidad es preciosa. Pero una generosidad que crea una sensación de *obligación*, o un contacto que empieza a parecer *vigilancia*, es otra cosa. El servicio contra la violencia familiar de Australia Occidental describe justo esto: regalos usados para crear obligación y mensajes constantes usados para controlar tu tiempo.
 
@@ -46,9 +46,9 @@ Por ejemplo: "Me lo estoy pasando muy bien y me gustaría ir un poco más despac
 
 ## Mes 2: el primer "no"
 
-Sam quiere una noche de viernes con viejos amigos. Por fuera, Alex se muestra comprensivo, pero luego pasa toda la noche callado y dolido por mensajes: "Solo te echo de menos. Pensaba que lo nuestro era especial." A la semana siguiente vuelve a pasar, con una insinuación de que los amigos de Sam "no nos entienden de verdad".
+Quedas un viernes por la noche con viejos amigos. Por fuera se muestra comprensivo, pero luego pasa toda la noche callado y dolido por mensajes, con algo como: "Solo te echo de menos. Pensaba que lo nuestro era especial." La siguiente vez vuelve a pasar, con una insinuación de que tus amigos "no nos entienden de verdad".
 
-**Cómo se siente:** culpa. Sam empieza a ver menos a sus amigos, porque es más fácil.
+**Cómo se siente:** culpa. Empiezas a ver menos a tus amigos, porque es más fácil.
 
 **Lo que puede estar pasando:** esta es la etapa que más importa. Una pareja que te quiere puede sentirse decepcionada y aun así respetar tus planes. En el love bombing, el cariño empieza a depender de que hagas lo que la otra persona quiere. El aislamiento temprano de los amigos es una de las señales de alarma más constantes que describen las organizaciones contra el maltrato.
 
@@ -58,7 +58,7 @@ Mi opinión: si tuviera que dar una sola prueba para detectar el love bombing, s
 
 ## Mes 3: frío y calor
 
-El cariño sigue llegando, pero ahora en oleadas. Después de un desacuerdo, Alex se queda frío un día y luego vuelve con disculpas, un regalo y un "nunca he querido así a nadie". Sam siente alivio cuando vuelve la calidez, y empieza a esforzarse mucho para no provocar la siguiente racha de frialdad.
+El cariño sigue llegando, pero ahora en oleadas. Después de un desacuerdo se queda frío un día y luego vuelve con disculpas, un regalo y algo como "nunca he querido así a nadie". Sientes alivio cuando vuelve la calidez, y empiezas a esforzarte mucho para no provocar la siguiente racha de frialdad.
 
 **Cómo se siente:** como ir pisando huevos, sin dejar de recordar lo bonito que fue al principio.
 

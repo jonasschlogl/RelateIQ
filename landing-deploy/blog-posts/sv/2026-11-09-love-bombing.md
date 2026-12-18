@@ -7,14 +7,14 @@ tags: love bombing, varningssignaler
 ---
 Love bombing (kärleksbombning) är svårt att upptäcka av en enkel anledning: i början känns det precis som den romantik folk hoppas på. En lista över röda flaggor är lätt att läsa i efterhand. I stunden ser flaggorna ut som blommor.
 
-Så i stället för ännu en lista följer den här guiden ett påhittat men väldigt typiskt förhållande från första veckan till tredje månaden, så som människor beskriver det efteråt. Vid varje steg får du se hur det känns, vad som faktiskt händer och vad du kan göra. Sedan tittar vi på hur du skiljer det från någon som bara är väldigt entusiastisk.
+Så i stället för ännu en lista går den här guiden igenom de faser som människor oftast beskriver efteråt, från första veckan till tredje månaden. Vid varje steg får du se hur det brukar se ut, hur det känns, vad som faktiskt händer och vad du kan göra. Sedan tittar vi på hur du skiljer det från någon som bara är väldigt entusiastisk.
 
 > **Det korta svaret:**
 > Love bombing är intensivt smicker, presenter och ständig kontakt i början, som används för att skapa snabb bindning och senare kontroll. Det övergår ofta i kritik, press och ett varmt-och-kallt-beteende när du väl har investerat. Den viktigaste skillnaden mot äkta entusiasm är hur personen reagerar när du sätter en gräns eller säger nej.
 
 ## Vecka 1: "Jag har aldrig känt så här"
 
-Sam träffar Alex på en app. Den tredje dagen pratar de i timmar varje kväll. Alex kommer ihåg allt Sam säger, gillar samma musik, har samma planer för framtiden. I slutet av veckan säger Alex: "Jag vet att det låter galet, men jag tror att du kan vara den rätta."
+Ni träffas på en app, och den tredje dagen pratar ni i timmar varje kväll. Den andra minns allt du säger, gillar samma musik och delar dina planer för framtiden. Inom en vecka kan du höra något i stil med: "Jag vet att det låter galet, men jag tror att du kan vara den rätta."
 
 **Hur det känns:** Att bli djupt sedd. Äntligen.
 
@@ -26,9 +26,9 @@ Sam träffar Alex på en app. Den tredje dagen pratar de i timmar varje kväll. 
 
 ## Vecka 2 till 4: presenterna och den ständiga kontakten
 
-Blommor levereras till Sams jobb. En weekendresa bokas "som en överraskning". Alex skickar god morgon, god natt och många meddelanden däremellan, och verkar sårad när Sam tar några timmar på sig att svara.
+Blommor levereras till ditt jobb. En weekendresa bokas "som en överraskning". Det kommer god morgon, god natt och många meddelanden däremellan, och den andra verkar sårad när du tar några timmar på dig att svara.
 
-**Hur det känns:** Smickrande och lite överväldigande. Sams vänner säger "vilken tur du har".
+**Hur det känns:** Smickrande och lite överväldigande. Dina vänner säger "vilken tur du har".
 
 **Vad som kanske händer:** Två saker är värda att skilja på. Generositet är fint. Men generositet som skapar en känsla av *skuld*, eller kontakt som börjar kännas som *övervakning*, är något annat. Västra Australiens stödtjänst mot våld i familjen beskriver precis det här: presenter som används för att skapa skuld och ständiga meddelanden som används för att hålla koll på din tid.
 
@@ -46,9 +46,9 @@ Till exempel: "Jag tycker verkligen om det här, och jag vill ta det lite lugnar
 
 ## Månad 2: det första "nej"
 
-Sam vill ha en fredagskväll med gamla vänner. Alex är varm på ytan, men sedan tyst och sårad hela kvällen i sms: "Jag saknar dig bara. Jag trodde att vi var speciella." Veckan efter händer det igen, med en antydan om att Sams vänner "inte riktigt förstår oss".
+Du planerar en fredagskväll med gamla vänner. På ytan är den andra varm, men sedan tyst och sårad hela kvällen i sms, ungefär: "Jag saknar dig bara. Jag trodde att vi var speciella." Nästa gång händer det igen, med en antydan om att dina vänner "inte riktigt förstår oss".
 
-**Hur det känns:** Skuld. Sam börjar träffa vännerna mindre, eftersom det är enklare.
+**Hur det känns:** Skuld. Du börjar träffa vännerna mindre, eftersom det är enklare.
 
 **Vad som kanske händer:** Det här är steget som betyder mest. En partner som älskar dig kan bli besviken och ändå respektera dina planer. Vid love bombing börjar värmen bero på att du gör som hen vill. Tidig isolering från vänner är en av de mest återkommande varningssignalerna som organisationer mot våld i nära relationer beskriver.
 
@@ -58,7 +58,7 @@ Min åsikt: om jag fick ge ett enda test för love bombing skulle det vara det h
 
 ## Månad 3: varmt och kallt
 
-Ömheten kommer fortfarande, men nu i vågor. Efter en oenighet blir Alex kall en dag och kommer sedan tillbaka med ursäkter, en present och "jag har aldrig älskat någon så här". Sam känner lättnad när värmen kommer tillbaka och börjar anstränga sig för att inte orsaka nästa kalla period.
+Ömheten kommer fortfarande, men nu i vågor. Efter en oenighet blir den andra kall en dag och kommer sedan tillbaka med ursäkter, en present och något i stil med "jag har aldrig älskat någon så här". Du känner lättnad när värmen kommer tillbaka och börjar anstränga dig för att inte orsaka nästa kalla period.
 
 **Hur det känns:** Att gå på äggskal, samtidigt som du minns hur fint det var i början.
 

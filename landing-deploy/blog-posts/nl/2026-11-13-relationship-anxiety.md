@@ -87,11 +87,6 @@ Een partner die begrijpt wat er speelt, kan helpen zonder dag en nacht stand-by 
 
 **Zoek steun als het je overneemt.** Als de angst je slaap, je werk of je dagelijks leven raakt, of als je je op de meeste gebieden angstig voelt en niet alleen in je relatie, kan een therapeut veel helpen. Cognitieve gedragstherapie en hechtingsgerichte benaderingen hebben allebei goede resultaten bij angst.
 
-> **Voorbeeld: het appje op vrijdagavond**
-> Elke vrijdag, als Elifs partner Jonah met zijn voetbalteam op stap ging, bracht zij de avond door met op haar telefoon kijken en "heb je het leuk?"-appjes sturen. Een maand lang probeerde ze de gereedschapskist. Als de neiging kwam, benoemde ze die, ademde twee minuten en schreef haar drie verklaringen op een post-it. Ze zei één keer tegen Jonah: "Op vrijdag word ik angstig. Eén appje als je bij de kroeg bent zou helpen." Dat vond hij geen probleem. Op de vierde vrijdag merkte ze dat ze een hele film had gekeken zonder op haar telefoon te kijken.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 Mijn mening: om geruststelling vragen is niet het probleem, maar je moet erom vragen op een manier die je partner echt kan geven. "Stuur je een berichtje als je geland bent?" werkt. "Beloof dat je nooit weggaat" niet, want geen enkel antwoord zal ooit genoeg zijn.
 
 ## Is het angst, of is er echt iets mis?

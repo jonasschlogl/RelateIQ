@@ -112,27 +112,6 @@ Om jag fick välja en fråga av de tio skulle det vara nummer 7. Inte "är det d
 
 De här exemplen är illustrationer, inte verkliga personer, men de visar hur samma fråga ("ska jag gå?") kan ha väldigt olika svar.
 
-> **Exempel: den dåliga perioden**
-> Anna och Peter har bråkat konstant sedan deras dotter föddes för åtta månader sedan. Anna känner sig osynlig och utmattad. Men när hon tänker tillbaka var de första tre åren varma och enkla, och Peter får henne fortfarande att skratta de sällsynta kvällar de är ensamma.
->
-> Hennes svar pekar mot en dålig period: respekten finns kvar, problemen började med en enorm livsförändring och de har aldrig haft ett lugnt samtal om hur bebisen förändrade allt. Nästa steg för henne är inte ett uppbrott. Det är ett riktigt samtal, lite praktisk hjälp och kanske några samtal hos en parterapeut.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
-> **Exempel: krocken mellan livsmål**
-> Chris är 34 och vill ha barn. Partnern han varit tillsammans med i fem år har alltid sagt att hon inte vill det, och nyligen sa hon det med mer eftertryck. De älskar varandra, bråkar sällan och har ett bra liv tillsammans.
->
-> Det är inget "fel" på någon av dem. Men fråga 6 har ett tydligt svar, och fråga 7 ger Chris en tyst ångest. Ibland är de svåraste uppbrotten mellan två bra människor som vill ha olika liv.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
-> **Exempel: respekten som sakta försvinner**
-> Lucia märker att hon himlar med ögonen när hennes partner pratar om sitt jobb. Han fäller sarkastiska kommentarer om hennes vänner. Båda ber om ursäkt mer sällan än förut, och kvällarna känns som att bo med en sambo som är lite irriterad på en.
->
-> Det här är mönstret Gottman varnar mest för. Det är inte automatiskt slutet, men det är allvarligt. Om båda vill försöka krävs verkligt arbete, helst med en terapeut, och snart. Om bara den ena vill försöka är det också ett svar.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## Det finns ingen poängtabell
 
 Många artiklar behandlar ett uppbrott som ett prov man klarar eller inte. Räkna de röda flaggorna, summera poängen, klart. Verkligheten är rörigare. Du kan älska någon och ändå inte passa ihop. Du kan ha verkliga problem och ändå ha ett förhållande som är värt att kämpa för.

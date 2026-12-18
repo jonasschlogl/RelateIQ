@@ -67,11 +67,6 @@ Det sista steget betyder mer än det verkar. Om varje försök kritiseras ("Det 
 
 Min åsikt: jag skulle sluta vänta på ordet "förlåt" och börja lyssna efter ansvar. "Jag klantade mig" eller "Du har rätt, jag borde inte ha sagt så" är en ursäkt, även om den inte låter som den i ditt huvud. Det du egentligen ber om är att få veta att han ser dig.
 
-> **Exempel: den glömda middagen**
-> Noras pojkvän Alex missade hennes födelsedagsmiddag med familjen för att han "tappade tidsuppfattningen" på gymmet. Dagen efter kom han med hennes favoritbakelser och betedde sig som vanligt. Nora kände den gamla bitterheten komma. I stället för "Du ber aldrig om ursäkt för någonting" sa hon: "Bakelserna är gulliga, och jag märker att du mår dåligt över det. Men jag behöver att du faktiskt säger det. Min familj väntade i fyrtio minuter, och jag kände mig oviktig." Alex blev tyst och sa sedan: "Du har rätt. Jag klantade mig, och förlåt att du fick sitta där så." Det var första gången på flera månader han sa ordet.
->
-> *Namn och detaljer i exemplet är påhittade för att illustrera idén.*
-
 ## Om det är du som alltid ber om ursäkt
 
 Många i den här situationen börjar be om ursäkt för saker som inte är deras, bara för att få slut på spänningen. Det fungerar på kort sikt och bygger upp bitterhet på lång sikt. Det lär er också båda att din sårade känsla löses med din ursäkt, inte hans.

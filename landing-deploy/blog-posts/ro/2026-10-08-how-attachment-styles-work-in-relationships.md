@@ -67,38 +67,17 @@ Anxietate scăzută, evitare scăzută. Oamenii siguri sunt în general conforta
 
 A fi sigur nu înseamnă să nu simți niciodată gelozie, durere sau nesiguranță. Înseamnă că aceste emoții trec fără să-ți acapareze seara și că ai suficientă încredere în relație ca să le aduci în discuție.
 
-> **Exemplu: un partener sigur într-o seară liniștită**
-> Sam îi scrie prietenei lui la ora 18 și nu primește răspuns până la 22. Observă un mic "hm", îi mai scrie o dată ("Sper că ai o zi ok!") și își continuă seara. Când ea răspunde și îi explică de termenul de la serviciu, el îi spune că e în regulă și stabilesc să vorbească la telefon a doua zi.
->
-> Ce face asta să fie sigur nu e faptul că Sam n-a simțit nimic. E faptul că emoția nu s-a transformat într-o poveste despre relație.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ### Atașamentul anxios (preocupat)
 
 Anxietate ridicată, evitare scăzută. Oamenii cu stil de atașament anxios își doresc multă apropiere și liniștire și observă repede orice semn de distanță. Când partenerul tace, gândul "am greșit cu ceva?" vine repede. Pot scrie de mai multe ori, pot verifica când a fost celălalt ultima dată online sau pot avea nevoie să discute imediat.
 
 Puterea de aici e reală: partenerii anxioși sunt adesea calzi, atenți și conectați emoțional. Provocarea e că îngrijorarea se poate simți exact ca un fapt, iar comportamentul care vine din ea (mai multe mesaje, mai multe întrebări, mai multe verificări) îl poate îndepărta tocmai pe omul de care vor să se simtă aproape.
 
-> **Exemplu: seara cu trei mesaje**
-> Prietenul Lenei îi răspunde "ok" la un mesaj lung despre ziua ei. În mai puțin de o oră, ea i-a trimis "E totul bine?", apoi "Pari ciudat", apoi "Lasă, uită." El era la sală și nu văzuse niciunul. Când o sună în sfârșit, ea e deja rănită, iar el se simte acuzat de ceva ce n-a făcut.
->
-> Încearcă: "Hei, am observat că m-am cam neliniștit când n-ai mai răspuns. E totul ok la tine?"
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ### Atașamentul evitant (detașat)
 
 Anxietate scăzută, evitare ridicată. Oamenii evitanți prețuiesc independența și tind să se simtă inconfortabil când o relație devine foarte apropiată sau emoțională. Se pot retrage când lucrurile devin intense, pot schimba subiectul, pot răspunde încet sau pot spune "am nevoie doar de puțin spațiu".
 
 De obicei nu e vorba că nu le pasă, ci că se simt mai în siguranță când au loc să respire. Multor evitanți le pasă mult. Doar că au învățat că a avea nevoie de cineva e riscant, așa că au devenit foarte buni la a nu avea nevoie de nimeni. Provocarea e că distanța se simte ca o respingere pentru partener, iar tăcerea e citită ușor ca "nu-mi pasă". Dacă ești cu cineva așa, ghidul nostru despre [a iubi un partener evitant](/blog/avoidant-attachment-partner/) explică semnele și ce ajută.
-
-> **Exemplu: weekendul în care dispare**
-> După o discuție lungă și emoționantă despre mutatul împreună, Daniel tace două zile. Nu e supărat. Se simte copleșit și nu știe încă ce să spună, așa că nu spune nimic. Partenera lui citește tăcerea ca pe o îndoială față de întreaga relație.
->
-> Încearcă: "Discuția aia a fost mult pentru mine. Vreau să mai vorbim despre asta, doar că am nevoie până duminică să mă gândesc."
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
 
 ### Atașamentul temător-evitant (numit și temător)
 
@@ -119,13 +98,6 @@ Unul dintre cele mai studiate tipare din cercetările despre cuplu se numește c
 Nu e un lucru mărunt. Într-o metaanaliză din 2014, cercetătorul în comunicare Paul Schrodt și colegii săi au combinat 74 de studii cu peste 14.000 de participanți. Cuplurile prinse în tiparul cerere și retragere raportau o satisfacție mai mică în relație, mai puțină intimitate și o comunicare mai proastă. Tiparul era legat și de anxietate și agresivitate. Și nu conta prea mult cine cerea și cine se retrăgea. Problema era chiar cercul.
 
 Un partener anxios alături de unul evitant pot intra foarte ușor în acest cerc, pentru că felul în care fiecare se calmează declanșează alarma celuilalt. Ghidul nostru despre [atașamentul evitant la partener](/blog/avoidant-attachment-partner/) arată cum creezi apropiere fără să urmărești.
-
-> **Exemplu: cearta de duminică a lui Mia și Tom**
-> Mia aduce vorba că Tom a stat pe telefon tot weekendul. Tom spune "Putem să nu facem asta acum?" și se duce în bucătărie. Mia îl urmează: "Vezi, exact asta zic." Tom tace. Mia ridică vocea. Tom își ia cheile și pleacă la o plimbare cu mașina. Amândoi încheie ziua simțindu-se singuri și amândoi cred că celălalt a început.
->
-> Ce ar schimba cercul: Mia își numește nevoia în loc de problemă ("Mi-e dor de tine weekendul ăsta"), iar Tom își numește pauza în loc să dispară ("Mă copleșește. Dă-mi 20 de minute și mă întorc").
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
 
 > **Scoate vina din cameră**
 > Să numiți cercul drept ceva ce faceți amândoi scoate vina din cameră. Cel care urmărește se poate îmblânzi de obicei când știe că cel care se retrage se va întoarce, pentru că ce îl speria era dispariția, nu pauza. Iar cel care se retrage se poate întoarce de obicei când nu e urmărit, pentru că ce îl copleșea era presiunea, nu subiectul. O promisiune scurtă și concretă ("20 de minute și mă întorc") răspunde ambelor alarme deodată.

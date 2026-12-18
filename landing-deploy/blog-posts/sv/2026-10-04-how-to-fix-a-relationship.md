@@ -35,11 +35,6 @@ källa: forskning av John Gottman och kollegor (se källor nedan)
 
 "Rädda det" är för vagt för att agera på. Innan du pratar med din partner, bli tydlig med vad som skulle kännas annorlunda om det var bättre. Mer ömhet? En rättvisare fördelning hemma? Att känna sig lyssnad på? Skriv ner det i en eller två meningar. Då undviker du att bråka om allt och kan be om något konkret.
 
-> **Exempel: från "allt är fel" till en mening**
-> Clara känner att hennes förhållande med Oliver har blivit kallt. När hon sätter sig ner för att skriva vad "bättre" skulle vara inser hon att det mest handlar om två saker: hon vill att han frågar hur hennes dag har varit, och hon vill ha en kväll i veckan utan skärmar. Det är något de faktiskt kan prata om, till skillnad från "du älskar mig inte som förut".
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## Steg 2: Stoppa upptrappningen först
 
 Inget byggs upp igen medan ni fortfarande sårar varandra. Gottmans forskning identifierade fyra vanor som pålitligt förutsäger att en relation bryter samman när de blir rutin. Han kallade dem de fyra ryttarna:
@@ -89,11 +84,6 @@ Ett praktiskt sätt att börja:
 I stället för "Vad är det för fel på oss?", testa en fråga som pekar framåt. Svara sedan själv på samma fråga. Då blir skuld till information, och information är mycket lättare att jobba med.
 
 Testa: "Vad skulle hjälpa dig att känna dig närmare mig just nu?"
-
-> **Exempel: två olika svar**
-> När Martin och Eva ställer den frågan till varandra säger Martin att han skulle vilja ha mer fysisk ömhet. Eva säger att hon skulle känna sig närmare om han tog över morgonrutinen med barnen, så att hon inte är slut redan klockan nio. Inget av svaren är vad den andra väntade sig. Båda är lätta att göra något åt.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
 
 ## Steg 6: Ta hjälp när ni har kört fast
 

@@ -112,11 +112,6 @@ Muutama yksinkertainen järjestelmä toimii paremmin kuin toistuvat muistutukset
 - **Tehkää yhteinen lista.** Aina kun jompikumpi ajattelee "tuota pitäisi kokeilla", se lisätään listaan. Suunnittelusta tulee valitsemista.
 - **Pitäkää se pienenä.** Suunniteltu kävely uuteen kahvilaan lasketaan. Laske rimaa, niin treffejä tulee useammin.
 
-> **Esimerkki: treffipurkki**
-> Sam oli suunnitellut kaikki treffit kahden vuoden ajan ja alkoi katkeroitua. Uuden "sinä et koskaan suunnittele mitään" -lauseen sijaan hän ehdotti, että kumpikin kirjoittaa kymmenen treffi-ideaa lapuille. Joka toinen perjantai Theo nosti lapun ja hoiti kaiken: varauksen, aikataulun ja reitin. Ensimmäinen oli minigolf. "En olisi valinnut sitä itse", Sam sanoi, "mutta minun ei tarvinnut miettiä siitä mitään, ja juuri se oli koko pointti."
->
-> *Esimerkin nimet ja yksityiskohdat ovat keksittyjä havainnollistamaan ajatusta.*
-
 ## Milloin olla suorempi
 
 Jos olet pyytänyt selvästi, hän on suostunut eikä mikään ole muuttunut muutamassa viikossa, kuvion nimeäminen on reilua: "Puhuimme tästä, ja olen yhä ainoa, joka suunnittelee. Siitä tulee tunne, että välitän yhteisestä ajastamme enemmän kuin sinä. Onko se totta?" Se on aito kysymys eikä ansa, ja hänen vastauksensa kertoo paljon. Jos keskustelu palaa yhä uudelleen, artikkelimme siitä, [miksi pareilla on aina sama riita](/blog/relationship-problems-that-keep-coming-back/), kertoo, mitä sen alla yleensä on.

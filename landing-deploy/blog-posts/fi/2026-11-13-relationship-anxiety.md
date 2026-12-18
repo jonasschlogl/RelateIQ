@@ -87,11 +87,6 @@ Kumppani, joka ymmärtää mitä tapahtuu, voi auttaa ilman, että hänen täyty
 
 **Hae tukea, jos se vie vallan.** Jos ahdistus vaikuttaa uneesi, työhösi tai arkeesi, tai tunnet ahdistusta useimmilla elämänalueilla etkä vain parisuhteessa, terapeutti voi auttaa paljon. Kognitiivisella käyttäytymisterapialla ja kiintymyskeskeisillä lähestymistavoilla on molemmilla hyviä tuloksia ahdistuksen hoidossa.
 
-> **Esimerkki: perjantai-illan viesti**
-> Joka perjantai, kun Elifin kumppani Jonah lähti jalkapallojoukkueensa kanssa ulos, Elif vietti illan puhelinta vilkuillen ja lähetellen "onko kivaa?" -viestejä. Yhden kuukauden ajan hän kokeili työkalupakkia. Kun halu tuli, hän nimesi sen, hengitti kaksi minuuttia ja kirjoitti kolme selitystään post-it-lapulle. Hän sanoi Jonahille kerran: "Ahdistun perjantaisin. Yksi viesti, kun pääset baariin, auttaisi." Jonah teki sen mielellään. Neljäntenä perjantaina Elif huomasi katsoneensa kokonaisen elokuvan vilkaisematta puhelinta.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 Minun näkemykseni: rauhoittelun pyytäminen ei ole ongelma, vaan se, pyydätkö sitä tavalla, jonka kumppanisi oikeasti pystyy antamaan. "Laitatko viestin, kun laskeudut?" toimii. "Lupaa, ettet koskaan lähde" ei, koska mikään vastaus ei koskaan riitä.
 
 ## Onko se ahdistusta, vai onko jokin oikeasti vialla?

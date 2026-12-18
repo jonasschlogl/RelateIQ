@@ -115,11 +115,6 @@ Men "positivt" ser olika ut för olika människor. Vissa vill prata igenom allt.
 
 Kom sedan ihåg svaret. Det enda samtalet gör dig till ett bättre stöd än vilken lista som helst.
 
-> **Exempel: fel sorts hjälp**
-> När Tomás var stressad inför en lansering på jobbet skickade Elena hela tiden artiklar om produktivitet till honom och frågade hur hon kunde hjälpa. Han blev kort i tonen och hon kände sig avvisad. En lugnare helg pratade de om det, och han sa: "När jag är stressad vill jag inte prata om det. Jag vill ha det vanligt. Få mig att skratta, sätt på en film, fråga inte hur jobbet går." Nästa gång det var kris gjorde hon precis så. Efteråt sa han att det var första intensiva perioden som han inte hade slutat med att känna sig skyldig för.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## Ta hand om dig själv också
 
 Stress smittar. Om du tar emot varje dåligt humör och släpper ditt eget liv för att hantera hens tar du också slut. Behåll dina egna vänner, din sömn och dina rutiner. Att vara en stadig närvaro hjälper hen mer än att vara en utsliten.

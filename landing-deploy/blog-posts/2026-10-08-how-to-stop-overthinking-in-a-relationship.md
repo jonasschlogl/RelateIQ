@@ -61,12 +61,9 @@ Most spirals follow the same four steps. Seeing them laid out helps you catch th
 
 The behavior in step four brings a moment of relief, which teaches your brain to do it again next time. That's why the loop gets stronger the more you feed it. When the story is about someone else catching your partner's eye, the same loop often shows up as [jealousy in a relationship](/blog/jealousy-in-a-relationship/).
 
-> **Example: the "ok" text**
-> Paige sends her boyfriend a long message about a hard day at work. He replies "ok". Within ten minutes she has reread the message twice, checked when he was last online and drafted three replies. By the time he calls an hour later (he was driving), she's convinced he doesn't care, and the call starts with "Why do you even bother replying?"
->
-> Nothing in the facts had changed. Only the story had grown.
->
-> *Names and details in this example are invented to show the idea.*
+A one-word reply like "ok" can start a spiral in minutes: rereading, checking when they were last online, drafting replies. Often the facts haven't changed at all. Only the story has grown, and by the time you talk, the conversation starts with an accusation.
+
+Instead of "Why do you even bother replying?", try "Your 'ok' threw me a bit. Everything alright?"
 
 ## 7 steps to stop overthinking
 
@@ -141,16 +138,11 @@ Caught in a spiral right now? Talk it through before you text
 
 ## A full example: from spiral to conversation
 
-> **Example: Jacob's Friday night**
-> Jacob's girlfriend is at a work party. She said she'd text when she leaves. At 11:30 there's nothing. He feels the familiar tightness and catches himself refreshing her Instagram.
->
-> Name: "I'm spiralling." Body: five minutes of cyclic sighing on the balcony. Facts and story: the fact is no text yet. The story is "she's having more fun without me." What else could be true? The party is loud and she hasn't left yet. Need: he wants to know she's safe getting home. Action: one message, then the phone goes in another room.
->
-> Try: "Hope it's a fun night! Text me when you're heading home so I know you got back okay."
->
-> The next day, on a calm morning, he tells her that late nights without news make him anxious, and they agree on a simple "leaving now" text.
->
-> *Names and details in this example are invented to show the idea.*
+Here's the five-step reset applied to a common moment: your partner is out and said they'd text, and it's late. Name it ("I'm spiralling"). Calm your body for five minutes. Separate fact (no text yet) from story ("they're having more fun without me"). Name the need (knowing they're safe). Then take one action, and put the phone in another room.
+
+Try saying: "Hope it's a fun night! Text me when you're heading home so I know you got back okay."
+
+The next day, on a calm morning, you can agree on a simple "leaving now" text.
 
 ## What if your worry is accurate?
 

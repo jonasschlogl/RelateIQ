@@ -115,11 +115,6 @@ Maar "positief" ziet er voor iedereen anders uit. Sommigen willen alles uitprate
 
 Onthoud daarna het antwoord. Dat ene gesprek maakt je een betere steun dan welke lijst ook.
 
-> **Voorbeeld: de verkeerde soort hulp**
-> Toen Tomás gestrest was over een lancering op zijn werk, stuurde Elena hem steeds artikelen over productiviteit en vroeg ze hoe ze kon helpen. Hij werd kortaf en zij voelde zich afgewezen. Op een rustiger weekend praatten ze erover, en hij zei: "Als ik gestrest ben, wil ik er niet over praten. Ik wil normaal. Laat me lachen, zet een film op, vraag niet hoe het op mijn werk gaat." Bij de volgende drukke periode deed ze precies dat. Hij zei achteraf dat het de eerste drukke periode was waarna hij zich niet schuldig voelde.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## Zorg ook voor jezelf
 
 Stress is besmettelijk. Als je elk slecht humeur opvangt en je eigen leven laat vallen om dat van je partner te managen, raak jij ook op. Houd je eigen vrienden, je slaap en je routines vast. Een stabiele aanwezigheid helpt je partner meer dan een uitgeputte.

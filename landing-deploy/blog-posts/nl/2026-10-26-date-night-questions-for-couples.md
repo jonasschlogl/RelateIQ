@@ -135,11 +135,6 @@ Vragen werken het best als de setting anders voelt dan een gewone dinsdag. Het r
 
 Voelen date nights vlak, zelfs als je moeite doet, dan helpt onze gids over [hoe je de vonk levend houdt](/blog/how-to-keep-the-spark-alive/) je uitzoeken welke vonk aan het doven is.
 
-> **Voorbeeld: de verrassing bij raad mijn antwoord**
-> Dana en Mo waren acht jaar samen en wisten zeker dat ze "raad mijn antwoord" glansrijk zouden winnen. Mo gokte dat Dana's droomvakantie een strand was. Het was een kookcursus in Japan, iets wat ze jaren geleden één keer had genoemd. "Ik schaamde me een beetje en was daarna helemaal vertederd", zei Mo. De maand erna boekten ze een kookles in hun eigen stad, als eerste stap.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## Als een van jullie er niet zoveel zin in heeft
 
 Niet iedereen houdt van vragen. Begin met dit of dat, wat bijna geen moeite kost, en laat je partner het spel kiezen. Doet je partner liever dingen dan praten, combineer het dan: vragen tijdens een wandeling, een bordspel of tijdens het koken. Activiteiten zij aan zij maken praten vaak makkelijker dan tegenover elkaar zitten.

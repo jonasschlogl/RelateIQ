@@ -100,11 +100,6 @@ Asta e treaba partenerului. După aceea, între voi: „Când mama ta a spus ast
 **Partenerul nu te susține:**
 Nu vă certați pe tema asta în fața familiei. Folosiți semnalul, luați o pauză împreună și vorbiți între voi. Cercetarea lui Bryant e un motiv bun s-o luați în serios: felul în care un cuplu gestionează tensiunea cu socrii tinde să se reverse asupra a ce simt unul pentru celălalt.
 
-> **Exemplu: locul la masă**
-> În fiecare Crăciun, Sofia era așezată la celălalt capăt al mesei, departe de Nikhil, lângă unchiul lui, căruia îi plăcea s-o descoasă despre „planurile ei adevărate”. Anul acesta, în discuția de planificare de cu două săptămâni înainte, a pomenit de asta. Nikhil a rugat-o discret pe mama lui să-i așeze împreună. „Pare un fleac”, a spus Sofia. „Dar a fost primul Crăciun în care am simțit că suntem o echipă în casa aceea, nu că eu sunt musafira.”
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Drumul spre casă: discuția blândă
 
 Drumul cu mașina spre casă e locul în care multe cupluri au cea mai urâtă ceartă a sărbătorilor, pentru că amândoi sunt obosiți și plini de emoții. Stabiliți dinainte: fără analize profunde pe drum. Puneți muzică, opriți să mâncați ceva, vorbiți mâine.

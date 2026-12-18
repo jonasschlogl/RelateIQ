@@ -46,11 +46,6 @@ Parece una pelea por los platos. La mayoría de las veces trata de la justicia y
 
 En muchas casas, una persona se encarga de planificar además de hacer: acordarse de las citas, darse cuenta de que la nevera está vacía, llevar toda la semana en la cabeza. Ese trabajo es invisible, y el trabajo invisible es donde crece el resentimiento.
 
-> **Ejemplo: el regalo de cumpleaños**
-> Cada año, Tessa compra el regalo de cumpleaños para la madre de su pareja. Se acuerda de la fecha, pregunta qué le gustaría, lo encarga y escribe la tarjeta. Este año se le olvida, y su pareja le dice: "¿Por qué no le has comprado nada a mi madre?" La discusión que viene no es por el regalo. Es por años cargando con una tarea que nadie acordó que fuera suya.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 Lo que ayuda es describir el patrón y pedir una cosa concreta. "Nunca ayudas" no le da a tu pareja nada con lo que actuar. Pasarle una tarea entera, desde darse cuenta hasta terminarla, funciona mucho mejor que pedir "ayuda".
 
 Por ejemplo: "Estoy agotada de planificarlo todo. ¿Podrías encargarte tú de las cenas del martes y el jueves, incluido decidir qué comemos?"
@@ -84,13 +79,6 @@ Algo así: "Cuando piensas en el dinero, ¿qué te da? Para mí es sobre todo se
 ## 4. Distintas necesidades de cercanía
 
 Cuando uno quiere más cariño o más sexo que el otro, enseguida se convierte en una historia. Uno se siente rechazado, el otro presionado, y los dos empiezan a protegerse. Debajo suele haber una necesidad de cercanía por un lado y una necesidad de espacio y de no sentir presión por el otro.
-
-> **Ejemplo: el beso de buenas noches**
-> Jake busca a su pareja casi todas las noches y a menudo recibe un no. Empieza a sentirse no deseado y deja de intentarlo. Su pareja, que se había sentido presionada, ahora siente alivio y, a la vez, una soledad extraña. Meses después ninguno de los dos está bien, y ninguno ha dicho lo que realmente siente.
->
-> Lo que cambia las cosas es una charla tranquila lejos del dormitorio, en la que cada uno dice qué le hace sentirse cerca y qué le hace sentirse presionado.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
 
 Hablad de ello en un momento tranquilo y con curiosidad. Decid lo que os sienta bien además de lo que falta. Las diferencias de deseo son muy comunes y no significan que seáis incompatibles. Nuestra guía sobre los [tipos de apego](/blog/how-attachment-styles-work-in-relationships/) explica por qué la cercanía y el espacio pueden resultar tan delicados para algunas personas.
 

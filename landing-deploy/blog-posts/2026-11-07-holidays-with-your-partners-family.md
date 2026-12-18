@@ -105,10 +105,9 @@ This is your partner's job. Afterwards, privately: "When your mom said that abou
 **Your partner doesn't back you up:**
 Don't fight about it in front of the family. Use your signal, take a break together, and talk in private. Bryant's research is a good reason to take this seriously: how couples handle in-law tension tends to spill into how they feel about each other.
 
-> **Example: the seating plan**
-> Every Christmas, Sofia was seated at the far end of the table from Nikhil, next to his uncle who liked to quiz her about her "real plans". This year, during the planning talk two weeks before, she mentioned it. Nikhil quietly asked his mom to seat them together. "It sounds tiny," Sofia said. "But it was the first Christmas I felt like we were a team in that house instead of me being the guest."
->
-> *Names and details in this example are invented to show the idea.*
+Small logistics often carry big feelings at family holidays. Being seated far from your partner, next to the relative who asks awkward questions, can make you feel like a guest rather than part of a team. Mention it during your planning talk, while it's still easy to change.
+
+Try saying: "Could we sit together at dinner this year? It would help me feel like we're a team in there."
 
 ## The drive home: the kind debrief
 

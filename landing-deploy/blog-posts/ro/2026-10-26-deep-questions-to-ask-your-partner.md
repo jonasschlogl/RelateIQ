@@ -97,11 +97,6 @@ Ai putea spune: "Pare că te-a durut cu adevărat. Ți-ai dat seama atunci sau a
 
 **Lasă tăcerea să existe.** O pauză după o întrebare vulnerabilă înseamnă de obicei gândire, nu refuz.
 
-> **Exemplu: întrebarea suplimentară care a schimbat seara**
-> Într-un drum lung cu mașina, Amara i-a pus lui Theo întrebarea 9: cine te-a învățat cel mai mult despre iubire? El a spus "bunica" și a tăcut. De obicei, ea s-ar fi băgat cu propria poveste. De data asta a întrebat: "Ce făcea ea de te-a învățat asta?" El a vorbit douăzeci de minute despre weekendurile din apartamentul bunicii, lucruri pe care ea nu le auzise niciodată. "Puneam întrebările potrivite de ani de zile", a spus Amara mai târziu. "Doar că nu așteptasem niciodată destul pentru răspunsul adevărat."
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 Dacă reții un singur lucru din lista asta, să fie întrebarea suplimentară. Să pui o întrebare profundă e ușor. Să rămâi curios față de răspuns e locul de unde vine de fapt apropierea.
 
 ## Când răspunsul e greu de auzit

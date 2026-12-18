@@ -94,11 +94,6 @@ Ai putea spune: „E mai greu decât credeam. Nu cred că înseamnă că nu sunt
 
 **Păstrați câteva obiceiuri de la distanță.** Discuția serioasă din fiecare săptămână, micile ritualuri comune. Nu trebuie să se oprească doar pentru că acum aveți același cod poștal.
 
-> **Exemplu: prima iarnă**
-> După doi ani între Manchester și Lisabona, Inês s-a mutat cu Daniel. Plănuiseră asta luni de zile, iar primele săptămâni au fost minunate. În decembrie, ea se simțea stinsă. Nu avea încă un loc de muncă și nici prieteni ai ei și se certau pe vase. Daniel credea că asta înseamnă că ea regretă mutarea. Într-o seară, ea i-a spus: „Nu regret ce avem. Doar că nu am încă o viață aici.” Au stabilit ca ea să se înscrie la un curs de seară și ca el să o prezinte partenerilor colegilor lui. Până în primăvară, certurile reveniseră la dimensiunea obișnuită a oricărui cuplu.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 Cred că asta e partea cea mai subestimată a distanței. Cuplurile plănuiesc ani întregi să locuiască în același oraș și apoi nu petrec aproape deloc timp plănuind cum va arăta asta de fapt.
 
 Părerea mea: oamenii plănuiesc mutarea și uită de adaptare. Aș programa o discuție la o lună după ce începeți să locuiți aproape, doar ca să vă întrebați ce e diferit față de ce vă așteptați.

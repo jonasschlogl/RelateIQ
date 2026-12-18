@@ -7,14 +7,14 @@ tags: love bombing, varoitusmerkit
 ---
 Love bombingia (rakkauspommitusta) on vaikea huomata yksinkertaisesta syystä: alussa se tuntuu täsmälleen siltä romantiikalta, jota ihmiset toivovat. Punaisten lippujen listaa on helppo lukea jälkikäteen. Hetkessä liput näyttävät kukilta.
 
-Siksi tämä opas ei anna taas uutta listaa, vaan seuraa yhtä keksittyä mutta hyvin tyypillistä suhdetta ensimmäisestä viikosta kolmanteen kuukauteen, sellaisena kuin ihmiset sen jälkikäteen kuvaavat. Jokaisessa vaiheessa näet, miltä se tuntuu, mitä oikeasti tapahtuu ja mitä voit tehdä. Sitten katsotaan, miten sen erottaa ihmisestä, joka on vain hyvin innostunut.
+Siksi tämä opas ei anna taas uutta listaa, vaan käy läpi vaiheet, joita ihmiset jälkikäteen useimmiten kuvaavat, ensimmäisestä viikosta kolmanteen kuukauteen. Jokaisessa vaiheessa näet, miltä se yleensä näyttää ja tuntuu, mitä oikeasti tapahtuu ja mitä voit tehdä. Sitten katsotaan, miten sen erottaa ihmisestä, joka on vain hyvin innostunut.
 
 > **Lyhyt vastaus:**
 > Love bombing on alkuvaiheen voimakasta imartelua, lahjoja ja jatkuvaa yhteydenpitoa, joilla luodaan nopea kiintymys ja myöhemmin kontrolli. Se muuttuu usein arvosteluksi, painostukseksi ja kuuma-kylmä-käytökseksi, kun olet jo sitoutunut. Tärkein ero aitoon innostukseen on se, miten toinen reagoi, kun asetat rajan tai sanot ei.
 
 ## Viikko 1: "En ole koskaan tuntenut näin"
 
-Sam tapaa Alexin sovelluksessa. Kolmantena päivänä he puhuvat jo tuntikausia joka ilta. Alex muistaa kaiken, mitä Sam sanoo, pitää samasta musiikista ja hänellä on samat tulevaisuudensuunnitelmat. Viikon lopussa Alex sanoo: "Tiedän, että tämä kuulostaa hullulta, mutta luulen, että sinä saatat olla se oikea."
+Tapaatte sovelluksessa, ja kolmantena päivänä puhutte jo tuntikausia joka ilta. Toinen muistaa kaiken, mitä sanot, pitää samasta musiikista ja jakaa tulevaisuudensuunnitelmasi. Viikon sisällä saatat kuulla jotain tällaista: "Tiedän, että tämä kuulostaa hullulta, mutta luulen, että sinä saatat olla se oikea."
 
 **Miltä se tuntuu:** Siltä, että joku näkee sinut syvästi. Vihdoinkin.
 
@@ -26,9 +26,9 @@ Sam tapaa Alexin sovelluksessa. Kolmantena päivänä he puhuvat jo tuntikausia 
 
 ## Viikot 2-4: lahjat ja jatkuva yhteydenpito
 
-Samin työpaikalle tulee kukkia. Viikonloppumatka varataan "yllätyksenä". Alex laittaa hyvän huomenen, hyvän yön ja monta viestiä niiden välissä ja vaikuttaa loukkaantuneelta, kun Samilla kestää muutama tunti vastata.
+Työpaikallesi tulee kukkia. Viikonloppumatka varataan "yllätyksenä". Viestejä tulee hyvän huomenen, hyvän yön ja monta niiden välissä, ja toinen vaikuttaa loukkaantuneelta, kun sinulla kestää muutama tunti vastata.
 
-**Miltä se tuntuu:** Imartelevalta ja vähän ylivoimaiselta. Samin ystävät sanovat "olet onnekas".
+**Miltä se tuntuu:** Imartelevalta ja vähän ylivoimaiselta. Ystäväsi sanovat "olet onnekas".
 
 **Mitä saattaa olla meneillään:** Kaksi asiaa kannattaa erottaa. Anteliaisuus on ihanaa. Mutta anteliaisuus, joka synnyttää *velvollisuuden* tunteen, tai yhteydenpito, joka alkaa tuntua *valvonnalta*, on eri asia. Länsi-Australian perheväkivaltapalvelu kuvaa juuri tätä: lahjoja käytetään velvollisuuden luomiseen ja jatkuvia viestejä aikasi seuraamiseen.
 
@@ -46,9 +46,9 @@ Esimerkiksi: "Nautin tästä tosi paljon, ja haluaisin edetä vähän hitaammin.
 
 ## Kuukausi 2: ensimmäinen "ei"
 
-Sam haluaa viettää perjantai-illan vanhojen ystävien kanssa. Alex on pinnalta ymmärtäväinen, mutta sitten hiljainen ja loukkaantunut koko illan viesteissä: "Minulla on vain ikävä sinua. Luulin, että olemme jotain erityistä." Seuraavalla viikolla sama toistuu, ja mukana on vihjaus, etteivät Samin ystävät "oikein ymmärrä meitä".
+Suunnittelet perjantai-illan vanhojen ystävien kanssa. Toinen on pinnalta ymmärtäväinen, mutta sitten hiljainen ja loukkaantunut koko illan viesteissä, jotakuinkin: "Minulla on vain ikävä sinua. Luulin, että olemme jotain erityistä." Seuraavalla kerralla sama toistuu, ja mukana on vihjaus, etteivät ystäväsi "oikein ymmärrä meitä".
 
-**Miltä se tuntuu:** Syyllisyydeltä. Sam alkaa tavata ystäviään vähemmän, koska se on helpompaa.
+**Miltä se tuntuu:** Syyllisyydeltä. Alat tavata ystäviäsi vähemmän, koska se on helpompaa.
 
 **Mitä saattaa olla meneillään:** Tämä on vaihe, jolla on eniten merkitystä. Rakastava kumppani voi pettyä ja silti kunnioittaa suunnitelmiasi. Love bombingissa lämpö alkaa riippua siitä, teetkö niin kuin toinen haluaa. Varhainen eristäminen ystävistä on yksi johdonmukaisimmista varoitusmerkeistä, joita lähisuhdeväkivaltaa vastaan toimivat järjestöt kuvaavat.
 
@@ -58,7 +58,7 @@ Minun näkemykseni: jos saisin antaa vain yhden testin love bombingiin, se olisi
 
 ## Kuukausi 3: kuumaa ja kylmää
 
-Hellyyttä tulee yhä, mutta nyt aaltoina. Erimielisyyden jälkeen Alex on päivän kylmä ja palaa sitten anteeksipyyntöjen, lahjan ja sanojen "en ole koskaan rakastanut ketään näin" kanssa. Sam helpottuu, kun lämpö palaa, ja alkaa yrittää kovasti olla aiheuttamatta seuraavaa kylmää jaksoa.
+Hellyyttä tulee yhä, mutta nyt aaltoina. Erimielisyyden jälkeen toinen on päivän kylmä ja palaa sitten anteeksipyyntöjen, lahjan ja jonkin tällaisen kanssa: "en ole koskaan rakastanut ketään näin". Helpotut, kun lämpö palaa, ja alat yrittää kovasti olla aiheuttamatta seuraavaa kylmää jaksoa.
 
 **Miltä se tuntuu:** Varpaillaan kulkemiselta, samalla kun muistat yhä, kuinka hyvältä alku tuntui.
 

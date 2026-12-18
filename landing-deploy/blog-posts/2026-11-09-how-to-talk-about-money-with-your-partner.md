@@ -110,10 +110,9 @@ Name the difference without labeling the person.
 Lead with the feeling, not the accusation.
 "I saw the charge for the new bike, and I felt hurt that you didn't mention it. I don't mind the bike. What matters to me is that we don't hide things from each other. Can we talk about why it felt easier not to tell me?"
 
-> **Example: the percentage that ended a year of tension**
-> Nadia earned about twice what Will did, and they split everything 50/50. Will was always broke and quietly resentful, and Nadia couldn't understand why he never wanted to go out. In their first money date, Will said it out loud. They switched to splitting by percentage and kept a small personal budget each. "We'd been fighting about restaurants for a year," Nadia said. "It was never about restaurants."
->
-> *Names and details in this example are invented to show the idea.*
+When one partner earns much more, a strict 50/50 split often creates quiet resentment: one person is always short of money and turns down plans, the other doesn't understand why. Splitting shared costs by percentage, with a small personal budget each, often ends arguments that were never about restaurants.
+
+Try saying: "I want to talk about how we split costs. 50/50 leaves me stretched, and I think it's making me say no to things I'd like to do with you."
 
 ## If the talk still turns into a fight
 

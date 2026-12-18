@@ -105,11 +105,6 @@ Sätt ord på skillnaden utan att sätta en etikett på personen.
 Börja med känslan, inte med anklagelsen.
 "Jag såg dragningen för den nya cykeln, och jag blev sårad av att du inte nämnde den. Cykeln stör mig inte. Det som är viktigt för mig är att vi inte döljer saker för varandra. Kan vi prata om varför det kändes lättare att inte berätta?"
 
-> **Exempel: procentsatsen som avslutade ett år av spänningar**
-> Nadia tjänade ungefär dubbelt så mycket som Will, och de delade allt 50/50. Will var alltid pank och tyst bitter, och Nadia förstod inte varför han aldrig ville gå ut. På deras första pengadejt sa Will det högt. De gick över till att dela efter andel av inkomsten och behöll en liten egen budget var. "Vi hade bråkat om restauranger i ett år", sa Nadia. "Det handlade aldrig om restauranger."
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## Om samtalet ändå blir ett bråk
 
 Ta en paus när någon av er känner sig översvämmad av känslor, och kom tillbaka till det senare. Vår guide om [kommunikationsvanor](/blog/relationship-advice-communication-habits/) har sätt att hindra gräl från att trappas upp, och om något sårande sades kan [be om ursäkt till din partner](/blog/how-to-apologize-to-your-partner/) hjälpa. Om pengar är en del av en större stress, se vår guide om att [stötta din partner när hen är stressad](/blog/how-to-support-your-partner-when-stressed/). Och om ni ska flytta ihop efter ett distansförhållande är pengar ett av de stora ämnena att ta först, se våra [tips för distansförhållande](/blog/long-distance-relationship-tips/).

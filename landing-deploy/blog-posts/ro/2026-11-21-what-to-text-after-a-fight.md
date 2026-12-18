@@ -105,11 +105,6 @@ Pentru un ghid complet despre scuze care chiar ajung la celălalt, citește [cum
 - **Eseul de la miezul nopții.** Mesajele lungi trimise târziu, cât încă ești supărat, sunt cele care redeschid cel mai des cearta. Dacă ai nevoie, scrie-l în notițele din telefon și mai dormi o noapte pe el.
 - **Capturi de ecran trimise prietenilor.** E omenesc să te descarci la un prieten, dar să trimiți mai departe cuvintele private ale partenerului rupe încrederea într-un fel greu de reparat.
 
-> **Exemplu: mesajul care a mers**
-> Andre și Kofi s-au certat duminică seara pentru că sora lui Kofi urma să stea la ei două săptămâni. Andre s-a culcat supărat și s-a trezit cu un mesaj lung scris pe jumătate: de ce se simțea ignorat, ce face Kofi mereu, ce ar trebui să se schimbe. L-a șters. În schimb, a trimis: „Îmi pare rău că am plecat așa aseară. Tot vreau să vorbim despre vizită, dar calm. Cină diseară?” Kofi a răspuns cu o inimă și „Da. Și mie îmi pare rău.” La cină s-au înțeles la zece zile în loc de paisprezece. Problema s-a rezolvat față în față. Mesajul doar i-a adus la masă.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## De la mesaj la discuție
 
 Scopul fiecărui mesaj de pe listă e să vă aducă la o discuție adevărată, mai calmă decât cearta. Când ajungeți acolo, începe blând, vorbiți despre un singur lucru și ascultă până când partenerul se simte înțeles, înainte să-ți spui punctul de vedere. Ghidul nostru despre [obiceiurile de comunicare](/blog/relationship-advice-communication-habits/) îți arată cum, iar [cum refaci încrederea după o ceartă](/blog/how-to-rebuild-trust-after-a-fight/) te ghidează prin ziua următoare și săptămâna de după.

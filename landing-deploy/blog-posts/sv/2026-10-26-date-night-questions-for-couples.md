@@ -135,11 +135,6 @@ Frågorna fungerar bäst när miljön känns annorlunda än en vanlig tisdag. Wi
 
 Om dejtkvällarna känns platta även när ni anstränger er hjälper vår guide om [hur ni håller gnistan vid liv](/blog/how-to-keep-the-spark-alive/) er att ta reda på vilken sorts gnista som falnar.
 
-> **Exempel: överraskningen i gissa mitt svar**
-> Dana och Mo hade varit tillsammans i åtta år och var säkra på att de skulle klara "gissa mitt svar" med glans. Mo gissade att Danas drömsemester var en strand. Det var en matlagningskurs i Japan, något hon hade nämnt en gång för flera år sedan. "Jag skämdes lite och blev sedan helt charmad", sa Mo. Månaden efter bokade de en matlagningskurs i sin stad, som ett första steg.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## Om en av er inte är så sugen
 
 Alla älskar inte frågor. Börja med det här eller det där, som nästan inte kräver någon ansträngning, och låt din partner välja lek. Om hen hellre gör saker än pratar, kombinera båda: frågor under en promenad, ett brädspel eller medan ni lagar mat. Aktiviteter sida vid sida gör ofta samtal lättare än att sitta öga mot öga.

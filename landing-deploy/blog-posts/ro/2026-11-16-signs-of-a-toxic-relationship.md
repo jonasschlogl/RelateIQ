@@ -102,11 +102,6 @@ Dacă recunoști nivelul 2 sau 3, poate observi și un impuls puternic de a găs
 
 Cu alte cuvinte, faptul că rămâi ține adesea mai mult de bani, copii, locuință și istoria comună decât de cât de mult cineva se "lasă" tratat urât. De aceea serviciile de sprijin se concentrează pe opțiuni practice, nu doar pe sentimente. Iar afecțiunea imprevizibilă, căldura după răceală, poate face ca momentele bune să pară și mai intense, ceea ce explică în parte de ce ciclurile de [love bombing](/blog/love-bombing/) sunt atât de derutante.
 
-> **Exemplu: punctul de cotitură**
-> Timp de doi ani, Yuki și-a spus că Ben era "doar stresat" când își bătea joc de mâncarea ei în fața prietenilor. Când a început să-i citească mesajele și să o întrebe de ce i-a scris surorii ei, ea a notat timp de o lună ce se întâmpla, așa cum îi sugerase o consilieră de la o linie de ajutor. Să vadă totul pe hârtie a schimbat ceva. "Tratasem fiecare incident separat", a spus ea mai târziu. "Scris, era evident un singur lucru."
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 Părerea mea: dacă de luni de zile îți tot explici ție însăți comportamentul partenerului, efortul ăsta e și el o informație. Relațiile sănătoase rareori au nevoie de atâta apărare.
 
 :::tool coach

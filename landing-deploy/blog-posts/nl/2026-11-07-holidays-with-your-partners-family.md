@@ -100,11 +100,6 @@ Dit is de taak van je partner. Achteraf, onder vier ogen: "Toen je moeder dat ov
 **Je partner komt niet voor je op:**
 Maak er geen ruzie over waar de familie bij is. Gebruik jullie teken, neem samen pauze en praat onder vier ogen. Het onderzoek van Bryant is een goede reden om dit serieus te nemen: hoe een stel omgaat met spanning met de schoonfamilie, sijpelt vaak door in hoe ze over elkaar denken.
 
-> **Voorbeeld: de tafelschikking**
-> Elke kerst werd Sofia aan het andere eind van de tafel gezet, ver van Nikhil, naast zijn oom die haar graag uithoorde over haar "echte plannen". Dit jaar bracht ze het ter sprake tijdens het plangesprek, twee weken van tevoren. Nikhil vroeg zijn moeder stilletjes om hen naast elkaar te zetten. "Het klinkt als iets kleins", zei Sofia. "Maar het was de eerste kerst dat ik voelde dat we in dat huis een team waren, in plaats van dat ik de gast was."
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## De rit naar huis: de vriendelijke nabespreking
 
 De autorit naar huis is waar veel stellen de ergste ruzie van de feestdagen krijgen, omdat ze allebei moe zijn en vol gevoelens zitten. Spreek vooraf af: geen diepe nabespreking onderweg. Zet muziek op, haal wat te eten, praat morgen.

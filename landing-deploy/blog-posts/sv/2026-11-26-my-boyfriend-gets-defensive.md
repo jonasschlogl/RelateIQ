@@ -129,11 +129,6 @@ Men det finns en verklig effekt bakom. Forskning som David Sherman och Geoffrey 
 
 I en relation betyder det att bakgrunden spelar större roll än öppningsrepliken. En serie studier från 2023 ledd av Eri Sasaki, med 842 par, visade att människor som kände sig mindre älskade under ett samtal tenderade att bete sig mer destruktivt, till exempel mer kritiskt eller fientligt, om inte deras partner kände sig älskad just då. Om han ofta hör att du uppskattar honom är det mycket mindre sannolikt att en enskild invändning låter som en dom över hela relationen.
 
-> **Exempel: samtalet om diskmaskinen**
-> Jess hade försökt prata med Mateo om disken tre gånger, och varje gång slutade det med att han räknade upp allt han gör i lägenheten. Fjärde gången väntade hon till en lugn söndag och sa: "Jag försöker inte föra bok, och jag vet att du gör massor. Det är bara den här saken: när disken står över natten känner jag mig som den enda som lägger märke till det. Kan vi komma på ett system?" Mateo började säga "Jag diskade i torsdags", stannade upp och sa: "Okej. Vilket system?" De kom överens om att han alltid diskar de kvällar hon lagar mat.
->
-> *Namn och detaljer i exemplet är påhittade för att illustrera idén.*
-
 ## Det de flesta råd missar
 
 De flesta artiklar om det här ämnet berättar hur du ska formulera dig så att han inte går i försvar. Det hjälper, men de missar två saker.

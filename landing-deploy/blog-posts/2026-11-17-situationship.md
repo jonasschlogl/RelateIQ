@@ -103,10 +103,9 @@ You could say: "I've realized I want something more committed than this, and I d
 
 You don't need their agreement, and you don't need a long explanation. Then give yourself real distance: mute, archive, don't reply to the "hey stranger" two weeks later. That message is often [breadcrumbing](/blog/breadcrumbing/), and replying restarts the cycle. Our guide on [how to get over a breakup](/blog/how-to-get-over-a-breakup/) applies to situationships too. The grief is real even without a label.
 
-> **Example: the six-month weekend**
-> For six months, Jules and Ari spent most weekends together, but Ari changed the subject whenever "us" came up. Jules finally asked, calmly, over coffee. Ari said he "didn't want to ruin it with labels". Jules went home and did the three questions. Want: a relationship. Feeling: anxious most weeks. His behavior: no plans beyond Saturday, never met his friends. The table said walk away. It took two more weeks to actually do it, and a month to stop checking his stories. Three months later, Jules said the hardest part had been the deciding, not the leaving.
->
-> *Names and details in this example are invented to show the idea.*
+If you're months into weekends together and "us" keeps getting avoided, run the three questions honestly. What do you want? How do you feel most weeks? What does their behavior show, for example plans beyond Saturday, or meeting their friends? If the answers point to leaving, the deciding is usually harder than the leaving.
+
+Try saying: "I've enjoyed these months, and I want a relationship. Do you want that with me?"
 
 My take: walking away from something undefined still counts as a breakup, and it's allowed to hurt like one. Don't let anyone tell you it "wasn't even a real relationship."
 

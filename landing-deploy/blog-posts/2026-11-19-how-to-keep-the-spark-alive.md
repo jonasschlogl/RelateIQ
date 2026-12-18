@@ -107,10 +107,7 @@ Pick your lowest area and give it four weeks. One change at a time works better 
 - **Week 3: repeat and adjust.** Do it again. Ask each other what felt good and what felt forced.
 - **Week 4: check in.** Score the spark check again. If your area went up by even one point, keep going. If not, try a different action in the same area, or move on to the next lowest.
 
-> **Example: the dumpling night**
-> Hannah and Ines had been together eleven years. Their spark check showed high warmth and attention but a 0 for novelty: every Saturday was a market, lunch and a film. Ines picked "learn to make dumplings" from Hannah's list. They made a mess, over-salted the filling and laughed through the whole evening. The next week Hannah chose a night swim from Ines's list. "Nothing big changed," Hannah said a month later. "But I started looking forward to Saturdays again."
->
-> *Names and details in this example are invented to show the idea.*
+Long-term couples often score high on warmth and attention but low on novelty: the same Saturday every week. Picking one new thing from each other's list, even something small like cooking a dish you've never made, is often enough to make the weekend feel worth looking forward to again.
 
 ## When the spark isn't the real problem
 

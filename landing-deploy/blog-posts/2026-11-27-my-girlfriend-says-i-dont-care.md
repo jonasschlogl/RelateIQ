@@ -88,10 +88,9 @@ Notice what's missing: no "but". You can explain your side later, once she feels
 Not sure what to say to her tonight? Think it through first
 :::
 
-> **Example: the bad day at work**
-> Leah came home and said her manager had criticized her presentation in front of everyone. Marco immediately started suggesting how she could talk to HR. Leah went quiet, then said, "You never actually care how I feel." Marco's first thought was that he was literally trying to help. Instead of saying that, he stopped and said: "Sorry, I jumped to fixing it. That must have been humiliating. What did it feel like?" She talked for ten minutes. At the end, she asked what he thought she should do, and they talked about HR after all.
->
-> *Names and details in this example are invented to illustrate the idea.*
+When she comes home after a hard day, jumping straight to solutions can feel like not caring, even though you're trying to help. Naming the feeling first usually opens the door, and she may ask for your ideas anyway.
+
+Instead of "You should talk to HR about it", try "Sorry, I jumped to fixing it. That must have been humiliating. What did it feel like?"
 
 ## The quiet help you give still matters, it just doesn't solve this
 

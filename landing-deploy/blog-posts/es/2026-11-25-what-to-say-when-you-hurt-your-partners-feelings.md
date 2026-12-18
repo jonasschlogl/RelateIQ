@@ -131,11 +131,6 @@ Puedes seguir diciendo lo de la columna izquierda, o su versión sincera. Solo q
 - **Una explicación larga antes de reconocer nada.** Incluso una buena razón suena a excusa si va primero.
 - **El silencio.** No decir nada «para no empeorarlo» suele leerse como que no te importa.
 
-> **Ejemplo: el comentario en la fiesta**
-> Volviendo en coche del cumpleaños de una amiga, Leah le dijo a Omar que su comentario de que ella «siempre llega tarde», delante de todos, la había avergonzado. Lo primero que él pensó fue que lo había dicho sonriendo, y que de hecho ella había llegado tarde. No lo dijo. Dijo: «O sea, sentiste que me burlaba de ti delante de nuestros amigos». Ella asintió. Él le preguntó qué había sido lo peor. «Que se rieran, y que tú te unieras.» Le dijo que ella le importaba más que la broma, y solo entonces le explicó que lo había dicho en tono ligero, pero que veía que no había llegado así. La conversación entera duró cuatro minutos. Pararon a tomar un helado de camino a casa.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Si sigue pasando
 
 Un daño es una conversación. El mismo daño una y otra vez es un patrón que conviene mirar juntos. Nuestra guía sobre [los problemas de pareja que se repiten](/blog/relationship-problems-that-keep-coming-back/) puede ayudaros a ver qué hay debajo, y la de [hábitos de comunicación](/blog/relationship-advice-communication-habits/) trata el lado del día a día.

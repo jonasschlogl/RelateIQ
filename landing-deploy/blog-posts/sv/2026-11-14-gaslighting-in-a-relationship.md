@@ -58,13 +58,6 @@ Vem som helst kan säga något orättvist en gång, i ett upphettat ögonblick. 
 
 Kleins studie hittade ett vanligt förlopp. De flesta relationer började med intensiv tillgivenhet, stora gester och stora planer, mycket likt [love bombing](/blog/love-bombing/). Sedan kom skuld för saker som inte var deltagarens fel, och ett beteende som svängde oförutsägbart mellan ilska och ömhet, eller mellan skrik och kall tystnad.
 
-> **Exempel: födelsedagen**
-> Kates partner lovade att komma på hennes systers födelsedag. Samma dag säger han att han aldrig gick med på det. Hon visar hans meddelande: "såklart, jag kommer". Han skrattar och säger att hon "har varit väldigt stressad på sistone" och hela tiden "minns saker konstigt". Hon slutar med att be om ursäkt.
->
-> En gång är det en frustrerande kväll. Var och varannan vecka, och alltid med hennes ursäkt på slutet, är det ett mönster.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## Fråga 4: Hur känner du dig efter att ni pratat?
 
 Lägg märke till hur samtalen lämnar dig. Efter en vanlig oenighet kan du känna dig irriterad, ledsen eller som att något är olöst. Efter gaslighting beskriver människor något annat: förvirring, en dimma, känslan av att inte kunna lita på sitt eget minne och en vana att öva in samtal i förväg för att inte "göra fel".

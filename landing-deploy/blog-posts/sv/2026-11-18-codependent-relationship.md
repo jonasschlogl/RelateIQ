@@ -84,11 +84,6 @@ Du behöver inte göra om hela relationen. Förändring börjar här i det väld
 
 **Lägg in en sak i kalendern som bara är din.** En kurs, en löprunda, en vän. Håll fast vid den även om din partner verkar lite nere den kvällen.
 
-> **Exempel: resplanerna**
-> Priya planerade alltid deras semestrar efter vad Sam ville och kände sedan ett tyst agg hela resan. I år provade hon test 3 och räknade hur ofta hon svalt en egen önskan. Elva gånger under en enda helg av planering. Så hon sa, lite skakigt: "Jag har insett att jag alltid går med på det du väljer och sedan surar, och det är inte rättvist mot någon av oss. Den här gången skulle jag verkligen vilja åka på en storstadsresa." Sam skrattade och sa att han hade trott att hon älskade stränder. Semestern var inte poängen. Poängen var att hon fanns med i den.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 Min åsikt: börja mindre än du tror. Att säga "den där får du sköta" en gång den här veckan gör mer än ett stort löfte om att ändra allt.
 
 ## Ord för när det känns svårt

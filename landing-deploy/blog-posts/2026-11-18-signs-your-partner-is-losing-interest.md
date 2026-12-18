@@ -132,10 +132,9 @@ Then listen. Their answer might be about work, health, something you did, or the
 
 And turn toward them, on purpose, in small ways: respond to their bids, put your own phone away, suggest something you both used to enjoy. Huston's research suggests that protecting affection is what keeps couples together, so don't wait for them to go first. Our list of [deep questions to ask your partner](/blog/deep-questions-to-ask-your-partner/) can help restart real conversations.
 
-> **Example: not about us**
-> For weeks, Hana felt Tom had gone cold: no initiative, short answers, no interest in weekend plans. She'd rehearsed a "where is this going" talk. Instead she opened with: "You've seemed really flat lately. How are you, honestly?" Tom was quiet for a long time, then said work had been crushing him for months and he'd been ashamed to admit how low he felt. The distance was real. The reason wasn't her. He saw a doctor a week later.
->
-> *Names and details in this example are invented to show the idea.*
+Distance is not always about you. Withdrawal, short answers and no interest in plans can also be signs that your partner is struggling, for example with work stress or low mood. Before a "where is this going" talk, it's worth opening with a different question.
+
+Try saying: "You've seemed really flat lately. How are you, honestly?"
 
 ## If it really is the relationship
 

@@ -109,11 +109,6 @@ Bijvoorbeeld: "Als je laat bent, zou een kort appje me echt helpen ontspannen."
 
 **Spreek af wat jullie allebei oké vinden.** Telefoons, exen, vriendschappen, flirten. Stellen verschillen, en een gesprek van tien minuten erover haalt veel giswerk weg.
 
-> **Voorbeeld: de sportschoolvriendin**
-> Maya zag steeds berichten van een vrouw die Dev kende van de sportschool. In plaats van zijn telefoon te checken, zei ze tegen hem: "Ik voel me jaloers op je sportschoolvriendin. Ik denk niet dat er iets speelt, ik voel me alleen een beetje buitengesloten." Dev was verrast, en daarna opgelucht dat ze het zei. De week erna stelde hij ze aan elkaar voor. De jaloezie verdween niet van de ene op de andere dag, maar het verhaal in Maya's hoofd had nu een echte persoon die het verving.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## Als je partner degene is die jaloers is
 
 Wees geduldig met het gevoel en duidelijk over het gedrag. Je kunt geruststellen zonder je privacy of je vriendschappen op te geven.

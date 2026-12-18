@@ -97,11 +97,6 @@ Alege zona cu cel mai mic punctaj și dă-i patru săptămâni. O schimbare pe r
 - **Săptămâna 3: repetă și ajustează.** Fă-l din nou. Întrebați-vă ce v-a plăcut și ce vi s-a părut forțat.
 - **Săptămâna 4: verifică.** Refă testul scânteii. Dacă zona ta a crescut chiar și cu un punct, continuă. Dacă nu, încearcă altă acțiune în aceeași zonă sau treci la următoarea cu punctaj mic.
 
-> **Exemplu: seara cu găluște**
-> Hannah și Ines erau împreună de unsprezece ani. Testul lor arăta multă căldură și atenție, dar 0 la noutate: fiecare sâmbătă însemna piață, prânz și film. Ines a ales "să învățăm să facem găluște" din lista lui Hannah. Au făcut mizerie, au pus prea multă sare în umplutură și au râs toată seara. Săptămâna următoare, Hannah a ales o baie la miezul nopții din lista lui Ines. "Nu s-a schimbat nimic mare", a spus Hannah o lună mai târziu. "Dar am început din nou să aștept sâmbetele cu drag."
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Când scânteia nu e adevărata problemă
 
 Uneori, o scânteie care se stinge e un simptom. Resentimentele din certuri nerezolvate, faptul că unul dintre voi duce aproape toată greutatea casei sau un an stresant cu un bebeluș pot epuiza dorința și căldura. Întâlnirile în doi nu repară asta. Dacă aceeași ceartă revine mereu, începe cu ghidul nostru despre [probleme în cuplu care revin mereu](/blog/relationship-problems-that-keep-coming-back/). Dacă te îngrijorează că partenerul se îndepărtează, [semnele că partenerul își pierde interesul](/blog/signs-your-partner-is-losing-interest/) te pot ajuta să privești lucrurile cu calm.

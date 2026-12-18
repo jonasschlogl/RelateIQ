@@ -87,11 +87,6 @@ Una pareja que entiende lo que pasa puede ayudar sin estar de guardia las 24 hor
 
 **Busca apoyo si te está superando.** Si la ansiedad afecta a tu sueño, tu trabajo o tu día a día, o te sientes ansioso en casi todo, no solo en la relación, un terapeuta puede ayudarte mucho. La terapia cognitivo-conductual y los enfoques centrados en el apego tienen buenos resultados con la ansiedad.
 
-> **Ejemplo: el mensaje del viernes por la noche**
-> Cada viernes, cuando Jonah, la pareja de Elif, salía con su equipo de fútbol, ella pasaba la noche mirando el móvil y enviando mensajes de "¿te lo estás pasando bien?". Un mes probó la caja de herramientas. Cuando llegaban las ganas, lo nombraba, respiraba dos minutos y escribía sus tres explicaciones en un pósit. Se lo dijo a Jonah una vez: "Los viernes me pongo ansiosa. Me ayudaría un solo mensaje cuando llegues al bar." A él no le importó. Para el cuarto viernes se dio cuenta de que había visto una película entera sin mirar el móvil.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 Mi opinión: pedir tranquilidad no es el problema; pedirla de una forma que tu pareja pueda darte, sí. "¿Me escribes cuando aterrices?" funciona. "Prométeme que nunca te irás" no, porque ninguna respuesta será nunca suficiente.
 
 ## ¿Es ansiedad, o pasa algo de verdad?

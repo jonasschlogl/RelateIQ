@@ -127,13 +127,6 @@ Je kunt niemand dwingen om te praten. Je kunt het wel makkelijk maken om terug t
 
 Wat je beter niet doet: tien berichten in een uur sturen, sorry zeggen voor iets waarvan je niet vindt dat je het hebt gedaan alleen om de kou te laten stoppen, of terugzwijgen. Onze gids over [wat je stuurt na ruzie](/blog/what-to-text-after-a-fight/) heeft meer zinnen voor de uren ertussen.
 
-> **Voorbeeld: de stilte op zondagavond**
-> Dana en Priya hadden ruzie over de vraag of ze kerst weer bij Priya's familie zouden vieren. Midden in een zin stond Priya op en liep de kamer uit. Voor Dana betekende dat vroeger twee dagen ijzige stilte, en ze had de avond doorgebracht met de ruzie steeds opnieuw afspelen in haar hoofd.
->
-> Deze keer stond Priya een minuut later weer in de deuropening. "Ik loop niet bij je weg. Ik sta op het punt iets gemeens te zeggen, en dat wil ik niet. Geef me tot negen uur?" Om negen uur klopte ze op de slaapkamerdeur met twee koppen thee. De ruzie was die avond niet opgelost. Maar voor het eerst lag Dana niet wakker van de vraag of Priya nog boos op haar was.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 Komen de woorden niet makkelijk, oefen ze dan eerst in [Partner Practice](/partner-practice/), waar een AI je partner speelt en je een korte nabespreking en een klaar-score geeft.
 
 ## Wat de meeste adviezen missen

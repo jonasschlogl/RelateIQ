@@ -113,11 +113,6 @@ Luister daarna. Het antwoord kan over werk gaan, over gezondheid, over iets wat 
 
 En keer je bewust naar je partner toe, in kleine dingen: reageer op de pogingen tot contact, leg je eigen telefoon weg, stel iets voor waar jullie vroeger allebei van genoten. Hustons onderzoek suggereert dat het beschermen van genegenheid stellen bij elkaar houdt, dus wacht niet tot je partner de eerste stap zet. Onze lijst met [diepe vragen om aan je partner te stellen](/blog/deep-questions-to-ask-your-partner/) kan helpen echte gesprekken weer op gang te brengen.
 
-> **Voorbeeld: het ging niet over ons**
-> Wekenlang had Hana het gevoel dat Tom kil was geworden: geen initiatief, korte antwoorden, geen interesse in weekendplannen. Ze had een "waar gaat dit heen"-gesprek geoefend. In plaats daarvan begon ze met: "Je lijkt de laatste tijd echt somber. Hoe gaat het eerlijk gezegd met je?" Tom bleef lang stil en zei toen dat zijn werk hem al maanden kapotmaakte en dat hij zich schaamde om toe te geven hoe slecht hij zich voelde. De afstand was echt. De reden was niet zij. Een week later ging hij naar de huisarts.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## Als het echt aan de relatie ligt
 
 Soms is het eerlijke antwoord dat je partner is weggedreven, of dat die twijfelt. Dat doet pijn, maar het is informatie waarmee je verder kunt. Veel stellen vinden de weg terug met inzet van beide kanten, soms met een relatietherapeut. Zegt je partner niet te weten wat die voelt, geef het dan wat tijd, maar geen onbeperkte tijd. Onze gidsen over [emotioneel onbereikbare partners](/blog/emotionally-unavailable-partner/) en over [of je het moet uitmaken](/blog/should-i-break-up-with-my-partner/) kunnen je helpen bepalen wat je nodig hebt.

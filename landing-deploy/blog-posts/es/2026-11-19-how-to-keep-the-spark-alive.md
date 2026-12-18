@@ -97,11 +97,6 @@ Elige tu área más baja y dale cuatro semanas. Un cambio cada vez funciona mejo
 - **Semana 3: repite y ajusta.** Hazlo otra vez. Preguntaos qué os sentó bien y qué se sintió forzado.
 - **Semana 4: revisa.** Vuelve a hacer el test. Si tu área ha subido aunque sea un punto, sigue. Si no, prueba otra acción en la misma área o pasa a la siguiente más baja.
 
-> **Ejemplo: la noche de los dumplings**
-> Hannah e Ines llevaban once años juntas. Su test mostraba mucha calidez y atención, pero un 0 en novedad: todos los sábados eran mercado, comida y película. Ines eligió "aprender a hacer dumplings" de la lista de Hannah. Lo dejaron todo perdido, se pasaron con la sal del relleno y se rieron toda la noche. La semana siguiente, Hannah eligió un baño nocturno de la lista de Ines. "No cambió nada grande", dijo Hannah un mes después. "Pero volví a tener ganas de que llegara el sábado."
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Cuando la chispa no es el verdadero problema
 
 A veces una chispa que se apaga es un síntoma. El resentimiento por peleas que nunca se resuelven, que uno de los dos cargue con casi todas las tareas de casa o un año estresante con un bebé pueden agotar el deseo y la calidez. Las citas no arreglan eso. Si siempre vuelve la misma discusión, empieza por nuestra guía sobre [problemas de pareja que siempre vuelven](/blog/relationship-problems-that-keep-coming-back/). Si te preocupa que tu pareja se esté alejando, las [señales de que tu pareja está perdiendo el interés](/blog/signs-your-partner-is-losing-interest/) te ayudan a leer la situación con calma.

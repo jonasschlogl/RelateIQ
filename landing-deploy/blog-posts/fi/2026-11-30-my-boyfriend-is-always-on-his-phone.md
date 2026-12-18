@@ -79,11 +79,6 @@ Parit, jotka hoitavat tämän hyvin, eivät yleensä kiellä puhelimia. He sopiv
 
 Ja sitten se osa, jonka ihmiset ohittavat: sinä noudatat samaa sopimusta. Jos pyydät häntä laittamaan puhelimen pois ruokapöydässä ja vilkaiset sitten omaasi, sopimus kuolee hiljaa.
 
-> **Esimerkki: illallisen kori**
-> Miasta tuntui, että hän söi illallista Jaken päälaen kanssa. Uuden riidan sijaan hän sanoi: "Minulla on ikävä meidän illallisiamme. Kokeillaanko viikko niin, että puhelimet ovat ovensuun korissa, kun syömme?" Jake pyöritteli vähän silmiään, mutta suostui. Kaksi ensimmäistä iltaa olivat kummallisia. Torstaina he jo puhuivat matkasta, jota olivat lykänneet kuukausia. Myöhemmin Jake myönsi, ettei ollut tajunnut, kuinka usein hän otti puhelimen käteen "vain tarkistaakseen".
->
-> *Esimerkin nimet ja yksityiskohdat ovat keksittyjä havainnollistamaan ajatusta.*
-
 ## Kun kyse on muustakin kuin puhelimesta
 
 Joskus puhelin on oire. Jos hän on puhelimella *ja* on lakannut kysymästä päivästäsi, tarttumasta käteesi ja suunnittelemasta asioita kanssasi, etäisyys ei ehkä liity ruutuun lainkaan. Oppaamme [merkeistä, että kumppani on menettämässä kiinnostuksensa](/blog/signs-your-partner-is-losing-interest/) auttaa katsomaan kokonaiskuvaa yksittäisen tavan sijaan.

@@ -79,11 +79,6 @@ Cuplurile care se descurcă bine cu asta de obicei nu interzic telefoanele. Stab
 
 Și apoi partea pe care oamenii o sar: respecți și tu același acord. Dacă îi ceri să lase telefonul la cină și apoi te uiți pe al tău, acordul moare în tăcere.
 
-> **Exemplu: coșul de la cină**
-> Mia simțea că ia cina cu creștetul capului lui Jake. În loc de încă o ceartă, i-a spus: "Mi-e dor de cinele noastre. Încercăm o săptămână în care telefoanele stau în coșul de la ușă cât mâncăm?" Jake a dat puțin ochii peste cap, dar a acceptat. Primele două seri au fost ciudate. Joi deja vorbeau despre o excursie pe care o tot amânau de luni de zile. Jake a recunoscut mai târziu că nu-și dăduse seama cât de des lua telefonul "doar ca să verifice".
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Când e vorba de mai mult decât telefonul
 
 Uneori, telefonul e un simptom. Dacă stă pe telefon *și* a încetat să te întrebe cum ți-a fost ziua, să-ți caute mâna și să facă planuri cu tine, distanța poate să nu aibă deloc legătură cu ecranul. Ghidul nostru despre [semnele că partenerul își pierde interesul](/blog/signs-your-partner-is-losing-interest/) te ajută să vezi imaginea de ansamblu, nu doar un obicei.

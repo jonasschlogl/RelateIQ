@@ -74,11 +74,6 @@ I det sista steget beskrev paren i Fifes studie att de sökte ny kontakt, kommun
 
 Det är här par bygger något nytt i stället för att bara laga det gamla. Gemensam tid, riktiga samtal, nya ritualer. Vissa par säger att förhållandet blev bättre än förut, även om forskare uppmanar till försiktighet med det påståendet, och det är aldrig ett skäl att tycka att otroheten var "värd det". Våra guider om [djupa frågor att ställa till din partner](/blog/deep-questions-to-ask-your-partner/) och [gröna flaggor i ett förhållande](/blog/green-flags-in-a-relationship/) kan hjälpa er att se vad ni bygger mot.
 
-> **Exempel: det andra året**
-> När Rosa hittade meddelanden mellan Dan och en kollega höll hon på att gå samma kväll. De första månaderna kunde de knappt prata utan att bråka. Dan svarade på varje fråga, samma frågor, om och om igen, och bytte till ett annat team på jobbet. Runt månad åtta märkte Rosa att hon hade slutat kolla hans mobil. Det andra året började de ta en promenad på torsdagar, utan mobiler, där de pratade om allt utom otroheten. "Att förlåta honom var ett beslut jag tog i månad tre", sa hon senare. "Att verkligen känna det tog nästan ett år."
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## Hur lång tid tar det?
 
 Oftast många månader, ofta ett år eller mer. Det beror på hur länge otroheten pågick, hur den upptäcktes, om det förekom fler lögner och hur engagerade båda är. Stegen överlappar varandra och går tillbaka. Det är normalt.

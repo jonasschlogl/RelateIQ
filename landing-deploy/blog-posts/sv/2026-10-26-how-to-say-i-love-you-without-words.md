@@ -85,11 +85,6 @@ Fler idéer i våra [tips för distansförhållande](/blog/long-distance-relatio
 
 25. En liten, mild gest, som att göra hens te eller en lätt beröring på armen, kan säga "vi är fortfarande okej" innan någon av er är redo att prata. Den ersätter inte en riktig försoning, men den öppnar dörren. När du är redo för ord kan vår guide om att [be om ursäkt till din partner](/blog/how-to-apologize-to-your-partner/) hjälpa.
 
-> **Exempel: rätt gest vid fel tillfälle**
-> Kofi älskade att planera överraskningar för Eva. Men när han bokade en weekendresa mitt i hennes tentamånad blev hon mer stressad än glad. När de pratade om det sa hon att det kärleksfullaste han gjort den månaden var att i tysthet tvätta hennes kläder kvällen före den största tentan. Samma avsikt, en annan stund. Nu ställer han sig en fråga först: vilken sorts dag har hon?
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## Så tar du reda på vad som fungerar för din partner
 
 Människor är olika. Vissa känner sig mest älskade genom beröring, andra genom hjälp, andra genom ord. Den populära idén om "kärleksspråk" har delvis rätt, även om forskningen tyder på att de flesta behöver en blandning snarare än en enda sort (vår guide om [kärleksspråk](/blog/love-languages/) jämför påståendena med forskningen).

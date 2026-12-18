@@ -79,11 +79,6 @@ Stellen die hier goed mee omgaan, verbieden telefoons meestal niet. Ze spreken e
 
 En dan het deel dat mensen overslaan: jij houdt je aan dezelfde afspraak. Als je hem vraagt zijn telefoon weg te leggen bij het eten en daarna zelf op de jouwe kijkt, sterft de afspraak in stilte.
 
-> **Voorbeeld: het mandje bij het eten**
-> Mia had het gevoel dat ze met de kruin van Jakes hoofd zat te eten. In plaats van nog een ruzie zei ze: "Ik mis onze etentjes. Zullen we een week proberen waarin de telefoons in het mandje bij de deur liggen terwijl we eten?" Jake rolde een beetje met zijn ogen, maar stemde in. De eerste twee avonden waren onwennig. Op donderdag hadden ze het over een reis die ze al maanden uitstelden. Jake gaf later toe dat hij niet had beseft hoe vaak hij zijn telefoon pakte "om even te kijken".
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te illustreren.*
-
 ## Als het om meer gaat dan de telefoon
 
 Soms is de telefoon een symptoom. Als hij op zijn telefoon zit *en* niet meer vraagt hoe je dag was, niet meer naar je hand reikt en geen plannen meer met je maakt, dan heeft de afstand misschien helemaal niets met het scherm te maken. Onze gids over [signalen dat je partner zijn interesse verliest](/blog/signs-your-partner-is-losing-interest/) helpt je naar het hele plaatje te kijken in plaats van naar één gewoonte.

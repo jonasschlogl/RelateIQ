@@ -129,11 +129,6 @@ Mutta taustalla on todellinen vaikutus. David Shermanin ja Geoffrey Cohenin läp
 
 Parisuhteessa tämä tarkoittaa, että tausta merkitsee enemmän kuin avauslause. Eri Sasakin johtamassa vuoden 2023 tutkimussarjassa, jossa oli mukana 842 paria, ihmiset, jotka tunsivat itsensä vähemmän rakastetuiksi keskustelun aikana, käyttäytyivät tuhoavammin, esimerkiksi kriittisemmin tai vihamielisemmin, ellei heidän kumppaninsa tuntenut olevansa rakastettu sillä hetkellä. Jos hän kuulee usein, että arvostat häntä, yksittäinen huoli kuulostaa paljon epätodennäköisemmin tuomiolta koko suhteesta.
 
-> **Esimerkki: keskustelu tiskikoneesta**
-> Jess oli yrittänyt puhua Mateon kanssa tiskeistä kolme kertaa, ja joka kerta se päättyi siihen, että Mateo luetteli kaiken, mitä hän tekee asunnossa. Neljännellä kerralla Jess odotti rauhallista sunnuntaita ja sanoi: "En yritä pitää kirjaa, ja tiedän, että teet paljon. Kyse on vain tästä yhdestä asiasta: kun tiskit jäävät yön yli, minusta tuntuu, että olen ainoa, joka huomaa sen. Keksittäisiinkö joku systeemi?" Mateo aloitti "Minä tiskasin torstaina", pysähtyi ja sanoi: "Okei. Millainen systeemi?" He sopivat, että Mateo tiskaa aina niinä iltoina, kun Jess laittaa ruokaa.
->
-> *Esimerkin nimet ja yksityiskohdat ovat keksittyjä havainnollistamaan ajatusta.*
-
 ## Mitä useimmat neuvot jättävät huomiotta
 
 Useimmat tätä aihetta käsittelevät artikkelit kertovat, miten asiat kannattaa muotoilla, jottei hän menisi puolustuskannalle. Siitä on apua, mutta niistä puuttuu kaksi asiaa.

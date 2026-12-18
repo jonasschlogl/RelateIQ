@@ -105,11 +105,6 @@ Nombra la diferencia sin poner etiquetas a la persona.
 Empieza por el sentimiento, no por la acusación.
 «Vi el cargo de la bici nueva y me dolió que no me lo dijeras. La bici no me importa. Lo que me importa es que no nos ocultemos cosas. ¿Podemos hablar de por qué te resultó más fácil no contármelo?»
 
-> **Ejemplo: el porcentaje que acabó con un año de tensión**
-> Nadia ganaba más o menos el doble que Will, y lo dividían todo al 50 %. Will siempre iba justo de dinero y estaba resentido en silencio, y Nadia no entendía por qué él nunca quería salir. En su primera cita del dinero, Will lo dijo en voz alta. Pasaron a repartir según el porcentaje de ingresos y mantuvieron un pequeño presupuesto personal cada uno. «Llevábamos un año discutiendo por los restaurantes», dijo Nadia. «Nunca fue por los restaurantes.»
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Si la conversación acaba en pelea
 
 Haced una pausa cuando alguno de los dos se sienta desbordado, y retomadlo más tarde. Nuestra guía sobre [hábitos de comunicación](/blog/relationship-advice-communication-habits/) tiene formas de evitar que las discusiones vayan a más, y si se dijo algo hiriente, [cómo pedir perdón a tu pareja](/blog/how-to-apologize-to-your-partner/) puede ayudar. Si el dinero forma parte de un estrés más grande, lee nuestra guía sobre [cómo apoyar a tu pareja cuando está estresada](/blog/how-to-support-your-partner-when-stressed/). Y si estáis a punto de iros a vivir juntos después de una relación a distancia, el dinero es uno de los grandes temas que conviene tratar primero, lee nuestros [consejos para una relación a distancia](/blog/long-distance-relationship-tips/).

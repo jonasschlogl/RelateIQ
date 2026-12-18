@@ -71,10 +71,9 @@ Not sure what to say? Talk it through first
 
 My take: I'd stop waiting for the word "sorry" and start listening for ownership. "I messed up" or "You're right, I shouldn't have said that" is an apology, even if it doesn't sound like the one in your head. What you're really asking for is to know he sees you.
 
-> **Example: the forgotten dinner**
-> Nora's boyfriend Alex missed her birthday dinner with her family because he "lost track of time" at the gym. The next day he brought her favorite pastries and acted normal. Nora felt the old resentment rising. Instead of "You never say sorry for anything," she said: "The pastries are sweet, and I can tell you feel bad. But I need you to actually say it. My family waited forty minutes, and I felt like I didn't matter." Alex went quiet, then said, "You're right. I screwed up, and I'm sorry you had to sit there like that." It was the first time in months he'd said the word.
->
-> *Names and details in this example are invented to illustrate the idea.*
+If your partner shows regret with gestures, like bringing your favorite pastries, but never says the words, acknowledge the gesture and ask for the words.
+
+Instead of "You never say sorry for anything", try "The pastries are sweet, and I can tell you feel bad. But I need you to actually say it."
 
 ## If you're the one who always apologizes
 

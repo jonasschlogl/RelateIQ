@@ -86,10 +86,7 @@ More ideas in our [long distance relationship tips](/blog/long-distance-relation
 
 25. A small, gentle gesture, like making their tea or a soft touch on the arm, can say "we're still okay" before either of you is ready to talk. It doesn't replace a real repair, but it opens the door. When you're ready for words, our guide on [how to apologize to your partner](/blog/how-to-apologize-to-your-partner/) can help.
 
-> **Example: the right gesture at the wrong time**
-> Kofi loved planning surprises for Eva. But when he booked a weekend away during her exam month, she was more stressed than delighted. When they talked about it, she said the most loving thing he'd done that month was quietly doing her laundry the night before her biggest exam. Same intention, different moment. Now he asks himself one question first: what kind of day is she having?
->
-> *Names and details in this example are invented to show the idea.*
+The same gesture can land very differently depending on timing. A surprise weekend away during an exam month can add stress, while quietly taking over a chore that week can feel like the most loving thing you did. One question helps before any gesture: what kind of day or week is my partner having?
 
 ## How to find out what works for your partner
 

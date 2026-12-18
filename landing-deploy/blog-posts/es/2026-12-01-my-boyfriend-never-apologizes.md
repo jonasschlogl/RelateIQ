@@ -67,11 +67,6 @@ Ese último paso importa más de lo que parece. Si cada intento recibe una crít
 
 Mi opinión: yo dejaría de esperar la palabra "perdón" y empezaría a escuchar si asume lo que hizo. "La fastidié" o "Tienes razón, no debería haberlo dicho" es una disculpa, aunque no suene como la que tienes en la cabeza. Lo que de verdad estás pidiendo es saber que te ve.
 
-> **Ejemplo: la cena olvidada**
-> El novio de Nora, Alex, se perdió la cena de cumpleaños de ella con su familia porque "perdió la noción del tiempo" en el gimnasio. Al día siguiente le llevó sus pasteles favoritos y actuó como si nada. Nora sintió que volvía el resentimiento de siempre. En lugar de "Nunca pides perdón por nada", le dijo: "Los pasteles son un detalle, y noto que te sientes mal. Pero necesito que lo digas. Mi familia esperó cuarenta minutos y sentí que yo no importaba." Alex se quedó callado y luego dijo: "Tienes razón. La fastidié, y siento que tuvieras que estar ahí sentada así." Era la primera vez en meses que decía esa palabra.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Si eres tú quien siempre pide perdón
 
 Muchas personas en esta situación empiezan a pedir perdón por cosas que no son suyas, solo para acabar con la tensión. Funciona a corto plazo y acumula resentimiento a largo plazo. Además, os enseña a los dos que tu dolor se resuelve con tu disculpa, no con la suya.

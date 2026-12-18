@@ -100,11 +100,6 @@ Esto le toca a tu pareja. Después, en privado: «Cuando tu madre dijo eso de mi
 **Tu pareja no te apoya:**
 No lo discutáis delante de la familia. Usad la señal, tomaos un respiro juntos y habladlo en privado. La investigación de Bryant es una buena razón para tomárselo en serio: cómo gestiona la pareja la tensión con la familia política tiende a contagiar lo que sienten el uno por el otro.
 
-> **Ejemplo: el sitio en la mesa**
-> Cada Navidad, a Sofia la sentaban en la otra punta de la mesa, lejos de Nikhil, al lado del tío de él, al que le gustaba interrogarla sobre sus «planes de verdad». Este año, en la conversación de dos semanas antes, lo mencionó. Nikhil le pidió discretamente a su madre que los sentara juntos. «Parece una tontería», dijo Sofia. «Pero fue la primera Navidad en la que sentí que éramos un equipo en esa casa, en vez de ser yo la invitada.»
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## El viaje de vuelta: un repaso amable
 
 El viaje de vuelta en coche es donde muchas parejas tienen la peor pelea de las fiestas, porque los dos están cansados y llenos de emociones. Acordadlo antes: nada de repaso profundo durante el viaje. Poned música, parad a comer algo, hablad mañana.

@@ -131,11 +131,6 @@ Poți spune în continuare ce e în coloana din stânga, sau varianta sinceră a
 - **O explicație lungă înainte să recunoști ceva.** Chiar și un motiv bun sună a scuză dacă vine primul.
 - **Tăcerea.** Să nu spui nimic „ca să nu înrăutățești lucrurile” e citit de obicei ca indiferență.
 
-> **Exemplu: comentariul de la petrecere**
-> În drum spre casă de la ziua unei prietene, Leah i-a spus lui Omar că remarca lui că ea „întârzie mereu”, făcută în fața tuturor, a făcut-o să se simtă jenată. Primul lui gând a fost că o spusese zâmbind și că ea chiar întârziase. Nu a zis asta. A zis: „Deci ai simțit că râd de tine în fața prietenilor noștri.” Ea a dat din cap. El a întrebat care a fost partea cea mai grea. „Că au râs, și că ai râs și tu.” I-a spus că ea contează pentru el mai mult decât gluma și abia apoi că a vrut s-o spună în joacă, dar că vede că n-a ajuns așa. Toată discuția a durat patru minute. S-au oprit să ia înghețată pe drum.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Dacă tot se întâmplă
 
 O rană e o discuție. Aceeași rană iar și iar e un tipar la care merită să vă uitați împreună. Ghidul nostru despre [problemele care revin în relație](/blog/relationship-problems-that-keep-coming-back/) vă poate ajuta să vedeți ce e dedesubt, iar cel despre [obiceiurile de comunicare](/blog/relationship-advice-communication-habits/) acoperă partea de zi cu zi.

@@ -99,10 +99,9 @@ You could say: "This is harder than I thought it'd be. I don't think it means we
 
 **Keep some long-distance habits.** The weekly proper conversation, the small shared rituals. They don't have to stop just because you share a zip code.
 
-> **Example: the first winter**
-> After two years between Manchester and Lisbon, Inês moved in with Daniel. They'd planned it for months, and the first weeks were wonderful. By December she felt flat. She had no job yet and no friends of her own, and they were arguing about dishes. Daniel thought it meant she regretted moving. One evening she said: "I don't regret us. I just don't have a life here yet." They agreed she'd take an evening class and he'd introduce her to his colleagues' partners. By spring the arguments were back to normal-couple size.
->
-> *Names and details in this example are invented to show the idea.*
+Moving in after a long-distance relationship can be harder than expected, especially for the partner who moved. Without a job or friends of their own yet, low mood and small arguments are common, and the other partner may read it as regret. Naming it helps both of you.
+
+Try saying: "I don't regret us. I just don't have a life of my own here yet."
 
 I think this is the most underrated part of long distance. Couples plan for years to be in the same city and then spend almost no time planning what that will actually look like. Once you're in the same place, the next challenge is keeping it fun, and our guide on [how to keep the spark alive](/blog/how-to-keep-the-spark-alive/) helps with that.
 

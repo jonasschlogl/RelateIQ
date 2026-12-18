@@ -74,12 +74,9 @@ This also avoids what Gottman calls criticism: attacking your partner's characte
 
 Behind most complaints sits a need: to feel respected, supported, close or free. "I'm furious the dishes are still there" often means "I need to know I'm not carrying this alone." Once you say the need out loud, your partner has something they can actually respond to.
 
-> **Example: the dishes argument that wasn't about dishes**
-> Every few days, Eva and Luke argue about the kitchen. Eva says he never cleans up. Luke lists the times he did. It goes nowhere.
->
-> One evening Eva tries something different: "I think the dishes are just the part I can see. What I really need is to feel that we're running this house together, because lately I feel like the manager." Luke stops defending and asks what would help. They split the evenings, and the dishes stop being a topic.
->
-> *Names and details in this example are invented to show the idea.*
+Recurring arguments about chores are rarely about the chore. The dishes are just the visible part of a bigger feeling, like running the house alone. Naming the real need tends to stop the scorekeeping.
+
+Instead of "You never clean up", try "I think the dishes are just the part I can see. What I really need is to feel we're running this home together."
 
 ## 4. Make one clear request
 
@@ -126,10 +123,9 @@ Even couples who communicate well say the wrong thing sometimes. What sets them 
 
 Repairs work best when they happen quickly and when the other person accepts them, even if the repair is a little clumsy.
 
-> **Example: a repair in the middle of an argument**
-> Halfway through a tense talk about holiday plans, Sofia snaps: "You always do what your mom wants." She sees Martin's face drop. Instead of carrying on, she stops: "Wait. That was unfair, and it's not what I mean. Can I try again?" Martin takes a breath and nods. The second version ("I'd like us to decide together before we tell your family") leads to an actual plan.
->
-> *Names and details in this example are invented to show the idea.*
+A repair can happen mid-sentence. When you hear yourself say something unfair, stopping and trying again is far more effective than finishing the point.
+
+Try saying: "Wait. That was unfair, and it's not what I mean. Can I try again?"
 
 ## The four horsemen and their antidotes
 

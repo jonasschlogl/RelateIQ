@@ -112,11 +112,6 @@ Algunos sistemas sencillos funcionan mejor que los recordatorios una y otra vez:
 - **Haced una lista compartida.** Cada vez que alguno piense "deberíamos probar esto", se apunta. Planear se convierte en elegir.
 - **Que sea pequeño.** Un paseo planeado hasta una cafetería nueva cuenta. Baja el listón y pasará más a menudo.
 
-> **Ejemplo: el bote de citas**
-> Sam llevaba dos años planeando todas las citas y empezaba a resentirse. En lugar de otro "nunca planeas nada", le propuso que cada uno escribiera diez ideas de citas en papelitos. Cada dos viernes, Theo sacaba uno y se encargaba de todo: reservar, horarios, cómo llegar. Lo primero que salió fue minigolf. "No es algo que yo habría elegido", dijo Sam, "pero no tuve que pensar en nada, y de eso se trataba."
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Cuándo ser más directa
 
 Si se lo has pedido con claridad, ha dicho que sí y nada ha cambiado en unas semanas, es justo nombrar el patrón: "Lo hablamos, y sigo siendo la única que planea. Eso me hace sentir que a mí me importa más nuestro tiempo que a ti. ¿Es así?" Es una pregunta de verdad, no una trampa, y su respuesta dice mucho. Si la conversación vuelve una y otra vez, nuestro artículo sobre [por qué las parejas tienen siempre la misma pelea](/blog/relationship-problems-that-keep-coming-back/) explica qué suele haber debajo.

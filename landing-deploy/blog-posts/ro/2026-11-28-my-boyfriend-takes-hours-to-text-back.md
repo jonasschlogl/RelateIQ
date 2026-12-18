@@ -82,11 +82,6 @@ Apoi întreabă-l de partea lui. Pe unii îi epuizează mesajele constante. Alț
 
 O înțelegere simplă rezolvă de obicei aproape tot: un „bună dimineața" sau un mesaj scurt la prânz și un avertisment când nu va putea fi contactat o vreme. Mic, concret și ușor de respectat.
 
-> **Exemplu: înțelegerea „ocupat, vorbim mai târziu"**
-> Priya își petrecea după-amiezile reîmprospătând conversația cu Daniel. Când a adus în sfârșit vorba, se aștepta să se pună în defensivă. În schimb, el i-a spus că la muncă își ține telefonul cu ecranul în jos pentru că notificările îi distrug concentrarea și că habar n-avea că ea observă. Au convenit ca el să-i trimită un mesaj la prânz, chiar și doar un emoji, și un „vin acasă". „Nu era vorba să ne scriem mai mult", a spus Priya. „Era vorba să nu mai ghicesc."
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Când răspunsurile lente fac parte din ceva mai mare
 
 Uneori mesajele chiar sunt un semn. Merită să fii mai atentă dacă:

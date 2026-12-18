@@ -112,11 +112,6 @@ Några enkla system fungerar bättre än upprepade påminnelser:
 - **Gör en gemensam lista.** Varje gång någon av er tänker "det borde vi testa" skrivs det upp. Planering blir att välja.
 - **Håll det litet.** En planerad promenad till ett nytt kafé räknas. Sänk ribban så händer det oftare.
 
-> **Exempel: dejtburken**
-> Sam hade planerat varje dejt i två år och började känna sig bitter. I stället för ännu ett "du planerar aldrig något" föreslog hon att de skulle skriva tio dejtidéer var på lappar. Varannan fredag drog Theo en lapp och fixade allt: bokning, tider, vägbeskrivning. Hans första lapp var minigolf. "Det var inget jag hade valt", sa Sam, "men jag behövde inte tänka på något av det, och det var hela poängen."
->
-> *Namn och detaljer i exemplet är påhittade för att illustrera idén.*
-
 ## När du behöver vara mer rak
 
 Om du har bett tydligt, han har sagt ja och inget har förändrats efter några veckor, är det rimligt att sätta ord på mönstret: "Vi pratade om det här, och jag är fortfarande den enda som planerar. Det får mig att känna att jag bryr mig mer om vår tid än du gör. Stämmer det?" Det är en ärlig fråga, inte en fälla, och hans svar säger mycket. Om samtalet fortsätter att komma tillbaka förklarar vår artikel om [varför par har samma bråk gång på gång](/blog/relationship-problems-that-keep-coming-back/) vad som brukar ligga under.

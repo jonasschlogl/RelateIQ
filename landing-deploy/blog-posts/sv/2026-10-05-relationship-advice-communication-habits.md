@@ -75,13 +75,6 @@ Det undviker också det Gottman kallar kritik: att angripa partnerns karaktär (
 
 Bakom de flesta klagomål finns ett behov: att känna sig respekterad, stöttad, nära eller fri. "Jag är rasande över att disken fortfarande står där" betyder ofta "Jag behöver veta att jag inte bär det här ensam." När du säger behovet högt får din partner något hen faktiskt kan svara på.
 
-> **Exempel: diskgrälet som inte handlade om disken**
-> Varannan dag bråkar Eva och Luke om köket. Eva säger att han aldrig plockar undan. Luke räknar upp gångerna han gjorde det. Det leder ingenstans.
->
-> En kväll testar Eva något annat: "Jag tror att disken bara är den del jag ser. Det jag egentligen behöver är att känna att vi sköter det här hemmet tillsammans, för på sistone känner jag mig som chefen." Luke slutar försvara sig och frågar vad som skulle hjälpa. De delar upp kvällarna, och disken slutar vara ett samtalsämne.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## 4. Kom med ett tydligt önskemål
 
 Klagomål är lätta att vifta bort, och önskemål är lätta att svara på. Byt "Du måste vara mer närvarande" mot "Kan vi ha trettio minuter utan skärmar i kväll?"
@@ -122,11 +115,6 @@ Tillbakadragande brukar också dra in den andra i den motsatta rollen. I en stud
 Även par som kommunicerar bra säger ibland fel sak. Det som skiljer dem åt är reparationsförsöket: ett skämt i rätt ögonblick, en mjuk beröring, "Kan vi börja om?" eller ett enkelt "Förlåt, det kom ut fel." Gottman fann att när reparationsförsök misslyckas gång på gång är det en träffsäker markör för en olycklig framtid. Så reparationer är värda att ta på allvar, både att göra dem och att ta emot dem.
 
 Reparationer fungerar bäst när de kommer snabbt och när den andra tar emot dem, även om reparationen är lite klumpig.
-
-> **Exempel: en reparation mitt i ett gräl**
-> Mitt i ett spänt samtal om semesterplanerna fräser Sofia: "Du gör alltid som din mamma vill." Hon ser Martins ansikte falla. I stället för att fortsätta stannar hon: "Vänta. Det där var orättvist, och det är inte det jag menar. Får jag försöka igen?" Martin tar ett andetag och nickar. Den andra versionen ("Jag vill att vi bestämmer tillsammans innan vi säger något till din familj") leder till en verklig plan.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
 
 ## De fyra ryttarna och deras motgift
 

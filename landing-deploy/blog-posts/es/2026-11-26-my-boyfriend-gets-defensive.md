@@ -129,11 +129,6 @@ Pero detrás hay un efecto real. La investigación revisada por David Sherman y 
 
 En una relación, eso significa que el contexto importa más que la frase de entrada. Una serie de estudios de 2023 dirigida por Eri Sasaki, con 842 parejas, encontró que quienes se sentían menos queridos durante una conversación tendían a comportarse de forma más destructiva, por ejemplo siendo más críticos u hostiles, salvo que su pareja se sintiera querida en ese momento. Si él oye a menudo que lo valoras, una queja aislada tiene muchas menos probabilidades de sonar como un juicio sobre toda la relación.
 
-> **Ejemplo: la conversación del lavavajillas**
-> Jess había intentado hablar con Mateo de los platos tres veces, y todas terminaban con él enumerando todo lo que hace en el piso. La cuarta vez esperó a un domingo tranquilo y le dijo: "No intento llevar la cuenta, y sé que haces un montón. Es solo esto: cuando los platos se quedan toda la noche, acabo sintiendo que soy la única que se da cuenta. ¿Pensamos un sistema?" Mateo empezó a decir "Los fregué el jueves", se paró y dijo: "Vale. ¿Qué sistema?" Acordaron que él siempre fregaría los días que ella cocina.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Lo que casi todos los consejos pasan por alto
 
 La mayoría de artículos sobre este tema te dicen cómo formular las cosas para que él no se ponga a la defensiva. Ayuda, pero se dejan dos cosas.

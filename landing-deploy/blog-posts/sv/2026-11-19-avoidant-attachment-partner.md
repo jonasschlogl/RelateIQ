@@ -104,11 +104,6 @@ Hen kanske inte kan svara på en känslomässig fråga direkt. Låt hen återkom
 
 Testa: "Du behöver inte svara nu. Kan vi prata om det i morgon kväll?"
 
-> **Exempel: tystnaden på måndagen**
-> Efter varje nära helg blev Ben tyst på måndagen, och Emily fick panik och skickade fler meddelanden. En kväll sa hon lugnt: "Jag har märkt att du behöver utrymme efter att vi har varit riktigt nära. Det är okej, jag tycker bara att tystnaden är jobbig. Kan du skicka ett snabbt 'stressig dag, älskar dig' när du behöver andrum?" Ben blev lättad. Han hade haft dåligt samvete för att han behövde utrymme och visste inte hur han skulle säga det. Ett enda sms ändrade hur de båda mådde.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ### 6. Ta hand om dina egna behov
 
 Om du själv är mer orolig i relationer kan en undvikande partner väcka dina rädslor starkt. Behåll dina vänskaper, intressen och ditt stöd. Våra guider om [relationsångest](/blog/relationship-anxiety/) och [känslomässigt otillgängliga partners](/blog/emotionally-unavailable-partner/) kan hjälpa.

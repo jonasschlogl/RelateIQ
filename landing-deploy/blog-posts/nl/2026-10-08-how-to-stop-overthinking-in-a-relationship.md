@@ -60,13 +60,6 @@ De meeste spiralen volgen dezelfde vier stappen. Als je ze op een rij ziet, vang
 
 Het gedrag in stap vier geeft even opluchting, en dat leert je brein het de volgende keer weer te doen. Daarom wordt de cirkel sterker naarmate je hem meer voedt. Gaat het verhaal over iemand anders die je partner in het oog heeft, dan duikt dezelfde cirkel vaak op als [jaloezie in een relatie](/blog/jealousy-in-a-relationship/).
 
-> **Voorbeeld: het appje "ok"**
-> Paige stuurt haar vriend een lang bericht over een zware dag op haar werk. Hij antwoordt "ok". Binnen tien minuten heeft ze het bericht twee keer teruggelezen, gekeken wanneer hij voor het laatst online was en drie antwoorden opgesteld. Als hij een uur later belt (hij zat in de auto), is ze ervan overtuigd dat het hem niets kan schelen, en het gesprek begint met "Waarom neem je eigenlijk nog de moeite om te antwoorden?"
->
-> Aan de feiten was niets veranderd. Alleen het verhaal was gegroeid.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## 7 stappen om te stoppen met overdenken
 
 ### 1. Benoem de cirkel
@@ -139,17 +132,6 @@ Zit je nu in een spiraal? Praat het door voordat je appt
 :::
 
 ## Een volledig voorbeeld: van spiraal naar gesprek
-
-> **Voorbeeld: Jacobs vrijdagavond**
-> Jacobs vriendin is op een feest van haar werk. Ze zei dat ze zou appen als ze vertrekt. Om half twaalf is er niets. Hij voelt de bekende spanning en betrapt zichzelf erop dat hij haar Instagram steeds ververst.
->
-> Benoemen: "Ik zit in een spiraal." Lichaam: vijf minuten cyclisch zuchten op het balkon. Feiten en verhaal: het feit is dat er nog geen appje is. Het verhaal is "ze heeft meer plezier zonder mij". Wat kan er nog meer waar zijn? Het feest is luid en ze is nog niet weg. Behoefte: hij wil weten dat ze veilig thuiskomt. Actie: één bericht, daarna gaat de telefoon naar een andere kamer.
->
-> Probeer: "Hoop dat het een leuke avond is! App me als je naar huis gaat, dan weet ik dat je goed thuis bent gekomen."
->
-> De volgende dag, op een rustige ochtend, vertelt hij haar dat late avonden zonder bericht hem angstig maken, en ze spreken een simpel "ik ga nu"-appje af.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
 
 ## Wat als je zorg klopt?
 

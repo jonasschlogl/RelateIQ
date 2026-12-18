@@ -83,6 +83,7 @@ Now you can explain what you meant, briefly, and own the impact anyway.
 /blog/how-to-apologize-to-your-partner/ | How to apologize to your partner sincerely | What a full apology includes
 /blog/my-boyfriend-gets-defensive/ | My boyfriend gets defensive when I bring something up | If defensiveness is your reflex
 /blog/what-to-text-after-a-fight/ | What to text after a fight | If you're not in the same room
+/blog/how-to-apologize-to-your-wife/ | How to apologize to your wife | What's different in a marriage
 :::
 
 ## Impact first, intent second
@@ -136,10 +137,9 @@ Not sure what to say? Talk it through first
 - **A long explanation before any acknowledgment.** Even a good reason sounds like an excuse if it comes first.
 - **Silence.** Saying nothing to "avoid making it worse" usually reads as not caring.
 
-> **Example: the comment at the party**
-> On the drive home from a friend's birthday, Leah told Omar that his comment about her "always running late" in front of everyone had embarrassed her. His first thought was that he'd said it with a smile, and that she was in fact late. He didn't say that. He said, "So it felt like I was making fun of you in front of our friends." She nodded. He asked what the worst part was. "That they laughed, and you joined in." He told her she mattered more to him than the joke, and only then said he'd meant it lightly, but he could see it didn't land lightly. The whole conversation took four minutes. They stopped for ice cream on the way home.
->
-> *Names and details in this example are invented to show the idea.*
+When your partner tells you a comment hurt, your first thought is often your defense: you said it with a smile, and it was true. Saying back what they felt first, and your intention only afterwards, usually turns a long argument into a short conversation.
+
+Instead of "I was only joking", try "So it felt like I was making fun of you in front of our friends. That's not okay."
 
 ## If it keeps happening
 

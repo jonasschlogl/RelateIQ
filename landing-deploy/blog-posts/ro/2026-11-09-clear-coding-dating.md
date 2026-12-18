@@ -84,11 +84,6 @@ Aceasta e partea din clear coding pe care oamenii o sar și partea care conteaz�
 19. *Dacă îți tot scrie după ce ai spus nu:* „Am vorbit serios. Nu o să mai răspund, dar îți doresc tot binele.”
 20. *Dacă nu ești pregătit deloc pentru întâlniri:* „Mi-am dat seama că nu sunt în starea potrivită pentru întâlniri acum. Nu are legătură cu tine și îmi pare rău pentru momentul ales.”
 
-> **Exemplu: mesajul care a economisit trei luni**
-> După patru întâlniri, Kemal a trimis mesajul 14. Ana, cu care ieșea, i-a răspuns a doua zi dimineață: tocmai ieșise dintr-o relație lungă și nu era pregătită pentru nimic serios. Kemal a fost dezamăgit o zi. „Dar m-aș fi întrebat toată iarna”, a spus el. „Așa am aflat în douăsprezece ore.” Șase săptămâni mai târziu a cunoscut pe cineva care scrisese „caut ceva pe termen lung” în bio. Sunt și acum împreună.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 Aceasta e etapa pe care mi-aș dori cel mai mult ca oamenii s-o ia în serios. Un „nu cred că ne potrivim” de două rânduri te costă un minut și o scutește pe cealaltă persoană de zile întregi de întrebări.
 
 Părerea mea: un "nu" spus cu blândețe e unul dintre cele mai generoase lucruri pe care le poți oferi cuiva cu care ai ieșit. Pe tine te costă un minut, pe el îl scutește de zile de întrebări.

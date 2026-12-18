@@ -131,11 +131,6 @@ Saat yhä sanoa vasemman sarakkeen asiat tai niiden rehellisen version. Vain my�
 - **Pitkä selitys ennen minkäänlaista tunnustusta.** Hyväkin syy kuulostaa tekosyyltä, jos se tulee ensin.
 - **Hiljaisuus.** Se, ettei sano mitään "jottei asia pahene", luetaan yleensä välinpitämättömyydeksi.
 
-> **Esimerkki: kommentti juhlissa**
-> Ajaessaan kotiin ystävän syntymäpäiviltä Leah kertoi Omarille, että tämän kommentti hänen "aina myöhästelystään" kaikkien kuullen oli nolottanut häntä. Omarin ensimmäinen ajatus oli, että hän oli sanonut sen hymyillen ja että Leah oli tosiaan myöhästynyt. Sitä hän ei sanonut. Hän sanoi: "Eli tuntui siltä, että pilkkasin sinua ystäviemme edessä." Leah nyökkäsi. Omar kysyi, mikä oli pahinta. "Se, että he nauroivat, ja sinä nauroit mukana." Hän sanoi, että Leah oli hänelle tärkeämpi kuin vitsi, ja vasta sitten, että hän oli tarkoittanut sen kevyesti, mutta näki, ettei se osunut kevyesti. Koko keskustelu kesti neljä minuuttia. He pysähtyivät matkalla jäätelölle.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## Jos sama toistuu
 
 Yksi loukkaantuminen on keskustelu. Sama loukkaantuminen yhä uudelleen on kaava, jota kannattaa katsoa yhdessä. Oppaamme [toistuvista parisuhdeongelmista](/blog/relationship-problems-that-keep-coming-back/) voi auttaa teitä näkemään, mitä on pinnan alla, ja [viestintätavoista](/blog/relationship-advice-communication-habits/) kertova opas käsittelee arkea.

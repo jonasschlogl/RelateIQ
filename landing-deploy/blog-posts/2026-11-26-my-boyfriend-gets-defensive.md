@@ -54,6 +54,7 @@ None of this makes it okay to never take feedback. But it changes the question f
 /blog/silent-treatment-vs-needing-space/ | Silent treatment vs needing space | If he goes quiet instead of arguing back
 /blog/relationship-problems-that-keep-coming-back/ | Relationship problems that keep coming back | When it's the same fight every month
 /blog/what-to-say-when-you-hurt-your-partners-feelings/ | What to say when your partner says you hurt them | The same moment, seen from his side
+/blog/my-boyfriend-never-apologizes/ | My boyfriend never apologizes | When defensiveness means sorry never comes
 :::
 
 ## Is it me? Am I bringing things up the wrong way?
@@ -133,10 +134,9 @@ But there's a real effect behind it. Research reviewed by David Sherman and Geof
 
 In a relationship, that means the background matters more than the opening line. A 2023 set of studies led by Eri Sasaki, with 842 couples, found that people who felt less loved during a conversation tended to behave more destructively, for example being more critical or hostile, unless their partner was feeling loved at the time. If he regularly hears that you appreciate him, a single concern is much less likely to sound like a verdict on the whole relationship.
 
-> **Example: the dishwasher conversation**
-> Jess had tried to talk to Mateo about the dishes three times, and each time it ended with him listing everything he does around the apartment. The fourth time, she waited until a quiet Sunday and said: "I'm not trying to keep score, and I know you do a lot. It's just this one thing: when the dishes sit overnight, I end up feeling like I'm the only one who notices. Could we figure out a system?" Mateo started to say "I did them on Thursday," stopped, and said, "Okay. What kind of system?" They agreed he'd always do the dishes on nights she cooks.
->
-> *Names and details in this example are invented to illustrate the idea.*
+When a partner gets defensive about chores, it usually helps to say what you're not doing before you say what you need. Pick a calm moment, name one thing, and ask for a system rather than a promise.
+
+Try saying: "I'm not trying to keep score, and I know you do a lot. It's just this one thing: when the dishes sit overnight, I feel like I'm the only one who notices. Could we figure out a system?"
 
 ## What most advice gets wrong
 

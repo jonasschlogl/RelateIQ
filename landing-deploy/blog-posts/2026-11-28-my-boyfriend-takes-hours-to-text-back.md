@@ -99,10 +99,9 @@ A simple agreement often fixes most of it: a "good morning" or a quick message a
 Not sure what to say? Talk it through first
 :::
 
-> **Example: the "busy, talk later" deal**
-> Priya used to spend her afternoons refreshing her chat with Daniel. When she finally brought it up, she expected him to get defensive. Instead he said he turned his phone face down at work because notifications wrecked his focus, and he had no idea she noticed. They agreed he'd send one message at lunch, even if it was just an emoji, and a "heading home" text. "It wasn't about more texting," Priya said. "It was about not guessing."
->
-> *Names and details in this example are invented to illustrate the idea.*
+Many slow texters simply turn their phone face down at work to focus and don't realize the silence is noticed. A small agreement often solves more than asking for more texting.
+
+Try saying: "Could you send one message at lunch, even just an emoji, and a quick 'heading home'? It's not about texting more, it's about not guessing."
 
 ## When slow replies are part of something bigger
 

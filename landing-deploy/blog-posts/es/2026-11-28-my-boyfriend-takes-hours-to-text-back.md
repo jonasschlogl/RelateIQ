@@ -82,11 +82,6 @@ Después pregúntale por su lado. A algunas personas escribirse todo el rato les
 
 Un acuerdo sencillo suele arreglar casi todo: un "buenos días" o un mensaje rápido a la hora de comer, y un aviso cuando va a estar ilocalizable un rato. Pequeño, concreto y fácil de cumplir.
 
-> **Ejemplo: el trato del "liado, luego hablamos"**
-> Priya se pasaba las tardes actualizando el chat con Daniel. Cuando por fin se lo dijo, esperaba que se pusiera a la defensiva. En cambio, él le contó que en el trabajo ponía el móvil boca abajo porque las notificaciones le destrozaban la concentración, y que no tenía ni idea de que ella lo notaba. Acordaron que él le mandaría un mensaje a la hora de comer, aunque fuera un emoji, y un "voy para casa". "No se trataba de escribirnos más", dijo Priya. "Se trataba de no tener que adivinar."
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Cuando las respuestas lentas son parte de algo más grande
 
 A veces los mensajes sí son una señal. Vale la pena fijarse más si:

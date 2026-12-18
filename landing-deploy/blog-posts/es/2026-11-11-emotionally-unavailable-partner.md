@@ -96,11 +96,6 @@ Una forma de decirlo: «No tienes que explicarlo perfecto. Hasta un "hoy ha sido
 
 Mucha gente es una mezcla. La tabla es un punto de partida para una conversación, no un diagnóstico.
 
-> **Ejemplo: la pregunta equivocada**
-> Durante un año, Priyanka le preguntó a Marco cómo se sentía con la enfermedad de su padre, y él siempre respondía «bien». Ella lo vivía como si la dejara fuera. Cuando una terapeuta sugirió que quizá a él simplemente le costaba ponerles nombre a las emociones, probó con otra pregunta: «¿Qué es lo más difícil de ir a verle?». Él contestó al instante: «Ver que no reconoce al perro». Fue lo más abierto que había estado en meses. No se estaba escondiendo. Le faltaban las palabras.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 Mi opinión sincera: la razón 5 es la que menos gente quiere plantearse, y la que conviene descartar primero. Duele, pero ahorra mucho tiempo intentando arreglar el problema equivocado.
 
 ## Cuidarte a ti

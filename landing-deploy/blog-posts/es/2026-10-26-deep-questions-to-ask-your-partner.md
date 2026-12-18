@@ -97,11 +97,6 @@ Podrías decir: "Eso suena a que te dolió de verdad. ¿Lo notabas en ese moment
 
 **Deja que haya silencio.** Una pausa después de una pregunta vulnerable suele ser alguien pensando, no un rechazo.
 
-> **Ejemplo: la pregunta de seguimiento que cambió la noche**
-> En un viaje largo en coche, Amara le hizo a Theo la pregunta 9: ¿quién te enseñó más sobre el amor? Él dijo "mi abuela" y se quedó callado. Normalmente ella se habría lanzado con su propia historia. Esta vez preguntó: "¿Qué hacía ella que te enseñó eso?" Él habló veinte minutos sobre los fines de semana en el piso de su abuela, cosas que ella nunca había oído. "Llevaba años haciendo las preguntas correctas", dijo Amara después. "Solo que nunca había esperado lo suficiente para la respuesta de verdad."
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 Si recuerdas una sola cosa de esta lista, que sea la pregunta de seguimiento. Hacer una pregunta profunda es fácil. Mantener la curiosidad por la respuesta es de donde sale de verdad la cercanía.
 
 ## Cuando la respuesta cuesta escucharla

@@ -84,11 +84,6 @@ Tämä on se clear codingin osa, jonka ihmiset ohittavat, ja se, jolla on eniten
 19. *Jos hän jatkaa viestittelyä, vaikka olet sanonut ei:* "Tarkoitin sitä, mitä sanoin. En vastaa enää, mutta toivon sinulle hyvää."
 20. *Jos et ole lainkaan valmis deittailemaan:* "Tajusin, etten ole juuri nyt oikeassa mielentilassa deittailuun. Se ei johdu sinusta, ja olen pahoillani ajoituksesta."
 
-> **Esimerkki: viesti, joka säästi kolme kuukautta**
-> Neljän treffin jälkeen Kemal lähetti viestin 14. Ana, jota hän tapaili, vastasi seuraavana aamuna: hän oli juuri päässyt pitkästä suhteesta eikä ollut valmis mihinkään vakavaan. Kemal oli pettynyt päivän. "Mutta olisin miettinyt sitä koko talven", hän sanoi. "Nyt tiesin kahdessatoista tunnissa." Kuusi viikkoa myöhemmin hän tapasi jonkun, joka oli kirjoittanut bioonsa "etsin jotain pitkäaikaista". He ovat yhä yhdessä.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 Tämä on se vaihe, jonka toivoisin ihmisten ottavan kaikkein vakavimmin. Kahden rivin "en usko, että sovimme yhteen" maksaa sinulle minuutin ja säästää toiselta päiviä pohdintaa.
 
 Minun näkemykseni: ystävällinen ei on yksi anteliaimmista asioista, joita voit antaa jollekulle, jota olet tapaillut. Se maksaa sinulle minuutin ja säästää häneltä päiviä arvailua.

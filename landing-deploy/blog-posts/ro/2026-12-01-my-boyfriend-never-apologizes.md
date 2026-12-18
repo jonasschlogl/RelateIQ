@@ -67,11 +67,6 @@ Ultimul pas contează mai mult decât pare. Dacă fiecare încercare e criticat�
 
 Părerea mea: aș înceta să aștept cuvântul "scuze" și aș începe să ascult dacă își asumă. "Am greșit" sau "Ai dreptate, n-ar fi trebuit să spun asta" e o scuză, chiar dacă nu sună ca cea din capul tău. Ce ceri de fapt e să știi că te vede.
 
-> **Exemplu: cina uitată**
-> Iubitul Norei, Alex, a ratat cina ei de ziua de naștere cu familia pentru că "a pierdut noțiunea timpului" la sală. A doua zi i-a adus prăjiturile ei preferate și s-a purtat normal. Nora a simțit cum revine vechea supărare. În loc de "Nu îți ceri niciodată scuze pentru nimic", i-a spus: "Prăjiturile sunt drăguțe și văd că îți pare rău. Dar am nevoie să o spui. Familia mea a așteptat patruzeci de minute și am simțit că nu contez." Alex a tăcut, apoi a spus: "Ai dreptate. Am greșit și îmi pare rău că a trebuit să stai acolo așa." Era prima dată după luni de zile când spunea cuvintele astea.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Dacă tu ești cea care își cere mereu scuze
 
 Multe persoane în situația asta încep să își ceară scuze pentru lucruri care nu le aparțin, doar ca să se termine tensiunea. Funcționează pe termen scurt și adună resentimente pe termen lung. Și vă învață pe amândoi că durerea ta se rezolvă prin scuzele tale, nu ale lui.

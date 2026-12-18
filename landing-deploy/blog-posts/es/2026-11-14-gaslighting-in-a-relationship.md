@@ -58,13 +58,6 @@ Cualquiera puede decir algo injusto una vez, en un momento acalorado. El gasligh
 
 El estudio de Klein encontró un recorrido común. La mayoría de las relaciones empezaban con un afecto intenso, grandes gestos y grandes planes, muy parecido al [love bombing](/blog/love-bombing/). Después llegaba la culpa por cosas que no eran responsabilidad del participante, y un comportamiento que oscilaba de forma impredecible entre el enfado y el cariño, o entre los gritos y el silencio frío.
 
-> **Ejemplo: el cumpleaños**
-> La pareja de Kate prometió ir al cumpleaños de su hermana. Ese día dice que nunca aceptó. Ella le enseña su mensaje: "claro, allí estaré". Él se ríe y dice que ella "ha estado muy estresada últimamente" y que no deja de "recordar las cosas de forma rara". Ella acaba pidiendo perdón.
->
-> Una vez, eso es una noche frustrante. Cada pocas semanas, y siempre terminando con su disculpa, es un patrón.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Pregunta 4: ¿Cómo te sientes después de hablar?
 
 Fíjate en cómo te dejan las conversaciones. Después de un desacuerdo normal puedes sentirte molesto, triste o con algo pendiente. Después del gaslighting, la gente describe algo distinto: confusión, una niebla, la sensación de no poder fiarse de su propia memoria y la costumbre de ensayar las conversaciones de antemano para no "equivocarse".

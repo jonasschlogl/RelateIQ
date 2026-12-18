@@ -116,10 +116,9 @@ A few simple systems work better than repeated reminders:
 Not sure what to say? Talk it through first
 :::
 
-> **Example: the date jar**
-> Sam had planned every date for two years and was starting to resent it. Instead of another "you never plan anything," she suggested they each write ten date ideas on slips of paper. Every other Friday, Theo pulled one and handled everything: booking, timing, directions. His first pick was mini golf. "It wasn't something I'd have chosen," Sam said, "but I didn't have to think about any of it, and that was the whole point."
->
-> *Names and details in this example are invented to illustrate the idea.*
+If you've planned every date for years, "you never plan anything" rarely helps. A shared system works better: you each write ten date ideas, and on alternating weeks one of you picks a slip and handles everything, from booking to directions.
+
+Try saying: "I'd love to not be the planner for a while. Want to try a date jar where you handle every other one?"
 
 ## When to be more direct
 

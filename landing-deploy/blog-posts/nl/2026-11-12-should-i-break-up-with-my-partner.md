@@ -112,27 +112,6 @@ Als ik één vraag van de tien moest kiezen, zou het nummer 7 zijn. Niet "is het
 
 Deze voorbeelden zijn illustraties, geen echte mensen, maar ze laten zien hoe dezelfde vraag ("moet ik weggaan?") heel verschillende antwoorden kan hebben.
 
-> **Voorbeeld: de slechte periode**
-> Anna en Peter hebben voortdurend ruzie sinds hun dochter acht maanden geleden werd geboren. Anna voelt zich onzichtbaar en uitgeput. Maar als ze terugdenkt, waren de eerste drie jaar warm en makkelijk, en Peter laat haar nog steeds lachen op de zeldzame avonden dat ze samen zijn.
->
-> Haar antwoorden wijzen op een slechte periode: het respect is er nog, de problemen begonnen met een enorme verandering in hun leven en ze hebben nooit een rustig gesprek gehad over hoe de baby alles veranderde. Haar volgende stap is geen breuk. Het is een echt gesprek, wat praktische hulp en misschien een paar sessies bij een relatietherapeut.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
-> **Voorbeeld: botsende levensdoelen**
-> Chris is 34 en wil kinderen. Zijn partner, met wie hij vijf jaar samen is, heeft altijd gezegd dat zij dat niet wil, en zei het onlangs nog stelliger. Ze houden van elkaar, hebben zelden ruzie en hebben samen een goed leven.
->
-> Er is met geen van beiden iets "mis". Maar vraag 6 heeft een duidelijk antwoord, en vraag 7 geeft Chris een stille angst. Soms zijn de moeilijkste breuken die tussen twee goede mensen die een verschillend leven willen.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
-> **Voorbeeld: respect dat langzaam verdwijnt**
-> Lucia merkt dat ze met haar ogen rolt als haar partner over zijn werk praat. Hij maakt sarcastische opmerkingen over haar vriendinnen. Ze zeggen allebei minder vaak sorry dan vroeger, en de avonden voelen als samenwonen met een huisgenoot die een beetje geïrriteerd op je is.
->
-> Dit is het patroon waar Gottman het meest voor waarschuwt. Het is niet automatisch het einde, maar het is ernstig. Willen ze het allebei proberen, dan vraagt dat echt werk, het liefst met een therapeut, en snel. Wil maar één van hen het proberen, dan is dat ook een antwoord.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## Er is geen scorelijst
 
 Veel artikelen behandelen het uitmaken als een toets waarvoor je slaagt of zakt. Tel de rode vlaggen, tel de punten op, klaar. Het echte leven is rommeliger. Je kunt van iemand houden en toch niet goed bij elkaar passen. Je kunt echte problemen hebben en toch een relatie hebben die het waard is om voor te vechten.

@@ -45,10 +45,9 @@ It looks like a fight about the dishes. Most of the time it's about fairness, an
 
 In a lot of households one person does the planning as well as the doing: remembering the appointments, noticing the empty fridge, keeping the whole week in their head. That work is invisible, and invisible work is where resentment grows. Researchers call it [the mental load](/blog/mental-load-in-a-relationship/), and it rarely gets fixed by splitting the visible chores alone.
 
-> **Example: the birthday present**
-> Every year, Tessa buys the birthday present for her partner's mom. She remembers the date, asks what she'd like, orders it and writes the card. This year she forgets, and her partner says, "Why didn't you get something for my mom?" The argument that follows isn't about the present. It's about years of carrying a job nobody agreed she'd do.
->
-> *Names and details in this example are invented to show the idea.*
+A common version of this: one partner has always handled the birthday gifts for the other's family, nobody ever agreed to it, and the year it slips, the argument isn't about the gift. It's about years of carrying a job nobody asked them to take on.
+
+Try saying: "I don't think this is really about the present. Can we talk about which family jobs I've ended up doing by default?"
 
 What helps is describing the pattern and asking for one concrete thing. "You never help" gives your partner nothing to act on. Handing over a whole task, from noticing to finishing, works much better than asking for "help".
 
@@ -86,12 +85,11 @@ Something like: "When you think about money, what does it give you? For me it's 
 
 When one person wants more affection or sex than the other, it quickly turns into a story. One feels rejected, the other feels pressured, and both start protecting themselves. Underneath, it's often a need for closeness on one side and a need for space and no pressure on the other.
 
-> **Example: the goodnight kiss**
-> Jake reaches for his partner most evenings and is often turned down. He starts to feel unwanted and stops trying. His partner, who had felt pressured, now feels relieved and also strangely lonely. Months later, neither of them is happy, and neither has said what they actually feel.
->
-> What changes things is a calm talk away from the bedroom, where each says what makes them feel close, and what makes them feel pressured.
->
-> *Names and details in this example are invented to show the idea.*
+This often shows up around physical closeness. One partner reaches out and gets turned down, then stops trying. The other feels relieved and lonely at the same time. Months pass and neither has said what they actually feel. What helps is a calm talk away from the bedroom about what makes each of you feel close, and what makes you feel pressured.
+
+Our guide on [how to talk to your partner about sex](/blog/how-to-talk-to-your-partner-about-sex/) has more on starting that conversation.
+
+Try saying: "I'd like us to talk about closeness, not in bed, just over coffee. What makes you feel close to me, and what makes you feel pressured?"
 
 Talk about it at a calm moment, and stay curious. Say what feels good as well as what's missing. Differences in desire are very common and don't mean you're incompatible. Our guide to [attachment styles](/blog/how-attachment-styles-work-in-relationships/) explains why closeness and space can feel so charged for some people.
 

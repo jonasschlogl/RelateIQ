@@ -109,11 +109,6 @@ Esimerkiksi: "Kun olet myöhässä, nopea viesti auttaisi minua tosi paljon rent
 
 **Sopikaa, mitä kumpikin pitää hyväksyttävänä.** Puhelimet, entiset, ystävyyssuhteet, flirttailu. Parit eroavat toisistaan, ja kymmenen minuutin keskustelu aiheesta poistaa paljon arvailua.
 
-> **Esimerkki: salikaveri**
-> Maya huomasi jatkuvasti viestejä naiselta, jonka Dev tunsi salilta. Sen sijaan, että olisi tarkistanut Devin puhelimen, hän sanoi: "Olen tuntenut mustasukkaisuutta salikaveristasi. En usko, että mitään on meneillään, tunnen vain olevani vähän ulkopuolella." Dev yllättyi ja sitten helpottui siitä, että Maya sanoi sen. Seuraavalla viikolla hän esitteli heidät toisilleen. Mustasukkaisuus ei kadonnut yhdessä yössä, mutta Mayan päässä olevan tarinan tilalle tuli oikea ihminen.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## Jos kumppanisi on se mustasukkainen
 
 Ole kärsivällinen tunteen kanssa ja jämäkkä käytöksen suhteen. Voit rauhoitella luopumatta yksityisyydestäsi tai ystävyyssuhteistasi.

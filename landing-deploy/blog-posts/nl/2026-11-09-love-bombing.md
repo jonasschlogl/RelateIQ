@@ -7,14 +7,14 @@ tags: love bombing, rode vlaggen
 ---
 Love bombing is moeilijk te herkennen om een simpele reden: in het begin voelt het precies als de romantiek waar mensen op hopen. Een lijst met rode vlaggen is achteraf makkelijk te lezen. Op het moment zelf lijken de vlaggen op bloemen.
 
-Dus in plaats van nog een lijst volgt deze gids één verzonnen maar heel typische relatie van de eerste week tot de derde maand, zoals mensen het achteraf beschrijven. Bij elke fase zie je hoe het voelt, wat er echt gebeurt en wat je kunt doen. Daarna kijken we hoe je het onderscheidt van iemand die gewoon heel enthousiast is.
+Dus in plaats van nog een lijst loopt deze gids door de fases die mensen achteraf het vaakst beschrijven, van de eerste week tot de derde maand. Bij elke fase zie je hoe het er meestal uitziet, hoe het voelt, wat er echt gebeurt en wat je kunt doen. Daarna kijken we hoe je het onderscheidt van iemand die gewoon heel enthousiast is.
 
 > **Het korte antwoord:**
 > Love bombing is in het begin intens vleien, cadeaus geven en constant contact zoeken, om snel een band en later controle te krijgen. Het slaat vaak om in kritiek, druk en warm-koud-gedrag zodra je erin geïnvesteerd hebt. Het belangrijkste verschil met echt enthousiasme is hoe de ander reageert als je een grens stelt of nee zegt.
 
 ## Week 1: "Zo heb ik me nog nooit gevoeld"
 
-Sam ontmoet Alex via een app. Op dag drie praten ze al elke avond urenlang. Alex onthoudt alles wat Sam zegt, houdt van dezelfde muziek, heeft dezelfde toekomstplannen. Aan het eind van de week zegt Alex: "Ik weet dat het gek klinkt, maar ik denk dat jij misschien de ware bent."
+Jullie leren elkaar kennen via een app en op dag drie praten jullie al elke avond urenlang. De ander onthoudt alles wat je zegt, houdt van dezelfde muziek en deelt je toekomstplannen. Binnen een week hoor je misschien iets als: "Ik weet dat het gek klinkt, maar ik denk dat jij misschien de ware bent."
 
 **Hoe het voelt:** Echt gezien worden. Eindelijk.
 
@@ -26,9 +26,9 @@ Sam ontmoet Alex via een app. Op dag drie praten ze al elke avond urenlang. Alex
 
 ## Week 2 tot 4: de cadeaus en het constante contact
 
-Er worden bloemen bezorgd op Sams werk. Er wordt "als verrassing" een weekendje weg geboekt. Alex appt goedemorgen, welterusten en heel vaak daartussen, en lijkt gekwetst als Sam een paar uur nodig heeft om te reageren.
+Er worden bloemen bezorgd op je werk. Er wordt "als verrassing" een weekendje weg geboekt. Je krijgt goedemorgen, welterusten en heel veel appjes daartussen, en de ander lijkt gekwetst als je een paar uur nodig hebt om te reageren.
 
-**Hoe het voelt:** Vleiend en een beetje overweldigend. Sams vrienden zeggen "wat heb jij geluk".
+**Hoe het voelt:** Vleiend en een beetje overweldigend. Je vrienden zeggen "wat heb jij geluk".
 
 **Wat er misschien gebeurt:** Twee dingen zijn het waard om te onderscheiden. Gulheid is mooi. Maar gulheid die een gevoel van *verplichting* schept, of contact dat begint te voelen als *toezicht*, is iets anders. De hulpdienst voor huiselijk geweld van West-Australië beschrijft precies dit: cadeaus om een gevoel van verplichting te scheppen en constante berichten om je tijd in de gaten te houden.
 
@@ -46,9 +46,9 @@ Bijvoorbeeld: "Ik geniet hier echt van, en ik wil het graag wat rustiger aan doe
 
 ## Maand 2: het eerste "nee"
 
-Sam wil een vrijdagavond met oude vrienden. Aan de buitenkant reageert Alex warm, maar daarna de hele avond stil en gekwetst via appjes: "Ik mis je gewoon. Ik dacht dat wij bijzonder waren." De week erna gebeurt het weer, met een hint dat Sams vrienden "ons niet echt snappen".
+Je plant een vrijdagavond met oude vrienden. Aan de buitenkant reageert de ander warm, maar daarna de hele avond stil en gekwetst via appjes, ongeveer zo: "Ik mis je gewoon. Ik dacht dat wij bijzonder waren." De keer erna gebeurt het weer, met een hint dat je vrienden "ons niet echt snappen".
 
-**Hoe het voelt:** Schuldig. Sam gaat zijn vrienden minder zien, omdat dat makkelijker is.
+**Hoe het voelt:** Schuldig. Je gaat je vrienden minder zien, omdat dat makkelijker is.
 
 **Wat er misschien gebeurt:** Dit is de fase die er het meest toe doet. Een partner die van je houdt, kan teleurgesteld zijn en toch je plannen respecteren. Bij love bombing gaat de warmte afhangen van of je doet wat de ander wil. Vroege isolatie van vrienden is een van de meest consistente waarschuwingssignalen die organisaties tegen huiselijk geweld beschrijven.
 
@@ -58,7 +58,7 @@ Mijn mening: als ik één test voor love bombing zou mogen geven, zou het deze z
 
 ## Maand 3: warm en koud
 
-De genegenheid komt nog steeds, maar nu in golven. Na een meningsverschil is Alex een dag koel en komt daarna terug met excuses, een cadeau en "ik heb nog nooit zo van iemand gehouden". Sam is opgelucht als de warmte terugkomt en gaat erg zijn best doen om de volgende koude periode niet te veroorzaken.
+De genegenheid komt nog steeds, maar nu in golven. Na een meningsverschil is de ander een dag koel en komt daarna terug met excuses, een cadeau en iets als "ik heb nog nooit zo van iemand gehouden". Je bent opgelucht als de warmte terugkomt en gaat erg je best doen om de volgende koude periode niet te veroorzaken.
 
 **Hoe het voelt:** Op eieren lopen, terwijl je nog weet hoe mooi het in het begin was.
 

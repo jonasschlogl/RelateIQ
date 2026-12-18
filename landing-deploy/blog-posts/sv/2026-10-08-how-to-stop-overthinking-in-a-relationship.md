@@ -60,13 +60,6 @@ De flesta spiraler följer samma fyra steg. Att se dem uppställda hjälper dig 
 
 Beteendet i steg fyra ger en stunds lättnad, vilket lär hjärnan att göra det igen nästa gång. Därför blir loopen starkare ju mer du matar den. När historien handlar om att någon annan har fått syn på din partner dyker samma loop ofta upp som [svartsjuka i förhållandet](/blog/jealousy-in-a-relationship/).
 
-> **Exempel: sms:et "ok"**
-> Paige skickar ett långt meddelande till sin pojkvän om en tuff dag på jobbet. Han svarar "ok". Inom tio minuter har hon läst om meddelandet två gånger, kollat när han senast var online och skrivit tre utkast till svar. När han ringer en timme senare (han körde bil) är hon övertygad om att han inte bryr sig, och samtalet börjar med "Varför bryr du dig ens om att svara?"
->
-> Inget i fakta hade förändrats. Bara historien hade vuxit.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## 7 steg för att sluta övertänka
 
 ### 1. Sätt namn på loopen
@@ -139,17 +132,6 @@ Fast i en spiral just nu? Prata igenom det innan du skriver
 :::
 
 ## Ett helt exempel: från spiral till samtal
-
-> **Exempel: Jacobs fredagskväll**
-> Jacobs flickvän är på en jobbfest. Hon sa att hon skulle skriva när hon går. Klockan halv tolv har inget kommit. Han känner den välbekanta spänningen och kommer på sig själv med att uppdatera hennes Instagram.
->
-> Namnge: "Jag är på väg in i spiralen." Kroppen: fem minuter cyklisk suckning på balkongen. Fakta och historia: faktum är att inget sms har kommit än. Historien är "hon har roligare utan mig". Vad mer kan vara sant? Festen är högljudd och hon har inte gått än. Behov: han vill veta att hon kommer hem tryggt. Handling: ett meddelande, sedan hamnar mobilen i ett annat rum.
->
-> Testa: "Hoppas du har en kul kväll! Skriv när du åker hem så jag vet att du kom hem ordentligt."
->
-> Dagen efter, en lugn morgon, berättar han att sena kvällar utan besked gör honom orolig, och de kommer överens om ett enkelt "går nu"-sms.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
 
 ## Tänk om din oro stämmer?
 

@@ -135,11 +135,6 @@ Plănuiești o seară în doi și nu ai idei? Întreabă coach-ul
 
 Dacă serile în doi par fade chiar și când vă străduiți, ghidul nostru despre [cum să păstrezi scânteia în relație](/blog/how-to-keep-the-spark-alive/) vă ajută să aflați ce fel de scânteie se stinge.
 
-> **Exemplu: surpriza de la ghicește-mi răspunsul**
-> Dana și Mo erau împreună de opt ani și erau siguri că vor câștiga ușor la "ghicește-mi răspunsul". Mo a ghicit că vacanța de vis a Danei e o plajă. Era un curs de gătit în Japonia, ceva ce ea pomenise o singură dată, cu ani în urmă. "M-am simțit puțin jenat și apoi complet fermecat", a spus Mo. Luna următoare au rezervat un curs de gătit în orașul lor, ca prim pas.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Dacă unul dintre voi nu are chef
 
 Nu tuturor le plac întrebările. Începeți cu asta sau aia, care aproape că nu cere efort, și lasă-l pe partener să aleagă jocul. Dacă preferă să facă lucruri decât să vorbească, combinați-le: întrebări în timpul unei plimbări, al unui joc de societate sau în timp ce gătiți. Activitățile făcute unul lângă altul fac adesea discuția mai ușoară decât dacă stați față în față.

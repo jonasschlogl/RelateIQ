@@ -75,13 +75,6 @@ Dit voorkomt ook wat Gottman kritiek noemt: het karakter van je partner aanvalle
 
 Achter de meeste klachten zit een behoefte: je gerespecteerd, gesteund, dichtbij of vrij voelen. "Ik word gek dat de afwas er nog steeds staat" betekent vaak "Ik moet weten dat ik dit niet alleen draag." Zodra je de behoefte hardop zegt, heeft je partner iets waar hij of zij echt op kan reageren.
 
-> **Voorbeeld: de afwasruzie die niet over de afwas ging**
-> Om de paar dagen maken Eva en Luke ruzie over de keuken. Eva zegt dat hij nooit opruimt. Luke somt de keren op dat hij het wel deed. Het leidt nergens toe.
->
-> Op een avond probeert Eva iets anders: "Ik denk dat de afwas alleen het deel is dat ik zie. Wat ik eigenlijk nodig heb, is het gevoel dat we dit huishouden samen runnen, want de laatste tijd voel ik me de manager." Luke stopt met zich verdedigen en vraagt wat zou helpen. Ze verdelen de avonden, en de afwas is geen onderwerp meer.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## 4. Doe één duidelijk verzoek
 
 Klachten zijn makkelijk weg te wuiven, en verzoeken zijn makkelijk te beantwoorden. Vervang "Je moet meer aanwezig zijn" door "Kunnen we vanavond een halfuur zonder schermen?"
@@ -122,11 +115,6 @@ Terugtrekken trekt de ander ook vaak in de tegenovergestelde rol. In een studie 
 Ook stellen die goed communiceren zeggen soms het verkeerde. Wat ze onderscheidt is de herstelpoging: een grapje op het juiste moment, een zachte aanraking, "Kunnen we opnieuw beginnen?" of een simpel "Sorry, dat kwam verkeerd uit." Gottman ontdekte dat het een nauwkeurige voorspeller van een ongelukkige toekomst is als herstelpogingen steeds mislukken. Herstelpogingen zijn dus het serieus nemen waard, zowel ze doen als ze aannemen.
 
 Herstel werkt het best als het snel gebeurt en als de ander het aanneemt, ook als de poging een beetje onhandig is.
-
-> **Voorbeeld: herstel midden in een ruzie**
-> Halverwege een gespannen gesprek over de vakantieplannen snauwt Sofia: "Je doet altijd wat je moeder wil." Ze ziet Martins gezicht betrekken. In plaats van door te gaan, stopt ze: "Wacht. Dat was oneerlijk, en zo bedoel ik het niet. Mag ik het nog eens proberen?" Martin haalt adem en knikt. De tweede versie ("Ik wil graag dat we het samen beslissen voordat we het je familie vertellen") leidt tot een echt plan.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
 
 ## De vier ruiters en hun tegengif
 

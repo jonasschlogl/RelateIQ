@@ -86,11 +86,6 @@ Sju minuter. Klart.
 
 Efter ett gräl undviker par ofta varandra lite, även när det är löst. Gör något medvetet varmt tillsammans: en promenad, en måltid, en film i soffan. Små stunder då ni vänder er mot varandra, svarar på en kommentar, en beröring, en fråga, bygger upp närheten snabbare än något stort samtal. Vår guide om [hur du säger "jag älskar dig" utan ord](/blog/how-to-say-i-love-you-without-words/) har idéer.
 
-> **Exempel: söndagsbilturen**
-> Elena och Matteo hade samma gräl med några veckors mellanrum: om hans mobil vid middagen. Efter en dålig kväll testade de övningen på 21 minuter var för sig. Elena skrev att en neutral iakttagare skulle se "två trötta människor som båda känner sig ohörda". Matteo skrev att iakttagaren skulle märka att han tog upp mobilen när han kände sig kritiserad. När de jämförde anteckningar under en biltur på söndagen kändes grälet annorlunda. "Vi är fortfarande samma människor", sa Elena. "Vi slutade bara se varandra som fiender."
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## Om det är du som blev sårad
 
 Du får behöva tid. Tillit efter ett sårande gräl kommer inte tillbaka för att någon sa förlåt en gång. Den kommer tillbaka när beteendet stämmer med orden. Berätta för din partner vad som skulle hjälpa dig.

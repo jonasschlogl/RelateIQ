@@ -135,11 +135,6 @@ Kysymykset toimivat parhaiten, kun ympäristö tuntuu erilaiselta kuin tavalline
 
 Jos treffi-illat tuntuvat lattealta, vaikka näette vaivaa, oppaamme [kipinän pitämisestä hengissä](/blog/how-to-keep-the-spark-alive/) auttaa selvittämään, millainen kipinä on hiipumassa.
 
-> **Esimerkki: arvaa vastaukseni -yllätys**
-> Dana ja Mo olivat olleet yhdessä kahdeksan vuotta ja olivat varmoja, että selviäisivät "arvaa vastaukseni" -pelistä loistavasti. Mo arvasi, että Danan unelmaloma olisi rannalla. Se oli kokkikurssi Japanissa, jotain, minkä Dana oli maininnut kerran vuosia sitten. "Nolotti vähän ja sitten olin täysin hurmaantunut", Mo sanoi. Seuraavana kuukautena he varasivat kokkikurssin omasta kaupungistaan ensimmäiseksi askeleeksi.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## Jos toinen ei innostu
 
 Kaikki eivät rakasta kysymyksiä. Aloittakaa tämä vai tuo -pelillä, joka ei vaadi juuri mitään vaivaa, ja antakaa kumppanin valita peli. Jos hän tekee mieluummin asioita kuin puhuu, yhdistäkää molemmat: kysymyksiä kävelyllä, lautapelin aikana tai ruokaa laittaessa. Rinnakkain tekeminen helpottaa usein keskustelua enemmän kuin kasvokkain istuminen.

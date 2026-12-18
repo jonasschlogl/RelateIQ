@@ -75,10 +75,7 @@ In the final stage, couples in the Fife study described seeking reconnection, co
 
 This is where couples build something new, not just patch the old. Shared time, real conversations, new rituals. Some couples report that their relationship became better than before, though researchers urge caution about that claim, and it's never a reason the affair was "worth it". Our guides on [deep questions to ask your partner](/blog/deep-questions-to-ask-your-partner/) and [green flags in a relationship](/blog/green-flags-in-a-relationship/) can help you picture what you're building toward.
 
-> **Example: the second year**
-> When Rosa found messages between Dan and a colleague, she nearly left the same night. In the first months they barely spoke without fighting. Dan answered every question, the same ones, again and again, and moved to a different team at work. Around month eight, Rosa noticed she'd stopped checking his phone. In the second year they started having a Thursday walk, no phones, where they talked about everything except the affair. "Forgiving him was a decision I made in month three," she said later. "Actually feeling it took most of a year."
->
-> *Names and details in this example are invented to show the idea.*
+Rebuilding trust after an affair often takes much longer than couples expect. Answering the same questions patiently, many times, and making concrete changes matters in the first months. Many people describe forgiving as a decision made early on, and actually feeling it as something that takes most of a year or more.
 
 ## How long does it take?
 

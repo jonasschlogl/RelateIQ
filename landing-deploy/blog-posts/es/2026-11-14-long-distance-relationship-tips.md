@@ -94,11 +94,6 @@ Podrías decir: «Esto está siendo más difícil de lo que pensaba. No creo que
 
 **Mantened algunos hábitos de la distancia.** La conversación de verdad semanal, los pequeños rituales compartidos. No tienen por qué terminar solo porque ahora compartáis código postal.
 
-> **Ejemplo: el primer invierno**
-> Después de dos años entre Mánchester y Lisboa, Inês se fue a vivir con Daniel. Lo habían planeado durante meses, y las primeras semanas fueron maravillosas. En diciembre ella se sentía apagada. Aún no tenía trabajo ni amigos propios, y discutían por los platos. Daniel pensaba que eso significaba que ella se arrepentía de haberse mudado. Una tarde ella le dijo: «No me arrepiento de nosotros. Es que todavía no tengo una vida aquí». Acordaron que ella se apuntaría a una clase por las tardes y que él le presentaría a las parejas de sus compañeros de trabajo. En primavera, las discusiones volvían a tener el tamaño normal de una pareja cualquiera.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 Creo que esta es la parte más infravalorada de la distancia. Las parejas planean durante años vivir en la misma ciudad y luego apenas dedican tiempo a planear cómo será eso en realidad.
 
 Mi opinión: la gente planifica la mudanza y se olvida de la adaptación. Yo reservaría una charla un mes después de empezar a vivir cerca, solo para preguntaros qué es distinto de lo que esperabais.

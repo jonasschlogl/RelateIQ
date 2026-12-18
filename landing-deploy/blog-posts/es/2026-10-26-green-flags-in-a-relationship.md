@@ -78,11 +78,6 @@ El apoyo también se alimenta a sí mismo cuando se nota. En un estudio de 2024 
 
 **Cómo detectarla:** después de una conversación sobre algo difícil, ¿te sientes más ligero o más ansioso? Si te sientes peor, confundido o en tensión de forma constante, merece la pena prestarle atención.
 
-> **Ejemplo: el martes aburrido**
-> Después de una relación llena de dramas, Leila empezó a salir con Ravi y no paraba de esperar "la trampa". Él contestaba cuando decía que contestaría. Le preguntaba por su examen y se acordaba del resultado. Cuando estaba molesto, lo decía, y lo arreglaban durante la cena. "Los dos primeros meses pensaba que faltaba algo", contaba. "Luego me di cuenta de que lo que faltaba era la ansiedad."
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 :::tool coach
 ¿No tienes claro lo que estás viendo en tu relación? Háblalo
 :::

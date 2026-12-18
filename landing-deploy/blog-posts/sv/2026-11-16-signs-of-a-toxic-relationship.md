@@ -102,11 +102,6 @@ Om du känner igen nivå 2 eller 3 kanske du också märker en stark lust att bo
 
 Med andra ord har det att stanna ofta mer att göra med pengar, barn, boende och gemensam historia än med hur mycket någon "låter sig" bli illa behandlad. Därför fokuserar stödverksamheter på praktiska alternativ, inte bara känslor. Och oförutsägbar ömhet, värme efter kyla, kan få de fina stunderna att kännas ännu starkare, vilket är en del av varför cykler av [love bombing](/blog/love-bombing/) är så förvirrande.
 
-> **Exempel: vändpunkten**
-> I två år sa Yuki till sig själv att Ben "bara var stressad" när han hånade hennes matlagning inför vänner. När han började läsa hennes meddelanden och fråga varför hon hade sms:at sin syster skrev hon ner en månad av det som hände, som en rådgivare på en stödlinje hade föreslagit. Att se det på papper ändrade något. "Jag hade behandlat varje händelse för sig", sa hon senare. "Nedskrivet var det uppenbart en och samma sak."
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 Min åsikt: om du i månader har förklarat din partners beteende för dig själv är den ansträngningen också information. Sunda relationer behöver sällan så mycket försvar.
 
 :::tool coach

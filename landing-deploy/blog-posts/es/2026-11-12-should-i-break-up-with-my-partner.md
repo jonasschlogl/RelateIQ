@@ -112,27 +112,6 @@ Si tuviera que elegir una pregunta de las diez, sería la 7. No "¿va mal ahora 
 
 Estos ejemplos son ilustrativos, no personas reales, pero muestran cómo la misma pregunta ("¿debería irme?") puede tener respuestas muy diferentes.
 
-> **Ejemplo: la mala racha**
-> Anna y Peter discuten sin parar desde que nació su hija hace ocho meses. Anna se siente invisible y agotada. Pero cuando mira atrás, los tres primeros años fueron cálidos y fáciles, y Peter todavía la hace reír las pocas noches que están solos.
->
-> Sus respuestas apuntan a una mala racha: el respeto sigue ahí, los problemas empezaron con un cambio de vida enorme y nunca han tenido una conversación tranquila sobre cómo les cambió el bebé. Su siguiente paso no es una ruptura. Es una conversación de verdad, algo de ayuda práctica y quizá unas sesiones con un terapeuta de pareja.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
-> **Ejemplo: el choque de objetivos de vida**
-> Chris tiene 34 años y quiere tener hijos. Su pareja, con la que lleva cinco años, siempre ha dicho que ella no, y hace poco lo dijo con más firmeza. Se quieren, casi no discuten y tienen una buena vida juntos.
->
-> Aquí no hay nada "mal" en ninguno de los dos. Pero la pregunta 6 tiene una respuesta clara, y la pregunta 7 le provoca a Chris una angustia silenciosa. A veces las rupturas más difíciles son entre dos buenas personas que quieren vidas distintas.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
-> **Ejemplo: el desgaste lento del respeto**
-> Lucía se da cuenta de que pone los ojos en blanco cuando su pareja habla de su trabajo. Él hace comentarios sarcásticos sobre las amigas de ella. Los dos se piden perdón menos que antes, y las tardes se parecen a vivir con un compañero de piso que está un poco molesto contigo.
->
-> Este es el patrón sobre el que más advierte Gottman. No es automáticamente el final, pero es serio. Si los dos quieren intentarlo, hace falta trabajo de verdad, idealmente con un terapeuta, y pronto. Si solo uno quiere intentarlo, eso también es una respuesta.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## No hay una tabla de puntos
 
 Muchos artículos tratan la ruptura como un examen que se aprueba o se suspende. Cuenta las señales de alarma, suma la puntuación y listo. La vida real es más complicada. Puedes querer a alguien y aun así no ser buenos el uno para el otro. Puedes tener problemas reales y aun así tener una relación por la que merece la pena luchar.

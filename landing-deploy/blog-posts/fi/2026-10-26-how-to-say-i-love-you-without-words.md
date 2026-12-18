@@ -85,11 +85,6 @@ Lisää ideoita löydät [vinkeistämme etäsuhteeseen](/blog/long-distance-rela
 
 25. Pieni, lempeä ele, kuten teen keittäminen hänelle tai kevyt kosketus käsivarteen, voi sanoa "meillä on yhä kaikki hyvin" ennen kuin kumpikaan on valmis puhumaan. Se ei korvaa varsinaista sopimista, mutta se avaa oven. Kun olet valmis sanoihin, oppaamme [anteeksipyynnöstä kumppanille](/blog/how-to-apologize-to-your-partner/) voi auttaa.
 
-> **Esimerkki: oikea ele väärällä hetkellä**
-> Kofi rakasti yllätysten suunnittelua Evalle. Mutta kun hän varasi viikonloppumatkan keskelle Evan tenttikuukautta, Eva stressaantui enemmän kuin ilahtui. Kun he puhuivat siitä, Eva sanoi, että rakastavin asia, jonka Kofi oli sinä kuukautena tehnyt, oli Evan pyykkien peseminen hiljaisuudessa suurimman tentin edellisenä iltana. Sama aikomus, eri hetki. Nyt Kofi kysyy itseltään ensin yhden kysymyksen: millainen päivä Evalla on?
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## Miten selvität, mikä toimii kumppanillesi
 
 Ihmiset ovat erilaisia. Jotkut tuntevat olevansa rakastettuja eniten kosketuksen kautta, toiset avun, toiset sanojen. Suosittu ajatus "rakkauden kielistä" osuu osittain oikeaan, vaikka tutkimuksen mukaan useimmat tarvitsevat sekoituksen eivätkä yhtä tyyppiä (oppaamme [rakkauden kielistä](/blog/love-languages/) vertaa väitteitä tutkimusnäyttöön).

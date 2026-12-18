@@ -58,13 +58,6 @@ Eri ihmiset arvostivat eri osia. Ne, jotka näkevät itsensä enemmän itsenäis
 | "Et edes tajua, miltä se tuntui." | Empatiaa | "Tunsit itsesi nolatuksi ja yksinäiseksi siinä huoneessa." |
 | "Me sovimme tästä." | Rikotun säännön tunnustamista | "Sovimme, että kysyn sinulta ensin, enkä kysynyt." |
 
-> **Esimerkki: anteeksipyyntö, joka meni ohi**
-> Jane on pahoillaan, koska Mark kutsui ystävänsä viikonlopuksi kysymättä häneltä. Mark pyytää anteeksi ja tarjoutuu perumaan (hyvitys). Jane on silti loukkaantunut. Hänen piti kuulla, että Mark oli rikkonut heidän asuntoa koskevan sopimuksensa ja että Mark ymmärsi, miksi Jane tunsi itsensä vieraaksi omassa kodissaan.
->
-> Kun Mark yrittää uudelleen ("Sovimme, että kysymme toisiltamme ennen kuin kutsumme ketään, enkä kysynyt. Ymmärrän, miksi tunsit itsesi syrjäytetyksi"), keskustelu muuttuu.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## Näin pyydät anteeksi kumppanilta: 5 vaihetta
 
 Kaikkia kuutta osaa ei tarvita joka kerta. Tässä on lyhyt rakenne tärkeimpien osien pohjalta, ja syy siihen, miksi jokainen vaihe on tärkeä.
@@ -85,15 +78,6 @@ Kaikkia kuutta osaa ei tarvita joka kerta. Tässä on lyhyt rakenne tärkeimpien
 ## Kokonainen esimerkki alusta loppuun
 
 Näin rakenne näyttää oikeassa tilanteessa verrattuna siihen, miten se usein menee.
-
-> **Esimerkki: unohtunut illallinen**
-> Alex lupasi tulla kotiin seitsemäksi illalliselle, jota hänen kumppaninsa oli valmistanut koko iltapäivän. Hän jäi juttelemaan työkavereiden kanssa, ei katsonut puhelintaan ja käveli ovesta sisään yhdeksältä.
->
-> Sen sijaan että sanoisit: "Anteeksi, okei? Töissä oli hullua, tiedät miten se menee. Se on vain yksi illallinen."
->
-> Kokeile: "Anteeksi, että tulin kotiin kaksi tuntia myöhässä enkä edes laittanut viestiä. Sinä vietit iltapäivän kokaten ja sitten istuit täällä odottamassa ja miettimässä, missä olen. Se ei ole okei. Tästä lähtien, jos olen myöhästymässä, laitan viestin ennen kuin myöhästyn, en jälkikäteen. Saanko hyvittää sen perjantaina? Ja ymmärrän, jos olet vielä tänään harmissasi."
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
 
 Ensimmäinen versio selittää, vähättelee ja pyytää kumppania jatkamaan eteenpäin. Toinen nimeää teon, näyttää vaikutuksen, tarjoaa konkreettisen korjauksen ja jättää tilaa. Sen sanominen vie noin kaksikymmentä sekuntia pidempään.
 

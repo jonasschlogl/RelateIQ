@@ -87,11 +87,6 @@ Lägg märke till vad som saknas: inget "men". Din sida kan du förklara senare,
 Osäker på vad du ska säga till henne i kväll? Tänk igenom det först
 :::
 
-> **Exempel: den dåliga dagen på jobbet**
-> Leah kom hem och berättade att hennes chef hade kritiserat hennes presentation inför alla. Marco började genast föreslå hur hon kunde prata med HR. Leah blev tyst och sa sedan: "Du bryr dig egentligen aldrig om hur jag mår." Marcos första tanke var att han ju bokstavligen försökte hjälpa. I stället för att säga det stannade han upp och sa: "Förlåt, jag hoppade direkt till att lösa det. Det måste ha varit förnedrande. Hur kändes det?" Hon pratade i tio minuter. Till slut frågade hon vad han tyckte att hon skulle göra, och de pratade om HR ändå.
->
-> *Namn och detaljer i exemplet är påhittade för att illustrera idén.*
-
 ## Den tysta hjälpen spelar fortfarande roll, den löser bara inte det här
 
 Här är en nyans som de flesta artiklar hoppar över. En del av det bästa stödet är det som partnern knappt märker. I en studie med 85 par fann Marjorie Howland och Jeffry Simpson att skickligt "osynligt" stöd, hjälp som ges utan att göra en stor grej av det, hängde ihop med att människor kände sig mindre arga och oroliga efteråt.

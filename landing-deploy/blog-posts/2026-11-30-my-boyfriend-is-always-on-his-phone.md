@@ -95,10 +95,9 @@ Couples who manage this well usually don't ban phones. They agree on a few prote
 
 And then, the part people skip: you follow the same agreement. If you ask him to put the phone away at dinner and then check yours, the agreement quietly dies.
 
-> **Example: the dinner basket**
-> Mia felt like she was having dinner with the top of Jake's head. Instead of another argument, she said: "I miss our dinners. Can we try a week where phones go in the basket by the door while we eat?" Jake rolled his eyes a little, but agreed. The first two nights were awkward. By Thursday, they were talking about a trip they'd been putting off for months. Jake admitted later that he hadn't realized how often he picked the phone up "just to check".
->
-> *Names and details in this example are invented to illustrate the idea.*
+A small, time-limited experiment is easier to agree to than a rule. Suggest one week with phones away during dinner. The first evenings often feel awkward, and that's normal.
+
+Try saying: "I miss our dinners. Can we try one week where phones go in a basket by the door while we eat?"
 
 ## When it's about more than the phone
 

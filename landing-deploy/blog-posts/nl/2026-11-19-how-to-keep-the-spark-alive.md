@@ -97,11 +97,6 @@ Kies je laagste gebied en geef het vier weken. Eén verandering tegelijk werkt b
 - **Week 3: herhaal en stel bij.** Doe het nog een keer. Vraag elkaar wat goed voelde en wat geforceerd.
 - **Week 4: check.** Doe de vonktest opnieuw. Is je gebied zelfs maar één punt gestegen, ga dan door. Zo niet, probeer een andere actie in hetzelfde gebied of ga naar het volgende laagste.
 
-> **Voorbeeld: de dumplingavond**
-> Hannah en Ines waren elf jaar samen. Hun vonktest liet veel warmte en aandacht zien, maar een 0 voor nieuwheid: elke zaterdag was markt, lunch en een film. Ines koos "dumplings leren maken" van Hannahs lijst. Ze maakten er een puinhoop van, deden te veel zout in de vulling en lachten de hele avond. De week erna koos Hannah een nachtelijke duik van Ines' lijst. "Er veranderde niets groots," zei Hannah een maand later. "Maar ik keek weer uit naar zaterdag."
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## Als de vonk niet het echte probleem is
 
 Soms is een dovende vonk een symptoom. Wrok over ruzies die nooit worden opgelost, één partner die het grootste deel van het huishouden draagt, of een stressvol jaar met een baby kunnen verlangen en warmte uitputten. Daar helpen date-avonden niet tegen. Komt dezelfde ruzie steeds terug, begin dan met onze gids over [relatieproblemen oplossen die steeds terugkomen](/blog/relationship-problems-that-keep-coming-back/). Ben je bang dat je partner afstand neemt, dan helpen de [signalen dat je partner zijn interesse verliest](/blog/signs-your-partner-is-losing-interest/) je om er rustig naar te kijken.

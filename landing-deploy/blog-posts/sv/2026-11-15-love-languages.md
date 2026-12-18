@@ -98,11 +98,6 @@ Lägg ihop forskningen så framträder en enklare och mer användbar version av 
 | Att föra bok över vem som gjorde vad | Att sikta på en varierad "kost" av omtanke över tid |
 | Att se olika preferenser som ett problem | Att se dem som ett skäl att vara uppmärksam |
 
-> **Exempel: diskmaskinen och komplimangen**
-> Noor gjorde hela tiden små sysslor hemma för att visa Callum att hon brydde sig. Callum sa hela tiden hur vacker hon var. Båda kände sig lite ouppskattade. När de till slut pratade om det erkände Callum att han inte lade märke till sysslorna eftersom han trodde att hon bara gillade ordning, och Noor sa att komplimanger gjorde henne obekväm men att ett tack för hennes insats skulle betyda mycket. Ingenting med deras "typer" förändrades. De började bara säga vad de lade märke till.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 För fler idéer, läs vår guide om [hur du säger "jag älskar dig" utan ord](/blog/how-to-say-i-love-you-without-words/), och för stabila tecken på att någon visar kärlek på ett bra sätt, vår lista över [gröna flaggor i ett förhållande](/blog/green-flags-in-a-relationship/). Om ni är isär tar våra [tips för distansförhållanden](/blog/long-distance-relationship-tips/) upp kärlek på avstånd. Och om omtanken finns men spänningen saknas, läs om [hur ni håller gnistan vid liv](/blog/how-to-keep-the-spark-alive/).
 
 Min syn: kärleksspråk är en bra samtalsstartare och en dålig regelbok. Använd dem för att ställa bättre frågor, inte för att bestämma vad din partner får behöva.

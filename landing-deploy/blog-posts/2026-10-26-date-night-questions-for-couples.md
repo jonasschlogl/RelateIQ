@@ -138,10 +138,7 @@ Questions work best when the setting feels different from an ordinary Tuesday. W
 
 If date nights feel flat even when you make the effort, our guide on [how to keep the spark alive](/blog/how-to-keep-the-spark-alive/) helps you work out which kind of spark is fading.
 
-> **Example: the guess-my-answer upset**
-> Dana and Mo had been together eight years and were sure they'd ace "guess my answer". Mo guessed Dana's dream holiday was a beach. It was a cooking course in Japan, something she'd mentioned once, years ago. "I felt slightly embarrassed and then completely charmed," Mo said. They booked a cooking class in their city the next month, as a first step.
->
-> *Names and details in this example are invented to show the idea.*
+Couples who've been together for years are often surprised by "guess my answer". It's common to discover something your partner mentioned once, long ago, that you never followed up on. That surprise is the point of the game, and a good reason to plan the next date around it.
 
 ## If one of you isn't into it
 

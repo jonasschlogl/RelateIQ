@@ -115,11 +115,6 @@ Mutta "myönteinen" näyttää erilaiselta eri ihmisille. Jotkut haluavat puhua 
 
 Muista sitten vastaus. Tuo yksi keskustelu tekee sinusta paremman tukijan kuin mikään lista.
 
-> **Esimerkki: vääränlainen apu**
-> Kun Tomás oli stressaantunut työprojektin julkaisusta, Elena lähetti hänelle jatkuvasti artikkeleita tuottavuudesta ja kysyi, miten voisi auttaa. Tomás alkoi vastata töykeästi, ja Elena tunsi itsensä torjutuksi. Rauhallisempana viikonloppuna he puhuivat asiasta, ja Tomás sanoi: "Kun olen stressaantunut, en halua puhua siitä. Haluan tavallista arkea. Naurata minua, laita elokuva päälle, älä kysy töistä." Seuraavan kiirekauden tullen Elena teki juuri niin. Jälkeenpäin Tomás sanoi, että se oli ensimmäinen kiireinen jakso, jonka jälkeen hän ei tuntenut syyllisyyttä.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## Pidä huolta myös itsestäsi
 
 Stressi tarttuu. Jos imet itseesi jokaisen huonon tuulen ja jätät oman elämäsi hoitaaksesi hänen elämäänsä, sinultakin loppuvat voimat. Pidä kiinni omista ystävistäsi, unestasi ja rutiineistasi. Vakaa läsnäolo auttaa häntä enemmän kuin uupunut.

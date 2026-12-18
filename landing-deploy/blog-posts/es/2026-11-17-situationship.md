@@ -98,11 +98,6 @@ Podrías decir: "Me he dado cuenta de que quiero algo más comprometido que esto
 
 No necesitas su acuerdo ni una explicación larga. Después date una distancia real: silencia, archiva, no contestes al "hola, desaparecido" de dos semanas después. Ese mensaje suele ser [breadcrumbing](/blog/breadcrumbing/), y responder reinicia el ciclo. Nuestra guía sobre [cómo superar una ruptura](/blog/how-to-get-over-a-breakup/) también sirve para las situationships. El duelo es real aunque no haya etiqueta.
 
-> **Ejemplo: el fin de semana de seis meses**
-> Durante seis meses, Jules y Ari pasaron juntos casi todos los fines de semana, pero Ari cambiaba de tema cada vez que salía el "nosotros". Al final Jules preguntó, con calma, tomando un café. Ari dijo que "no quería estropearlo con etiquetas". Jules se fue a casa e hizo las tres preguntas. Lo que quería: una relación. Cómo se sentía: ansiosa casi todas las semanas. El comportamiento de él: ningún plan más allá del sábado, nunca había conocido a sus amigos. La tabla decía irse. Tardó dos semanas más en hacerlo de verdad, y un mes en dejar de mirar sus historias. Tres meses después, Jules dijo que lo más difícil había sido decidir, no irse.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 Mi opinión: alejarse de algo sin definir también cuenta como una ruptura, y puede doler como tal. No dejes que nadie te diga que "ni siquiera era una relación de verdad".
 
 ## Si eres tú quien no quiere más

@@ -90,10 +90,9 @@ A partner who understands what's going on can help without being on call 24/7.
 
 **Get support if it's taking over.** If anxiety affects your sleep, work or daily life, or you feel anxious in most areas, not just the relationship, a therapist can help a lot. Cognitive behavioral therapy and attachment-focused approaches both have good track records with anxiety.
 
-> **Example: the Friday night text**
-> Every Friday, when Elif's partner Jonah went out with his soccer team, she'd spend the evening checking her phone and sending "having fun?" messages. One month she tried the toolkit. When the urge came, she named it, did two minutes of breathing, and wrote her three explanations on a sticky note. She told Jonah once: "I get anxious on Fridays. A single text when you get to the bar would help." He was happy to. By the fourth Friday she noticed she'd watched an entire film without checking her phone.
->
-> *Names and details in this example are invented to show the idea.*
+The toolkit works best on a predictable trigger, like a night your partner is out with friends. When the urge to check your phone comes, name it, breathe for two minutes and write down three possible explanations. Then ask for one small thing, once, on a calm day.
+
+Try saying: "I get anxious when you're out late. A single text when you get there would really help."
 
 My take: asking for reassurance isn't the problem, asking for it in a way your partner can actually give is. "Can you text me when you land?" works. "Promise you'll never leave" doesn't, because no answer will ever be enough.
 

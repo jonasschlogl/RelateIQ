@@ -105,11 +105,6 @@ Kattavan oppaan toimivista anteeksipyynnöistä löydät artikkelista [anteeksip
 - **Keskiyön essee.** Pitkät viestit, jotka lähetetään myöhään ja yhä kiihtyneenä, käynnistävät riidan useimmin uudelleen. Kirjoita se tarvittaessa puhelimen muistiinpanoihin ja nuku yön yli.
 - **Kuvakaappaukset ystäville.** Ystävälle purkautuminen on inhimillistä, mutta kumppanin yksityisten sanojen eteenpäin lähettäminen rikkoo luottamuksen tavalla, jota on vaikea korjata.
 
-> **Esimerkki: viesti, joka toimi**
-> Andre ja Kofi riitelivät sunnuntai-iltana siitä, että Kofin sisko oli tulossa asumaan heille kahdeksi viikoksi. Andre meni nukkumaan vihaisena ja heräsi puoliksi kirjoitetun pitkän viestin kanssa: miksi hän tunsi itsensä sivuutetuksi, mitä Kofi aina tekee, mitä pitäisi muuttaa. Hän poisti sen. Sen sijaan hän lähetti: "Anteeksi, että lähdin eilen niin. Haluan yhä puhua vierailusta, mutta rauhassa. Syödäänkö illalla yhdessä?" Kofi vastasi sydämellä ja "Joo. Anteeksi minultakin." Illallisella he sopivat kymmenestä päivästä neljäntoista sijaan. Asia ratkesi kasvokkain. Viesti vain toi heidät pöydän ääreen.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## Viestistä keskusteluun
 
 Jokaisen tämän listan viestin tavoite on saada teidät oikeaan keskusteluun, joka on riitaa rauhallisempi. Kun olette siinä, aloita lempeästi, puhukaa yhdestä asiasta ja kuuntele, kunnes kumppani tuntee tulleensa ymmärretyksi, ennen kuin esität oman näkökulmasi. Oppaamme [viestintätavoista](/blog/relationship-advice-communication-habits/) näyttää, miten, ja [luottamus riidan jälkeen](/blog/how-to-rebuild-trust-after-a-fight/) opastaa seuraavan päivän ja viikon yli.

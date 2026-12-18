@@ -87,11 +87,6 @@ En partner som förstår vad som pågår kan hjälpa utan att vara i beredskap d
 
 **Sök stöd om det tar över.** Om ångesten påverkar din sömn, ditt jobb eller din vardag, eller om du känner ångest inom de flesta områden och inte bara i förhållandet, kan en terapeut hjälpa mycket. Kognitiv beteendeterapi och anknytningsfokuserade metoder har båda goda resultat vid ångest.
 
-> **Exempel: fredagskvällens sms**
-> Varje fredag, när Elifs partner Jonah gick ut med sitt fotbollslag, tillbringade hon kvällen med att kolla mobilen och skicka "har du kul?"-meddelanden. En månad testade hon verktygslådan. När lusten kom satte hon ord på den, andades i två minuter och skrev sina tre förklaringar på en post-it-lapp. Hon sa till Jonah en gång: "Jag blir orolig på fredagar. Ett enda sms när du kommer till baren skulle hjälpa." Det gjorde han gärna. Fjärde fredagen märkte hon att hon hade sett en hel film utan att titta på mobilen.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 Min åsikt: att be om lugnande ord är inte problemet, men att be om det på ett sätt som din partner faktiskt kan ge är viktigt. "Kan du skriva när du har landat?" fungerar. "Lova att du aldrig lämnar mig" gör det inte, för inget svar kommer någonsin att räcka.
 
 ## Är det ångest, eller är något verkligen fel?

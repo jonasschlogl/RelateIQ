@@ -105,11 +105,6 @@ Para una guía completa sobre disculpas que funcionan, lee [cómo pedir perdón 
 - **La carta de medianoche.** Los mensajes largos enviados tarde, todavía en caliente, son los que más reabren la pelea. Si lo necesitas, escríbelo en las notas del móvil y consúltalo con la almohada.
 - **Capturas a tus amigos.** Desahogarse con un amigo es humano, pero reenviar las palabras privadas de tu pareja rompe la confianza de una forma difícil de reparar.
 
-> **Ejemplo: el mensaje que funcionó**
-> Andre y Kofi discutieron el domingo por la noche porque la hermana de Kofi iba a quedarse dos semanas en su casa. Andre se fue a dormir enfadado y se despertó con un mensaje largo a medio escribir: por qué se sentía ignorado, lo que Kofi siempre hace, lo que debería cambiar. Lo borró. En su lugar envió: «Siento haberme ido así anoche. Sigo queriendo hablar de la visita, pero con calma. ¿Cenamos esta noche?». Kofi respondió con un corazón y «Sí. Yo también lo siento». En la cena acordaron diez días en vez de catorce. El tema se resolvió en persona. El mensaje solo los sentó a la mesa.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Del mensaje a la conversación
 
 El objetivo de cada mensaje de esta lista es llevaros a una conversación de verdad, más tranquila que la pelea. Cuando lleguéis, empieza con suavidad, habla de una sola cosa y escucha hasta que tu pareja se sienta comprendida antes de exponer lo tuyo. Nuestra guía sobre [hábitos de comunicación](/blog/relationship-advice-communication-habits/) te enseña cómo, y [cómo recuperar la confianza después de una pelea](/blog/how-to-rebuild-trust-after-a-fight/) te acompaña al día siguiente y la semana después.

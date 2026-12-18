@@ -112,27 +112,6 @@ Dacă ar trebui să aleg o singură întrebare din cele zece, ar fi a șaptea. N
 
 Aceste exemple sunt ilustrative, nu oameni reali, dar arată cum aceeași întrebare ("ar trebui să plec?") poate avea răspunsuri foarte diferite.
 
-> **Exemplu: perioada proastă**
-> Anna și Peter se ceartă continuu de când s-a născut fiica lor, acum opt luni. Anna se simte invizibilă și epuizată. Dar când se gândește înapoi, primii trei ani au fost calzi și ușori, iar Peter încă o face să râdă în rarele seri când sunt singuri.
->
-> Răspunsurile ei arată spre o perioadă proastă: respectul e intact, problemele au început cu o schimbare uriașă de viață și n-au avut niciodată o discuție calmă despre cum i-a schimbat copilul. Următorul pas nu e despărțirea. E o discuție adevărată, puțin ajutor practic și poate câteva ședințe cu un terapeut de cuplu.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
-> **Exemplu: ciocnirea obiectivelor de viață**
-> Chris are 34 de ani și își dorește copii. Partenera lui, cu care e de cinci ani, a spus mereu că ea nu vrea, iar de curând a spus-o mai ferm. Se iubesc, se ceartă rar și au o viață bună împreună.
->
-> Nu e nimic "greșit" la niciunul dintre ei. Dar întrebarea 6 are un răspuns clar, iar întrebarea 7 îi trezește lui Chris o teamă tăcută. Uneori cele mai grele despărțiri sunt între doi oameni buni care își doresc vieți diferite.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
-> **Exemplu: respectul care se stinge încet**
-> Lucia observă că dă ochii peste cap când partenerul ei vorbește despre serviciu. El face comentarii sarcastice despre prietenele ei. Amândoi își cer scuze mai rar decât înainte, iar serile seamănă cu traiul alături de un coleg de apartament ușor iritat pe tine.
->
-> Acesta e tiparul despre care Gottman avertizează cel mai mult. Nu e automat sfârșitul, dar e serios. Dacă amândoi vor să încerce, e nevoie de muncă adevărată, ideal cu un terapeut, și curând. Dacă doar unul vrea să încerce, și acesta e un răspuns.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Nu există un punctaj
 
 Multe articole tratează despărțirea ca pe un test pe care îl treci sau îl pici. Numeri semnalele de alarmă, aduni punctele și gata. Viața reală e mai complicată. Poți iubi pe cineva și totuși să nu vă potriviți. Poți avea probleme reale și totuși să ai o relație pentru care merită să lupți.

@@ -129,11 +129,6 @@ Dar există un efect real în spate. Cercetările trecute în revistă de David 
 
 Într-o relație, asta înseamnă că fundalul contează mai mult decât prima frază. O serie de studii din 2023 condusă de Eri Sasaki, cu 842 de cupluri, a arătat că oamenii care se simțeau mai puțin iubiți în timpul unei discuții tindeau să se poarte mai distructiv, de exemplu mai critic sau mai ostil, cu excepția cazului în care partenerul lor se simțea iubit în acel moment. Dacă el aude des că îl apreciezi, o nemulțumire izolată are mult mai puține șanse să sune ca o judecată asupra întregii relații.
 
-> **Exemplu: discuția despre vase**
-> Jess încercase de trei ori să vorbească cu Mateo despre vase, și de fiecare dată s-a terminat cu el enumerând tot ce face prin apartament. A patra oară a așteptat o duminică liniștită și i-a spus: „Nu încerc să țin socoteala și știu că faci o grămadă. E doar un singur lucru: când vasele rămân peste noapte, ajung să simt că sunt singura care observă. Ne gândim la un sistem?" Mateo a început să spună „Le-am spălat joi", s-a oprit și a zis: „Bine. Ce fel de sistem?" Au convenit că el spală mereu vasele în serile în care ea gătește.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Ce le scapă celor mai multe sfaturi
 
 Cele mai multe articole pe tema asta îți spun cum să formulezi lucrurile ca să nu se pună el în defensivă. Ajută, dar le scapă două lucruri.

@@ -58,13 +58,6 @@ Iedereen kan een keer iets oneerlijks zeggen in een verhit moment. Gaslighting i
 
 De studie van Klein vond een veelvoorkomend verloop. De meeste relaties begonnen met intense genegenheid, grote gebaren en grote plannen, heel erg zoals [love bombing](/blog/love-bombing/). Daarna kwam de schuld voor dingen die niet de schuld van de deelnemer waren, en gedrag dat onvoorspelbaar schommelde tussen woede en genegenheid, of tussen schreeuwen en koude stilte.
 
-> **Voorbeeld: de verjaardag**
-> Kates partner beloofde naar de verjaardag van haar zus te komen. Op de dag zelf zegt hij dat hij nooit ja heeft gezegd. Ze laat zijn bericht zien: "natuurlijk, ik ben er". Hij lacht en zegt dat ze "de laatste tijd erg gestrest is" en dingen "steeds raar onthoudt". Uiteindelijk biedt zij haar excuses aan.
->
-> Eén keer is dat een frustrerende avond. Om de paar weken, en altijd eindigend met haar excuses, is het een patroon.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## Vraag 4: Hoe voel je je na een gesprek?
 
 Let op hoe gesprekken je achterlaten. Na gewone onenigheid kun je je geïrriteerd, verdrietig of onaf voelen. Na gaslighting beschrijven mensen iets anders: verwarring, een mist, het gevoel dat ze hun eigen geheugen niet kunnen vertrouwen, en de gewoonte om gesprekken van tevoren te oefenen zodat ze het niet "fout doen".

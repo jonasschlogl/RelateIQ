@@ -89,10 +89,7 @@ Seven minutes. Done.
 
 After a fight, couples often avoid each other a little, even when it's resolved. Do something deliberately warm together: a walk, a meal, a film on the sofa. Small moments of turning toward each other, responding to a comment, a touch, a question, rebuild closeness faster than any big conversation. Our guide on [how to say "I love you" without words](/blog/how-to-say-i-love-you-without-words/) has ideas.
 
-> **Example: the Sunday drive**
-> Elena and Matteo had the same fight every few weeks: about his phone at dinner. After one bad evening, they tried the 21-minute exercise separately. Elena wrote that a neutral observer would see "two tired people who both feel unheard". Matteo wrote that the observer would notice he grabbed his phone when he felt criticized. When they compared notes on a Sunday drive, the fight felt different. "We're still the same people," Elena said. "We just stopped seeing each other as the enemy."
->
-> *Names and details in this example are invented to show the idea.*
+If you try the 21-minute exercise separately, compare notes afterwards somewhere neutral, like a walk or a drive. It's common to find you both describe the fight from the outside in a similar way, as two tired people who both feel unheard. That shared view is what turns the other person back from an enemy into a partner.
 
 :::tool coach
 Not sure what to say? Talk it through first

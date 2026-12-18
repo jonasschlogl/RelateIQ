@@ -100,11 +100,6 @@ Det här är din partners uppgift. Efteråt, i enrum: "När din mamma sa så om 
 **Din partner står inte upp för dig:**
 Bråka inte om det inför familjen. Använd er signal, ta en paus tillsammans och prata i enrum. Bryants forskning är ett bra skäl att ta det här på allvar: hur ett par hanterar spänningar med svärfamiljen tenderar att smitta av sig på hur de känner för varandra.
 
-> **Exempel: bordsplaceringen**
-> Varje jul placerades Sofia i andra änden av bordet, långt från Nikhil, bredvid hans farbror som gärna förhörde henne om hennes "riktiga planer". I år, under planeringssamtalet två veckor före, tog hon upp det. Nikhil bad i tysthet sin mamma att placera dem bredvid varandra. "Det låter som en småsak", sa Sofia. "Men det var den första julen jag kände att vi var ett lag i det huset i stället för att jag var gästen."
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## Resan hem: den snälla genomgången
 
 Bilresan hem är där många par har högtidernas värsta bråk, eftersom båda är trötta och fulla av känslor. Kom överens i förväg: ingen djup genomgång under resan. Sätt på musik, köp mat, prata i morgon.

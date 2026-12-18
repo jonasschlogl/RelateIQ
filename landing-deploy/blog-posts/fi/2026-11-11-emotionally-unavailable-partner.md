@@ -96,11 +96,6 @@ Yritätkö selvittää, mikä sopii? Puhu se läpi
 
 Moni on sekoitus. Taulukko on lähtökohta keskustelulle, ei diagnoosi.
 
-> **Esimerkki: väärä kysymys**
-> Vuoden ajan Priyanka kysyi Marcolta, miltä hänen isänsä sairaus tuntui, ja Marco vastasi aina "ihan hyvältä". Priyanka koki sen ulossulkemisena. Kun terapeutti ehdotti, että Marcon voi yksinkertaisesti olla vaikea nimetä tunteita, Priyanka kokeili toista kysymystä: "Mikä on vaikeinta, kun käyt hänen luonaan?" Marco vastasi heti: "Nähdä, ettei hän tunnista koiraa." Se oli avoimin hetki kuukausiin. Marco ei ollut piiloutunut. Häneltä olivat puuttuneet sanat.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 Rehellinen näkemykseni: syy 5 on se, jota ihmiset haluavat vähiten harkita, ja se, joka kannattaa sulkea pois ensimmäisenä. Se sattuu, mutta säästää paljon aikaa, joka muuten menisi väärän ongelman korjaamiseen.
 
 ## Pidä huolta itsestäsi

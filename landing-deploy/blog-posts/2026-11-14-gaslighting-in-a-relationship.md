@@ -59,12 +59,7 @@ Anyone can say something unfair once, in a heated moment. Gaslighting is a patte
 
 The Klein study found a common arc. Most relationships started with intense affection, big gestures and grand plans, very like [love bombing](/blog/love-bombing/). Then came blame for things that weren't the participant's fault, and behavior that swung unpredictably between anger and affection, or between yelling and cold silence.
 
-> **Example: the birthday**
-> Kate's partner promised to come to her sister's birthday. On the day, he says he never agreed. She shows him his message: "of course, I'll be there". He laughs and says she's "been really stressed lately" and keeps "remembering things weirdly". She ends up apologizing.
->
-> Once, that's a frustrating evening. Every few weeks, always ending with her apology, it's a pattern.
->
-> *Names and details in this example are invented to show the idea.*
+Here's what the pattern often looks like: your partner agreed to something in writing, then says they never did. When you show the message, they laugh it off and say you've been stressed and remember things wrong, and you end up apologizing. Once, that's a frustrating evening. Every few weeks, always ending with your apology, it's a pattern.
 
 ## Question 4: How do you feel after you talk?
 

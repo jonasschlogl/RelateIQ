@@ -84,11 +84,6 @@ No necesitas rehacer tu relación entera. El cambio aquí empieza muy pequeño, 
 
 **Pon en tu calendario una cosa que sea solo tuya.** Una clase, salir a correr, un amigo. Mantenla aunque esa tarde tu pareja parezca un poco baja de ánimo.
 
-> **Ejemplo: los planes de viaje**
-> Priya siempre organizaba las vacaciones según lo que quería Sam, y luego pasaba todo el viaje con un resentimiento callado. Este año probó la prueba 3 y contó cuántas veces se había tragado una preferencia. Once veces en un solo fin de semana de planes. Así que dijo, con la voz algo temblorosa: «Me he dado cuenta de que siempre acepto lo que eliges y luego me enfurruño, y eso no es justo para ninguno de los dos. Esta vez me encantaría un viaje a una ciudad». Sam se rió y dijo que suponía que a ella le encantaban las playas. Las vacaciones no eran lo importante. Lo importante era que ella estaba en ellas.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 Mi opinión: empieza más pequeño de lo que crees. Decir "esta te la dejo a ti" una vez esta semana hace más que una gran promesa de cambiarlo todo.
 
 ## Palabras para cuando cuesta

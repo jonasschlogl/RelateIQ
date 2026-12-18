@@ -85,11 +85,6 @@ Meer ideeën in onze [tips voor een relatie op afstand](/blog/long-distance-rela
 
 25. Een klein, zacht gebaar, zoals thee zetten voor je partner of een lichte aanraking op de arm, kan zeggen "het is nog steeds goed tussen ons" voordat een van jullie klaar is om te praten. Het vervangt geen echte verzoening, maar het opent de deur. Als je klaar bent voor woorden, kan onze gids over [sorry zeggen tegen je partner](/blog/how-to-apologize-to-your-partner/) helpen.
 
-> **Voorbeeld: het goede gebaar op het verkeerde moment**
-> Kofi vond het heerlijk om verrassingen voor Eva te plannen. Maar toen hij een weekendje weg boekte midden in haar tentamenmaand, was ze meer gestrest dan blij. Toen ze erover praatten, zei ze dat het liefste wat hij die maand had gedaan, was dat hij stilletjes haar was had gedaan op de avond voor haar zwaarste tentamen. Dezelfde bedoeling, een ander moment. Nu stelt hij zichzelf eerst één vraag: wat voor dag heeft ze?
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## Zo ontdek je wat werkt voor je partner
 
 Mensen verschillen. Sommigen voelen zich het meest geliefd door aanraking, anderen door hulp, weer anderen door woorden. Het populaire idee van de "liefdestalen" heeft hier deels gelijk in, al suggereert onderzoek dat de meeste mensen een mix nodig hebben in plaats van één soort (onze gids over [liefdestalen](/blog/love-languages/) zet de claims naast het bewijs).

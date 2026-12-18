@@ -96,11 +96,6 @@ Un mod de a o spune: „Nu trebuie să explici perfect. Chiar și un «azi a fos
 
 Mulți oameni sunt un amestec. Tabelul e un punct de plecare pentru o discuție, nu un diagnostic.
 
-> **Exemplu: întrebarea greșită**
-> Timp de un an, Priyanka l-a tot întrebat pe Marco ce simte în legătură cu boala tatălui său, iar el spunea mereu „bine”. Ea a luat asta ca pe o închidere a ușii. Când o terapeută a sugerat că poate pur și simplu îi e greu să numească emoțiile, a încercat altă întrebare: „Care e partea cea mai grea când mergi la el?” El a răspuns imediat: „Să văd că nu mai recunoaște câinele.” A fost cel mai deschis moment al lui de luni de zile. Nu se ascunsese. Îi lipseau cuvintele.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 Părerea mea sinceră: motivul 5 e cel la care oamenii vor cel mai puțin să se gândească și cel pe care merită să-l excluzi primul. Doare, dar economisește mult timp pierdut cu repararea problemei greșite.
 
 ## Ai grijă și de tine

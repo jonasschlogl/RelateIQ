@@ -66,12 +66,9 @@ Low anxiety, low avoidance. Secure people are generally comfortable with both cl
 
 Being secure doesn't mean never feeling jealous, hurt or insecure. It means those feelings pass without taking over the evening, and that you trust the relationship enough to raise them.
 
-> **Example: a secure partner on a quiet evening**
-> Sam texts his girlfriend at 6 pm and gets no reply until 10. He notices a small "huh", checks in once ("Hope your day's okay!") and goes on with his evening. When she replies, explaining the work deadline, he says it's fine and they plan to call the next day.
->
-> What makes this secure isn't that Sam felt nothing. It's that the feeling didn't turn into a story about the relationship.
->
-> *Names and details in this example are invented to show the idea.*
+Secure doesn't mean feeling nothing. A secure partner who gets no reply for a few hours may still notice a small "huh". The difference is that the feeling doesn't turn into a story about the relationship: one friendly check-in, then they get on with their evening.
+
+Try saying: "Hope your day's okay! Talk later."
 
 ### Anxious attachment (preoccupied)
 
@@ -79,12 +76,9 @@ High anxiety, low avoidance. People with an anxious attachment style want a lot 
 
 The strength here is real: anxious partners are often warm, attentive and emotionally tuned in. The challenge is that worry can feel exactly like fact, and the behavior that comes from that worry (more texts, more questions, more checking) can push away the very person they want to feel close to.
 
-> **Example: the three-message evening**
-> Lena's boyfriend replies "ok" to a long message about her day. Within an hour she has sent "Is everything alright?", then "You seem off", then "Never mind, forget it." He was at the gym and didn't see any of them. When he finally calls, she's already hurt and he feels accused of something he didn't do.
->
-> Try: "Hey, I noticed I got a bit anxious when it went quiet. All good with you?"
->
-> *Names and details in this example are invented to show the idea.*
+For an anxious partner, a short reply can set off a chain: "Is everything alright?", then "You seem off", then "Never mind." By the time the other person sees the messages, one of you feels hurt and the other feels accused. One honest message works better than three worried ones.
+
+Try saying: "Hey, I noticed I got a bit anxious when it went quiet. All good with you?"
 
 ### Avoidant attachment (dismissing)
 
@@ -92,12 +86,9 @@ Low anxiety, high avoidance. Avoidant people value independence and tend to feel
 
 It's usually less about not caring and more about feeling safer with room to breathe. Many avoidant people care a lot. They just learned that needing someone was risky, so they got very good at not needing anyone. The challenge is that distance feels like rejection to a partner, and silence is easily read as "I don't care." If you're dating someone like this, our guide to [loving an avoidant partner](/blog/avoidant-attachment-partner/) covers the signs and what helps.
 
-> **Example: the disappearing weekend**
-> After a big, emotional conversation about moving in together, Daniel goes quiet for two days. He isn't angry. He feels overloaded and doesn't know what to say yet, so he says nothing. His partner reads the silence as doubt about the whole relationship.
->
-> Try: "That conversation was a lot for me. I want to keep talking about it, I just need until Sunday to think."
->
-> *Names and details in this example are invented to show the idea.*
+After a big conversation, an avoidant partner may go quiet for a day or two. Often it isn't anger or doubt, it's overload. The silence is what does the damage, because the other partner fills it with the worst explanation. Naming the pause and giving it an end changes that.
+
+Try saying: "That conversation was a lot for me. I want to keep talking about it, I just need until Sunday to think."
 
 ### Fearful-avoidant attachment (also called fearful)
 
@@ -119,12 +110,11 @@ This isn't a small thing. In a 2014 meta-analysis, communication researcher Paul
 
 An anxious partner paired with an avoidant partner can fall into this loop very easily, because each person's way of calming down sets off the other person's alarm. Our guide to the [avoidant attachment partner](/blog/avoidant-attachment-partner/) shows how to create closeness without chasing.
 
-> **Example: Mia and Tom's Sunday argument**
-> Mia brings up that Tom has been on his phone all weekend. Tom says "Can we not do this now?" and goes to the kitchen. Mia follows him: "See, this is exactly what I mean." Tom goes quiet. Mia raises her voice. Tom grabs his keys and goes for a drive. Both of them end the day feeling alone, and both believe the other one started it.
->
-> What would change the loop: Mia names her need instead of the problem ("I miss you this weekend"), and Tom names his break instead of disappearing ("I'm getting overwhelmed. Give me 20 minutes and I'll come back").
->
-> *Names and details in this example are invented to show the idea.*
+This is how the anxious-avoidant loop usually runs: one partner raises a problem, the other asks to stop, the first follows, the second withdraws further, and both end the day feeling alone and blaming the other. What breaks it is each person naming their need instead of the problem.
+
+Instead of "See, this is exactly what I mean", try "I miss you this weekend."
+
+Instead of leaving without a word, try "I'm getting overwhelmed. Give me 20 minutes and I'll come back."
 
 > **Taking the blame out of the room**
 > Naming the loop as something you both do takes the blame out of the room. The pursuer can usually soften once they know the withdrawer is coming back, because what scared them was the disappearance, not the break. And the withdrawer can usually come back once they're not being chased, because what overwhelmed them was the pressure, not the topic. A short, specific promise ("20 minutes, then I'm back") answers both alarms at once.

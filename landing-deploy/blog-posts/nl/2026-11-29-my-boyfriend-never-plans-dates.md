@@ -112,11 +112,6 @@ Een paar simpele systemen werken beter dan steeds herinneren:
 - **Maak een gedeelde lijst.** Elke keer dat een van jullie denkt "dat moeten we eens proberen", komt het erop. Plannen wordt kiezen.
 - **Houd het klein.** Een geplande wandeling naar een nieuw koffietentje telt. Leg de lat lager en het gebeurt vaker.
 
-> **Voorbeeld: de datepot**
-> Sam had twee jaar lang elke date gepland en begon er een wrok aan over te houden. In plaats van weer een "jij plant nooit iets" stelde ze voor dat ze allebei tien date-ideeën op briefjes zouden schrijven. Om de vrijdag trok Theo een briefje en regelde hij alles: reserveren, tijden, de route. Zijn eerste briefje was midgetgolf. "Het was niet wat ik zelf had gekozen", zei Sam, "maar ik hoefde nergens over na te denken, en daar ging het juist om."
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te illustreren.*
-
 ## Wanneer je directer moet zijn
 
 Als je het duidelijk hebt gevraagd, hij ja heeft gezegd en er na een paar weken niets is veranderd, is het terecht om het patroon te benoemen: "We hebben het hierover gehad, en ik ben nog steeds de enige die plant. Daardoor voelt het alsof ik meer om onze tijd geef dan jij. Klopt dat?" Het is een echte vraag, geen val, en zijn antwoord zegt veel. Als het gesprek steeds terugkomt, legt ons artikel over [waarom stellen steeds dezelfde ruzie hebben](/blog/relationship-problems-that-keep-coming-back/) uit wat er meestal onder zit.

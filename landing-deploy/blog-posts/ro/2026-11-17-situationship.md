@@ -98,11 +98,6 @@ Ai putea spune: "Mi-am dat seama că vreau ceva mai angajat decât asta și nu c
 
 Nu ai nevoie de acordul lui și nici de o explicație lungă. Apoi oferă-ți o distanță reală: pune pe mut, arhivează, nu răspunde la "hei, ce mai faci?" după două săptămâni. Mesajul acela e adesea [breadcrumbing](/blog/breadcrumbing/), iar dacă răspunzi, ciclul o ia de la capăt. Ghidul nostru despre [cum să treci peste o despărțire](/blog/how-to-get-over-a-breakup/) se aplică și situationship-urilor. Durerea e reală chiar și fără etichetă.
 
-> **Exemplu: weekendurile de șase luni**
-> Timp de șase luni, Jules și Ari și-au petrecut împreună majoritatea weekendurilor, dar Ari schimba subiectul de fiecare dată când venea vorba de "noi". În cele din urmă, Jules a întrebat calm, la o cafea. Ari a spus că "nu vrea să strice totul cu etichete". Jules a mers acasă și a trecut prin cele trei întrebări. Ce voia: o relație. Cum se simțea: anxioasă în majoritatea săptămânilor. Comportamentul lui: niciun plan dincolo de sâmbătă, nu-i cunoscuse niciodată prietenii. Tabelul spunea să plece. I-au mai trebuit două săptămâni ca s-o facă de fapt și o lună ca să nu-i mai verifice story-urile. Trei luni mai târziu, Jules a spus că partea cea mai grea fusese decizia, nu plecarea.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 Părerea mea: să pleci dintr-o relație nedefinită e tot o despărțire și are voie să doară la fel. Nu lăsa pe nimeni să-ți spună că "nici măcar n-a fost o relație adevărată".
 
 ## Dacă tu ești cel care nu vrea mai mult

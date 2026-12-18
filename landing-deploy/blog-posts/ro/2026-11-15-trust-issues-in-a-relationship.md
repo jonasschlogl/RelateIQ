@@ -112,11 +112,6 @@ Ceva de genul: "Îmi dau seama că te-ai simțit nesigură. Vreau să te simți 
 
 Când a existat o trădare reală, cercul de mai sus nu e problema principală. Încrederea trebuie refăcută prin transparență, constanță și timp. Ghidurile noastre despre [încrederea după infidelitate](/blog/how-to-rebuild-trust-after-cheating/) și [după o ceartă](/blog/how-to-rebuild-trust-after-a-fight/) trec prin acest proces, iar [cum să-ți ceri scuze de la partener](/blog/how-to-apologize-to-your-partner/) tratează primul pas.
 
-> **Exemplu: trei lucruri pe săptămână**
-> Lena îl tot întreba pe Mateo dacă e "sigur" de ei, iar răspunsurile lui nu mai funcționau după câteva ore. A încercat altceva: în fiecare duminică nota trei momente din săptămână în care el îi pusese pe primul loc. Renunțase la o seară de fotbal când ea era bolnavă. O dusese pe mama ei la aeroport. O lăsase să aleagă vacanța. După o lună, a observat că întreba mai rar. La Mateo nu se schimbase nimic. Se schimbase ce privea ea.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 Când te lovește un val de îndoială noaptea târziu, să scrii întâi ce simți, într-un jurnal sau în Coach Chat, te poate ajuta să pui cercul pe pauză. Dacă tiparele sunt vechi sau legate de răni din trecut, un terapeut te poate ajuta mult.
 
 Părerea mea: să te uiți în telefonul lui pare că va potoli îndoiala, dar aproape niciodată nu se întâmplă asta. Mai degrabă îi arată creierului tău că îndoiala trebuia verificată.

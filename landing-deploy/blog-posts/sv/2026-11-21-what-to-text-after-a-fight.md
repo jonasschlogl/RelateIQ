@@ -105,11 +105,6 @@ En fullständig guide till ursäkter som når fram hittar du i [be om ursäkt ti
 - **Midnattsuppsatsen.** Långa meddelanden som skickas sent, medan du fortfarande är upprörd, är de som oftast startar bråket igen. Skriv det i anteckningsappen om du behöver, och sov på saken.
 - **Skärmdumpar till vänner.** Att ventilera med en vän är mänskligt, men att skicka vidare din partners privata ord skadar förtroendet på ett sätt som är svårt att reparera.
 
-> **Exempel: sms:et som fungerade**
-> Andre och Kofi bråkade på söndagskvällen om att Kofis syster skulle bo hos dem i två veckor. Andre gick och lade sig arg och vaknade med ett långt meddelande halvskrivet: varför han kände sig ignorerad, vad Kofi alltid gör, vad som borde ändras. Han raderade det. I stället skickade han: "Förlåt att jag stormade iväg i går. Jag vill fortfarande prata om besöket, men lugnt. Middag i kväll?" Kofi svarade med ett hjärta och "Ja. Förlåt du med." Vid middagen kom de överens om tio dagar i stället för fjorton. Frågan löstes öga mot öga. Sms:et fick dem bara till bordet.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## Från sms till samtal
 
 Målet med varje sms på den här listan är att få er till ett riktigt samtal, lugnare än bråket. När ni är där, börja mjukt, prata om en sak i taget och lyssna tills din partner känner sig förstådd innan du lägger fram din sida. Vår guide om [kommunikationsvanor](/blog/relationship-advice-communication-habits/) visar hur, och [så bygger ni upp tilliten efter ett gräl](/blog/how-to-rebuild-trust-after-a-fight/) tar dig genom dagen efter och veckan som följer.

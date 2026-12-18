@@ -75,13 +75,6 @@ Asta evită și ceea ce Gottman numește critică: atacarea caracterului partene
 
 În spatele celor mai multe plângeri stă o nevoie: să te simți respectat, susținut, aproape sau liber. "Sunt furioasă că vasele încă sunt acolo" înseamnă adesea "Am nevoie să știu că nu duc asta singură." Odată ce spui nevoia cu voce tare, partenerul are ceva la care poate răspunde cu adevărat.
 
-> **Exemplu: cearta despre vase care nu era despre vase**
-> La câteva zile, Eva și Luke se ceartă din cauza bucătăriei. Eva spune că el nu strânge niciodată. Luke enumeră dățile în care a strâns. Nu duce nicăieri.
->
-> Într-o seară Eva încearcă altceva: "Cred că vasele sunt doar partea pe care o văd. De fapt am nevoie să simt că ducem casa asta împreună, pentru că în ultima vreme mă simt ca un manager." Luke nu se mai apără și întreabă ce ar ajuta. Își împart serile, iar vasele nu mai sunt un subiect.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## 4. Fă o singură cerere clară
 
 Plângerile sunt ușor de ignorat, iar cererile sunt ușor de onorat. Schimbă "Trebuie să fii mai prezent" cu "Putem avea treizeci de minute fără ecrane diseară?"
@@ -122,11 +115,6 @@ Retragerea tinde și să-l împingă pe celălalt în rolul opus. Într-un studi
 Chiar și cuplurile care comunică bine spun uneori ce nu trebuie. Ce le deosebește e încercarea de reparare: o glumă la momentul potrivit, o atingere blândă, "Putem s-o luăm de la capăt?" sau un simplu "Scuze, n-a ieșit cum voiam." Gottman a descoperit că atunci când încercările de reparare eșuează iar și iar, e un indicator precis al unui viitor nefericit. Așa că reparațiile merită luate în serios, atât să le faci, cât și să le accepți.
 
 Reparațiile funcționează cel mai bine când vin repede și când celălalt le acceptă, chiar dacă sunt puțin stângace.
-
-> **Exemplu: o reparare în mijlocul unei certuri**
-> La jumătatea unei discuții tensionate despre planurile de vacanță, Sofia izbucnește: "Mereu faci ce vrea mama ta." Vede cum lui Martin i se schimbă fața. În loc să continue, se oprește: "Stai. A fost nedrept și nu asta vreau să spun. Pot să încerc din nou?" Martin trage aer în piept și dă din cap. A doua variantă ("Aș vrea să decidem împreună înainte să-i spunem familiei tale") duce la un plan concret.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
 
 ## Cei patru călăreți și antidoturile lor
 

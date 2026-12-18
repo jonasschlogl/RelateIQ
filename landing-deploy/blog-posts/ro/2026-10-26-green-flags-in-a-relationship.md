@@ -78,11 +78,6 @@ Sprijinul se și hrănește singur când e observat. Într-un studiu din 2024 cu
 
 **Cum îl recunoști:** după o discuție despre ceva greu, te simți mai ușor sau mai anxios? Dacă te simți constant mai rău, confuz sau încordat, merită să fii atent.
 
-> **Exemplu: marțea plictisitoare**
-> După o relație plină de dramă, Leila a început să iasă cu Ravi și tot aștepta "capcana". El răspundea când spunea că va răspunde. O întreba de examen și ținea minte rezultatul. Când era supărat, spunea, și lămureau lucrurile la cină. "În primele două luni am crezut că lipsește ceva", a spus ea. "Apoi mi-am dat seama că ce lipsea era anxietatea."
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 :::tool coach
 Nu știi sigur ce vezi în relația ta? Vorbește despre asta
 :::

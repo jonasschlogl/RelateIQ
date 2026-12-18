@@ -116,10 +116,9 @@ But "positive" looks different for different people. Some people want to talk it
 
 Then remember the answer. That one conversation will make you a better support than any list.
 
-> **Example: the wrong kind of help**
-> When Tomás was stressed about a work launch, Elena kept sending him articles about productivity and asking how she could help. He grew short with her and she felt rejected. On a quieter weekend they talked about it, and he said: "When I'm stressed, I don't want to talk about it. I want normal. Make me laugh, put a movie on, don't ask how work is." The next crunch, she did exactly that. He told her afterwards it was the first busy period he hadn't ended up feeling guilty about.
->
-> *Names and details in this example are invented to show the idea.*
+Many people want different help when they're stressed. Some want to talk it through. Others want normal life: a laugh, a film, no questions about work. Sending articles or asking "how can I help?" again and again can feel like pressure. Ask once, on a calm day, what helps.
+
+Try saying: "When you're really stressed, what helps more: talking about it, or me keeping things normal and light?"
 
 ## Look after yourself too
 

@@ -85,11 +85,6 @@ Más ideas en nuestros [consejos para una relación a distancia](/blog/long-dist
 
 25. Un gesto pequeño y suave, como prepararle un té o una caricia en el brazo, puede decir «seguimos bien» antes de que ninguno de los dos esté listo para hablar. No sustituye a una reconciliación de verdad, pero abre la puerta. Cuando estés listo para las palabras, nuestra guía sobre [cómo pedir perdón a tu pareja](/blog/how-to-apologize-to-your-partner/) puede ayudarte.
 
-> **Ejemplo: el gesto adecuado en el momento equivocado**
-> A Kofi le encantaba preparar sorpresas para Eva. Pero cuando reservó un fin de semana fuera en pleno mes de exámenes, ella se agobió más de lo que se alegró. Cuando lo hablaron, ella le dijo que lo más cariñoso que había hecho ese mes fue ponerle la lavadora sin decir nada la noche antes de su examen más importante. La misma intención, otro momento. Ahora él se hace primero una pregunta: ¿qué tipo de día está teniendo ella?
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Cómo descubrir qué funciona con tu pareja
 
 Cada persona es distinta. Unas se sienten más queridas con el contacto físico, otras con ayuda, otras con palabras. La idea popular de los «lenguajes del amor» acierta en parte, aunque la investigación sugiere que la mayoría necesitamos una mezcla y no un solo tipo (nuestra guía sobre los [lenguajes del amor](/blog/love-languages/) contrasta lo que se dice con la evidencia).

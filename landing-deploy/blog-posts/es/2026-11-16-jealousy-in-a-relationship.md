@@ -109,11 +109,6 @@ Por ejemplo: "Cuando vayas a llegar tarde, un mensaje rápido me ayudaría mucho
 
 **Acordad lo que los dos consideráis aceptable.** Móviles, ex, amistades, coqueteo. Cada pareja es distinta, y una conversación de diez minutos sobre ello quita muchas conjeturas.
 
-> **Ejemplo: la amiga del gimnasio**
-> Maya no paraba de ver mensajes de una mujer que Dev conocía del gimnasio. En lugar de revisarle el móvil, le dijo: "Me estoy sintiendo celosa con tu amiga del gimnasio. No creo que pase nada, solo me siento un poco fuera." Dev se sorprendió, y luego se alegró de que se lo hubiera dicho. A la semana siguiente se las presentó. Los celos no desaparecieron de la noche a la mañana, pero la historia en la cabeza de Maya tenía ahora una persona real que la reemplazara.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Si quien tiene celos es tu pareja
 
 Ten paciencia con el sentimiento y firmeza con el comportamiento. Puedes tranquilizar sin renunciar a tu privacidad ni a tus amistades.

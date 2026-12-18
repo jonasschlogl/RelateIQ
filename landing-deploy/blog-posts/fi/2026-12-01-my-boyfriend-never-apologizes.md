@@ -67,11 +67,6 @@ Viimeinen askel on tärkeämpi kuin miltä näyttää. Jos jokaista yritystä ar
 
 Minun näkemykseni: lopettaisin "anteeksi"-sanan odottamisen ja alkaisin kuunnella, ottaako hän vastuun. "Minä mokasin" tai "Olet oikeassa, ei olisi pitänyt sanoa noin" on anteeksipyyntö, vaikka se ei kuulostaisi siltä, jonka kuulet päässäsi. Se, mitä oikeasti pyydät, on tieto siitä, että hän näkee sinut.
 
-> **Esimerkki: unohtunut illallinen**
-> Noran poikaystävä Alex jäi pois Noran syntymäpäiväillalliselta tämän perheen kanssa, koska hän "unohti ajan" kuntosalilla. Seuraavana päivänä hän toi Noran lempileivoksia ja käyttäytyi kuin mitään ei olisi tapahtunut. Nora tunsi vanhan katkeruuden nousevan. Sen sijaan että olisi sanonut "Sinä et ikinä pyydä mitään anteeksi", hän sanoi: "Leivokset ovat ihania, ja huomaan, että sinua harmittaa. Mutta tarvitsen, että sanot sen ääneen. Perheeni odotti neljäkymmentä minuuttia, ja minusta tuntui, ettei minulla ole väliä." Alex hiljeni ja sanoi sitten: "Olet oikeassa. Mokasin, ja anteeksi, että jouduit istumaan siellä noin." Se oli ensimmäinen kerta kuukausiin, kun hän sanoi sen sanan.
->
-> *Esimerkin nimet ja yksityiskohdat ovat keksittyjä havainnollistamaan ajatusta.*
-
 ## Jos sinä olet se, joka aina pyytää anteeksi
 
 Moni tässä tilanteessa alkaa pyytää anteeksi asioita, jotka eivät ole hänen syytään, vain saadakseen jännitteen loppumaan. Se toimii lyhyellä aikavälillä ja kasvattaa katkeruutta pitkällä. Se myös opettaa teille molemmille, että sinun mielipahasi ratkeaa sinun anteeksipyynnölläsi, ei hänen.

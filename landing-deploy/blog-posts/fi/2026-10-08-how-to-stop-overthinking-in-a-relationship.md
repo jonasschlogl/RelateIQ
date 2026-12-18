@@ -60,13 +60,6 @@ Useimmat kierteet etenevät samojen neljän vaiheen kautta. Kun näet ne järjes
 
 Neljännen vaiheen käytös tuo hetken helpotuksen, mikä opettaa aivot tekemään saman ensi kerralla. Siksi kierre vahvistuu, mitä enemmän sitä ruokit. Kun tarina koskee jotakuta muuta, joka on kiinnittänyt kumppanisi huomion, sama kierre näkyy usein [mustasukkaisuutena parisuhteessa](/blog/jealousy-in-a-relationship/).
 
-> **Esimerkki: "ok"-viesti**
-> Paige lähettää poikaystävälleen pitkän viestin rankasta työpäivästä. Poikaystävä vastaa "ok". Kymmenessä minuutissa Paige on lukenut viestin kahdesti uudelleen, tarkistanut, milloin poikaystävä oli viimeksi paikalla, ja kirjoittanut kolme vastausluonnosta. Kun poikaystävä soittaa tuntia myöhemmin (hän ajoi autoa), Paige on vakuuttunut, ettei tämä välitä, ja puhelu alkaa sanoilla "Miksi edes vaivaudut vastaamaan?"
->
-> Mikään tosiasioissa ei ollut muuttunut. Vain tarina oli kasvanut.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## 7 askelta ylianalysoinnin lopettamiseen
 
 ### 1. Nimeä kierre
@@ -139,17 +132,6 @@ Juuri nyt kierteessä? Puhu se läpi ennen kuin kirjoitat
 :::
 
 ## Kokonainen esimerkki: kierteestä keskusteluun
-
-> **Esimerkki: Jacobin perjantai-ilta**
-> Jacobin tyttöystävä on työjuhlissa. Hän sanoi laittavansa viestin, kun lähtee. Puoli kahdeltatoista ei ole tullut mitään. Jacob tuntee tutun jännityksen ja huomaa päivittävänsä tyttöystävänsä Instagramia.
->
-> Nimeä: "Olen ajautumassa kierteeseen." Keho: viisi minuuttia syklistä huokailua parvekkeella. Tosiasiat ja tarina: tosiasia on, ettei viestiä ole vielä tullut. Tarina on "hänellä on hauskempaa ilman minua". Mikä muu voisi olla totta? Juhlat ovat äänekkäät, eikä hän ole vielä lähtenyt. Tarve: hän haluaa tietää, että tyttöystävä pääsee turvallisesti kotiin. Teko: yksi viesti, ja sitten puhelin toiseen huoneeseen.
->
-> Kokeile: "Toivottavasti sulla on hauska ilta! Laita viesti, kun lähdet kotiin, niin tiedän että pääsit perille."
->
-> Seuraavana päivänä, rauhallisena aamuna, hän kertoo, että myöhäiset illat ilman tietoa ahdistavat häntä, ja he sopivat yksinkertaisesta "lähden nyt" -viestistä.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
 
 ## Entä jos huolesi on oikeassa?
 

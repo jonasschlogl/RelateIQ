@@ -79,10 +79,7 @@ Support also feeds itself when it is noticed. In a 2024 study of 163 long-term S
 
 **How to spot it:** After a conversation about something hard, do you feel lighter or more anxious? If you consistently feel worse, confused or on edge, that's worth paying attention to.
 
-> **Example: the boring Tuesday**
-> After a relationship full of drama, Leila started dating Ravi and kept waiting for "the catch". He replied when he said he would. He asked about her exam and remembered the result. When she was upset, he said so, and they sorted it out over dinner. "For the first two months I thought something was missing," she said. "Then I realized what was missing was the anxiety."
->
-> *Names and details in this example are invented to show the idea.*
+If you're used to drama, a healthy relationship can feel strangely flat at first. Replies come when promised, plans happen, conflicts get sorted out over dinner. What feels like something missing is often just the absence of anxiety.
 
 :::tool coach
 Not sure what you're seeing in your relationship? Talk it through

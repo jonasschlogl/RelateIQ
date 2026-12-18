@@ -84,11 +84,6 @@ Det här är delen av clear coding som folk hoppar över, och den del som betyde
 19. *Om hen fortsätter skriva efter att du sagt nej:* "Jag menade det jag sa. Jag kommer inte att svara mer, men jag önskar dig allt gott."
 20. *Om du inte är redo att dejta alls:* "Jag har insett att jag inte är på rätt plats för att dejta just nu. Det handlar inte om dig, och jag är ledsen för tajmingen."
 
-> **Exempel: meddelandet som sparade tre månader**
-> Efter fyra dejter skickade Kemal meddelande 14. Ana, som han dejtade, svarade nästa morgon: hon hade precis kommit ur ett långt förhållande och var inte redo för något seriöst. Kemal var besviken en dag. "Men jag hade gått och undrat hela vintern", sa han. "I stället visste jag på tolv timmar." Sex veckor senare träffade han någon som hade skrivit "letar efter något långsiktigt" i sin bio. De är fortfarande tillsammans.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 Det här är det steg jag helst vill att folk tar på allvar. Ett "jag tror inte att vi matchar" på två rader kostar dig en minut och sparar den andra personen dagar av undran.
 
 Min åsikt: ett vänligt nej är något av det generösaste du kan ge någon du har dejtat. Det kostar dig en minut och sparar hen dagar av undran.

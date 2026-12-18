@@ -78,11 +78,6 @@ Tuki myös ruokkii itseään, kun se huomataan. Vuonna 2024 tehdyssä tutkimukse
 
 **Miten sen huomaa:** Kun olette puhuneet jostain vaikeasta, onko olosi kevyempi vai ahdistuneempi? Jos olosi on jatkuvasti huonompi, hämmentynyt tai jännittynyt, siihen kannattaa kiinnittää huomiota.
 
-> **Esimerkki: tylsä tiistai**
-> Draamaa täynnä olleen suhteen jälkeen Leila alkoi tapailla Ravia ja odotti koko ajan "koukkua". Ravi vastasi, kun sanoi vastaavansa. Hän kysyi Leilan tentistä ja muisti tuloksen. Kun hän oli pahoillaan jostain, hän sanoi sen, ja he selvittivät asian illallisella. "Kaksi ensimmäistä kuukautta luulin, että jotain puuttuu", Leila sanoi. "Sitten tajusin, että puuttui ahdistus."
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 :::tool coach
 Etkö ole varma, mitä suhteessasi näet? Puhu se läpi
 :::

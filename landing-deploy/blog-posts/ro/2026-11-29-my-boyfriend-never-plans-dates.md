@@ -112,11 +112,6 @@ Câteva sisteme simple funcționează mai bine decât amintirile repetate:
 - **Faceți o listă comună.** De fiecare dată când unul dintre voi se gândește „ar trebui să încercăm asta", o adăugați. Planificarea devine alegere.
 - **Păstrați-o mică.** O plimbare plănuită până la o cafenea nouă se pune. Coboară ștacheta și se va întâmpla mai des.
 
-> **Exemplu: borcanul cu întâlniri**
-> Sam plănuise fiecare întâlnire timp de doi ani și începea să simtă resentimente. În loc de încă un „nu plănuiești niciodată nimic", i-a propus lui Theo să scrie fiecare câte zece idei de întâlniri pe bilețele. O dată la două vineri, Theo trăgea un bilețel și se ocupa de tot: rezervare, ore, drum. Primul a fost minigolf. „Nu era ce aș fi ales eu", a spus Sam, „dar n-a trebuit să mă gândesc la nimic, și asta era tot ideea."
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Când să fii mai directă
 
 Dacă i-ai cerut clar, a spus da și nimic nu s-a schimbat în câteva săptămâni, e corect să numești tiparul: „Am vorbit despre asta și tot eu sunt singura care plănuiește. Asta mă face să simt că mie îmi pasă mai mult de timpul nostru decât ție. E adevărat?" E o întrebare reală, nu o capcană, iar răspunsul lui spune multe. Dacă discuția tot revine, articolul nostru despre [de ce cuplurile au mereu aceeași ceartă](/blog/relationship-problems-that-keep-coming-back/) explică ce se află de obicei dedesubt.

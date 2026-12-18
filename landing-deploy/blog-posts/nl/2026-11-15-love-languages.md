@@ -98,11 +98,6 @@ Leg het onderzoek naast elkaar en er ontstaat een eenvoudigere, nuttigere versie
 | Bijhouden wie wat deed | Streven naar een gevarieerd "dieet" van zorg op de lange termijn |
 | Verschillende voorkeuren als probleem zien | Ze zien als reden om op te letten |
 
-> **Voorbeeld: de vaatwasser en het compliment**
-> Noor deed steeds kleine klusjes in huis om Callum te laten zien dat ze om hem gaf. Callum zei steeds hoe mooi ze eruitzag. Allebei voelden ze zich een beetje ondergewaardeerd. Toen ze er eindelijk over praatten, gaf Callum toe dat hij de klusjes niet opmerkte omdat hij dacht dat ze gewoon van netjes hield, en Noor zei dat complimenten haar ongemakkelijk maakten, maar dat een bedankje voor haar moeite veel zou betekenen. Aan hun "types" veranderde niets. Ze begonnen gewoon uit te spreken wat ze opmerkten.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 Voor meer ideeën, zie onze gids over [hoe je "ik hou van je" zegt zonder woorden](/blog/how-to-say-i-love-you-without-words/), en voor vaste signalen dat iemand liefde goed toont, onze lijst met [groene vlaggen in een relatie](/blog/green-flags-in-a-relationship/). Zijn jullie van elkaar gescheiden, dan gaan onze [tips voor een relatie op afstand](/blog/long-distance-relationship-tips/) over liefde op afstand. En is de zorg er wel maar de spanning niet, lees dan [hoe je de vonk levend houdt](/blog/how-to-keep-the-spark-alive/).
 
 Mijn kijk: liefdestalen zijn een goede gespreksopener en een slecht regelboek. Gebruik ze om betere vragen te stellen, niet om te bepalen wat je partner nodig mag hebben.

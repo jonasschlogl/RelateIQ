@@ -35,11 +35,6 @@ bron: onderzoek van John Gottman en collega's (zie bronnen hieronder)
 
 "Het herstellen" is te vaag om mee aan de slag te gaan. Maak voordat je met je partner praat voor jezelf duidelijk wat er anders zou voelen als het beter ging. Meer genegenheid? Een eerlijkere verdeling thuis? Je gehoord voelen? Schrijf het op in een of twee zinnen. Zo voorkom je dat jullie over alles ruziën en kun je om iets concreets vragen.
 
-> **Voorbeeld: van "alles is fout" naar één zin**
-> Clara voelt dat haar relatie met Oliver kil is geworden. Als ze gaat zitten om op te schrijven wat "beter" zou zijn, merkt ze dat het vooral om twee dingen gaat: ze wil dat hij vraagt hoe haar dag was, en ze wil één avond per week zonder schermen. Daar kunnen ze echt over praten, in tegenstelling tot "je houdt niet meer van me zoals vroeger".
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## Stap 2: Stop eerst de escalatie
 
 Er wordt niets opnieuw opgebouwd zolang jullie elkaar nog pijn doen. Gottmans onderzoek bracht vier gewoontes in kaart die betrouwbaar voorspellen dat een relatie stukloopt als ze routine worden. Hij noemde ze de vier ruiters:
@@ -89,11 +84,6 @@ Een praktische manier om te beginnen:
 Probeer in plaats van "Wat is er mis met ons?" een vraag die vooruitkijkt. Beantwoord dezelfde vraag daarna zelf. Zo wordt schuld informatie, en met informatie kun je veel makkelijker aan de slag.
 
 Probeer: "Wat zou je helpen om je nu dichter bij mij te voelen?"
-
-> **Voorbeeld: twee verschillende antwoorden**
-> Als Martin en Eva elkaar deze vraag stellen, zegt Martin dat hij graag meer lichamelijke genegenheid zou willen. Eva zegt dat ze zich dichterbij zou voelen als hij de ochtendroutine met de kinderen overnam, zodat ze om negen uur niet al uitgeput is. Geen van beide antwoorden is wat de ander verwachtte. Allebei zijn ze makkelijk uit te voeren.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
 
 ## Stap 6: Zoek hulp als jullie vastlopen
 

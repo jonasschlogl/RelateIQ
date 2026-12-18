@@ -113,11 +113,6 @@ Lyssna sedan. Svaret kan handla om jobbet, hälsan, något du har gjort eller f�
 
 Och vänd dig mot din partner, med flit, på små sätt: svara på hens kontaktförsök, lägg undan din egen mobil, föreslå något ni båda brukade tycka om. Hustons forskning tyder på att det som håller ihop par är att skydda ömheten, så vänta inte på att hen ska ta första steget. Vår lista med [djupa frågor att ställa till din partner](/blog/deep-questions-to-ask-your-partner/) kan hjälpa er att komma igång med riktiga samtal igen.
 
-> **Exempel: det handlade inte om oss**
-> I flera veckor kände Hana att Tom hade blivit kall: inget initiativ, korta svar, inget intresse för helgplaner. Hon hade övat på ett "vart är vi på väg"-samtal. I stället började hon med: "Du har verkat väldigt nere på sistone. Hur mår du, ärligt talat?" Tom var tyst länge och sa sedan att jobbet hade krossat honom i månader och att han skämts för att erkänna hur dåligt han mådde. Avståndet var verkligt. Orsaken var inte hon. Han gick till en läkare en vecka senare.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 ## Om det verkligen är förhållandet
 
 Ibland är det ärliga svaret att hen har glidit iväg, eller att hen är osäker. Det gör ont, men det är information ni kan arbeta med. Många par hittar tillbaka med ansträngning från båda håll, ibland med hjälp av en parterapeut. Om din partner säger att hen inte vet vad hen känner, ge det lite tid, men inte obegränsat med tid. Våra guider om [känslomässigt otillgängliga partner](/blog/emotionally-unavailable-partner/) och om [huruvida du ska göra slut](/blog/should-i-break-up-with-my-partner/) kan hjälpa dig att bestämma vad du behöver.

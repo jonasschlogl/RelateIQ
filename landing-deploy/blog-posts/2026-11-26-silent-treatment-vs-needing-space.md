@@ -132,12 +132,9 @@ You can't force someone to talk. You can make it easy for them to come back, and
 
 What not to do: send ten messages in an hour, apologize for something you don't believe you did just to end the cold, or match their silence with your own. Our guide on [what to text after a fight](/blog/what-to-text-after-a-fight/) has more wording for the in-between hours.
 
-> **Example: the Sunday night shutdown**
-> Dana and Priya had been arguing about whether to spend Christmas with Priya's family again. Mid-sentence, Priya stood up and left the room. For Dana, this used to mean a two-day freeze, and she'd spent the evening rereading the fight in her head.
->
-> This time Priya came back to the doorway a minute later. "I'm not walking out on you. I'm about to say something mean, and I don't want to. Give me until nine?" At nine, she knocked on the bedroom door with two cups of tea. The argument wasn't solved that night. But for the first time, Dana didn't spend it wondering whether Priya was still angry at her.
->
-> *Names and details in this example are invented to show the idea.*
+The difference between needing space and the silent treatment often comes down to one sentence when you leave the room. Saying that you're coming back, and when, turns a freeze into a pause.
+
+Try saying: "I'm not walking out on you. I'm about to say something mean, and I don't want to. Give me until nine?"
 
 If the words don't come easily, practice them first in [Partner Practice](/partner-practice/), where an AI plays your partner and gives you a short debrief and a readiness score.
 

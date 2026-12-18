@@ -102,11 +102,6 @@ Herken je niveau 2 of 3, dan merk je misschien ook een sterke neiging om het weg
 
 Met andere woorden: blijven heeft vaak meer te maken met geld, kinderen, huisvesting en een gedeelde geschiedenis dan met hoeveel iemand zich slecht "laat" behandelen. Daarom richten hulpdiensten zich op praktische opties, niet alleen op gevoelens. En onvoorspelbare genegenheid, warmte na kilte, kan de goede momenten nog intenser laten voelen, wat deels verklaart waarom cycli van [love bombing](/blog/love-bombing/) zo verwarrend zijn.
 
-> **Voorbeeld: het kantelpunt**
-> Twee jaar lang hield Yuki zichzelf voor dat Ben "gewoon gestrest" was als hij haar kookkunsten belachelijk maakte waar vrienden bij waren. Toen hij haar berichten begon te lezen en vroeg waarom ze haar zus had geappt, schreef ze een maand lang op wat er gebeurde, zoals een hulpverlener van een hulplijn had voorgesteld. Het op papier zien veranderde iets. "Ik had elk incident los behandeld", zei ze later. "Opgeschreven was het overduidelijk één ding."
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 Mijn mening: als je jezelf al maanden het gedrag van je partner uitlegt, is die moeite ook informatie. Gezonde relaties hebben zelden zoveel verdediging nodig.
 
 :::tool coach

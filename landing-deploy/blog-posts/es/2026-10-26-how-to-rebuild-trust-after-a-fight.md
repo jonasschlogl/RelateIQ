@@ -86,11 +86,6 @@ Siete minutos. Listo.
 
 Después de una pelea, las parejas a menudo se evitan un poco, incluso cuando ya está resuelto. Haced algo cálido juntos a propósito: un paseo, una comida, una película en el sofá. Los pequeños momentos de girarse hacia el otro, responder a un comentario, un roce, una pregunta, reconstruyen la cercanía más rápido que cualquier gran conversación. Nuestra guía sobre [cómo decir "te quiero" sin palabras](/blog/how-to-say-i-love-you-without-words/) tiene ideas.
 
-> **Ejemplo: el viaje en coche del domingo**
-> Elena y Matteo tenían la misma pelea cada pocas semanas: el móvil de él en la cena. Después de una mala noche, probaron por separado el ejercicio de 21 minutos. Elena escribió que un observador neutral vería "a dos personas cansadas que se sienten no escuchadas". Matteo escribió que el observador notaría que él cogía el móvil cuando se sentía criticado. Cuando compararon lo que habían escrito en un viaje en coche un domingo, la pelea se sintió distinta. "Seguimos siendo las mismas personas", dijo Elena. "Solo dejamos de vernos como enemigos."
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Si eres tú quien salió herido
 
 Tienes derecho a necesitar tiempo. La confianza después de una pelea dolorosa no vuelve porque alguien haya pedido perdón una vez. Vuelve a medida que su comportamiento coincide con sus palabras. Dile a tu pareja qué te ayudaría.

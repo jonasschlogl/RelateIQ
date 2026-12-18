@@ -78,11 +78,6 @@ Stöd föder också sig självt när det uppmärksammas. I en studie från 2024 
 
 **Så känner du igen den:** Efter ett samtal om något svårt, känner du dig lättare eller mer orolig? Om du gång på gång känner dig sämre, förvirrad eller på helspänn är det värt att uppmärksamma.
 
-> **Exempel: den tråkiga tisdagen**
-> Efter ett förhållande fullt av drama började Leila dejta Ravi och väntade hela tiden på "haken". Han svarade när han sa att han skulle svara. Han frågade om hennes tenta och kom ihåg resultatet. När han var upprörd sa han det, och de redde ut det över middagen. "De första två månaderna trodde jag att något saknades", sa hon. "Sedan insåg jag att det som saknades var ångesten."
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 :::tool coach
 Osäker på vad du ser i din relation? Prata igenom det
 :::

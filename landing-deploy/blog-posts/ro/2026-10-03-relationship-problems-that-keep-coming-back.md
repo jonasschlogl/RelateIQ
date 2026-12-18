@@ -46,11 +46,6 @@ Pare o ceartă despre vase. De cele mai multe ori e despre corectitudine și des
 
 În multe case, o singură persoană se ocupă și de planificare, nu doar de făcut: își amintește de programări, observă că frigiderul e gol, ține toată săptămâna în cap. Munca asta e invizibilă, iar munca invizibilă e locul unde crește resentimentul.
 
-> **Exemplu: cadoul de ziua de naștere**
-> În fiecare an, Tessa cumpără cadoul de ziua de naștere pentru mama partenerului ei. Își amintește data, întreabă ce și-ar dori, comandă și scrie felicitarea. Anul acesta uită, iar partenerul o întreabă: "De ce nu i-ai luat nimic mamei mele?" Cearta care urmează nu e despre cadou. E despre ani în care a dus o sarcină pe care nimeni n-a stabilit că e a ei.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 Ce ajută este să descrii tiparul și să ceri un singur lucru concret. "Nu mă ajuți niciodată" nu-i dă partenerului nimic cu care să acționeze. Să-i predai o sarcină întreagă, de la observat până la terminat, funcționează mult mai bine decât să ceri "ajutor".
 
 De exemplu: "Sunt epuizată să planific tot. Ai putea să preiei tu cinele de marți și joi, inclusiv să decizi ce mâncăm?"
@@ -84,13 +79,6 @@ Ceva de genul: "Când te gândești la bani, ce îți oferă? Pentru mine e mai 
 ## 4. Nevoi diferite de apropiere
 
 Când unul își dorește mai multă afecțiune sau mai mult sex decât celălalt, totul se transformă repede într-o poveste. Unul se simte respins, celălalt presat, și amândoi încep să se apere. Dedesubt e adesea o nevoie de apropiere pe de o parte și o nevoie de spațiu și de lipsă de presiune pe de alta.
-
-> **Exemplu: sărutul de noapte bună**
-> Jake se apropie de partenera lui aproape în fiecare seară și primește des un refuz. Începe să se simtă nedorit și nu mai încearcă. Partenera lui, care se simțise presată, simte acum ușurare, dar și o singurătate ciudată. Luni mai târziu, niciunul nu e fericit și niciunul n-a spus ce simte de fapt.
->
-> Ce schimbă lucrurile e o discuție calmă, departe de dormitor, în care fiecare spune ce îl face să se simtă aproape și ce îl face să se simtă presat.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
 
 Vorbiți despre asta într-un moment liniștit și cu curiozitate. Spuneți ce vă face bine, nu doar ce lipsește. Diferențele de dorință sunt foarte frecvente și nu înseamnă că sunteți incompatibili. Ghidul nostru despre [stilurile de atașament](/blog/how-attachment-styles-work-in-relationships/) explică de ce apropierea și spațiul pot fi subiecte atât de sensibile pentru unii oameni.
 

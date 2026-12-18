@@ -97,11 +97,6 @@ Zou je kunnen zeggen: "Dat klinkt alsof het echt pijn deed. Merkte je dat toen a
 
 **Laat stiltes bestaan.** Een pauze na een kwetsbare vraag is meestal nadenken, geen weigering.
 
-> **Voorbeeld: de vervolgvraag die de avond veranderde**
-> Tijdens een lange autorit stelde Amara vraag 9 aan Theo: wie heeft je het meest geleerd over liefde? Hij zei "mijn oma" en werd stil. Normaal zou ze er meteen haar eigen verhaal tegenaan hebben gegooid. Deze keer vroeg ze: "Wat deed zij waardoor je dat leerde?" Hij praatte twintig minuten over weekenden in de flat van zijn oma, dingen die ze nog nooit had gehoord. "Ik stelde al jaren de goede vragen", zei Amara later. "Ik had alleen nooit lang genoeg gewacht op het echte antwoord."
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 Onthoud je maar één ding van deze lijst, laat het dan de vervolgvraag zijn. Een diepe vraag stellen is makkelijk. Nieuwsgierig blijven naar het antwoord is waar de nabijheid echt vandaan komt.
 
 ## Als het antwoord moeilijk is om te horen

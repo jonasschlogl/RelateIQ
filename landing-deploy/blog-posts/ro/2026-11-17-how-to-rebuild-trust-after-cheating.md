@@ -74,11 +74,6 @@ Ai nevoie de un loc privat în care să te gândești?
 
 Aici cuplurile construiesc ceva nou, nu doar cârpesc ce era vechi. Timp petrecut împreună, discuții adevărate, ritualuri noi. Unele cupluri spun că relația lor a devenit mai bună decât înainte, deși cercetătorii îndeamnă la prudență cu această afirmație, iar asta nu e niciodată un motiv să crezi că infidelitatea "a meritat". Ghidurile noastre despre [întrebări profunde pentru partener](/blog/deep-questions-to-ask-your-partner/) și [semnalele verzi într-o relație](/blog/green-flags-in-a-relationship/) vă pot ajuta să vă imaginați spre ce construiți.
 
-> **Exemplu: al doilea an**
-> Când Rosa a găsit mesaje între Dan și o colegă, era cât pe ce să plece chiar în seara aceea. În primele luni abia vorbeau fără să se certe. Dan a răspuns la fiecare întrebare, aceleași, iar și iar, și s-a mutat într-o altă echipă la serviciu. Cam în luna a opta, Rosa a observat că nu-i mai verifica telefonul. În al doilea an au început o plimbare de joi, fără telefoane, în care vorbeau despre orice în afară de infidelitate. "Să-l iert a fost o decizie pe care am luat-o în luna a treia", a spus ea mai târziu. "Să simt cu adevărat iertarea mi-a luat aproape un an."
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Cât durează?
 
 De obicei multe luni, adesea un an sau mai mult. Depinde de cât a durat infidelitatea, cum a fost descoperită, dacă au mai existat minciuni și cât de implicați sunt amândoi. Etapele se suprapun și se întorc. E normal.

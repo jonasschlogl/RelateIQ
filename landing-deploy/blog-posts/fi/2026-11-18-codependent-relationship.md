@@ -84,11 +84,6 @@ Sinun ei tarvitse uudistaa koko suhdettasi. Muutos alkaa tässä hyvin pienestä
 
 **Merkitse kalenteriin yksi asia, joka on vain sinun.** Kurssi, juoksulenkki, ystävä. Pidä siitä kiinni, vaikka kumppani vaikuttaisi sinä iltana vähän alakuloiselta.
 
-> **Esimerkki: matkasuunnitelmat**
-> Priya suunnitteli heidän lomansa aina Samin toiveiden mukaan ja tunsi sitten hiljaista katkeruutta koko matkan. Tänä vuonna hän kokeili testiä 3 ja laski, kuinka usein hän oli nielaissut oman toiveensa. Yksitoista kertaa yhden suunnitteluviikonlopun aikana. Niinpä hän sanoi hieman vapisevalla äänellä: "Olen huomannut, että suostun aina sinun valintoihisi ja sitten mökötän, mikä ei ole reilua kummallekaan. Tällä kertaa haluaisin tosi mielelläni kaupunkilomalle." Sam nauroi ja sanoi luulleensa, että Priya rakastaa rantoja. Loma ei ollut pääasia. Pääasia oli, että Priya oli itse siinä mukana.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 Minun näkemykseni: aloita pienemmin kuin luulet. Kun sanot tällä viikolla kerran "hoida sinä tuo", se tekee enemmän kuin iso lupaus muuttaa kaikki.
 
 ## Sanoja hetkiin, jolloin se tuntuu vaikealta

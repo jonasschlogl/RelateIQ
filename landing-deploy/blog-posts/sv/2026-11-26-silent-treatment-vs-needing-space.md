@@ -127,13 +127,6 @@ Du kan inte tvinga någon att prata. Men du kan göra det lätt för hen att kom
 
 Vad du inte ska göra: skicka tio meddelanden på en timme, be om ursäkt för något du inte tycker att du har gjort bara för att få slut på kylan, eller svara med din egen tystnad. Vår guide om [vad man kan skriva efter ett bråk](/blog/what-to-text-after-a-fight/) har fler formuleringar för timmarna däremellan.
 
-> **Exempel: söndagskvällens avstängning**
-> Dana och Priya hade bråkat om huruvida de skulle fira jul med Priyas familj igen. Mitt i en mening reste sig Priya och gick ut ur rummet. För Dana brukade det betyda två dagars isande tystnad, och hon hade tillbringat kvällen med att spela upp bråket i huvudet om och om igen.
->
-> Den här gången kom Priya tillbaka till dörröppningen efter en minut. "Jag lämnar dig inte. Jag är på väg att säga något elakt, och det vill jag inte. Ge mig till klockan nio?" Klockan nio knackade hon på sovrumsdörren med två koppar te. Bråket blev inte löst den kvällen. Men för första gången behövde Dana inte gå och undra om Priya fortfarande var arg på henne.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 Om orden inte kommer lätt, öva på dem först i [Partner Practice](/partner-practice/), där en AI spelar din partner och ger dig en kort genomgång och ett redo-betyg.
 
 ## Det de flesta råd missar

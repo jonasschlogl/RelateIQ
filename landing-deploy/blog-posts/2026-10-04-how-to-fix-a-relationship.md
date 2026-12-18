@@ -39,10 +39,9 @@ source: Research by John Gottman and colleagues (see sources below)
 
 "Fixing it" is too vague to act on. Before you talk to your partner, get clear on what would feel different if things were better. More affection? A fairer split at home? Feeling listened to? Write it down in a sentence or two. It keeps you from arguing about everything and helps you ask for something specific.
 
-> **Example: from "everything's wrong" to one sentence**
-> Clara feels her relationship with Oliver has become cold. When she sits down to write what "better" would look like, she realizes it's mostly two things: she wants him to ask about her day, and she wants one evening a week without screens. That's something they can actually talk about, unlike "you don't love me like before".
->
-> *Names and details in this example are invented to show the idea.*
+When you write down what "better" would look like, "everything" usually shrinks to two or three concrete things, like being asked about your day or one screen-free evening a week. Those you can actually talk about. "You don't love me like before" you can't.
+
+Instead of "You don't love me like you used to", try "I'd love it if you asked about my day, and if we had one evening a week without screens."
 
 ## Step 2: Stop the escalation first
 
@@ -100,10 +99,7 @@ Instead of "What's wrong with us?", try a question that points forward. Then ans
 
 Something like: "What would help you feel closer to me right now?"
 
-> **Example: two different answers**
-> When Martin and Eva ask each other this, Martin says he'd love more physical affection. Eva says she'd feel closer if he took over the morning routine with the kids, so she isn't exhausted by 9 am. Neither answer is what the other expected. Both are easy to act on.
->
-> *Names and details in this example are invented to show the idea.*
+Don't be surprised if your partner's answer is nothing like what you expected. One of you may want more physical affection while the other wants help with the morning routine. Neither answer is wrong, and both are easy to act on once they're said out loud.
 
 ## Step 6: Get help when you're stuck
 

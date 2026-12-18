@@ -115,11 +115,6 @@ Dar „pozitiv” arată diferit de la om la om. Unii vor să vorbească totul. 
 
 Apoi ține minte răspunsul. Discuția asta te va face un sprijin mai bun decât orice listă.
 
-> **Exemplu: felul greșit de ajutor**
-> Când Tomás era stresat din cauza unei lansări la muncă, Elena îi tot trimitea articole despre productivitate și îl întreba cum îl poate ajuta. El a început să-i răspundă tăios, iar ea s-a simțit respinsă. Într-un weekend mai liniștit au vorbit despre asta și el i-a spus: „Când sunt stresat, nu vreau să vorbesc despre asta. Vreau normalitate. Fă-mă să râd, pune un film, nu mă întreba cum e la muncă.” La următorul val de muncă, ea a făcut exact asta. După aceea, el i-a spus că era prima perioadă aglomerată după care nu s-a simțit vinovat.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Ai grijă și de tine
 
 Stresul se transmite. Dacă absorbi fiecare stare proastă și îți lași viața deoparte ca să o gestionezi pe a lui, rămâi și tu fără puteri. Păstrează-ți prietenii, somnul și rutinele. O prezență stabilă îl ajută mai mult decât una epuizată.

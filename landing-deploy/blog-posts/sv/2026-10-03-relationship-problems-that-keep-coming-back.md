@@ -46,11 +46,6 @@ Det ser ut som ett bråk om disken. Oftast handlar det om rättvisa, och om att 
 
 I många hem står en person för planeringen och inte bara görandet: att komma ihåg tiderna, märka att kylskåpet är tomt, ha hela veckan i huvudet. Det arbetet är osynligt, och osynligt arbete är där bitterheten växer.
 
-> **Exempel: födelsedagspresenten**
-> Varje år köper Tessa födelsedagspresenten till sin partners mamma. Hon kommer ihåg datumet, frågar vad hon önskar sig, beställer och skriver kortet. I år glömmer hon, och partnern säger: "Varför köpte du inget till min mamma?" Grälet som följer handlar inte om presenten. Det handlar om år av att bära ett jobb som ingen kom överens om att hon skulle ha.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 Det som hjälper är att beskriva mönstret och be om en konkret sak. "Du hjälper aldrig till" ger din partner inget att agera på. Att lämna över en hel uppgift, från att märka till att avsluta, fungerar mycket bättre än att be om "hjälp".
 
 Till exempel: "Jag är slutkörd av att planera allt. Kan du ta över middagarna på tisdagar och torsdagar, inklusive att bestämma vad vi ska äta?"
@@ -84,13 +79,6 @@ Ungefär så här: "När du tänker på pengar, vad ger de dig? För mig handlar
 ## 4. Olika behov av närhet
 
 När den ena vill ha mer ömhet eller sex än den andra blir det snabbt en historia. Den ena känner sig avvisad, den andra pressad, och båda börjar skydda sig. Under ytan finns ofta ett behov av närhet på ena sidan och ett behov av utrymme och frihet från press på den andra.
-
-> **Exempel: godnattkyssen**
-> Jake närmar sig sin partner nästan varje kväll och får ofta ett nej. Han börjar känna sig oönskad och slutar försöka. Partnern, som hade känt sig pressad, känner nu lättnad men också en märklig ensamhet. Månader senare mår ingen av dem bra, och ingen har sagt vad de faktiskt känner.
->
-> Det som ändrar läget är ett lugnt samtal utanför sovrummet, där var och en berättar vad som får dem att känna sig nära och vad som får dem att känna sig pressade.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
 
 Prata om det vid ett lugnt tillfälle och var nyfiken. Säg vad som känns bra, inte bara vad som saknas. Skillnader i lust är mycket vanliga och betyder inte att ni inte passar ihop. Vår guide om [anknytningsstilar](/blog/how-attachment-styles-work-in-relationships/) förklarar varför närhet och utrymme kan kännas så laddat för vissa.
 

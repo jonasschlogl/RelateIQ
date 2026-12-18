@@ -115,11 +115,6 @@ Pero lo «positivo» es distinto para cada persona. Hay quien quiere hablarlo to
 
 Y después recuerda la respuesta. Esa sola conversación te hará mejor apoyo que cualquier lista.
 
-> **Ejemplo: el tipo de ayuda equivocado**
-> Cuando Tomás estaba estresado por un lanzamiento en el trabajo, Elena no paraba de mandarle artículos sobre productividad y de preguntarle cómo podía ayudarle. Él empezó a contestarle de malas maneras y ella se sintió rechazada. Un fin de semana más tranquilo lo hablaron, y él le dijo: «Cuando estoy estresado, no quiero hablar de ello. Quiero normalidad. Hazme reír, pon una película, no me preguntes por el trabajo». En el siguiente pico de trabajo, ella hizo exactamente eso. Después él le dijo que era la primera época de mucho trabajo que no terminaba sintiéndose culpable.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Cuídate tú también
 
 El estrés se contagia. Si absorbes cada mal humor y dejas tu propia vida para gestionar la suya, tú también te quedarás sin fuerzas. Mantén a tus amigos, tu sueño y tus rutinas. Ser una presencia estable le ayuda más que ser una presencia agotada.

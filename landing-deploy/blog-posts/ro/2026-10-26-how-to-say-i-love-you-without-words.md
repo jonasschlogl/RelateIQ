@@ -85,11 +85,6 @@ Mai multe idei în [sfaturile noastre pentru o relație la distanță](/blog/lon
 
 25. Un gest mic și blând, cum ar fi să-i faci un ceai sau o atingere ușoară pe braț, poate spune „suntem încă bine” înainte ca vreunul dintre voi să fie pregătit să vorbească. Nu înlocuiește o împăcare adevărată, dar deschide ușa. Când ești pregătit pentru cuvinte, ghidul nostru despre [cum să-ți ceri scuze de la partener](/blog/how-to-apologize-to-your-partner/) te poate ajuta.
 
-> **Exemplu: gestul potrivit la momentul nepotrivit**
-> Lui Kofi îi plăcea să-i pregătească surprize Evei. Dar când a rezervat un weekend la munte în plină sesiune, ea a fost mai mult stresată decât încântată. Când au vorbit despre asta, ea i-a spus că cel mai iubitor lucru pe care îl făcuse în luna aceea fusese să-i spele hainele, fără să spună nimic, în seara dinaintea celui mai greu examen. Aceeași intenție, alt moment. Acum își pune mai întâi o întrebare: ce fel de zi are ea?
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Cum afli ce funcționează pentru partenerul tău
 
 Oamenii sunt diferiți. Unii se simt cel mai iubiți prin atingere, alții prin ajutor, alții prin cuvinte. Ideea populară a „limbajelor iubirii” are parțial dreptate, deși cercetările sugerează că cei mai mulți avem nevoie de un amestec, nu de un singur tip (ghidul nostru despre [limbajele iubirii](/blog/love-languages/) compară afirmațiile cu dovezile).

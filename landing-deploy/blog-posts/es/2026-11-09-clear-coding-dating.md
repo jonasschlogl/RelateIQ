@@ -84,11 +84,6 @@ Esta es la parte del clear coding que la gente se salta, y la que más le import
 19. *Si sigue escribiendo después de que hayas dicho que no:* «Lo dije en serio. No voy a responder más, pero te deseo lo mejor.»
 20. *Si no estás preparado para tener citas en absoluto:* «Me he dado cuenta de que no estoy en el momento adecuado para tener citas. No tiene que ver contigo, y siento el momento.»
 
-> **Ejemplo: el mensaje que ahorró tres meses**
-> Después de cuatro citas, Kemal envió el mensaje 14. Ana, con la que salía, le respondió a la mañana siguiente: acababa de salir de una relación larga y no estaba preparada para nada serio. Kemal estuvo decepcionado un día. «Pero me habría pasado todo el invierno preguntándomelo», dijo. «En cambio, lo supe en doce horas.» Seis semanas después conoció a alguien que había escrito «busco algo a largo plazo» en su bio. Siguen juntos.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 Esta es la etapa que más me gustaría que la gente se tomara en serio. Un «no creo que encajemos» de dos líneas te cuesta un minuto y le ahorra a la otra persona días de dudas.
 
 Mi opinión: un no amable es una de las cosas más generosas que puedes darle a alguien con quien has salido. A ti te cuesta un minuto y a esa persona le ahorra días de dudas.

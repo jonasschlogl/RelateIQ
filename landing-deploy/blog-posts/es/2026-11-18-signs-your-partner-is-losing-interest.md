@@ -113,11 +113,6 @@ Después escucha. La respuesta puede tener que ver con el trabajo, la salud, alg
 
 Y gírate hacia tu pareja, a propósito, en cosas pequeñas: responde a sus intentos de conexión, deja tu propio móvil, propón algo que antes disfrutabais los dos. La investigación de Huston sugiere que proteger el cariño es lo que mantiene unidas a las parejas, así que no esperes a que dé el primer paso. Nuestra lista de [preguntas profundas para hacerle a tu pareja](/blog/deep-questions-to-ask-your-partner/) puede ayudar a reactivar las conversaciones de verdad.
 
-> **Ejemplo: no era por nosotros**
-> Durante semanas, Hana sintió que Tom se había enfriado: sin iniciativa, respuestas cortas, ningún interés por los planes del fin de semana. Había ensayado una charla de "hacia dónde va esto". En lugar de eso, empezó con: "Últimamente te veo muy apagado. ¿Cómo estás, de verdad?" Tom se quedó callado mucho rato y luego dijo que el trabajo le estaba aplastando desde hacía meses y que le daba vergüenza admitir lo mal que se sentía. La distancia era real. El motivo no era ella. Fue al médico una semana después.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Si de verdad es la relación
 
 A veces la respuesta sincera es que tu pareja se ha ido alejando, o que no lo tiene claro. Duele, pero es información con la que se puede trabajar. Muchas parejas encuentran el camino de vuelta con esfuerzo por ambas partes, a veces con un terapeuta de pareja. Si tu pareja dice que no sabe lo que siente, dale un poco de tiempo, pero no un tiempo ilimitado. Nuestras guías sobre las [parejas emocionalmente no disponibles](/blog/emotionally-unavailable-partner/) y sobre [si deberías dejar a tu pareja](/blog/should-i-break-up-with-my-partner/) pueden ayudarte a decidir qué necesitas.

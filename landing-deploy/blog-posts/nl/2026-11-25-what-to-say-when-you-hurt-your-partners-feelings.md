@@ -131,11 +131,6 @@ Je mag nog steeds zeggen wat in de linkerkolom staat, of de eerlijke versie erva
 - **Een lange uitleg voordat je iets erkent.** Zelfs een goede reden klinkt als een smoes als die eerst komt.
 - **Stilte.** Niets zeggen "om het niet erger te maken" komt meestal over als niet geven om de ander.
 
-> **Voorbeeld: de opmerking op het feestje**
-> Op weg naar huis van de verjaardag van een vriendin vertelde Leah aan Omar dat zijn opmerking dat ze "altijd te laat is", waar iedereen bij was, haar in verlegenheid had gebracht. Zijn eerste gedachte was dat hij het met een glimlach had gezegd, en dat ze inderdaad te laat was geweest. Dat zei hij niet. Hij zei: "Dus het voelde alsof ik je belachelijk maakte waar onze vrienden bij waren." Ze knikte. Hij vroeg wat het ergste was. "Dat ze lachten, en dat jij meelachte." Hij zei dat ze meer voor hem betekende dan de grap, en pas toen dat hij het luchtig had bedoeld, maar zag dat het niet luchtig was aangekomen. Het hele gesprek duurde vier minuten. Op weg naar huis stopten ze voor een ijsje.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## Als het blijft gebeuren
 
 Eén kwetsuur is een gesprek. Steeds dezelfde kwetsuur is een patroon dat het waard is om samen te bekijken. Onze gids over [relatieproblemen die steeds terugkomen](/blog/relationship-problems-that-keep-coming-back/) kan jullie helpen zien wat eronder zit, en de gids over [communicatiegewoontes](/blog/relationship-advice-communication-habits/) gaat over de dagelijkse kant.

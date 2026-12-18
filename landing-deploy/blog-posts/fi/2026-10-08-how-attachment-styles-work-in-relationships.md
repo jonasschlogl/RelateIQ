@@ -67,38 +67,17 @@ Matala ahdistus, matala välttely. Turvallisesti kiintyneet ovat yleensä sinut 
 
 Turvallisuus ei tarkoita, ettei koskaan tuntisi mustasukkaisuutta, loukkaantumista tai epävarmuutta. Se tarkoittaa, että tunteet menevät ohi viemättä koko iltaa ja että luotat suhteeseen tarpeeksi ottaaksesi ne puheeksi.
 
-> **Esimerkki: turvallinen kumppani rauhallisena iltana**
-> Sam laittaa tyttöystävälleen viestin kuudelta eikä saa vastausta ennen kymmentä. Hän huomaa pienen "ahaa"-tunteen, laittaa yhden viestin ("Toivottavasti päiväsi on mennyt ok!") ja jatkaa iltaansa. Kun tyttöystävä vastaa ja kertoo työn määräajasta, Sam sanoo, että se on ihan ok, ja he sopivat soittavansa seuraavana päivänä.
->
-> Tämän tekee turvalliseksi se, ettei Sam tuntenut mitään. Vaan se, ettei tunne muuttunut tarinaksi suhteesta.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ### Ahdistunut kiintymys (huolestunut)
 
 Korkea ahdistus, matala välttely. Ihmiset, joilla on ahdistunut kiintymystyyli, haluavat paljon läheisyyttä ja rauhoittelua ja huomaavat nopeasti pienimmänkin merkin etäisyydestä. Kun kumppani hiljenee, ajatus "teinkö jotain väärin?" tulee nopeasti. He saattavat laittaa useita viestejä, tarkistaa, milloin toinen oli viimeksi paikalla, tai tarvita asian läpikäymistä heti.
 
 Vahvuus tässä on todellinen: ahdistuneet kumppanit ovat usein lämpimiä, tarkkaavaisia ja tunteille herkkiä. Haaste on, että huoli voi tuntua täsmälleen faktalta, ja huolesta syntyvä käytös (lisää viestejä, lisää kysymyksiä, lisää tarkistelua) voi työntää pois juuri sen ihmisen, jonka lähellä he haluavat tuntea olevansa.
 
-> **Esimerkki: kolmen viestin ilta**
-> Lenan poikaystävä vastaa "ok" pitkään viestiin Lenan päivästä. Tunnin sisällä Lena on lähettänyt "Onko kaikki hyvin?", sitten "Vaikutat oudolta" ja sitten "Ei mitään, unohda." Poikaystävä oli salilla eikä ollut nähnyt yhtäkään. Kun hän lopulta soittaa, Lena on jo loukkaantunut ja hän tuntee itsensä syytetyksi jostain, mitä ei tehnyt.
->
-> Kokeile: "Hei, huomasin että ahdistuin vähän, kun oli hiljaista. Onko sulla kaikki hyvin?"
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ### Välttelevä kiintymys (torjuva)
 
 Matala ahdistus, korkea välttely. Välttelevät arvostavat itsenäisyyttä ja tuntevat olonsa yleensä epämukavaksi, kun suhde muuttuu hyvin läheiseksi tai tunnepitoiseksi. He saattavat vetäytyä, kun asiat kiihtyvät, vaihtaa puheenaihetta, vastata hitaasti tai sanoa "tarvitsen vain vähän tilaa".
 
 Kyse on yleensä vähemmän siitä, ettei välittäisi, ja enemmän siitä, että olo on turvallisempi, kun on tilaa hengittää. Moni välttelevä välittää paljon. He vain oppivat, että jonkun tarvitseminen oli riskialtista, joten heistä tuli hyvin taitavia olemaan tarvitsematta ketään. Haaste on, että etäisyys tuntuu kumppanista torjunnalta ja hiljaisuus luetaan helposti "en välitä". Jos seurustelet tällaisen ihmisen kanssa, oppaamme [välttelevän kumppanin rakastamisesta](/blog/avoidant-attachment-partner/) käy läpi merkit ja sen, mikä auttaa.
-
-> **Esimerkki: viikonloppu, jona hän katoaa**
-> Ison, tunteikkaan yhteenmuuttokeskustelun jälkeen Daniel on hiljaa kaksi päivää. Hän ei ole vihainen. Hän tuntee olonsa ylikuormittuneeksi eikä tiedä vielä, mitä sanoa, joten hän ei sano mitään. Hänen kumppaninsa tulkitsee hiljaisuuden epäilyksi koko suhdetta kohtaan.
->
-> Kokeile: "Se keskustelu oli mulle paljon. Haluan jatkaa siitä puhumista, tarvitsen vain sunnuntaihin asti aikaa miettiä."
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
 
 ### Pelokas-välttelevä kiintymys (myös pelokas)
 
@@ -119,13 +98,6 @@ Yksi parisuhdetutkimuksen tutkituimmista kaavoista on vaatimisen ja vetäytymise
 Se ei ole pieni asia. Vuonna 2014 tehdyssä meta-analyysissa viestinnän tutkija Paul Schrodt kollegoineen yhdisti 74 tutkimusta, joissa oli yli 14 000 osallistujaa. Vaatimisen ja vetäytymisen kaavaan jumiutuneet parit kertoivat olevansa tyytymättömämpiä suhteeseen ja kokevansa vähemmän läheisyyttä ja huonompaa viestintää. Kaava oli yhteydessä myös ahdistukseen ja aggressiivisuuteen. Eikä sillä ollut juuri merkitystä, kuka vaati ja kuka vetäytyi. Ongelma oli itse kierre.
 
 Ahdistunut ja välttelevä kumppani voivat ajautua tähän kierteeseen hyvin helposti, koska kummankin tapa rauhoittua laukaisee toisen hälyttimen. Oppaamme [välttelevästä kiintymyksestä kumppanilla](/blog/avoidant-attachment-partner/) näyttää, miten luoda läheisyyttä jahtaamatta.
-
-> **Esimerkki: Mian ja Tomin sunnuntairiita**
-> Mia ottaa puheeksi sen, että Tom on ollut puhelimella koko viikonlopun. Tom sanoo "Voidaanko olla tekemättä tätä nyt?" ja menee keittiöön. Mia seuraa perässä: "Näetkö, juuri tätä tarkoitan." Tom hiljenee. Mia korottaa ääntään. Tom nappaa avaimet ja lähtee ajelulle. Kumpikin päättää päivän tuntien itsensä yksinäiseksi, ja kumpikin uskoo, että toinen aloitti.
->
-> Mikä muuttaisi kierteen: Mia nimeää tarpeensa ongelman sijaan ("Mulla on ikävä sua tänä viikonloppuna"), ja Tom nimeää taukonsa sen sijaan, että katoaisi ("Mua alkaa kuormittaa. Anna mulle 20 minuuttia, niin tulen takaisin").
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
 
 > **Syyllisyys pois huoneesta**
 > Kun nimeätte kierteen asiaksi, jota teette molemmat, syyllisyys lähtee huoneesta. Jahtaava osapuoli pystyy yleensä pehmenemään, kun hän tietää vetäytyvän palaavan, koska häntä pelotti katoaminen, ei tauko. Ja vetäytyvä pystyy yleensä palaamaan, kun häntä ei jahdata, koska häntä kuormitti paine, ei aihe. Lyhyt, konkreettinen lupaus ("20 minuuttia, sitten olen takaisin") vastaa molempiin hälytyksiin kerralla.

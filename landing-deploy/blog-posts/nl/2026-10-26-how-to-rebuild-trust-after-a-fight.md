@@ -86,11 +86,6 @@ Zeven minuten. Klaar.
 
 Na een ruzie ontlopen stellen elkaar vaak een beetje, ook als het is opgelost. Doe bewust iets warms samen: een wandeling, een maaltijd, een film op de bank. Kleine momenten waarop je je naar elkaar toekeert, reageren op een opmerking, een aanraking, een vraag, bouwen nabijheid sneller op dan welk groot gesprek ook. Onze gids over [hoe je "ik hou van je" zegt zonder woorden](/blog/how-to-say-i-love-you-without-words/) heeft ideeën.
 
-> **Voorbeeld: de autorit op zondag**
-> Elena en Matteo hadden om de paar weken dezelfde ruzie: over zijn telefoon bij het eten. Na een slechte avond deden ze allebei apart de oefening van 21 minuten. Elena schreef dat een neutrale toeschouwer "twee moeie mensen die zich allebei niet gehoord voelen" zou zien. Matteo schreef dat de toeschouwer zou opmerken dat hij zijn telefoon pakte als hij zich bekritiseerd voelde. Toen ze hun aantekeningen vergeleken tijdens een autorit op zondag, voelde de ruzie anders. "We zijn nog steeds dezelfde mensen", zei Elena. "We zagen elkaar alleen niet meer als vijand."
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## Als jij degene bent die gekwetst is
 
 Je mag tijd nodig hebben. Vertrouwen na een kwetsende ruzie komt niet terug omdat iemand één keer sorry heeft gezegd. Het komt terug naarmate het gedrag klopt met de woorden. Vertel je partner wat jou zou helpen.

@@ -87,11 +87,6 @@ Observă ce lipsește: niciun „dar". Partea ta o poți explica mai târziu, du
 Nu știi ce să-i spui în seara asta? Gândește-te întâi
 :::
 
-> **Exemplu: ziua proastă de la muncă**
-> Leah a venit acasă și a povestit că șeful i-a criticat prezentarea în fața tuturor. Marco a început imediat să-i sugereze cum să vorbească cu resursele umane. Leah a tăcut, apoi a spus: „De fapt, niciodată nu-ți pasă cum mă simt." Primul gând al lui Marco a fost că el literalmente încerca să ajute. În loc să spună asta, s-a oprit și a zis: „Scuze, am sărit direct la rezolvat. Trebuie să fi fost umilitor. Cum te-ai simțit?" Ea a vorbit zece minute. La final l-a întrebat ce crede că ar trebui să facă, și au ajuns oricum să vorbească despre resursele umane.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Ajutorul discret contează în continuare, doar că nu rezolvă asta
 
 Iată o nuanță pe care o sar cele mai multe articole. O parte din cel mai bun sprijin e cel pe care partenerul abia îl observă. Într-un studiu cu 85 de cupluri, Marjorie Howland și Jeffry Simpson au descoperit că sprijinul „invizibil" oferit cu pricepere, ajutorul dat fără să faci mare caz, era asociat cu faptul că oamenii se simțeau mai puțin furioși și anxioși după aceea.

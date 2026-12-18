@@ -60,13 +60,6 @@ La mayoría de las espirales siguen los mismos cuatro pasos. Verlos ordenados te
 
 La conducta del paso cuatro trae un momento de alivio, lo que enseña a tu cerebro a repetirla la próxima vez. Por eso el círculo se hace más fuerte cuanto más lo alimentas. Cuando la historia trata de alguien que se fija en tu pareja, el mismo círculo suele aparecer como [celos en la pareja](/blog/jealousy-in-a-relationship/).
 
-> **Ejemplo: el mensaje "ok"**
-> Paige le envía a su novio un mensaje largo sobre un día duro en el trabajo. Él responde "ok". En diez minutos ella ha releído el mensaje dos veces, ha mirado cuándo estuvo conectado por última vez y ha escrito tres borradores de respuesta. Cuando él la llama una hora después (estaba conduciendo), ella está convencida de que no le importa, y la llamada empieza con "¿Para qué te molestas en contestar?".
->
-> Nada en los hechos había cambiado. Solo había crecido la historia.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## 7 pasos para dejar de pensar demasiado
 
 ### 1. Nombra el círculo
@@ -139,17 +132,6 @@ De los siete, el paso tres es por el que yo empezaría. Apuntar otras tres expli
 :::
 
 ## Un ejemplo completo: de la espiral a la conversación
-
-> **Ejemplo: el viernes por la noche de Jacob**
-> La novia de Jacob está en una fiesta del trabajo. Dijo que le escribiría al salir. A las 11:30 no hay nada. Él nota la tensión de siempre y se pilla actualizando su Instagram.
->
-> Nombrar: "Estoy entrando en la espiral." Cuerpo: cinco minutos de suspiro cíclico en el balcón. Hechos e historia: el hecho es que todavía no hay mensaje. La historia es "se lo está pasando mejor sin mí". ¿Qué más podría ser cierto? La fiesta es ruidosa y todavía no se ha ido. Necesidad: quiere saber que llega bien a casa. Acción: un mensaje, y después el móvil a otra habitación.
->
-> Prueba: "¡Que lo pases genial! Escríbeme cuando vayas para casa para saber que has llegado bien."
->
-> Al día siguiente, en una mañana tranquila, le cuenta que las noches largas sin noticias le ponen ansioso, y acuerdan un simple mensaje de "ya salgo".
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
 
 ## ¿Y si tu preocupación es acertada?
 

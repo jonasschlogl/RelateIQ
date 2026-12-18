@@ -105,11 +105,6 @@ Een complete gids over excuses die aankomen vind je in [sorry zeggen tegen je pa
 - **Het essay van middernacht.** Lange berichten die laat worden verstuurd, terwijl je nog boos bent, starten de ruzie het vaakst opnieuw. Schrijf het als het moet in je notitie-app en slaap er een nachtje over.
 - **Screenshots naar vrienden.** Stoom afblazen bij een vriend is menselijk, maar de privéwoorden van je partner doorsturen beschadigt het vertrouwen op een manier die moeilijk te herstellen is.
 
-> **Voorbeeld: het bericht dat werkte**
-> Andre en Kofi kregen zondagavond ruzie omdat Kofi's zus twee weken bij hen zou logeren. Andre ging boos naar bed en werd wakker met een half geschreven lang bericht: waarom hij zich genegeerd voelde, wat Kofi altijd doet, wat er moest veranderen. Hij wiste het. In plaats daarvan stuurde hij: "Sorry dat ik gisteravond zo wegliep. Ik wil nog steeds over het bezoek praten, maar rustig. Vanavond samen eten?" Kofi antwoordde met een hartje en "Ja. Sorry van mij ook." Tijdens het eten spraken ze tien dagen af in plaats van veertien. Het probleem werd face to face opgelost. Het bericht bracht ze alleen aan tafel.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## Van appje naar gesprek
 
 Het doel van elk bericht op deze lijst is jullie in een echt gesprek te krijgen, rustiger dan de ruzie. Als jullie daar zijn, begin dan zacht, praat over één ding en luister tot je partner zich begrepen voelt voordat je jouw kant vertelt. Onze gids over [communicatiegewoontes](/blog/relationship-advice-communication-habits/) laat zien hoe, en [vertrouwen herstellen na ruzie](/blog/how-to-rebuild-trust-after-a-fight/) helpt je door de dag erna en de week daarop.

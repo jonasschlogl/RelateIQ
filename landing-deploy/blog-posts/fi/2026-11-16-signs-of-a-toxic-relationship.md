@@ -102,11 +102,6 @@ Jos tunnistat tason 2 tai 3, saatat myös huomata voimakkaan halun selittää se
 
 Toisin sanoen jääminen liittyy usein enemmän rahaan, lapsiin, asumiseen ja yhteiseen historiaan kuin siihen, kuinka paljon joku "antaa" kohdella itseään huonosti. Siksi tukipalvelut keskittyvät käytännön vaihtoehtoihin eivätkä vain tunteisiin. Ja arvaamaton hellyys, lämpö kylmyyden jälkeen, voi saada hyvät hetket tuntumaan entistä voimakkaammilta, mikä on osa sitä, miksi [love bombing](/blog/love-bombing/) -kierteet ovat niin hämmentäviä.
 
-> **Esimerkki: käännekohta**
-> Kahden vuoden ajan Yuki sanoi itselleen, että Ben oli "vain stressaantunut", kun tämä pilkkasi hänen ruoanlaittoaan kavereiden edessä. Kun Ben alkoi lukea hänen viestejään ja kysellä, miksi hän oli viestitellyt siskolleen, Yuki kirjasi kuukauden ajan ylös, mitä tapahtui, kuten auttavan puhelimen neuvoja oli ehdottanut. Sen näkeminen paperilla muutti jotain. "Olin käsitellyt jokaista tapausta erikseen", hän sanoi myöhemmin. "Kirjoitettuna se oli selvästi yksi ja sama asia."
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 Minun näkemykseni: jos olet kuukausia selittänyt kumppanisi käytöstä itsellesi, sekin vaiva on tietoa. Terveet suhteet tarvitsevat harvoin niin paljon puolustelua.
 
 :::tool coach

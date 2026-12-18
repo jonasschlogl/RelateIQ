@@ -67,38 +67,17 @@ Lage angst, lage vermijding. Veilig gehechte mensen voelen zich meestal op hun g
 
 Veilig zijn betekent niet dat je nooit jaloers, gekwetst of onzeker bent. Het betekent dat die gevoelens voorbijgaan zonder de hele avond over te nemen, en dat je genoeg op de relatie vertrouwt om ze te bespreken.
 
-> **Voorbeeld: een veilige partner op een rustige avond**
-> Sam appt zijn vriendin om zes uur en krijgt pas om tien uur antwoord. Hij merkt een klein "hm", stuurt één berichtje ("Hoop dat je dag goed gaat!") en gaat verder met zijn avond. Als zij antwoordt en uitlegt dat ze een deadline had op het werk, zegt hij dat het prima is en spreken ze af de volgende dag te bellen.
->
-> Wat dit veilig maakt, is niet dat Sam niets voelde. Het is dat het gevoel geen verhaal over de relatie werd.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ### Angstige hechting (gepreoccupeerd)
 
 Hoge angst, lage vermijding. Mensen met een angstige hechtingsstijl willen veel nabijheid en geruststelling, en ze merken elk teken van afstand snel op. Als een partner stil wordt, komt de gedachte "heb ik iets fout gedaan?" snel. Ze sturen misschien meerdere berichtjes, kijken wanneer de ander voor het laatst online was of moeten het meteen uitpraten.
 
 De kracht hier is echt: angstige partners zijn vaak warm, attent en emotioneel afgestemd. De uitdaging is dat zorgen precies als feiten kunnen voelen, en het gedrag dat uit die zorgen voortkomt (meer berichtjes, meer vragen, meer checken) kan juist de persoon wegduwen bij wie ze zich dichtbij willen voelen.
 
-> **Voorbeeld: de avond met drie berichtjes**
-> Lena's vriend antwoordt "ok" op een lang bericht over haar dag. Binnen een uur heeft ze "Is alles goed?" gestuurd, daarna "Je doet raar" en daarna "Laat maar, vergeet het." Hij zat in de sportschool en had er niet één gezien. Als hij eindelijk belt, is ze al gekwetst en voelt hij zich beschuldigd van iets wat hij niet heeft gedaan.
->
-> Probeer: "Hé, ik merkte dat ik een beetje angstig werd toen het stil was. Alles goed bij jou?"
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ### Vermijdende hechting (afwijzend)
 
 Lage angst, hoge vermijding. Vermijdende mensen hechten waarde aan onafhankelijkheid en voelen zich meestal ongemakkelijk als een relatie erg hecht of emotioneel wordt. Ze trekken zich misschien terug als het intens wordt, veranderen van onderwerp, antwoorden traag of zeggen "ik heb gewoon even ruimte nodig."
 
 Het gaat meestal minder om het niet schelen en meer om zich veiliger voelen met ruimte om te ademen. Veel vermijdende mensen geven juist veel om de ander. Ze leerden alleen dat iemand nodig hebben riskant was, dus werden ze heel goed in niemand nodig hebben. De uitdaging is dat afstand voor een partner als afwijzing voelt, en stilte wordt makkelijk gelezen als "het kan me niet schelen". Heb je een relatie met zo iemand, dan behandelt onze gids over [houden van een vermijdende partner](/blog/avoidant-attachment-partner/) de signalen en wat helpt.
-
-> **Voorbeeld: het weekend waarin hij verdwijnt**
-> Na een groot, emotioneel gesprek over samenwonen is Daniel twee dagen stil. Hij is niet boos. Hij voelt zich overweldigd en weet nog niet wat hij moet zeggen, dus zegt hij niets. Zijn partner leest de stilte als twijfel over de hele relatie.
->
-> Probeer: "Dat gesprek was veel voor me. Ik wil er graag verder over praten, ik heb alleen tot zondag nodig om na te denken."
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
 
 ### Angstig-vermijdende hechting (ook wel angstig of bevreesd genoemd)
 
@@ -119,13 +98,6 @@ Een van de best onderzochte patronen in relatieonderzoek heet eisen en terugtrek
 Dat is geen kleinigheid. In een meta-analyse uit 2014 voegden communicatieonderzoeker Paul Schrodt en collega's 74 studies samen met meer dan 14.000 deelnemers. Stellen die vastzaten in het patroon van eisen en terugtrekken waren minder tevreden met hun relatie, ervoeren minder intimiteit en communiceerden slechter. Het patroon hing ook samen met angst en agressie. En het maakte weinig uit wie eiste en wie zich terugtrok. De cirkel zelf was het probleem.
 
 Een angstige partner met een vermijdende partner kan heel makkelijk in deze cirkel belanden, omdat de manier waarop de een tot rust komt het alarm van de ander laat afgaan. Onze gids over [vermijdende hechting bij een partner](/blog/avoidant-attachment-partner/) laat zien hoe je nabijheid creëert zonder te achtervolgen.
-
-> **Voorbeeld: de zondagse ruzie van Mia en Tom**
-> Mia begint erover dat Tom het hele weekend op zijn telefoon heeft gezeten. Tom zegt "Kunnen we dit nu niet doen?" en loopt naar de keuken. Mia loopt achter hem aan: "Zie je, dit is precies wat ik bedoel." Tom wordt stil. Mia verheft haar stem. Tom pakt zijn sleutels en gaat een stukje rijden. Allebei eindigen ze de dag met een eenzaam gevoel, en allebei denken ze dat de ander begon.
->
-> Wat de cirkel zou veranderen: Mia benoemt haar behoefte in plaats van het probleem ("Ik mis je dit weekend"), en Tom benoemt zijn pauze in plaats van te verdwijnen ("Het wordt me even te veel. Geef me 20 minuten, dan kom ik terug").
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
 
 > **De schuld de kamer uit**
 > Als je de cirkel benoemt als iets wat jullie allebei doen, gaat de schuld de kamer uit. Degene die achtervolgt, kan meestal zachter worden als hij weet dat degene die zich terugtrekt terugkomt, want wat hem bang maakte was het verdwijnen, niet de pauze. En degene die zich terugtrekt, kan meestal terugkomen als hij niet wordt achtervolgd, want wat hem overweldigde was de druk, niet het onderwerp. Een korte, concrete belofte ("20 minuten, dan ben ik terug") beantwoordt beide alarmen tegelijk.

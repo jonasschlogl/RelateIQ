@@ -84,11 +84,6 @@ Je hoeft je relatie niet helemaal om te gooien. Verandering begint hier heel kle
 
 **Zet één ding in je agenda dat alleen van jou is.** Een cursus, een rondje hardlopen, een vriend. Houd het vast, ook als je partner die avond wat neerslachtig lijkt.
 
-> **Voorbeeld: de reisplannen**
-> Priya plande hun vakanties altijd rond wat Sam wilde, en voelde dan de hele reis stille wrok. Dit jaar probeerde ze test 3 en telde ze hoe vaak ze een eigen voorkeur had ingeslikt. Elf keer in één weekend plannen. Dus zei ze, een beetje bibberig: "Ik besef dat ik altijd meega met wat jij kiest en dan ga mokken, en dat is voor ons allebei niet eerlijk. Deze keer zou ik heel graag een stedentrip doen." Sam lachte en zei dat hij had gedacht dat ze dol was op stranden. De vakantie was niet het punt. Het punt was dat zij er zelf in voorkwam.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 Mijn mening: begin kleiner dan je denkt. Deze week één keer zeggen "die laat ik aan jou over" doet meer dan een grote belofte om alles te veranderen.
 
 ## Woorden voor als het moeilijk voelt

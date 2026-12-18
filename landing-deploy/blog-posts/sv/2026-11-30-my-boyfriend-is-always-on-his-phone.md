@@ -79,11 +79,6 @@ Par som hanterar det här bra förbjuder oftast inte mobiler. De kommer överens
 
 Och sedan den del som folk hoppar över: du följer samma överenskommelse. Om du ber honom lägga undan mobilen vid middagen och sedan kollar din egen, dör överenskommelsen i tysthet.
 
-> **Exempel: middagskorgen**
-> Mia kände att hon åt middag med Jakes hjässa. I stället för ännu ett gräl sa hon: "Jag saknar våra middagar. Kan vi testa en vecka där mobilerna ligger i korgen vid dörren medan vi äter?" Jake himlade lite med ögonen men gick med på det. De två första kvällarna var konstiga. På torsdagen pratade de om en resa som de hade skjutit upp i månader. Jake erkände senare att han inte hade insett hur ofta han tog upp mobilen "bara för att kolla".
->
-> *Namn och detaljer i exemplet är påhittade för att illustrera idén.*
-
 ## När det handlar om mer än mobilen
 
 Ibland är mobilen ett symtom. Om han sitter med mobilen *och* har slutat fråga om din dag, sträcka sig efter din hand och planera saker med dig, kanske avståndet inte alls handlar om skärmen. Vår guide om [tecken på att din partner tappar intresset](/blog/signs-your-partner-is-losing-interest/) hjälper dig att se helheten i stället för en enda vana.

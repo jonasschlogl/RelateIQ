@@ -110,10 +110,9 @@ Not sure what to say? Talk it through first
 - **The midnight essay.** Long messages sent late, while you're still upset, are the most likely to restart the fight. Write it in your notes app if you need to, then sleep on it.
 - **Screenshots to friends.** Venting to a friend is human, but forwarding your partner's private words breaks trust in a way that's hard to undo.
 
-> **Example: the text that worked**
-> Andre and Kofi argued on Sunday night about Kofi's sister staying for two weeks. Andre went to bed angry and woke up with a long message half written: why he felt ignored, what Kofi always does, what should change. He deleted it. Instead he sent: "I'm sorry I stormed off last night. I still want to talk about the visit, but calmly. Dinner tonight?" Kofi replied with a heart and "Yes. I'm sorry too." At dinner they agreed on ten days instead of fourteen. The issue was solved in person. The text just got them to the table.
->
-> *Names and details in this example are invented to show the idea.*
+After a fight, the long message you write in the morning is rarely the one to send. A short text that gets you back to the table usually does more than one that tries to win the argument.
+
+Instead of a long list of why you felt ignored, try "I'm sorry I stormed off last night. I still want to talk about it, but calmly. Dinner tonight?"
 
 ## Moving from text to talk
 

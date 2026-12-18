@@ -113,26 +113,11 @@ If I had to pick one question from the ten, it would be number 7. Not "is it bad
 
 These examples are illustrative, not real people, but they show how the same question ("should I leave?") can have very different answers.
 
-> **Example: the bad season**
-> Anna and Peter have been arguing constantly since their daughter was born eight months ago. Anna feels unseen and exhausted. But when she thinks back, the first three years were warm and easy, and Peter still makes her laugh on the rare evenings they're alone.
->
-> Her answers point to a bad season: respect is intact, the problems started with a huge life change, and they've never had a calm conversation about how the baby changed things. Her next step isn't a breakup. It's a real talk, some practical help and maybe a few sessions with a couples counselor.
->
-> *Names and details in this example are invented to show the idea.*
+A common version of a bad season: constant arguments since a big life change, like a new baby, while the years before were warm and respect is still there. Answers like that point to a hard phase, not a wrong relationship. The next step is a real talk about how the change affected you both, practical help, and maybe a few sessions with a couples counselor.
 
-> **Example: the life-goals clash**
-> Chris is 34 and wants children. His partner of five years has always said she doesn't, and recently said it more firmly. They love each other, rarely fight and have a good life together.
->
-> Nothing here is "wrong" with either of them. But question 6 has a clear answer, and question 7 makes Chris feel a quiet dread. Sometimes the hardest breakups are between two good people who want different lives.
->
-> *Names and details in this example are invented to show the idea.*
+Sometimes there's nothing wrong with either person. Two people who love each other and rarely fight can still want different lives, for example one wants children and the other is sure they don't. If question 6 has a clear answer and question 7 brings a quiet dread, take that seriously. Some of the hardest breakups are between two good people.
 
-> **Example: the slow fade of respect**
-> Lucia notices she rolls her eyes when her partner talks about his job. He makes sarcastic comments about her friends. They both apologize less than they used to, and evenings feel like living with a roommate who's slightly annoyed with you.
->
-> This is the pattern Gottman warns about most. It isn't automatically the end, but it's serious. If both of them want to try, it needs real work, ideally with a therapist, and soon. If only one of them wants to try, that's an answer too.
->
-> *Names and details in this example are invented to show the idea.*
+Watch for the slow fade of respect: eye-rolling when your partner talks about their day, sarcastic comments about each other's friends, fewer apologies, evenings that feel like living with an annoyed roommate. This is the pattern Gottman warns about most. It isn't automatically the end, but it needs real work, ideally with a therapist, and soon. If only one of you wants to try, that's an answer too.
 
 ## There is no scorecard
 

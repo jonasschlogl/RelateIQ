@@ -8,14 +8,14 @@ tags: love bombing, red flags
 ---
 Love bombing is hard to spot for a simple reason: at the start, it feels exactly like the romance people hope for. A list of red flags is easy to read in hindsight. In the moment, the flags look like flowers.
 
-So instead of another list, this guide follows one fictional but very typical relationship from the first week to the third month, the way people describe it afterwards. At each stage you'll see what it feels like, what is actually happening, and what you can do. Then we'll look at how to tell it apart from someone who is simply very keen.
+So instead of another list, this guide walks through the stages people most often describe afterwards, from the first week to the third month. At each stage you'll see what it typically looks like, what it feels like, what is actually happening, and what you can do. Then we'll look at how to tell it apart from someone who is simply very keen.
 
 > **The short answer:**
 > Love bombing is intense flattery, gifts and constant contact early on, used to create fast attachment and later control. It often turns into criticism, pressure and hot-and-cold behavior once you're invested. The key difference from real enthusiasm is how they react when you set a boundary or say no.
 
 ## Week 1: "I've never felt like this"
 
-Sam meets Alex on an app. By day three they're talking for hours every night. Alex remembers everything Sam says, likes the same music, has the same plans for the future. By the end of the week Alex says: "I know this sounds crazy, but I think you might be the one."
+You meet on an app, and by day three you're talking for hours every night. They remember everything you say, like the same music, share your plans for the future. Within a week you may hear something like "I know this sounds crazy, but I think you might be the one."
 
 **What it feels like:** Being deeply seen. Finally.
 
@@ -27,9 +27,9 @@ Sam meets Alex on an app. By day three they're talking for hours every night. Al
 
 ## Weeks 2 to 4: the gifts and the constant contact
 
-Flowers arrive at Sam's work. A weekend trip is booked "as a surprise". Alex texts good morning, good night and many times in between, and seems hurt when Sam takes a few hours to reply.
+Flowers arrive at your work. A weekend trip gets booked "as a surprise". The texts come at good morning, good night and many times in between, and they seem hurt when you take a few hours to reply.
 
-**What it feels like:** Flattering and a little overwhelming. Sam's friends say "lucky you".
+**What it feels like:** Flattering and a little overwhelming. Your friends say "lucky you".
 
 **What may be happening:** Two things worth separating. Generosity is lovely. But generosity that creates a sense of *obligation*, or contact that starts to feel like *monitoring*, is different. Western Australia's family violence service describes exactly this: gifts used to create obligation and constant messaging used to keep track of your time.
 
@@ -47,9 +47,9 @@ For example: "I'm really enjoying this, and I'd like to take it a bit slower. Ca
 
 ## Month 2: the first "no"
 
-Sam wants a Friday night with old friends. Alex is warm about it on the surface, then quiet and wounded all evening by text: "I just miss you. I thought we were special." The next week it happens again, with a hint that Sam's friends "don't really get us".
+You plan a Friday night with old friends. They're warm about it on the surface, then quiet and wounded all evening by text, along the lines of "I just miss you. I thought we were special." The next time it happens again, with a hint that your friends "don't really get us".
 
-**What it feels like:** Guilt. Sam starts seeing friends less, because it's easier.
+**What it feels like:** Guilt. You start seeing friends less, because it's easier.
 
 **What may be happening:** This is the stage that matters most. A partner who loves you can feel disappointed and still respect your plans. In love bombing, the warmth starts to depend on you doing what they want. Early isolation from friends is one of the most consistent warning signs that domestic abuse organizations describe.
 
@@ -59,7 +59,7 @@ My take: if I could give one test for love bombing, it would be this one. Say a 
 
 ## Month 3: hot and cold
 
-The affection still comes, but now in waves. After a disagreement Alex goes cold for a day, then returns with apologies, a gift and "I've never loved anyone like this". Sam feels relieved when the warmth comes back, and starts trying hard not to cause the next cold spell.
+The affection still comes, but now in waves. After a disagreement they go cold for a day, then come back with apologies, a gift and something like "I've never loved anyone like this". You feel relieved when the warmth returns, and start trying hard not to cause the next cold spell.
 
 **What it feels like:** Walking on eggshells, while still remembering how good it was at the start.
 

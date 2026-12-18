@@ -129,11 +129,6 @@ Maar er zit een echt effect achter. Onderzoek dat David Sherman en Geoffrey Cohe
 
 In een relatie betekent dat dat de achtergrond belangrijker is dan de openingszin. Een reeks studies uit 2023 onder leiding van Eri Sasaki, met 842 stellen, vond dat mensen die zich tijdens een gesprek minder geliefd voelden zich destructiever gedroegen, bijvoorbeeld kritischer of vijandiger, tenzij hun partner zich op dat moment wel geliefd voelde. Als hij regelmatig hoort dat je hem waardeert, klinkt één enkele zorg veel minder snel als een oordeel over de hele relatie.
 
-> **Voorbeeld: het gesprek over de vaatwasser**
-> Jess had drie keer geprobeerd met Mateo over de afwas te praten, en elke keer eindigde het ermee dat hij opsomde wat hij allemaal in huis doet. De vierde keer wachtte ze op een rustige zondag en zei: "Ik probeer geen score bij te houden, en ik weet dat je veel doet. Het gaat om dit ene ding: als de afwas een nacht blijft staan, voel ik me de enige die het ziet. Kunnen we een systeem bedenken?" Mateo begon te zeggen "Ik heb donderdag afgewassen", stopte en zei: "Oké. Wat voor systeem?" Ze spraken af dat hij altijd afwast op de avonden dat zij kookt.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te illustreren.*
-
 ## Wat de meeste adviezen missen
 
 De meeste artikelen over dit onderwerp vertellen je hoe je dingen zo formuleert dat hij niet defensief wordt. Dat helpt, maar ze missen twee dingen.

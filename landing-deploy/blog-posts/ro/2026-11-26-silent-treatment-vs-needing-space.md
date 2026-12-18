@@ -127,13 +127,6 @@ Nu poți forța pe cineva să vorbească. Poți să-i faci ușoară întoarcerea
 
 Ce să nu faci: să trimiți zece mesaje într-o oră, să-ți ceri scuze pentru ceva ce nu crezi că ai făcut doar ca să se termine răceala sau să-i răspunzi la tăcere cu tăcerea ta. Ghidul nostru despre [ce să-i scrii după o ceartă](/blog/what-to-text-after-a-fight/) are mai multe formulări pentru orele dintre.
 
-> **Exemplu: închiderea de duminică seara**
-> Dana și Priya se certau dacă să petreacă iar Crăciunul cu familia lui Priya. În mijlocul unei propoziții, Priya s-a ridicat și a ieșit din cameră. Pentru Dana, asta însemna de obicei două zile de răceală, iar ea își petrecuse seara reluând cearta în minte.
->
-> De data asta, Priya a revenit în pragul ușii după un minut. „Nu plec de lângă tine. Sunt pe cale să spun ceva urât și nu vreau. Îmi dai timp până la nouă?” La nouă, a bătut la ușa dormitorului cu două căni de ceai. Cearta nu s-a rezolvat în seara aceea. Dar, pentru prima dată, Dana n-a petrecut-o întrebându-se dacă Priya mai e supărată pe ea.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 Dacă vorbele nu vin ușor, exersează-le mai întâi în [Partner Practice](/partner-practice/), unde un AI joacă rolul partenerului tău și îți oferă un scurt feedback și un scor de pregătire.
 
 ## Ce greșesc majoritatea sfaturilor

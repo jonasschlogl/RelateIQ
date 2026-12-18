@@ -79,11 +79,6 @@ Las parejas que lo llevan bien normalmente no prohíben los móviles. Acuerdan u
 
 Y luego, la parte que la gente se salta: tú cumples el mismo acuerdo. Si le pides que guarde el móvil en la cena y luego miras el tuyo, el acuerdo muere en silencio.
 
-> **Ejemplo: la cesta de la cena**
-> Mia sentía que cenaba con la coronilla de Jake. En lugar de otra discusión, le dijo: "Echo de menos nuestras cenas. ¿Probamos una semana en la que los móviles se quedan en la cesta de la entrada mientras comemos?" Jake puso un poco los ojos en blanco, pero aceptó. Las dos primeras noches fueron raras. El jueves ya estaban hablando de un viaje que llevaban meses aplazando. Más tarde Jake admitió que no se había dado cuenta de cuántas veces cogía el móvil "solo para mirar".
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Cuando se trata de algo más que el móvil
 
 A veces el móvil es un síntoma. Si está con el móvil *y además* ha dejado de preguntarte por tu día, de buscar tu mano y de hacer planes contigo, puede que la distancia no tenga nada que ver con la pantalla. Nuestra guía sobre [señales de que tu pareja está perdiendo el interés](/blog/signs-your-partner-is-losing-interest/) te ayuda a mirar el cuadro completo en lugar de un solo hábito.

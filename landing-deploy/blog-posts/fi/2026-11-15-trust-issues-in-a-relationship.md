@@ -112,11 +112,6 @@ Jotain tällaista: "Huomaan, että olet tuntenut olosi epävarmaksi. Haluan, ett
 
 Kun on tapahtunut todellinen petos, yllä kuvattu kierre ei ole pääongelma. Luottamus täytyy rakentaa uudelleen avoimuudella, johdonmukaisuudella ja ajalla. Oppaamme [luottamuksen palauttamisesta pettämisen jälkeen](/blog/how-to-rebuild-trust-after-cheating/) ja [riidan jälkeen](/blog/how-to-rebuild-trust-after-a-fight/) käyvät prosessin läpi, ja [anteeksipyyntö kumppanille](/blog/how-to-apologize-to-your-partner/) käsittelee ensimmäistä askelta.
 
-> **Esimerkki: kolme asiaa viikossa**
-> Lena kysyi jatkuvasti Mateolta, oliko tämä "varma" heistä, ja Mateon vastaukset lakkasivat toimimasta muutamassa tunnissa. Lena kokeili jotain muuta: joka sunnuntai hän kirjoitti ylös kolme hetkeä viikolta, jolloin Mateo oli asettanut heidät etusijalle. Mateo oli perunut jalkapalloillan, kun Lena oli sairaana. Hän oli vienyt Lenan äidin lentokentälle. Hän oli antanut Lenan valita loman. Kuukauden päästä Lena huomasi kysyvänsä vähemmän. Mateossa ei ollut muuttunut mikään. Muuttunut oli se, mitä Lena katsoi.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 Kun epäilyn aalto iskee myöhään illalla, sen kirjoittaminen ensin ylös, päiväkirjaan tai Coach Chatiin, voi auttaa pysäyttämään kierteen. Jos kaavat ovat pitkäaikaisia tai liittyvät vanhoihin haavoihin, terapeutti voi auttaa paljon.
 
 Minun näkemykseni: hänen puhelimensa tarkistaminen tuntuu siltä, että se rauhoittaisi epäilyn, mutta niin käy tuskin koskaan. Pikemminkin se opettaa aivoillesi, että epäily piti tarkistaa.

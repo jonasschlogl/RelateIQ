@@ -110,10 +110,9 @@ They might not be able to answer an emotional question on the spot. Let them com
 
 One way to put it: "You don't have to answer now. Can we talk about it tomorrow evening?"
 
-> **Example: the Monday silence**
-> After every close weekend, Ben would go quiet on Monday, and Emily would panic and send more messages. One evening she told him, calmly: "I've noticed you need some space after we've been really close. That's fine, I just find the silence hard. Could you send a quick 'busy day, love you' when you need room?" Ben was relieved. He'd been feeling guilty about needing space and didn't know how to say it. A single text changed how both of them felt.
->
-> *Names and details in this example are invented to show the idea.*
+Many avoidant partners pull back after a close weekend. The silence is usually what scares the anxious partner, not the need for space itself. A small agreement can change how both of you feel.
+
+Try saying: "I've noticed you need some space after we've been really close. That's fine, I just find the silence hard. Could you send a quick 'busy day, love you' when you need room?"
 
 ### 6. Look after your own needs
 

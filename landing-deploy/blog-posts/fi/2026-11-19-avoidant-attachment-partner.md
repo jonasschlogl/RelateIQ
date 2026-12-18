@@ -104,11 +104,6 @@ Hän ei välttämättä pysty vastaamaan tunnekysymykseen heti. Anna hänen pala
 
 Kokeile: "Sinun ei tarvitse vastata nyt. Voitaisiinko puhua tästä huomenna illalla?"
 
-> **Esimerkki: maanantain hiljaisuus**
-> Jokaisen läheisen viikonlopun jälkeen Ben hiljeni maanantaina, ja Emily panikoi ja lähetti lisää viestejä. Eräänä iltana hän sanoi rauhallisesti: "Olen huomannut, että tarvitset tilaa sen jälkeen, kun olemme olleet tosi lähellä. Se on ok, minusta hiljaisuus on vain vaikeaa. Voisitko laittaa lyhyen 'kiireinen päivä, rakastan sinua', kun tarvitset tilaa?" Ben helpottui. Hän oli tuntenut syyllisyyttä tilan tarpeestaan eikä tiennyt, miten sanoa sen. Yksi viesti muutti sen, miltä heistä molemmista tuntui.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ### 6. Pidä huolta myös omista tarpeistasi
 
 Jos olet itse suhteissa ahdistuneempi, välttelevä kumppani voi herättää pelkosi voimakkaasti. Pidä kiinni ystävistäsi, harrastuksistasi ja tukiverkostostasi. Oppaamme [parisuhdeahdistuksesta](/blog/relationship-anxiety/) ja [tunnetasolla tavoittamattomista kumppaneista](/blog/emotionally-unavailable-partner/) voivat auttaa.

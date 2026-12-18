@@ -98,11 +98,6 @@ Pune cercetările laolaltă și apare o versiune mai simplă și mai utilă a id
 | Să ții socoteala cine ce a făcut | Să urmărești o "dietă" variată de grijă în timp |
 | Să vezi preferințele diferite ca pe o problemă | Să le vezi ca pe un motiv de a fi atent |
 
-> **Exemplu: mașina de spălat vase și complimentul**
-> Noor tot făcea mici treburi prin casă ca să-i arate lui Callum că-i pasă. Callum tot îi spunea cât de frumoasă e. Amândoi se simțeau puțin neapreciați. Când au vorbit în sfârșit despre asta, Callum a recunoscut că nu observa treburile pentru că presupunea că ei pur și simplu îi place ordinea, iar Noor a spus că complimentele o stânjenesc, dar că un mulțumesc pentru efortul ei ar însemna mult. Nimic din "tipurile" lor nu s-a schimbat. Doar au început să spună ce observau.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 Pentru mai multe idei, vezi ghidul nostru despre [cum să spui "te iubesc" fără cuvinte](/blog/how-to-say-i-love-you-without-words/), iar pentru semne constante că cineva își arată bine iubirea, lista noastră de [semnale verzi într-o relație](/blog/green-flags-in-a-relationship/). Dacă sunteți departe unul de altul, [sfaturile noastre pentru relațiile la distanță](/blog/long-distance-relationship-tips/) tratează iubirea de la distanță. Iar dacă grija e acolo, dar entuziasmul nu, vezi [cum să păstrezi scânteia în relație](/blog/how-to-keep-the-spark-alive/).
 
 Părerea mea: limbajele iubirii sunt un început bun de discuție și un regulament prost. Folosește-le ca să pui întrebări mai bune, nu ca să decizi de ce are voie să aibă nevoie partenerul tău.

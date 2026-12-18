@@ -112,11 +112,6 @@ Något i stil med: "Jag märker att du har känt dig osäker. Jag vill att du sk
 
 När det har skett ett verkligt svek är loopen ovan inte huvudproblemet. Tilliten behöver byggas upp igen genom öppenhet, konsekvens och tid. Våra guider om att [bygga upp förtroendet efter otrohet](/blog/how-to-rebuild-trust-after-cheating/) och [efter ett gräl](/blog/how-to-rebuild-trust-after-a-fight/) går igenom den processen, och [hur du ber din partner om ursäkt](/blog/how-to-apologize-to-your-partner/) tar upp det första steget.
 
-> **Exempel: tre saker i veckan**
-> Lena frågade hela tiden Mateo om han var "säker" på dem, och hans svar slutade fungera inom några timmar. Hon testade något annat: varje söndag skrev hon ner tre stunder från veckan då han hade satt dem först. Han hade ställt in en fotbollskväll när hon var sjuk. Han hade kört hennes mamma till flygplatsen. Han hade låtit henne välja semestern. Efter en månad märkte hon att hon frågade mindre. Ingenting hos Mateo hade förändrats. Det som förändrades var vad hon tittade på.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 När en våg av tvivel slår till sent på kvällen kan det hjälpa att först skriva ner det, i en dagbok eller i Coach Chat, för att pausa loopen. Om mönstren är gamla eller hänger ihop med tidigare sår kan en terapeut hjälpa mycket.
 
 Min åsikt: att kolla partnerns mobil känns som att det ska stilla tvivlet, och det gör det nästan aldrig. Snarare lär det din hjärna att tvivlet behövde kontrolleras.

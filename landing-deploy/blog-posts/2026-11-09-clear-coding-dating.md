@@ -89,10 +89,7 @@ This is the part of clear coding people skip, and the part that matters most to 
 19. *If they keep messaging after you've said no:* "I meant what I said. I'm not going to reply further, but I wish you well."
 20. *If you're not ready to date at all:* "I've realized I'm not in the right headspace to date right now. It's not about you, and I'm sorry for the timing."
 
-> **Example: the message that saved three months**
-> After four dates, Kemal sent message 14. His date, Ana, replied the next morning: she'd just come out of a long relationship and wasn't ready for anything serious. Kemal was disappointed for a day. "But I'd have spent the whole winter wondering," he said. "Instead I knew in twelve hours." Six weeks later he met someone who'd written "looking for something long-term" in her bio. They're still together.
->
-> *Names and details in this example are invented to show the idea.*
+Clear coding can feel risky, but a direct question usually saves time either way. If the other person isn't looking for the same thing, you find out in a day instead of spending months guessing.
 
 This is the stage I'd most like people to take seriously. A two-line "I don't think we're a match" costs you a minute and saves the other person days of wondering.
 

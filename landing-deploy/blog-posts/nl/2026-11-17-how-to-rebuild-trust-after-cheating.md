@@ -74,11 +74,6 @@ In de laatste fase beschreven de stellen in het onderzoek van Fife dat ze opnieu
 
 Hier bouwen stellen iets nieuws op, in plaats van alleen het oude op te lappen. Gedeelde tijd, echte gesprekken, nieuwe rituelen. Sommige stellen zeggen dat hun relatie beter werd dan voorheen, al manen onderzoekers tot voorzichtigheid bij die bewering, en het is nooit een reden om te denken dat de affaire het "waard" was. Onze gidsen over [diepe vragen om aan je partner te stellen](/blog/deep-questions-to-ask-your-partner/) en [groene vlaggen in een relatie](/blog/green-flags-in-a-relationship/) kunnen jullie helpen voor ogen te krijgen waar jullie naartoe bouwen.
 
-> **Voorbeeld: het tweede jaar**
-> Toen Rosa berichten vond tussen Dan en een collega, ging ze bijna dezelfde avond weg. De eerste maanden konden ze nauwelijks praten zonder ruzie te krijgen. Dan beantwoordde elke vraag, steeds dezelfde, keer op keer, en stapte op zijn werk over naar een ander team. Rond maand acht merkte Rosa dat ze zijn telefoon niet meer controleerde. In het tweede jaar begonnen ze met een wandeling op donderdag, zonder telefoons, waarin ze over alles praatten behalve de affaire. "Hem vergeven was een besluit dat ik in maand drie nam", zei ze later. "Het echt voelen duurde bijna een jaar."
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te laten zien.*
-
 ## Hoe lang duurt het?
 
 Meestal vele maanden, vaak een jaar of langer. Het hangt af van hoe lang de affaire duurde, hoe die werd ontdekt, of er nog meer leugens waren en hoe toegewijd jullie allebei zijn. Fases overlappen en lopen terug. Dat is normaal.

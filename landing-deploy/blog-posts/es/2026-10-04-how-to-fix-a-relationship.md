@@ -35,11 +35,6 @@ fuente: investigación de John Gottman y sus colegas (ver fuentes abajo)
 
 "Arreglarlo" es demasiado vago para actuar. Antes de hablar con tu pareja, aclara qué sería diferente si las cosas fueran mejor. ¿Más cariño? ¿Un reparto más justo en casa? ¿Sentirte escuchado o escuchada? Escríbelo en una o dos frases. Así evitas discutir sobre todo y puedes pedir algo concreto.
 
-> **Ejemplo: de "todo va mal" a una sola frase**
-> Clara siente que su relación con Oliver se ha vuelto fría. Cuando se sienta a escribir qué sería "mejor", se da cuenta de que son sobre todo dos cosas: quiere que él le pregunte por su día y quiere una tarde a la semana sin pantallas. Eso es algo de lo que realmente pueden hablar, a diferencia de "ya no me quieres como antes".
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 ## Paso 2: Frena primero la escalada
 
 Nada se reconstruye mientras seguís haciéndoos daño. La investigación de Gottman identificó cuatro hábitos que predicen de forma fiable la ruptura de una relación cuando se vuelven rutina. Los llamó los Cuatro Jinetes:
@@ -89,11 +84,6 @@ Una forma práctica de empezar:
 En lugar de "¿Qué nos pasa?", prueba una pregunta que mire hacia delante. Luego responde tú también a la misma pregunta. Así la culpa se convierte en información, y con información es mucho más fácil trabajar.
 
 Por ejemplo: "¿Qué te ayudaría a sentirte más cerca de mí ahora mismo?"
-
-> **Ejemplo: dos respuestas distintas**
-> Cuando Martin y Eva se hacen esta pregunta, Martin dice que le encantaría más cariño físico. Eva dice que se sentiría más cerca si él se encargara de la rutina de la mañana con los niños, para no estar agotada a las 9. Ninguna respuesta es la que el otro esperaba. Las dos son fáciles de poner en práctica.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
 
 ## Paso 6: Pide ayuda cuando os quedéis atascados
 

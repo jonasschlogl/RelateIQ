@@ -7,14 +7,14 @@ tags: love bombing, semnale de alarmă
 ---
 Love bombingul (bombardamentul cu iubire) e greu de recunoscut dintr-un motiv simplu: la început se simte exact ca romantismul pe care și-l doresc oamenii. O listă de semnale de alarmă e ușor de citit retrospectiv. Pe moment, semnalele arată ca niște flori.
 
-Așa că, în loc de încă o listă, ghidul acesta urmărește o relație imaginară, dar foarte tipică, din prima săptămână până în luna a treia, așa cum o descriu oamenii după aceea. La fiecare etapă vei vedea cum se simte, ce se întâmplă de fapt și ce poți face. Apoi ne uităm cum îl deosebești de cineva care e doar foarte entuziasmat.
+Așa că, în loc de încă o listă, ghidul acesta trece prin etapele pe care oamenii le descriu cel mai des după aceea, din prima săptămână până în luna a treia. La fiecare etapă vei vedea cum arată de obicei, cum se simte, ce se întâmplă de fapt și ce poți face. Apoi ne uităm cum îl deosebești de cineva care e doar foarte entuziasmat.
 
 > **Pe scurt:**
 > Love bombingul înseamnă complimente intense, cadouri și contact constant la început, folosite ca să creeze un atașament rapid și, mai târziu, control. Se transformă adesea în critici, presiune și un comportament cald-rece odată ce te-ai implicat. Diferența principală față de entuziasmul real e cum reacționează celălalt când pui o limită sau spui nu.
 
 ## Săptămâna 1: "N-am mai simțit niciodată așa ceva"
 
-Sam îl cunoaște pe Alex pe o aplicație. A treia zi vorbesc deja ore întregi în fiecare seară. Alex ține minte tot ce spune Sam, îi place aceeași muzică, are aceleași planuri de viitor. La finalul săptămânii, Alex spune: "Știu că sună nebunesc, dar cred că tu ai putea fi persoana potrivită."
+Vă cunoașteți pe o aplicație și a treia zi vorbiți deja ore întregi în fiecare seară. Ține minte tot ce spui, îi place aceeași muzică, are aceleași planuri de viitor ca tine. Într-o săptămână poți auzi ceva de genul: "Știu că sună nebunesc, dar cred că tu ai putea fi persoana potrivită."
 
 **Cum se simte:** să fii văzut cu adevărat. În sfârșit.
 
@@ -26,9 +26,9 @@ Sam îl cunoaște pe Alex pe o aplicație. A treia zi vorbesc deja ore întregi 
 
 ## Săptămânile 2-4: cadourile și contactul constant
 
-Sam primește flori la serviciu. O excursie de weekend e rezervată "ca surpriză". Alex îi scrie bună dimineața, noapte bună și de multe ori între ele și pare rănit când Sam răspunde după câteva ore.
+Primești flori la serviciu. O excursie de weekend e rezervată "ca surpriză". Îți scrie bună dimineața, noapte bună și de multe ori între ele și pare rănit când răspunzi după câteva ore.
 
-**Cum se simte:** măgulitor și puțin copleșitor. Prietenii lui Sam spun "ce noroc ai".
+**Cum se simte:** măgulitor și puțin copleșitor. Prietenii tăi spun "ce noroc ai".
 
 **Ce s-ar putea întâmpla:** merită separate două lucruri. Generozitatea e frumoasă. Dar o generozitate care creează un sentiment de *obligație* sau un contact care începe să semene cu *supravegherea* e altceva. Serviciul pentru violență în familie din Australia de Vest descrie exact asta: cadouri folosite ca să creeze obligație și mesaje constante folosite ca să-ți țină evidența timpului.
 
@@ -46,9 +46,9 @@ De exemplu: "Îmi place mult ce se întâmplă și aș vrea să mergem puțin ma
 
 ## Luna 2: primul "nu"
 
-Sam vrea o seară de vineri cu prieteni vechi. La suprafață, Alex pare înțelegător, apoi e tăcut și rănit toată seara prin mesaje: "Doar mi-e dor de tine. Credeam că noi suntem speciali." Săptămâna următoare se întâmplă din nou, cu o aluzie că prietenii lui Sam "nu ne înțeleg cu adevărat".
+Îți faci planuri pentru o seară de vineri cu prieteni vechi. La suprafață pare înțelegător, apoi e tăcut și rănit toată seara prin mesaje, cam așa: "Doar mi-e dor de tine. Credeam că noi suntem speciali." Data următoare se întâmplă din nou, cu o aluzie că prietenii tăi "nu ne înțeleg cu adevărat".
 
-**Cum se simte:** vinovăție. Sam începe să-și vadă mai rar prietenii, pentru că e mai simplu.
+**Cum se simte:** vinovăție. Începi să-ți vezi mai rar prietenii, pentru că e mai simplu.
 
 **Ce s-ar putea întâmpla:** aceasta e etapa care contează cel mai mult. Un partener care te iubește poate fi dezamăgit și totuși să-ți respecte planurile. În love bombing, căldura începe să depindă de faptul că faci ce vrea celălalt. Izolarea timpurie de prieteni e unul dintre cele mai constante semnale de alarmă descrise de organizațiile împotriva violenței domestice.
 
@@ -58,7 +58,7 @@ Părerea mea: dacă aș putea da un singur test pentru love bombing, ar fi acest
 
 ## Luna 3: cald și rece
 
-Afecțiunea încă vine, dar acum în valuri. După o neînțelegere, Alex devine rece o zi, apoi revine cu scuze, un cadou și "n-am iubit pe nimeni așa". Sam simte ușurare când căldura revine și începe să se străduiască din răsputeri să nu provoace următoarea perioadă de răceală.
+Afecțiunea încă vine, dar acum în valuri. După o neînțelegere devine rece o zi, apoi revine cu scuze, un cadou și ceva de genul "n-am iubit pe nimeni așa". Simți ușurare când căldura revine și începi să te străduiești din răsputeri să nu provoci următoarea perioadă de răceală.
 
 **Cum se simte:** ca și cum ai călca pe ouă, în timp ce încă îți amintești cât de frumos a fost la început.
 

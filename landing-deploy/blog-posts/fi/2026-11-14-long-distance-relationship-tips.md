@@ -94,11 +94,6 @@ Voisit sanoa: "Tämä on vaikeampaa kuin luulin. En usko, että se tarkoittaa, e
 
 **Pitäkää kiinni muutamasta etäajan tavasta.** Viikoittainen kunnon keskustelu, pienet yhteiset rituaalit. Niiden ei tarvitse loppua vain siksi, että teillä on nyt sama postinumero.
 
-> **Esimerkki: ensimmäinen talvi**
-> Kahden Manchesterin ja Lissabonin välillä vietetyn vuoden jälkeen Inês muutti Danielin luo. He olivat suunnitelleet sitä kuukausia, ja ensimmäiset viikot olivat ihania. Joulukuussa Inês tunsi olonsa lattealta. Hänellä ei ollut vielä työtä eikä omia ystäviä, ja he riitelivät tiskeistä. Daniel ajatteli sen tarkoittavan, että Inês katui muuttoa. Eräänä iltana Inês sanoi: "En kadu meitä. Minulla ei vain ole vielä elämää täällä." He sopivat, että Inês menisi iltakurssille ja Daniel esittelisi hänet työkavereidensa kumppaneille. Kevääseen mennessä riidat olivat palanneet tavallisen parin kokoisiksi.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 Minusta tämä on etäsuhteen aliarvostetuin osa. Parit suunnittelevat vuosia asumista samassa kaupungissa ja käyttävät sitten tuskin lainkaan aikaa sen suunnitteluun, miltä se oikeasti näyttää.
 
 Minun näkemykseni: ihmiset suunnittelevat muuton ja unohtavat sopeutumisen. Varaisin juttutuokion kuukausi sen jälkeen, kun alatte asua lähekkäin, ihan vain kysyäkseni toisiltanne, mikä on erilaista kuin odotitte.

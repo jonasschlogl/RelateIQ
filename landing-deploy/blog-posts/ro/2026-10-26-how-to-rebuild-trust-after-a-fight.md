@@ -86,11 +86,6 @@ Iată o variantă pe care o poți face săptămâna asta, singur sau amândoi:
 
 După o ceartă, cuplurile se evită adesea puțin, chiar și când lucrurile s-au rezolvat. Faceți împreună ceva cald, intenționat: o plimbare, o masă, un film pe canapea. Momentele mici în care vă întoarceți unul spre celălalt, răspunsul la un comentariu, o atingere, o întrebare, refac apropierea mai repede decât orice discuție mare. Ghidul nostru despre [cum să spui "te iubesc" fără cuvinte](/blog/how-to-say-i-love-you-without-words/) are idei.
 
-> **Exemplu: drumul cu mașina de duminică**
-> Elena și Matteo aveau aceeași ceartă la câteva săptămâni: despre telefonul lui la cină. După o seară proastă, au încercat separat exercițiul de 21 de minute. Elena a scris că un observator neutru ar vedea "doi oameni obosiți care se simt amândoi neascultați". Matteo a scris că observatorul ar observa că el pune mâna pe telefon când se simte criticat. Când și-au comparat notițele într-un drum cu mașina duminică, cearta a părut altfel. "Suntem tot aceiași oameni", a spus Elena. "Doar că nu ne mai vedem ca dușmani."
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Dacă tu ești cel rănit
 
 Ai voie să ai nevoie de timp. Încrederea după o ceartă dureroasă nu revine pentru că cineva și-a cerut scuze o dată. Revine pe măsură ce comportamentul lui se potrivește cu vorbele. Spune-i partenerului ce te-ar ajuta.

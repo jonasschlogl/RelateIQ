@@ -35,11 +35,6 @@ sursa: cercetările lui John Gottman și ale colegilor săi (vezi sursele de mai
 
 "Să repar relația" e prea vag ca să poți acționa. Înainte să vorbești cu partenerul, lămurește-ți ce ar fi diferit dacă lucrurile ar merge mai bine. Mai multă afecțiune? O împărțire mai corectă a treburilor casei? Să te simți ascultat? Scrie asta în una sau două propoziții. Așa nu ajungeți să vă certați despre tot și poți cere ceva concret.
 
-> **Exemplu: de la "totul e greșit" la o singură propoziție**
-> Clara simte că relația ei cu Oliver s-a răcit. Când se așază să scrie ce ar însemna "mai bine", își dă seama că e vorba mai ales de două lucruri: vrea ca el să o întrebe cum i-a fost ziua și vrea o seară pe săptămână fără ecrane. Despre asta chiar pot vorbi, spre deosebire de "nu mă mai iubești ca înainte".
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
-
 ## Pasul 2: Oprește mai întâi escaladarea
 
 Nimic nu se reconstruiește cât timp încă vă răniți unul pe altul. Cercetarea lui Gottman a identificat patru obiceiuri care prezic în mod sigur destrămarea unei relații când devin rutină. Le-a numit cei Patru Călăreți:
@@ -89,11 +84,6 @@ Un mod practic de a începe:
 În loc de "Ce e în neregulă cu noi?", încearcă o întrebare care privește înainte. Apoi răspunde și tu la aceeași întrebare. Vina se transformă astfel în informație, iar cu informația se lucrează mult mai ușor.
 
 Încearcă: "Ce te-ar ajuta să te simți mai aproape de mine acum?"
-
-> **Exemplu: două răspunsuri diferite**
-> Când Martin și Eva își pun întrebarea asta, Martin spune că și-ar dori mai multă afecțiune fizică. Eva spune că s-ar simți mai aproape dacă el ar prelua rutina de dimineață cu copiii, ca ea să nu fie epuizată deja la 9. Niciun răspuns nu e ce se aștepta celălalt. Amândouă sunt ușor de pus în practică.
->
-> *Numele și detaliile din acest exemplu sunt inventate pentru a ilustra ideea.*
 
 ## Pasul 6: Cereți ajutor când v-ați blocat
 

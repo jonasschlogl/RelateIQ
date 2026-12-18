@@ -67,11 +67,6 @@ Die laatste stap is belangrijker dan hij lijkt. Als elke poging bekritiseerd wor
 
 Mijn mening: ik zou stoppen met wachten op het woord "sorry" en gaan luisteren of hij verantwoordelijkheid neemt. "Ik heb het verpest" of "Je hebt gelijk, dat had ik niet moeten zeggen" is een excuus, ook als het niet klinkt zoals het excuus in je hoofd. Wat je eigenlijk vraagt, is weten dat hij je ziet.
 
-> **Voorbeeld: het vergeten etentje**
-> Nora's vriend Alex miste haar verjaardagsetentje met haar familie omdat hij in de sportschool "de tijd uit het oog verloor". De volgende dag kwam hij met haar lievelingsgebakjes en deed hij alsof er niets aan de hand was. Nora voelde de oude wrok opkomen. In plaats van "Je zegt ook nooit ergens sorry voor" zei ze: "De gebakjes zijn lief, en ik merk dat je je rot voelt. Maar ik heb nodig dat je het ook echt zegt. Mijn familie heeft veertig minuten gewacht, en ik voelde me onbelangrijk." Alex werd stil en zei toen: "Je hebt gelijk. Ik heb het verpest, en sorry dat je daar zo moest zitten." Het was de eerste keer in maanden dat hij dat woord zei.
->
-> *Namen en details in dit voorbeeld zijn verzonnen om het idee te illustreren.*
-
 ## Als jij degene bent die altijd sorry zegt
 
 Veel mensen in deze situatie gaan excuses aanbieden voor dingen die niet van hen zijn, alleen om de spanning te laten verdwijnen. Op korte termijn werkt dat, op lange termijn bouwt het wrok op. Het leert jullie ook allebei dat jouw pijn wordt opgelost door jouw sorry, niet door het zijne.

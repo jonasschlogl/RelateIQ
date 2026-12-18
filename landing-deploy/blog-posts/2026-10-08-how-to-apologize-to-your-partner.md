@@ -63,12 +63,9 @@ Different people valued different parts. People who think of themselves more as 
 | "You don't even get how that felt." | Empathy | "You felt embarrassed and alone in that room." |
 | "We agreed on this." | Acknowledging the broken rule | "We agreed I'd check with you first, and I didn't." |
 
-> **Example: the apology that missed**
-> Jane is upset that Mark invited his friends for the weekend without asking her. Mark apologizes and offers to cancel (compensation). Jane still feels hurt. What she needed to hear was that he'd broken an agreement they'd made about the apartment, and that he understood why that left her feeling like a guest in her own home.
->
-> When Mark tries again ("We agreed we'd check with each other before inviting people, and I didn't. I get why that made you feel sidelined"), the conversation changes.
->
-> *Names and details in this example are invented to show the idea.*
+An apology can miss when it offers the wrong thing. Offering to undo something (compensation) doesn't help if what hurt was a broken agreement. In that case, naming the agreement is what lands.
+
+Instead of "Sorry, I'll cancel it, okay?", try "We agreed we'd check with each other first, and I didn't. I get why that made you feel sidelined."
 
 If you're on the other side and your partner rarely says sorry, read [my boyfriend never apologizes](/blog/my-boyfriend-never-apologizes/).
 
@@ -97,14 +94,9 @@ Not sure what to say? Talk it through first
 
 Here's what the structure looks like in a real situation, compared with how it often goes.
 
-> **Example: the forgotten dinner**
-> Alex promised to be home by 7 for a dinner his partner had been cooking all afternoon. He got caught up with colleagues, didn't check his phone and walked in at 9.
->
-> Instead of: "I'm sorry, okay? Work was crazy, you know how it is. It's just one dinner."
->
-> Try: "I'm sorry I got home two hours late and didn't even message you. You spent the afternoon cooking and then sat here waiting, wondering where I was. That's not okay. From now on, if I'm going to be late, I'll text before I'm late, not after. Can I make it up to you on Friday? And I understand if you're still annoyed tonight."
->
-> *Names and details in this example are invented to show the idea.*
+Here's what the difference looks like when you're two hours late for a dinner your partner cooked.
+
+Instead of "I'm sorry, okay? Work was crazy, it's just one dinner", try "I'm sorry I got home two hours late and didn't even message you. You cooked all afternoon and then sat here waiting. From now on, I'll text before I'm late, not after."
 
 The first version explains, minimizes and asks the partner to move on. The second names the action, shows the impact, offers a concrete fix and leaves room. It takes about twenty seconds longer to say.
 

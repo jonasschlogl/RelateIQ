@@ -113,11 +113,6 @@ Kuuntele sitten. Vastaus voi koskea työtä, terveyttä, jotain, mitä teit, tai
 
 Ja käänny kumppaniasi kohti, tarkoituksella, pienillä tavoilla: vastaa hänen yhteydenottoihinsa, laita oma puhelimesi pois, ehdota jotain, mistä te molemmat ennen nautitte. Hustonin tutkimus viittaa siihen, että hellyyden suojeleminen pitää parit yhdessä, joten älä odota hänen ottavan ensimmäistä askelta. Listamme [syvällisistä kysymyksistä kumppanille](/blog/deep-questions-to-ask-your-partner/) voi auttaa käynnistämään oikeat keskustelut uudelleen.
 
-> **Esimerkki: se ei koskenut meitä**
-> Viikkojen ajan Hanasta tuntui, että Tom oli muuttunut kylmäksi: ei aloitteita, lyhyitä vastauksia, ei kiinnostusta viikonloppusuunnitelmiin. Hana oli harjoitellut "mihin tämä on menossa" -keskustelua. Sen sijaan hän aloitti: "Olet vaikuttanut tosi maahan lyödyltä viime aikoina. Miten oikeasti voit?" Tom oli pitkään hiljaa ja sanoi sitten, että työ oli musertanut häntä kuukausia ja että häntä hävetti myöntää, kuinka huonosti hän voi. Etäisyys oli todellinen. Syy ei ollut Hana. Tom kävi lääkärissä viikkoa myöhemmin.
->
-> *Esimerkin nimet ja yksityiskohdat on keksitty havainnollistamaan ajatusta.*
-
 ## Jos kyse todella on suhteesta
 
 Joskus rehellinen vastaus on, että kumppani on ajautunut kauemmas tai että hän on epävarma. Se sattuu, mutta se on tietoa, jonka kanssa voi työskennellä. Moni pari löytää tiensä takaisin molempien ponnistelulla, joskus pariterapeutin avulla. Jos kumppanisi sanoo, ettei tiedä, mitä tuntee, anna vähän aikaa, mutta älä rajattomasti. Oppaamme [tunnetasolla tavoittamattomista kumppaneista](/blog/emotionally-unavailable-partner/) ja siitä, [pitäisikö sinun erota](/blog/should-i-break-up-with-my-partner/), voivat auttaa päättämään, mitä tarvitset.

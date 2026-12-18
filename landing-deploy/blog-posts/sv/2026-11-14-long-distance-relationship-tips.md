@@ -94,11 +94,6 @@ Du kan säga: "Det här är svårare än jag trodde. Jag tror inte att det betyd
 
 **Behåll några distansvanor.** Det ordentliga samtalet varje vecka, de små gemensamma ritualerna. De behöver inte sluta bara för att ni nu delar postnummer.
 
-> **Exempel: den första vintern**
-> Efter två år mellan Manchester och Lissabon flyttade Inês ihop med Daniel. De hade planerat det i månader, och de första veckorna var underbara. I december kände hon sig platt. Hon hade inget jobb än och inga egna vänner, och de bråkade om disken. Daniel trodde att det betydde att hon ångrade flytten. En kväll sa hon: "Jag ångrar inte oss. Jag har bara inget liv här än." De kom överens om att hon skulle börja på en kvällskurs och att han skulle presentera henne för sina kollegors partner. Till våren var bråken tillbaka i normal parstorlek.
->
-> *Namn och detaljer i exemplet är påhittade för att visa idén.*
-
 Jag tror att det här är den mest underskattade delen av distansförhållanden. Par planerar i flera år för att bo i samma stad och lägger sedan nästan ingen tid på att planera hur det faktiskt ska se ut.
 
 Min åsikt: man planerar flytten och glömmer omställningen. Jag skulle boka in ett avstämningssamtal en månad efter att ni börjat bo nära, bara för att fråga varandra vad som skiljer sig från det ni förväntade er.

@@ -112,11 +112,6 @@ Algo como: "Noto que te has sentido insegura. Quiero que te sientas segura conmi
 
 Cuando ha habido una traición real, el círculo de arriba no es el problema principal. La confianza tiene que reconstruirse con transparencia, constancia y tiempo. Nuestras guías sobre [recuperar la confianza tras una infidelidad](/blog/how-to-rebuild-trust-after-cheating/) y [después de una pelea](/blog/how-to-rebuild-trust-after-a-fight/) recorren ese proceso, y [cómo pedir perdón a tu pareja](/blog/how-to-apologize-to-your-partner/) trata el primer paso.
 
-> **Ejemplo: tres cosas a la semana**
-> Lena no paraba de preguntarle a Mateo si estaba "seguro" de lo suyo, y sus respuestas dejaban de funcionar en cuestión de horas. Probó algo distinto: cada domingo apuntaba tres momentos de la semana en los que él los había puesto primero. Había cancelado una noche de fútbol cuando ella estaba enferma. Había llevado a su madre al aeropuerto. La había dejado elegir las vacaciones. Al cabo de un mes, se dio cuenta de que preguntaba menos. Nada de Mateo había cambiado. Lo que cambió fue lo que ella miraba.
->
-> *Los nombres y detalles de este ejemplo son inventados para ilustrar la idea.*
-
 Cuando te llega una ola de duda de noche, escribirlo primero, en un diario o en Coach Chat, puede ayudarte a pausar el círculo. Si los patrones vienen de lejos o están ligados a heridas pasadas, un terapeuta puede ayudar mucho.
 
 Mi opinión: mirar su móvil parece que va a calmar la duda, y casi nunca lo hace. Si acaso, le enseña a tu cerebro que la duda necesitaba comprobarse.
