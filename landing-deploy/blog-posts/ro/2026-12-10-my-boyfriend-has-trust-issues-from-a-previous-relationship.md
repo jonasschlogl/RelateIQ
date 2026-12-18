@@ -2,7 +2,7 @@
 title: "Iubitul meu are probleme de încredere din relația trecută: cum să-l ajuți fără să te pierzi pe tine"
 seo_title: "Iubitul meu are probleme de încredere din relația trecută"
 slug: iubitul-meu-are-probleme-de-incredere-din-relatia-trecuta
-description: "Iubitul tău are probleme de încredere din relația trecută. De ce trecutul lui apare la voi, ce ajută cu adevărat, ce să spui și unde trebuie să se oprească liniștirea lui."
+description: "Iubitul tău are probleme de încredere din relația trecută. Ce ajută cu adevărat, ce să spui și unde trebuie să se oprească liniștirea lui."
 tags: iubitul meu are probleme de încredere din relația trecută, probleme de încredere din trecut
 ---
 Te întreabă cu cine vorbeai pe mesaje. Tace când pomenești de un coleg. Când ieși cu prietenele, după o oră încep mesajele: "te distrezi?", apoi "cine mai e acolo?", apoi nimic, ceea ce cumva e mai rău. Și la un moment dat ți-a povestit despre fosta lui, cea care l-a înșelat, așa că știi de unde vine. Doar că nu știi cât timp trebuie să plătești tu pentru asta.

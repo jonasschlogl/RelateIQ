@@ -2,7 +2,7 @@
 title: "Så frågar du din partner om att flytta ihop (och gör det till ett riktigt beslut, inte något som bara händer)"
 seo_title: "Så frågar du din partner om att flytta ihop"
 slug: fraga-partnern-om-att-flytta-ihop
-description: "Så frågar du din partner om att flytta ihop: vad du kan säga, när du tar upp det, vad ni bör komma överens om först och vad forskningen säger om par som bara glider in i det."
+description: "Så frågar du din partner om att flytta ihop: vad du kan säga, när du tar upp det och vad ni bör komma överens om först."
 tags: fråga partnern om att flytta ihop, flytta ihop
 ---
 Ni sover redan hos varandra de flesta nätter. En tandborste flyttade in för flera månader sedan, sedan en låda, sedan en halv garderob. Att betala två hyror för en relation börjar kännas dumt. Och ändå känns det större än allt det där tillsammans att faktiskt säga "ska vi flytta ihop?".

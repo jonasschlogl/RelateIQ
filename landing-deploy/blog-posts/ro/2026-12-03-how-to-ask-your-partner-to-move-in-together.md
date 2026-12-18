@@ -2,7 +2,7 @@
 title: "Cum să-i propui partenerului să vă mutați împreună (și să fie o decizie adevărată, nu ceva care pur și simplu se întâmplă)"
 seo_title: "Cum să-i propui partenerului să vă mutați împreună"
 slug: cum-sa-i-propui-partenerului-sa-va-mutati-impreuna
-description: "Cum să-i propui partenerului să vă mutați împreună: ce să spui, când să aduci vorba, ce să stabiliți înainte și ce spun cercetările despre cuplurile care se lasă purtate de val."
+description: "Cum să-i propui partenerului să vă mutați împreună: ce să spui, când să aduci vorba și ce să stabiliți înainte să spuneți da."
 tags: cum să-i propui partenerului să vă mutați împreună, mutatul împreună
 ---
 Petreceți deja majoritatea nopților în același loc. O periuță de dinți s-a mutat de câteva luni, apoi un sertar, apoi jumătate de dulap. Să plătiți două chirii pentru o singură relație începe să pară absurd. Și totuși, să spui efectiv "ne mutăm împreună?" pare un pas mai mare decât toate astea la un loc.

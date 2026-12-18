@@ -2,7 +2,7 @@
 title: "Parisuhde vauvan jälkeen: miksi se vaikeutuu ja mikä oikeasti auttaa"
 seo_title: "Parisuhde vauvan jälkeen: miksi se vaikeutuu ja mikä auttaa"
 slug: parisuhde-vauvan-jalkeen
-description: "Parisuhde vauvan jälkeen tuntuu erilaiselta, ja tutkimusten mukaan se on normaalia. Miksi ensimmäinen vuosi on pareille niin rankka ja mitkä pienet tavat suojaavat teitä."
+description: "Parisuhde vauvan jälkeen tuntuu erilaiselta, ja se on normaalia. Miksi ensimmäinen vuosi on rankka ja mitkä pienet tavat suojaavat teitä."
 tags: parisuhde vauvan jälkeen, vauvaperhe parisuhde
 ---
 Rakastat tätä vauvaa enemmän kuin uskoit mahdolliseksi. Et silti ole viikkoihin käynyt kumppanisi kanssa yhtään kokonaista keskustelua, joka ei olisi koskenut syöttöjä, vaippoja tai sitä, kenen vuoro on. Jossain kolmannen yöheräämisen ja viidennen "ihan hyvin" välillä aloitte tuntua enemmän yövuoron työkavereilta kuin pariskunnalta.

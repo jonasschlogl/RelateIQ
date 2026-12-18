@@ -2,7 +2,7 @@
 title: "Tyttöystäväni sanoo, että kaikki on hyvin, mutta ei ole: mistä on kyse ja mitä sanoa"
 seo_title: "Tyttöystäväni sanoo, että kaikki on hyvin, mutta ei ole"
 slug: tyttoystava-sanoo-etta-kaikki-on-hyvin-mutta-ei-ole
-description: "Tyttöystäväsi sanoo, että kaikki on hyvin, mutta selvästi ei ole. Miksi ihmiset sanovat \"ihan hyvin\", mitä tutkimus kertoo kumppanin lukemisesta ja mitä sanoa sen sijaan."
+description: "Tyttöystäväsi sanoo, että kaikki on hyvin, mutta selvästi ei ole. Miksi ihmiset sanovat \"ihan hyvin\" ja mitä sanoa sen sijaan."
 tags: tyttöystävä sanoo että kaikki on hyvin mutta ei ole, kumppani sanoo ihan hyvin
 ---
 Kysyt, mikä on vialla. Hän sanoo "ei mikään, ihan hyvin". Mutta vastaukset ovat lyhyempiä, hyvästisuukko oli nopea ja huoneen tunnelma tuntuu viisi astetta kylmemmältä. Käyt kahta viime päivää läpi päässäsi ja etsit, mitä teit, ja päädyt tyhjään tai kolmeen eri arvaukseen.

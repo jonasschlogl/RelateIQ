@@ -2,7 +2,7 @@
 title: "Min flickvän säger att hon mår bra men det gör hon inte: vad som händer och vad du kan säga"
 seo_title: "Min flickvän säger att hon mår bra men det gör hon inte"
 slug: min-flickvan-sager-att-hon-mar-bra-men-inte
-description: "Din flickvän säger att hon mår bra, men det gör hon tydligt inte. Varför folk säger \"det är bra\", vad forskningen säger om att läsa sin partner och vad du kan säga i stället."
+description: "Din flickvän säger att hon mår bra, men det gör hon tydligt inte. Varför folk säger \"det är bra\" och vad du kan säga i stället."
 tags: min flickvän säger att hon mår bra men inte, partner säger det är bra
 ---
 Du frågar vad som är fel. Hon säger "inget, det är bra". Men svaren är kortare, hejdåpussen var snabb och stämningen i rummet känns fem grader kallare. Du går igenom de senaste två dagarna i huvudet för att hitta vad du gjorde, och kommer fram till ingenting eller till tre olika gissningar.

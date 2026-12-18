@@ -383,7 +383,7 @@ function markdown(src) {
 // Each post has three illustrations: /img/blog/<file-name>-1.svg (also the card thumbnail and the share image),
 // -2.svg and -3.svg (placed inside the article). Translated posts use the same images (same file name).
 const IMG_DIR = path.join(LANDING, "img", "blog");
-const IMG_V = "7"; // bump when the illustrations change (cache busting)
+const IMG_V = "8"; // bump when the illustrations change (cache busting)
 // photos (.jpg, from Pexels) win over the older illustrations (.svg) when both exist
 const imgExt = (key) => (fs.existsSync(path.join(IMG_DIR, `${key}-1.jpg`)) ? "jpg" : "svg");
 const imgFile = (key, n, ext = imgExt(key)) => `/img/blog/${key}-${n}.${ext}${ext === "png" ? "" : `?v=${IMG_V}`}`;
@@ -391,7 +391,14 @@ const hasImgs = (key) => fs.existsSync(path.join(IMG_DIR, `${key}-1.jpg`)) || fs
 // Optional alt text for in-article images (e.g. infographics): blog-posts/_figure-alts.json { "<file-name>-2": "..." }
 const FIG_ALTS = (() => { try { return JSON.parse(fs.readFileSync(path.join(POSTS_DIR, "_figure-alts.json"), "utf8")); } catch (_) { return {}; } })();
 const figAlt = (key, n) => String(FIG_ALTS[`${key}-${n}`] || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
-const figure = (key, n) => `<figure class="article-fig"><img src="${imgFile(key, n)}" alt="${figAlt(key, n)}" width="800" height="450" loading="lazy" decoding="async" /></figure>`;
+// WebP sources (600w and 1200w) when they exist next to the jpg; the jpg stays as fallback
+const SIZES = "(max-width: 640px) 100vw, 760px";
+const pic = (key, n, img, sizes = SIZES) => {
+  const w = path.join(IMG_DIR, `${key}-${n}-600.webp`);
+  if (imgExt(key) !== "jpg" || !fs.existsSync(w)) return img;
+  return `<picture><source type="image/webp" srcset="/img/blog/${key}-${n}-600.webp?v=${IMG_V} 600w, /img/blog/${key}-${n}.webp?v=${IMG_V} 1200w" sizes="${sizes}" />${img}</picture>`;
+};
+const figure = (key, n) => `<figure class="article-fig">${pic(key, n, `<img src="${imgFile(key, n)}" alt="${figAlt(key, n)}" width="800" height="450" loading="lazy" decoding="async" />`)}</figure>`;
 // put illustration 2 and 3 before the headings at one third and two thirds of the article
 // free checker widget (English posts with `checker: <tone|apology|fight|passive>`), placed before the first H2
 function withChecker(ctx, p, html) {
@@ -559,7 +566,7 @@ function page(ctx, { title, description, path: pagePath, type = "website", body,
 }
 
 const card = (ctx, p) => `<a class="post-card" href="${ctx.prefix}/blog/${p.slug}/">
-  ${hasImgs(p.key) ? `<span class="post-thumb"><img src="${imgFile(p.key, 1)}" alt="" width="800" height="450" loading="lazy" decoding="async" /></span>\n  ` : ""}  <div class="post-card-top">${p.tags[0] ? `<span class="post-tag">${esc(p.tags[0])}</span>` : "<span></span>"}<span class="post-meta">${fmtDate(p.date, ctx.locale)} · ${ctx.T(EN.minRead).replace("{n}", p.minutes)}</span></div>
+  ${hasImgs(p.key) ? `<span class="post-thumb">${pic(p.key, 1, `<img src="${imgFile(p.key, 1)}" alt="" width="800" height="450" loading="lazy" decoding="async" />`, "(max-width: 640px) 100vw, 400px")}</span>\n  ` : ""}  <div class="post-card-top">${p.tags[0] ? `<span class="post-tag">${esc(p.tags[0])}</span>` : "<span></span>"}<span class="post-meta">${fmtDate(p.date, ctx.locale)} · ${ctx.T(EN.minRead).replace("{n}", p.minutes)}</span></div>
   <h3>${esc(p.title)}</h3>
   <p>${esc(p.description)}</p>
   <span class="post-more">${ctx.T(EN.readArticle)} <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
@@ -773,7 +780,7 @@ function postPage(ctx, p0, all) {
   const toc = tocOf(p);
   const tocList = toc.map((h) => `<li><a href="#${h.id}">${esc(h.text)}</a></li>`).join("");
   const avatar = fs.existsSync(path.join(LANDING, "img", "founder", "jonas-schlogl.webp"))
-    ? `<img class="avatar" src="/img/founder/jonas-schlogl.webp" alt="${attr(AUTHOR)}" width="64" height="64" style="object-fit:cover" />`
+    ? `<img class="avatar" src="/img/founder/jonas-schlogl-128.webp" alt="${attr(AUTHOR)}" width="64" height="64" style="object-fit:cover" />`
     : `<img class="avatar" src="/logo-tile.svg" alt="" width="64" height="64" />`;
   const ogPng = imgExt(p.key) === "jpg" && hasImgs(p.key) ? `${SITE}${imgFile(p.key, 1, "jpg")}` : hasImgs(p.key) && fs.existsSync(path.join(IMG_DIR, `${p.key}-1.png`)) ? `${SITE}${imgFile(p.key, 1, "png")}` : null;
   return page(ctx, {
@@ -796,7 +803,7 @@ function postPage(ctx, p0, all) {
             <p>${T(EN.by)} <a href="/about/" class="author" data-umami-event="click-author">${AUTHOR}</a><span class="dot">·</span>${p.updated ? `${T(EN.updated)} ${fmtDate(p.updated, ctx.locale)}` : fmtDate(p.date, ctx.locale)}<span class="dot">·</span>${T(EN.minRead).replace("{n}", p.minutes)}</p>
           </div>
           ${toc.length > 2 ? `<details class="toc-mobile"><summary>${T(EN.tocTitle)}</summary><ol>${tocList}</ol></details>` : ""}
-          ${hasImgs(p.key) ? `<figure class="article-fig article-hero"><img src="${imgFile(p.key, 1)}" alt="${figAlt(p.key, 1) || attr(p.title)}" width="800" height="450" decoding="async" fetchpriority="high" /></figure>` : ""}
+          ${hasImgs(p.key) ? `<figure class="article-fig article-hero">${pic(p.key, 1, `<img src="${imgFile(p.key, 1)}" alt="${figAlt(p.key, 1) || attr(p.title)}" width="800" height="450" decoding="async" fetchpriority="high" />`)}</figure>` : ""}
           <div class="article-body">
 ${withChecker(ctx, p, withImages(p))}
           </div>

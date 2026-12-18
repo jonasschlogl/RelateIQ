@@ -1,6 +1,6 @@
 ---
 title: "Încărcătura mentală în cuplu: de ce \"spune-mi și fac\" nu rezolvă problema (și ce o rezolvă)"
-seo_title: "Încărcătura mentală în cuplu: de ce \"spune-mi și fac\" nu merge"
+seo_title: "Încărcătura mentală în cuplu: de ce „spune-mi\" nu ajunge"
 slug: incarcatura-mentala-in-cuplu
 description: "Încărcătura mentală în cuplu e munca invizibilă de a observa, planifica și ține minte. De ce provoacă atâtea certuri și cum o împărțiți cu adevărat."
 tags: încărcătura mentală în cuplu, muncă invizibilă

@@ -1,6 +1,6 @@
 ---
 title: "Mental load in a relationship: why \"just ask me\" doesn't fix it (and what does)"
-seo_title: "Mental Load in a Relationship: Why \"Just Ask Me\" Doesn't Work"
+seo_title: "Mental Load in a Relationship: Why \"Just Ask Me\" Fails"
 date: 2026-12-05
 updated: 2026-12-18
 description: "Mental load in a relationship is the invisible work of noticing, planning and remembering. Why it causes so many fights, and how to actually share it."

@@ -2,7 +2,7 @@
 title: "Cómo pedirle a tu pareja que os vayáis a vivir juntos (y que sea una decisión de verdad, no algo que simplemente pasa)"
 seo_title: "Cómo pedirle a tu pareja vivir juntos"
 slug: como-pedirle-a-tu-pareja-vivir-juntos
-description: "Cómo pedirle a tu pareja que os vayáis a vivir juntos: qué decir, cuándo sacar el tema, qué acordar antes y qué dice la investigación sobre las parejas que se dejan llevar."
+description: "Cómo pedirle a tu pareja que os vayáis a vivir juntos: qué decir, cuándo sacar el tema y qué acordar antes de decir que sí."
 tags: cómo pedirle a tu pareja vivir juntos, irse a vivir juntos
 ---
 Ya pasáis la mayoría de las noches en el mismo piso. Hace meses que hay un cepillo de dientes, luego un cajón, luego medio armario. Pagar dos alquileres por una sola relación empieza a parecer absurdo. Y aun así, decir en voz alta "¿nos vamos a vivir juntos?" se siente como un paso más grande que todo eso junto.

@@ -2,7 +2,7 @@
 title: "Mi novia dice que está bien pero no lo está: qué pasa y qué decir"
 seo_title: "Mi novia dice que está bien pero no lo está: qué decir"
 slug: mi-novia-dice-que-esta-bien-pero-no
-description: "Tu novia dice que está bien, pero está claro que no. Por qué la gente dice \"estoy bien\", qué dice la investigación sobre leer a tu pareja y qué decir en su lugar."
+description: "Tu novia dice que está bien, pero está claro que no. Por qué la gente dice \"estoy bien\" y qué decir en su lugar."
 tags: mi novia dice que está bien pero no lo está, mi pareja dice estoy bien
 ---
 Le preguntas qué le pasa. Te dice "nada, estoy bien". Pero las respuestas son más cortas, el beso de despedida fue rápido y el ambiente en la habitación parece cinco grados más frío. Repasas los dos últimos días en tu cabeza buscando qué hiciste, y no encuentras nada o encuentras tres posibilidades distintas.

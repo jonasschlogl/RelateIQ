@@ -2,7 +2,7 @@
 title: "Min pojkvän har tillitsproblem från ett tidigare förhållande: så hjälper du utan att förlora dig själv"
 seo_title: "Min pojkvän har tillitsproblem från ett tidigare förhållande"
 slug: min-pojkvan-har-tillitsproblem-fran-tidigare-forhallande
-description: "Din pojkvän har tillitsproblem från ett tidigare förhållande. Varför hans förflutna dyker upp hos er, vad som faktiskt hjälper, vad du kan säga och var lugnandet ska ta slut."
+description: "Din pojkvän har tillitsproblem från ett tidigare förhållande. Vad som faktiskt hjälper, vad du kan säga och var lugnandet ska ta slut."
 tags: min pojkvän har tillitsproblem från ett tidigare förhållande, tillitsproblem från tidigare relationer
 ---
 Han frågar vem du sms:ade med. Han blir tyst när du nämner en kollega. När du är ute med vänner börjar meddelandena efter en timme: "har du kul?", sedan "vilka är där?", och sedan ingenting alls, vilket på något sätt är värre. Och någon gång berättade han om sitt ex, hon som var otrogen, så du vet var det kommer ifrån. Du vet bara inte hur länge du ska betala för det.

@@ -2,7 +2,7 @@
 title: "Mijn vriendin zegt dat het goed gaat, maar dat is niet zo: wat er speelt en wat je zegt"
 seo_title: "Mijn vriendin zegt dat het goed gaat, maar dat is niet zo"
 slug: mijn-vriendin-zegt-dat-het-goed-gaat-maar-niet
-description: "Je vriendin zegt dat het goed gaat, maar dat is duidelijk niet zo. Waarom mensen \"het gaat prima\" zeggen, wat onderzoek zegt over je partner lezen en wat je beter zegt."
+description: "Je vriendin zegt dat het goed gaat, maar dat is duidelijk niet zo. Waarom mensen \"het gaat prima\" zeggen en wat je beter zegt."
 tags: mijn vriendin zegt dat het goed gaat maar niet, partner zegt het gaat prima
 ---
 Je vraagt wat er is. Ze zegt "niks, het gaat prima." Maar haar antwoorden zijn korter, de afscheidskus was snel en de sfeer in de kamer voelt vijf graden kouder. Je loopt de afgelopen twee dagen in je hoofd na op zoek naar wat je hebt gedaan, en je komt met niets of met drie verschillende gokjes.

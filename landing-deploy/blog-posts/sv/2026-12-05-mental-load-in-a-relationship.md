@@ -1,6 +1,6 @@
 ---
 title: "Mental belastning i en relation: varför \"fråga bara mig\" inte löser det (och vad som gör det)"
-seo_title: "Mental belastning i en relation: varför \"fråga bara\" inte fungerar"
+seo_title: "Mental belastning: när \"fråga bara\" inte räcker"
 slug: mental-belastning-i-en-relation
 description: "Mental belastning i en relation är det osynliga arbetet att lägga märke till, planera och komma ihåg. Varför det ger så mycket bråk och hur ni delar det på riktigt."
 tags: mental belastning i en relation, osynligt arbete

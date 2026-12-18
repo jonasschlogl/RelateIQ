@@ -1,6 +1,6 @@
 ---
 title: "Mental load in je relatie: waarom \"vraag het me gewoon\" het niet oplost (en wat wel)"
-seo_title: "Mental load in je relatie: waarom \"vraag het me gewoon\" niet werkt"
+seo_title: "Mental load in je relatie: waarom \"vraag het maar\" faalt"
 slug: mental-load-in-je-relatie
 description: "Mental load in je relatie is het onzichtbare werk van opmerken, plannen en onthouden. Waarom het zoveel ruzie geeft en hoe je het echt verdeelt."
 tags: mental load in je relatie, onzichtbaar werk

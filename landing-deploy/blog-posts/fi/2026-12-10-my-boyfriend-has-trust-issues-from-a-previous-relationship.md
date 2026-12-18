@@ -2,7 +2,7 @@
 title: "Poikaystävälläni on luottamusongelmia edellisestä suhteesta: näin autat menettämättä itseäsi"
 seo_title: "Poikaystävälläni on luottamusongelmia edellisestä suhteesta"
 slug: poikaystavalla-luottamusongelmia-edellisesta-suhteesta
-description: "Poikaystävälläsi on luottamusongelmia edellisestä suhteesta. Miksi hänen menneisyytensä näkyy teidän suhteessanne, mikä oikeasti auttaa, mitä sanoa ja missä rauhoittelun pitää loppua."
+description: "Poikaystävälläsi on luottamusongelmia edellisestä suhteesta. Mikä oikeasti auttaa, mitä sanoa ja missä rauhoittelun pitää loppua."
 tags: poikaystävällä luottamusongelmia edellisestä suhteesta, luottamusongelmat menneisyydestä
 ---
 Hän kysyy, kenen kanssa viestittelit. Hän hiljenee, kun mainitset työkaverin. Kun olet ulkona ystävien kanssa, viestit alkavat tunnin päästä: "onko kivaa?", sitten "keitä siellä on?" ja sitten ei mitään, mikä tuntuu jotenkin pahemmalta. Ja jossain vaiheessa hän kertoi sinulle exästään, siitä joka petti, joten tiedät mistä se johtuu. Et vain tiedä, kuinka kauan sinun pitää maksaa siitä.

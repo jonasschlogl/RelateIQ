@@ -1,6 +1,6 @@
 ---
 title: "La carga mental en la pareja: por qué \"solo pídemelo\" no lo arregla (y qué sí funciona)"
-seo_title: "La carga mental en la pareja: por qué \"solo pídemelo\" no funciona"
+seo_title: "La carga mental en la pareja: por qué \"pídemelo\" no basta"
 slug: carga-mental-en-la-pareja
 description: "La carga mental en la pareja es el trabajo invisible de notar, planificar y recordar. Por qué provoca tantas discusiones y cómo repartirla de verdad."
 tags: carga mental en la pareja, trabajo invisible
