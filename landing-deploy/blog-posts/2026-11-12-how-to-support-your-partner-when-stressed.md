@@ -21,7 +21,7 @@ Why? Being obviously helped can carry a hidden message: *you can't cope on your 
 
 **What this means in practice:** the most useful help is often practical and low-key. Doing the dishes without announcing it. Handling the call to the landlord. Making the evening easy rather than making a speech about how much you're there for them.
 
-**Quick quiz:** Do you comfort by fixing, listening, hugging or lightening the mood? The free 2-minute [comfort style quiz](/quiz/comfort-style/) shows your default and how to adjust it.
+**Try this:** Do you comfort by fixing, listening, hugging or lightening the mood? The free 2-minute [comfort style quiz](/quiz/comfort-style/) shows your default and how to adjust it.
 
 This is the finding I'd most want people to know about support. The urge is to make it visible, to show you care. Often the kindest thing is the help they barely notice.
 

@@ -27,7 +27,7 @@ The same habits seem to keep both kinds of couple happy. In a 2021 study of 232 
 
 My take: the most useful finding here is about belief. Couples who expect it to work, and have a rough idea of when the distance ends, seem to do better. That's worth talking about early.
 
-**Quick quiz:** What makes your partner feel loved from far away? Take the 2-minute [love language quiz](/quiz/love-language/) together and compare.
+What makes your partner feel loved from far away? Take our short [love language quiz](/quiz/love-language/) together and compare.
 
 ## Phase 1: while you're apart
 

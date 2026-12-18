@@ -27,7 +27,7 @@ Put simply: before your partner can hear your side, they need to feel heard and 
 
 My take: the hardest part is not explaining yourself straight away. Your intentions matter, but they land much better after your partner feels heard, not before.
 
-**Quick quiz:** Want to know how you tend to apologize? Our 2-minute [apology style quiz](/quiz/apology-style/) can show you.
+Want to know how you tend to apologize? Our 2-minute [apology style quiz](/quiz/apology-style/) can show you.
 
 ## The first five minutes, step by step
 

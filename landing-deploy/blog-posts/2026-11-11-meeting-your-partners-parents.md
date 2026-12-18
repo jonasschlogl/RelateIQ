@@ -49,7 +49,7 @@ I'd say this short briefing matters more than anything you say on the day. Most 
 /blog/how-to-apologize-to-your-partner/ | How to apologize to your partner sincerely | If something you said lands badly
 :::
 
-**Quick quiz:** Not sure what you need from your partner on the day? The 2-minute [relationship needs quiz](/quiz/relationship-needs/) helps you put it into words before you go.
+Not sure what you need from your partner on the day? The 2-minute [relationship needs quiz](/quiz/relationship-needs/) helps you put it into words before you go.
 
 ## The 12 moments, and what to say
 

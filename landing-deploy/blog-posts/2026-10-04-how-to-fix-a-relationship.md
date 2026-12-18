@@ -26,7 +26,7 @@ There are two important exceptions. If you're afraid of your partner, feel contr
 | The spark has faded | Ongoing lying or cheating that continues |
 | Stress has pushed you apart | Addiction that isn't being treated |
 
-**Quick quiz:** Not sure where to start? The free 2-minute [relationship check-up quiz](/quiz/relationship-needs/) shows whether your relationship most needs time together, better talks, more fun or more teamwork.
+Not sure where to start? The free 2-minute [relationship check-up quiz](/quiz/relationship-needs/) shows whether your relationship most needs time together, better talks, more fun or more teamwork.
 
 :::stats What Gottman's research found
 96% | of the time, the first three minutes of a conversation predicted how it would end

@@ -1,5 +1,5 @@
 ---
-title: "My boyfriend never apologizes: why some people can't say sorry, and what actually helps"
+title: "My boyfriend never apologizes: why \"sorry\" is so hard for some people, and how to ask for it"
 seo_title: "My Boyfriend Never Apologizes: Why, and What Helps"
 date: 2026-12-02
 updated: 2026-12-18
@@ -38,12 +38,14 @@ Most people recognize the first three, often a mix of them. The fourth is rarer,
 
 My take: I find that last finding oddly hopeful. If part of the problem is that he doesn't see the impact, then explaining the impact is something you can actually do. You can't make someone feel guilty, but you can help them see.
 
-**Quick quiz:** Are you the one who always says sorry first? The 2-minute [apology style quiz](/quiz/apology-style/) shows how you tend to apologize, and it's even more useful if he takes it too.
+Are you the one who always says sorry first? The 2-minute [apology style quiz](/quiz/apology-style/) shows how you tend to apologize, and it's even more useful if he takes it too.
 
 :::read Related reading
 /blog/how-to-apologize-to-your-partner/ | How to apologize to your partner sincerely | What a real apology includes
 /blog/my-boyfriend-gets-defensive/ | My boyfriend gets defensive when I bring something up | When "sorry" turns into an argument
 /blog/how-to-rebuild-trust-after-a-fight/ | How to make up after a fight | Tonight, tomorrow and the week after
+/blog/what-to-say-when-you-hurt-your-partners-feelings/ | What to say when you hurt their feelings | The first five minutes
+/blog/how-to-apologize-to-your-wife/ | How to apologize to your wife | For husbands, when sorry keeps missing
 :::
 
 ## What a new 2026 study adds

@@ -25,7 +25,7 @@ A 2026 study points the same way. Following 378 married couples through ten days
 
 **Leave one small signal.** A goodnight, a glass of water on their side of the bed, a "we'll figure it out". It says: the relationship is still here, even if the conversation isn't over. If you're apart, our list of [what to text after a fight](/blog/what-to-text-after-a-fight/) has the exact words.
 
-**Quick quiz:** Want to see your own pattern in arguments? The free 2-minute [conflict style quiz](/quiz/fight-style/) shows whether you escalate, shut down, people-please or repair.
+Want to see your own pattern in arguments? The free 2-minute [conflict style quiz](/quiz/fight-style/) shows whether you escalate, shut down, people-please or repair.
 
 I'll be honest, this is the advice people push back on most. Going to bed without fixing it feels wrong. But a calm conversation at breakfast beats a third round at 1 am almost every time.
 
@@ -59,6 +59,7 @@ In practice: if you're the calmer one this time, go first. Offer a hug, a coffee
 /blog/what-to-text-after-a-fight/ | What to text after a fight | If you're apart the morning after
 /blog/how-to-apologize-to-your-partner/ | How to apologize to your partner sincerely | What a real apology includes
 /blog/silent-treatment-vs-needing-space/ | Silent treatment vs needing space | How to take a break without punishing
+/blog/my-boyfriend-has-trust-issues-from-a-previous-relationship/ | His trust issues from a past relationship | When the hurt came before you
 :::
 
 ## The week after: rebuild

@@ -108,10 +108,6 @@ Jos minun pitäisi valita yksi kysymys kymmenestä, se olisi numero 7. Ei "onko 
 /blog/how-to-get-over-a-breakup/ | Näin pääset yli erosta | Jos päätät lähteä
 :::
 
-## Kolme tilannetta, kolme eri vastausta
-
-Nämä esimerkit ovat havainnollistuksia eivätkä oikeita ihmisiä, mutta ne näyttävät, miten samaan kysymykseen ("pitäisikö minun lähteä?") voi olla hyvin erilaisia vastauksia.
-
 ## Pisteytystä ei ole
 
 Moni artikkeli käsittelee eroa kokeena, jonka joko läpäisee tai ei. Lasketaan punaiset liput, summataan pisteet, valmis. Oikea elämä on sotkuisempaa. Voit rakastaa jotakuta etkä silti sopia hänen kanssaan yhteen. Voi olla todellisia ongelmia ja silti suhde, jonka puolesta kannattaa taistella.

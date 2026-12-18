@@ -30,7 +30,7 @@ My take: playing it cool mostly protects you from a no you'd rather hear early. 
 source: [Tinder Year in Swipe 2025](https://filecache.mediaroom.com/mr5mr_tinder_uk/180600/download/Year%20In%20Swipe%202025%20-%20UK%20Press%20Release.pdf), 4,000 daters aged 18 to 25; [YouGov](https://yougov.com/en-us/articles/48492-half-of-18-to-34-aged-americans-have-been-in-a-situationship), January 2024
 :::
 
-**Quick quiz:** If being direct feels scary, your attachment style may be part of it. Try the 2-minute [attachment style quiz](/quiz/attachment-style/).
+If being direct feels scary, your attachment style may be part of it. Try the 2-minute [attachment style quiz](/quiz/attachment-style/).
 
 ## Stage 1: Your profile and first messages
 

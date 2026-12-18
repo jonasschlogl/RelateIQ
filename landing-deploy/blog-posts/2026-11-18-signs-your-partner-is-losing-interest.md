@@ -25,7 +25,7 @@ So the signs worth watching are not dramatic. They're the small daily ones. That
 
 My take: one quiet week means very little. A slow drift over months means a lot more. I'd look at the trend, not at any single day.
 
-**Quick quiz:** Want a calmer read of the signs? The free 2-minute [is my partner losing interest quiz](/quiz/losing-interest/) shows if they look still invested, busy, drifting or pulling away.
+Want a calmer read of the signs? Our free [is my partner losing interest quiz](/quiz/losing-interest/) shows if they look still invested, busy, drifting or pulling away.
 
 :::chart How often partners turned toward each other's small bids for attention
 Couples still together after 6 years | 86 | 86%

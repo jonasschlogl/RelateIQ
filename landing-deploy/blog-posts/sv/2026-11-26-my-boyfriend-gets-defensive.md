@@ -176,7 +176,7 @@ Lägg märke till ögonblicket när du börjar bygga upp ditt försvar och prova
 
 ## Hitta rätt ord
 
-Den visar hur meddelandet sannolikt uppfattas, vilket spelar stor roll med någon som hör tonen som en attack.
+Om du tar upp det i ett sms, håll det kort och börja med hur du känner dig, inte med vad han gjorde. Någon som hör tonen som en attack läser ett långt meddelande som en lista med anklagelser.
 
 ## En kommentar om säkerhet
 

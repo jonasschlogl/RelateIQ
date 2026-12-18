@@ -46,6 +46,8 @@ The first weeks and months are usually the most chaotic: anger, grief, questions
 /blog/trust-issues-in-a-relationship/ | How to get over trust issues | When doubt keeps coming back
 /blog/how-to-apologize-to-your-partner/ | How to apologize to your partner sincerely | What a real apology includes
 /blog/should-i-break-up-with-my-partner/ | Should I break up with my partner? | If you're not sure staying is right
+/blog/jealousy-in-a-relationship/ | Is jealousy normal? | Seven myths, checked
+/blog/how-to-rebuild-trust-after-a-fight/ | How to make up after a fight | The 21-minute exercise and the morning after
 :::
 
 ## Stage 3: Stabilizing

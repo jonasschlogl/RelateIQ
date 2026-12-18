@@ -86,6 +86,11 @@ If you're nervous about how to say it, rehearse it first in [Partner Practice](/
 
 An apology is for mistakes, not for keeping the peace at any cost. If you feel afraid of your partner, are being threatened or controlled, or find yourself apologizing for things you didn't do just to avoid her anger, that's a different situation. In the US, the National Domestic Violence Hotline (1-800-799-7233) supports men too.
 
+:::read Related guides
+/blog/what-to-say-when-you-hurt-your-partners-feelings/ | What to say when you hurt their feelings | The first five minutes
+/blog/my-boyfriend-never-apologizes/ | My boyfriend never apologizes | When sorry never comes
+:::
+
 ## Quick answers
 
 ### How do I apologize to my wife when she's really mad?

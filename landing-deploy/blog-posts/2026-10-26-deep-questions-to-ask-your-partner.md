@@ -23,7 +23,7 @@ And yes, the idea of building closeness through gradually deeper questions has a
 
 My take: the second finding matters more to me than the first. A great question followed by a distracted answer does more harm than no question at all, so put the phone away before you start.
 
-**Quick quiz:** How does your partner like to be supported when they open up? The 2-minute [comfort style quiz](/quiz/comfort-style/) can help you respond in the way that lands.
+How does your partner like to be supported when they open up? Our short [comfort style quiz](/quiz/comfort-style/) can help you respond in the way that lands.
 
 ## Level 1: Easy and warm
 

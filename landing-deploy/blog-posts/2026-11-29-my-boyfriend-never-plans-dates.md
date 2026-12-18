@@ -47,7 +47,7 @@ source: [YouGov](https://yougov.com/en-us/articles/51519-how-often-do-americans-
 
 So if dates have faded since the early months, you're far from alone. About one in five couples barely dates at all. That doesn't make it fine if it bothers you, but it does mean it's a common pattern, not a sign that something is badly wrong.
 
-**Quick quiz:** Not sure what you're really missing, time, effort or feeling chosen? The 2-minute [relationship needs quiz](/quiz/relationship-needs/) can help you name it before you bring it up.
+Not sure what you're really missing, time, effort or feeling chosen? Our short [relationship needs quiz](/quiz/relationship-needs/) can help you name it before you bring it up.
 
 ## 7 reasons he doesn't plan dates, and what to say for each
 

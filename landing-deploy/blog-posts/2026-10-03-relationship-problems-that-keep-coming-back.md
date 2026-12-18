@@ -80,6 +80,8 @@ You could say: "I miss talking to you in the evenings. Could we keep phones away
 /blog/how-to-rebuild-trust-after-a-fight/ | How to make up after a fight | Tonight, tomorrow and the week after
 /blog/what-to-say-when-you-hurt-your-partners-feelings/ | What to say when your partner says you hurt their feelings | The first five minutes, step by step
 /blog/how-to-keep-the-spark-alive/ | How to keep the spark alive | When the fights have pushed the fun out
+/blog/how-to-fight-fair-in-a-relationship/ | How to fight fair | Seven rules for heated moments
+/blog/my-wife-is-always-angry-at-me/ | My wife is always angry at me | What often sits under the anger
 :::
 
 If one of you always ends up apologizing first, our article on [why some people never apologize](/blog/my-boyfriend-never-apologizes/) explains what helps.

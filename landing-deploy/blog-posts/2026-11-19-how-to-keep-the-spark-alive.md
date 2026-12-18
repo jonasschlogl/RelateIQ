@@ -37,7 +37,7 @@ Read each statement and score it: 0 = rarely true, 1 = sometimes, 2 = often. Do 
 
 Add up each pair. The area with the lowest score (0 to 2) is where to start. If two are tied, pick the one that bothers you more. If everything scores 3 or 4, your spark is in decent shape and the 4-week plan below is maintenance, not repair.
 
-**Quick quiz:** Want a second view on what your relationship needs most right now? The free 2-minute [relationship check-up quiz](/quiz/relationship-needs/) points to time together, better talks, more fun or more teamwork.
+Want a second view on what your relationship needs most right now? The free 2-minute [relationship check-up quiz](/quiz/relationship-needs/) points to time together, better talks, more fun or more teamwork.
 
 I like this check because it turns a vague, slightly scary feeling into something you can actually work on. "We've lost the spark" is hard to fix. "We haven't tried anything new in months" isn't.
 

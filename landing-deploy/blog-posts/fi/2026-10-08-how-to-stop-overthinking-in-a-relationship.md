@@ -131,8 +131,6 @@ Seitsemästä askeleesta aloittaisin kolmannesta. Kolmen muun selityksen kirjoit
 Juuri nyt kierteessä? Puhu se läpi ennen kuin kirjoitat
 :::
 
-## Kokonainen esimerkki: kierteestä keskusteluun
-
 ## Entä jos huolesi on oikeassa?
 
 Se kannattaa sanoa suoraan: ylianalysointi ja hyvä vaisto eivät ole sama asia. Jos kumppanisi on usein epärehellinen, katoaa selittämättä tai saa sinut tuntemaan itsesi pieneksi, epämukava olosi voi olla tietoa eikä ahdistusta.

@@ -108,10 +108,6 @@ Als ik één vraag van de tien moest kiezen, zou het nummer 7 zijn. Niet "is het
 /blog/how-to-get-over-a-breakup/ | Zo kom je over een breuk heen | Als je besluit te gaan
 :::
 
-## Drie situaties, drie verschillende antwoorden
-
-Deze voorbeelden zijn illustraties, geen echte mensen, maar ze laten zien hoe dezelfde vraag ("moet ik weggaan?") heel verschillende antwoorden kan hebben.
-
 ## Er is geen scorelijst
 
 Veel artikelen behandelen het uitmaken als een toets waarvoor je slaagt of zakt. Tel de rode vlaggen, tel de punten op, klaar. Het echte leven is rommeliger. Je kunt van iemand houden en toch niet goed bij elkaar passen. Je kunt echte problemen hebben en toch een relatie hebben die het waard is om voor te vechten.

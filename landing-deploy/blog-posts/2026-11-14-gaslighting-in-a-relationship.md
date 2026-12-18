@@ -50,7 +50,7 @@ In gaslighting, only one version of reality is allowed, and it's never yours. Ev
 
 My take: two people remembering the same evening differently is completely normal. The question isn't whose memory is right. It's whether your version is allowed to exist at all.
 
-**Quick quiz:** If you're not sure how worried to be, the 2-minute [toxic relationship check-up](/quiz/toxic-relationship/) gives you a calmer, wider view.
+**Try this:** If you're not sure how worried to be, the 2-minute [toxic relationship check-up](/quiz/toxic-relationship/) gives you a calmer, wider view.
 
 ## Question 2: Is it about the event, or about your mind?
 

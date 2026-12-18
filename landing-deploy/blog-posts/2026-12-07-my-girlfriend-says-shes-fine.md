@@ -1,5 +1,5 @@
 ---
-title: "My girlfriend says she's fine but she's not: what's going on and what to say"
+title: "My girlfriend says she's fine but she's not: how to read it, and what to say"
 seo_title: "My Girlfriend Says She's Fine But She's Not: What to Say"
 date: 2026-12-07
 updated: 2026-12-18

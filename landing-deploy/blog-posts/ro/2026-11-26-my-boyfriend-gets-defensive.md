@@ -176,7 +176,7 @@ Observă momentul în care începi să-ți construiești apărarea și încearc�
 
 ## Găsește cuvintele potrivite
 
-Îți arată cum va fi probabil perceput mesajul, ceea ce contează mult cu cineva care aude tonul ca pe un atac.
+Dacă aduci vorba prin mesaj, scrie scurt și începe cu ce simți tu, nu cu ce a făcut el. Cineva care aude tonul ca pe un atac va citi un mesaj lung ca pe o listă de acuzații.
 
 ## O notă despre siguranță
 

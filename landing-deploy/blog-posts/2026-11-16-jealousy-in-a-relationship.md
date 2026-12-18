@@ -70,9 +70,10 @@ In other words, replaying often turns a passing worry into lasting unhappiness. 
 /blog/trust-issues-in-a-relationship/ | How to get over trust issues | Why doubt keeps coming back
 /blog/relationship-anxiety/ | Relationship anxiety for no reason | When the feeling isn't about them
 /blog/how-to-stop-overthinking-in-a-relationship/ | How to stop overthinking | For the what-if spiral
+/blog/how-to-rebuild-trust-after-cheating/ | Rebuilding trust after cheating | The four stages couples go through
 :::
 
-**Quick quiz:** The 2-minute [attachment style quiz](/quiz/attachment-style/) can help explain why jealousy hits you harder than it seems to hit others.
+**Try this:** The 2-minute [attachment style quiz](/quiz/attachment-style/) can help explain why jealousy hits you harder than it seems to hit others.
 
 ## Myth 4: "Checking their phone will settle it"
 

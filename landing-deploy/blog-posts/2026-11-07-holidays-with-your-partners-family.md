@@ -32,7 +32,7 @@ Thanksgiving is often the first big family holiday a new couple spends together,
 source: [American Psychological Association](https://www.apa.org/news/press/releases/2023/11/holiday-season-stress), survey of 2,061 US adults by The Harris Poll, November 2023
 :::
 
-**Quick quiz:** Do you tend to go quiet or speak up when family tension rises? The 2-minute [fight style quiz](/quiz/fight-style/) helps you both know what to expect from each other.
+Do you tend to go quiet or speak up when family tension rises? Our short [fight style quiz](/quiz/fight-style/) helps you both know what to expect from each other.
 
 ## Two weeks before: the planning talk
 

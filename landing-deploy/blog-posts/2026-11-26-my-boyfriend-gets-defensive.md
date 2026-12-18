@@ -69,6 +69,7 @@ None of this makes it okay to never take feedback. But it changes the question f
 /blog/relationship-problems-that-keep-coming-back/ | Relationship problems that keep coming back | When it's the same fight every month
 /blog/what-to-say-when-you-hurt-your-partners-feelings/ | What to say when your partner says you hurt them | The same moment, seen from his side
 /blog/my-boyfriend-never-apologizes/ | My boyfriend never apologizes | When defensiveness means sorry never comes
+/blog/how-to-fight-fair-in-a-relationship/ | How to fight fair | Seven rules for heated moments
 :::
 
 ## Is it me? Am I bringing things up the wrong way?

@@ -27,7 +27,7 @@ Start here. These are the versions of the complaint that come up most, and what 
 
 These aren't magic lines. They work because each one does the same thing: it shows her you noticed the feeling, not just the facts.
 
-**Quick quiz:** Not sure what kind of comfort she actually wants when she's upset? The 2-minute [comfort style quiz](/quiz/comfort-style/) is a good place to start, and it's even better if you both take it.
+**Try this:** Not sure what kind of comfort she actually wants when she's upset? The 2-minute [comfort style quiz](/quiz/comfort-style/) is a good place to start, and it's even better if you both take it.
 
 ## Why "but I do so much for you" doesn't work
 

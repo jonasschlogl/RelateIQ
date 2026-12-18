@@ -131,8 +131,6 @@ Dintre cele șapte, cu pasul trei aș începe eu. Să notezi alte trei explicaț
 Ești prinsă într-o spirală chiar acum? Vorbește despre asta înainte să-i scrii
 :::
 
-## Un exemplu complet: de la spirală la discuție
-
 ## Și dacă grija ta e corectă?
 
 Merită spus clar: overthinkingul și o intuiție bună nu sunt același lucru. Dacă partenerul e des necinstit, dispare fără explicații sau te face să te simți mic, disconfortul tău poate fi informație, nu anxietate.

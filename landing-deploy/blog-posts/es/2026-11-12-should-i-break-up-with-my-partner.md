@@ -108,10 +108,6 @@ Si tuviera que elegir una pregunta de las diez, sería la 7. No "¿va mal ahora 
 /blog/how-to-get-over-a-breakup/ | Cómo superar una ruptura | Si decides irte
 :::
 
-## Tres situaciones, tres respuestas distintas
-
-Estos ejemplos son ilustrativos, no personas reales, pero muestran cómo la misma pregunta ("¿debería irme?") puede tener respuestas muy diferentes.
-
 ## No hay una tabla de puntos
 
 Muchos artículos tratan la ruptura como un examen que se aprueba o se suspende. Cuenta las señales de alarma, suma la puntuación y listo. La vida real es más complicada. Puedes querer a alguien y aun así no ser buenos el uno para el otro. Puedes tener problemas reales y aun así tener una relación por la que merece la pena luchar.

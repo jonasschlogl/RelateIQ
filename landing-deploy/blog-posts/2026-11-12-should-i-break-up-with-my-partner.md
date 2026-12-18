@@ -24,7 +24,7 @@ The most striking result: about half of the people had strong reasons on both si
 
 My take: feeling torn doesn't mean you're bad at deciding. It usually means there are real reasons on both sides, and that deserves time, not a snap decision.
 
-**Quick quiz:** Before a big decision, it can help to see what's missing. The free 2-minute [relationship check-up quiz](/quiz/relationship-needs/) shows whether you most need more time together, better talks, more fun or more teamwork.
+Before a big decision, it can help to see what's missing. Our free [relationship check-up quiz](/quiz/relationship-needs/) shows whether you most need more time together, better talks, more fun or more teamwork.
 
 :::check A bad season, or the wrong relationship?
 kicker: Take a breath first
@@ -124,7 +124,7 @@ If I had to pick one question from the ten, it would be number 7. Not "is it bad
 
 ## Three situations, three different answers
 
-These examples are illustrative, not real people, but they show how the same question ("should I leave?") can have very different answers.
+The same question ("should I leave?") can have very different answers. Here are three common patterns and where each one tends to point.
 
 A common version of a bad season: constant arguments since a big life change, like a new baby, while the years before were warm and respect is still there. Answers like that point to a hard phase, not a wrong relationship. The next step is a real talk about how the change affected you both, practical help, and maybe a few sessions with a couples counselor.
 

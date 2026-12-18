@@ -176,7 +176,7 @@ Fíjate en el momento en que empiezas a construir tu defensa y prueba una frase 
 
 ## Encontrar las palabras
 
-Te muestra cómo es probable que suene tu mensaje, algo que importa mucho con alguien que oye el tono como un ataque.
+Si vas a sacarlo por mensaje, que sea corto y empieza por cómo te sientes, no por lo que hizo él. Alguien que oye el tono como un ataque leerá un mensaje largo como una lista de acusaciones.
 
 ## Una nota sobre seguridad
 

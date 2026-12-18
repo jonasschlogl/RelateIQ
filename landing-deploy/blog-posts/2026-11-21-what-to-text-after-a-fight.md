@@ -27,7 +27,7 @@ Put together: a short, warm text after a fight helps. A long text that tries to 
 
 My take: my rule of thumb is simple. Text to reconnect, talk to resolve. If your message has more than three sentences, it probably belongs in a conversation.
 
-**Quick quiz:** Want to know how you tend to act in a fight? Try our 2-minute [conflict style quiz](/quiz/fight-style/).
+**Try this:** Want to know how you tend to act in a fight? Try our 2-minute [conflict style quiz](/quiz/fight-style/).
 
 ## Before you type: a 3-question check
 
@@ -48,6 +48,7 @@ My take: my rule of thumb is simple. Text to reconnect, talk to resolve. If your
 /blog/how-to-rebuild-trust-after-a-fight/ | How to make up after a fight | Tonight, tomorrow and the week after
 /blog/how-to-apologize-to-your-partner/ | How to apologize to your partner sincerely | When the text needs to be an apology
 /blog/silent-treatment-vs-needing-space/ | Silent treatment vs needing space | If they're not replying
+/blog/how-to-apologize-to-your-wife/ | How to apologize to your wife | For husbands, when sorry keeps missing
 :::
 
 ## 20 texts to send after a fight, by situation

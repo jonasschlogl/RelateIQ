@@ -176,7 +176,7 @@ Merk het moment op waarop je je verdediging begint op te bouwen, en probeer éé
 
 ## De juiste woorden vinden
 
-Die laat zien hoe je bericht waarschijnlijk overkomt, wat veel uitmaakt bij iemand die toon als een aanval hoort.
+Breng je het via een appje ter sprake, houd het dan kort en begin met hoe jij je voelt, niet met wat hij deed. Iemand die toon als een aanval hoort, leest een lang bericht als een lijst met beschuldigingen.
 
 ## Een opmerking over veiligheid
 

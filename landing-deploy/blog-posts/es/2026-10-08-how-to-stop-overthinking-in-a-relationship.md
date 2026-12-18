@@ -131,8 +131,6 @@ De los siete, el paso tres es por el que yo empezaría. Apuntar otras tres expli
 ¿Estás en plena espiral? Háblalo antes de escribirle
 :::
 
-## Un ejemplo completo: de la espiral a la conversación
-
 ## ¿Y si tu preocupación es acertada?
 
 Conviene decirlo claramente: darle vueltas a todo y tener buen instinto no son lo mismo. Si tu pareja es a menudo deshonesta, desaparece sin explicación o te hace sentir pequeño, tu malestar puede ser información, no ansiedad.

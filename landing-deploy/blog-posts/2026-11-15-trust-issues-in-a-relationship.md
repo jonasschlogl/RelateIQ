@@ -1,5 +1,5 @@
 ---
-title: "How to get over trust issues in a relationship: why doubt keeps coming back, and what actually helps"
+title: "How to get over trust issues in a relationship: why doubt keeps coming back, and how to quiet it"
 seo_title: "How to Get Over Trust Issues in a Relationship"
 date: 2026-11-15
 updated: 2026-12-18
@@ -31,7 +31,7 @@ My take: trust isn't something you decide to feel. It's something you collect, o
 source: [Pew Research Center](https://www.pewresearch.org/internet/2020/05/08/dating-and-relationships-in-the-digital-age/), 4,860 US adults, October 2019
 :::
 
-**Quick quiz:** Trust issues are often tied to attachment. The 2-minute [attachment style quiz](/quiz/attachment-style/) can show you your own pattern.
+Trust issues are often tied to attachment. The 2-minute [attachment style quiz](/quiz/attachment-style/) can show you your own pattern.
 
 :::check Are your trust issues from the past, or about now?
 kicker: Then or now?

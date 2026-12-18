@@ -43,7 +43,7 @@ Here are the seven habits at a glance.
 
 My take: if I had to pick one number from all of this, it would be the 96%. It means the first sentence matters more than how clever your arguments are. That's good news, because a first sentence is easy to practice.
 
-**Quick quiz:** Do you escalate, shut down, people-please or repair? The free 2-minute [conflict style quiz](/quiz/fight-style/) shows your pattern in a fight and one thing to say next time.
+**Try this:** Do you escalate, shut down, people-please or repair? The free 2-minute [conflict style quiz](/quiz/fight-style/) shows your pattern in a fight and one thing to say next time.
 
 ## 1. Start soft
 

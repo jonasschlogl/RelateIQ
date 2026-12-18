@@ -176,7 +176,7 @@ Huomaa hetki, jolloin alat rakentaa puolustustasi, ja kokeile yhtä lausetta enn
 
 ## Oikeat sanat
 
-Se näyttää, miten viestisi todennäköisesti ymmärretään, mikä on tärkeää sellaisen ihmisen kanssa, joka kuulee äänensävyn hyökkäyksenä.
+Jos otat asian puheeksi viestillä, pidä se lyhyenä ja aloita siitä, miltä sinusta tuntuu, älä siitä, mitä hän teki. Ihminen, joka kuulee äänensävyn hyökkäyksenä, lukee pitkän viestin syytöslistana.
 
 ## Huomio turvallisuudesta
 

@@ -36,7 +36,7 @@ You meet on an app, and by day three you're talking for hours every night. They 
 
 **What to do now:** Nothing dramatic. Just keep your normal life going and notice how they respond when you're not available.
 
-**Quick quiz:** Wondering whether what you're seeing is just a rough patch or something more worrying? The 2-minute [toxic relationship check-up](/quiz/toxic-relationship/) gives you a clearer picture.
+Wondering whether what you're seeing is just a rough patch or something more worrying? Our short [toxic relationship check-up](/quiz/toxic-relationship/) gives you a clearer picture.
 
 ## Weeks 2 to 4: the gifts and the constant contact
 

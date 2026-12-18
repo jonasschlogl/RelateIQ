@@ -25,7 +25,7 @@ But the same review makes a point most articles skip: in adult relationships, go
 
 My take: I don't think the length of the silence is what matters most. It's whether the other person knows you're coming back. That single detail turns a punishment into a pause.
 
-**Quick quiz:** Curious what you tend to do when an argument heats up? Try the 2-minute [fight style quiz](/quiz/fight-style/).
+Curious what you tend to do when an argument heats up? Try the 2-minute [fight style quiz](/quiz/fight-style/).
 
 :::check Needing space, or the silent treatment?
 kicker: Pause or punishment?
@@ -72,6 +72,7 @@ Waiting through someone's break can be uncomfortable, especially if you're anxio
 /blog/avoidant-attachment-partner/ | Avoidant attachment in a partner | When space is their default
 /blog/what-to-text-after-a-fight/ | What to text after a fight | A message that ends the silence kindly
 /blog/my-boyfriend-gets-defensive/ | My boyfriend gets defensive when I bring something up | If talking turns into shutting down
+/blog/how-to-fight-fair-in-a-relationship/ | How to fight fair | Seven rules for heated moments
 :::
 
 ## Side by side

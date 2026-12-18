@@ -59,7 +59,7 @@ My take: I don't think situationships are the problem. Staying in one by default
 /blog/how-attachment-styles-work-in-relationships/ | What is my attachment style? | Why the uncertainty hits some people harder
 :::
 
-**Quick quiz:** The 2-minute [attachment style quiz](/quiz/attachment-style/) can explain why not knowing where you stand feels so hard.
+The 2-minute [attachment style quiz](/quiz/attachment-style/) can explain why not knowing where you stand feels so hard.
 
 ## The decision guide
 

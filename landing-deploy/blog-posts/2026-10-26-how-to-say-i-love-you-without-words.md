@@ -23,7 +23,7 @@ So here are 25 ways to say "I love you" without words, sorted by the kind of day
 
 My take: the gratitude finding is my favorite here. It means the gesture is only half of it. The other half is your partner noticing, so it's worth saying "I saw that, thank you" out loud.
 
-**Quick quiz:** Not sure which gestures your partner would value most? Try the free 2-minute [love language quiz](/quiz/love-language/) together and compare answers.
+**Try this:** Not sure which gestures your partner would value most? Try the free 2-minute [love language quiz](/quiz/love-language/) together and compare answers.
 
 ## On busy mornings
 

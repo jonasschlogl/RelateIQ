@@ -25,7 +25,7 @@ This guide gives you a simple structure for a calm "money date", a look at what 
 
 My take: the hidden-spending number doesn't surprise me. Most people don't hide money because they're dishonest. They hide it because the conversation feels harder than the secret. Making the conversation easier is the real fix.
 
-**Quick quiz:** Do you go quiet or push harder when money talk gets tense? The 2-minute [fight style quiz](/quiz/fight-style/) helps you both know what to expect.
+**Try this:** Do you go quiet or push harder when money talk gets tense? The 2-minute [fight style quiz](/quiz/fight-style/) helps you both know what to expect.
 
 ## The money date: a 4-round agenda
 

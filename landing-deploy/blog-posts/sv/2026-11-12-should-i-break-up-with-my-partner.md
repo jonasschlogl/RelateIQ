@@ -108,10 +108,6 @@ Om jag fick välja en fråga av de tio skulle det vara nummer 7. Inte "är det d
 /blog/how-to-get-over-a-breakup/ | Så kommer du över ett uppbrott | Om du bestämmer dig för att gå
 :::
 
-## Tre situationer, tre olika svar
-
-De här exemplen är illustrationer, inte verkliga personer, men de visar hur samma fråga ("ska jag gå?") kan ha väldigt olika svar.
-
 ## Det finns ingen poängtabell
 
 Många artiklar behandlar ett uppbrott som ett prov man klarar eller inte. Räkna de röda flaggorna, summera poängen, klart. Verkligheten är rörigare. Du kan älska någon och ändå inte passa ihop. Du kan ha verkliga problem och ändå ha ett förhållande som är värt att kämpa för.

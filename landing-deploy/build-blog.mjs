@@ -408,14 +408,16 @@ function withChecker(ctx, p, html) {
   if (i < 0) return html;
   return html.slice(0, i) + checkerWidget(p.checker.trim(), `blog-${p.checker.trim()}`) + "\n" + html.slice(i);
 }
-function withImages(p) {
+function withImages(p, ctx = {}) {
   if (!hasImgs(p.key)) return p.html;
   const at = [...p.html.matchAll(/<h2[\s>]/g)].map((m) => m.index);
   if (at.length < 3) return p.html;
   const i1 = Math.max(1, Math.round(at.length / 3)), i2 = Math.min(at.length - 1, Math.max(i1 + 1, Math.round((at.length * 2) / 3)));
   const pos = [[at[i1], 2], [at[i2], 3]].sort((a, b) => b[0] - a[0]);
   let h = p.html;
-  for (const [idx, n] of pos) h = h.slice(0, idx) + figure(p.key, n) + "\n" + h.slice(idx);
+  // English-text infographics are left out of translated posts
+  const skip = (n) => ctx.prefix && /infographic/i.test(FIG_ALTS[`${p.key}-${n}`] || "");
+  for (const [idx, n] of pos) if (!skip(n)) h = h.slice(0, idx) + figure(p.key, n) + "\n" + h.slice(idx);
   return h;
 }
 
@@ -805,7 +807,7 @@ function postPage(ctx, p0, all) {
           ${toc.length > 2 ? `<details class="toc-mobile"><summary>${T(EN.tocTitle)}</summary><ol>${tocList}</ol></details>` : ""}
           ${hasImgs(p.key) ? `<figure class="article-fig article-hero">${pic(p.key, 1, `<img src="${imgFile(p.key, 1)}" alt="${figAlt(p.key, 1) || attr(p.title)}" width="800" height="450" decoding="async" fetchpriority="high" />`)}</figure>` : ""}
           <div class="article-body">
-${withChecker(ctx, p, withImages(p))}
+${withChecker(ctx, p, withImages(p, ctx))}
           </div>
           ${authorBox(ctx, avatar, p)}
           ${ctaBox(ctx, "cta-blog-article")}

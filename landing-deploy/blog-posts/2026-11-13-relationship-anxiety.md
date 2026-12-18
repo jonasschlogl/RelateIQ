@@ -23,7 +23,7 @@ You probably don't need another list of signs. You need something to do when it 
 
 My take: the most useful thing to remember is that anxiety feels exactly the same whether something is wrong or not. The feeling is real, but it isn't evidence.
 
-**Quick quiz:** Anxiety in relationships is often linked to attachment. The free 2-minute [attachment style quiz](/quiz/attachment-style/) can show whether that's part of your pattern.
+Anxiety in relationships is often linked to attachment. The free 2-minute [attachment style quiz](/quiz/attachment-style/) can show whether that's part of your pattern.
 
 :::stats What worry predicts, and what it doesn't
 91.4% | of the worries people wrote down over a month didn't come true, in a study by Lucas LaFreniere and Michelle Newman

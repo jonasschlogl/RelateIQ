@@ -1,5 +1,5 @@
 ---
-title: "Relationship after baby: why it gets harder, and what actually helps"
+title: "Relationship after baby: why the first year is so hard on couples, and the small habits that protect you"
 seo_title: "Relationship After Baby: Why It Gets Harder and What Helps"
 date: 2026-12-06
 updated: 2026-12-18

@@ -131,8 +131,6 @@ Van de zeven zou ik met stap drie beginnen. Drie andere verklaringen opschrijven
 Zit je nu in een spiraal? Praat het door voordat je appt
 :::
 
-## Een volledig voorbeeld: van spiraal naar gesprek
-
 ## Wat als je zorg klopt?
 
 Het is goed om het duidelijk te zeggen: overdenken en een goed onderbuikgevoel zijn niet hetzelfde. Als je partner regelmatig oneerlijk is, zonder uitleg verdwijnt of je een klein gevoel geeft, kan je ongemak informatie zijn in plaats van angst.

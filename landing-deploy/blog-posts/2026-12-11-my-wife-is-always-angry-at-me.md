@@ -94,6 +94,11 @@ Anger in a marriage is normal. Some things aren't:
 
 Men experience emotional and physical abuse too, and it can be harder to recognize and harder to talk about. Our guide on [signs of a toxic relationship](/blog/signs-of-a-toxic-relationship/) can help you look at it clearly. If you feel unsafe, contact a domestic abuse helpline. In the US, the National Domestic Violence Hotline is 1-800-799-7233.
 
+:::read Related guides
+/blog/relationship-problems-that-keep-coming-back/ | The same fight, again | Problems that keep coming back
+/blog/silent-treatment-vs-needing-space/ | Silent treatment vs needing space | Six differences
+:::
+
 ## Quick answers
 
 ### Why is my wife angry at me all the time?

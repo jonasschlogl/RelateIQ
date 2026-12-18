@@ -108,10 +108,6 @@ Dacă ar trebui să aleg o singură întrebare din cele zece, ar fi a șaptea. N
 /blog/how-to-get-over-a-breakup/ | Cum să treci peste o despărțire | Dacă decizi să pleci
 :::
 
-## Trei situații, trei răspunsuri diferite
-
-Aceste exemple sunt ilustrative, nu oameni reali, dar arată cum aceeași întrebare ("ar trebui să plec?") poate avea răspunsuri foarte diferite.
-
 ## Nu există un punctaj
 
 Multe articole tratează despărțirea ca pe un test pe care îl treci sau îl pici. Numeri semnalele de alarmă, aduni punctele și gata. Viața reală e mai complicată. Poți iubi pe cineva și totuși să nu vă potriviți. Poți avea probleme reale și totuși să ai o relație pentru care merită să lupți.

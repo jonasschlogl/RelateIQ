@@ -131,8 +131,6 @@ Av de sju är steg tre det jag skulle börja med. Att skriva ner tre andra förk
 Fast i en spiral just nu? Prata igenom det innan du skriver
 :::
 
-## Ett helt exempel: från spiral till samtal
-
 ## Tänk om din oro stämmer?
 
 Det är värt att säga rakt ut: övertänkande och bra magkänsla är inte samma sak. Om din partner ofta är oärlig, försvinner utan förklaring eller får dig att känna dig liten, kan ditt obehag vara information, inte ångest.

@@ -23,7 +23,7 @@ Below are five easy formats, 40 questions to play them with, and a bit of resear
 
 My take: I think the point of these questions isn't the answers. It's the half hour where you're both curious about each other again, which is something busy couples quietly lose.
 
-**Quick quiz:** Want a warm-up before the questions? Take the 2-minute [love language quiz](/quiz/love-language/) together and compare your answers.
+**Try this:** Want a warm-up before the questions? Take the 2-minute [love language quiz](/quiz/love-language/) together and compare your answers.
 
 ## 5 games to play with the questions
 
