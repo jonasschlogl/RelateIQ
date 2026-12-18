@@ -116,7 +116,7 @@ const EN = {
   faqTitle: "Quick answers",
   shareTitle: "Found this useful? Share it",
   authorRole: "Founder of RelationshipAI",
-  authorBio: "I started RelationshipAI after seeing how much a calm second perspective helped in my own relationship. Most of what goes wrong between two people who care about each other isn't a lack of love. It's the wrong words at the wrong moment, and that part can be learned. That's what I build the app for, and what I write about here.",
+  authorBio: "I'm Jonáš, founder of RelationshipAI. A calm second perspective once changed how my partner and I handle hard conversations, so I write the guide I wish I'd had: research-based, practical, and honest about its limits.",
   authorHow: "Every guide starts from peer-reviewed research and the methods couples therapists use. Every number is checked against its source ({n} in this guide), and where I add my own opinion, I say so. I'm not a therapist, and when a topic needs one, I'll tell you.",
   authorHowNoN: "Every guide starts from peer-reviewed research and the methods couples therapists use. Every number is checked against its source, and where I add my own opinion, I say so. I'm not a therapist, and when a topic needs one, I'll tell you.",
   howWeWrite: "How we write and check our articles",
