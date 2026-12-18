@@ -161,11 +161,11 @@ A simple rule for the whole evening: ask a question, listen to the answer, then 
 
 Ask your partner how they think it went, and listen to the answer without spiraling. If there was tension, separate *style* from *rejection*. Some families are reserved with everyone at first.
 
-It also helps to hear about long-term research from psychologist Terri Orbuch, who followed married couples for 26 years. She found that when husbands felt close to their wife's parents, the couple's divorce risk was lower, but when wives were very close to their husband's parents, the risk was higher, possibly because closeness made boundaries harder. The goal isn't to become best friends overnight. It's warmth and respect with healthy boundaries.
+It also helps to hear about long-term research from psychologist Terri Orbuch, who followed married couples for 26 years. She found that when husbands felt close to their wife's parents, the couple's divorce risk was lower, but when wives were very close to their husband's parents, the risk was higher, possibly because closeness made boundaries harder. Aim for warmth and respect with healthy boundaries, not best friends overnight.
 
 If you'll be spending holidays with them soon, our guide on [holidays with your partner's family](/blog/holidays-with-your-partners-family/) covers longer visits. And if you'd like to understand your partner better before the big day, try a few of our [deep questions to ask your partner](/blog/deep-questions-to-ask-your-partner/), especially the ones about their childhood.
 
-My take: the debrief matters more than the visit. One awkward dinner is easy to laugh off together, but only if you talk about it kindly on the way home instead of replaying it alone.
+The debrief matters more than the visit. One awkward dinner is easy to laugh off together, but only if you talk about it kindly on the way home instead of replaying it alone.
 
 ## If you're the one introducing your partner
 

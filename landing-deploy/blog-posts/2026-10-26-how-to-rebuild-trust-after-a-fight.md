@@ -2,7 +2,7 @@
 title: "How to make up after a fight: the 21-minute exercise, the next morning and the week after"
 seo_title: "How to Make Up After a Fight: Tonight to Next Week"
 date: 2026-10-26
-updated: 2026-11-26
+updated: 2026-12-18
 description: "How to make up after a fight: what to do that night, the next morning and the week after, plus a 21-minute exercise that kept couples happier for longer."
 tags: rebuild trust, after an argument
 ---
@@ -105,7 +105,7 @@ Try: "I appreciate the apology. What would really help me is seeing that the nex
 
 After a single fight, often days. After repeated hurtful fights, it can take weeks or months of consistent behavior. If the same fight keeps coming back, our guide on [relationship problems that keep coming back](/blog/relationship-problems-that-keep-coming-back/) can help you find the pattern underneath, and our [communication habits](/blog/relationship-advice-communication-habits/) guide helps prevent the next escalation.
 
-My take: trust after a fight usually comes back through small, boring proof, not big gestures. Doing what you said you'd do, three days in a row, says more than flowers.
+Trust after a fight usually comes back through small, boring proof, not big gestures. Doing what you said you'd do, three days in a row, says more than flowers.
 
 ## When it's more than a fight
 

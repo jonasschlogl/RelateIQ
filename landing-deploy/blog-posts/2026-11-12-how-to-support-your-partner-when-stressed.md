@@ -2,7 +2,7 @@
 title: "How to help your partner with stress: what to say, what to do and what to skip"
 seo_title: "How to Help Your Partner With Stress: What to Say and Do"
 date: 2026-11-12
-updated: 2026-11-26
+updated: 2026-12-18
 description: "How to help your partner with stress: what to say for work stress, family pressure and burnout, what to skip, and why the best support often goes unnoticed."
 tags: support your partner when stressed, stress in relationships
 ---
@@ -126,7 +126,7 @@ Stress spreads. If you absorb every bad mood and drop your own life to manage th
 
 If you notice you've started to feel responsible for their every feeling, our guide on [the difference between caring and codependency](/blog/codependent-relationship/) may be useful.
 
-My take: you can't carry someone's stress and your own forever. Being supportive includes saying "I need an evening off tonight" without feeling guilty about it.
+You can't carry someone's stress and your own forever. Being supportive includes saying "I need an evening off tonight" without feeling guilty about it.
 
 ## When it's your stress
 

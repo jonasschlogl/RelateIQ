@@ -2,7 +2,7 @@
 title: "How to talk about money in a relationship without fighting: a 'money date' agenda and what to say in 4 tricky situations"
 seo_title: "How to Talk About Money in a Relationship Without Fighting"
 date: 2026-11-09
-updated: 2026-11-26
+updated: 2026-12-18
 description: "How to talk about money in a relationship without fighting: a 4-round money date agenda, what research says about joint accounts, and calm words for debt."
 tags: talk about money with your partner, money and relationships
 ---
@@ -118,7 +118,7 @@ Try saying: "I want to talk about how we split costs. 50/50 leaves me stretched,
 
 Take a break when either of you feels flooded, and come back to it later. Our guide to [communication habits](/blog/relationship-advice-communication-habits/) has ways to keep arguments from escalating, and if something hurtful was said, [how to apologize to your partner](/blog/how-to-apologize-to-your-partner/) can help. If money is part of a bigger stress, see our guide on [supporting your partner when they're stressed](/blog/how-to-support-your-partner-when-stressed/). And if you're about to move in together after long distance, money is one of the big topics to cover first, see our [long distance relationship tips](/blog/long-distance-relationship-tips/).
 
-My take: if you only agree on one thing in your first money date, make it the no-need-to-ask amount. It removes a surprising number of small fights.
+If you only agree on one thing in your first money date, make it the no-need-to-ask amount. It removes a surprising number of small fights.
 
 If this keeps ending in the same argument, try having the talk in [Together](/together/). You and your partner take turns, an AI mediator says back what it heard, and you finish with one small step you both agree on.
 

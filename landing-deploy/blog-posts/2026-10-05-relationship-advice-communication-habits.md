@@ -4,7 +4,7 @@ seo_title: "How to Communicate Better in a Relationship: 7 Habits"
 date: 2026-10-05
 description: "How to communicate better in a relationship: 7 research-based habits that change how you argue, from softer starts to taking breaks, with lines to use tonight."
 tags: relationship advice, communication
-updated: 2026-11-26
+updated: 2026-12-18
 ---
 Most relationship advice sounds obvious until you're in the middle of an argument. Then the obvious parts (stay calm, listen, don't say the thing you'll regret) turn out to be the hardest. The good news is that communicating well is a skill, and skills improve through small, specific habits rather than big resolutions.
 
@@ -158,7 +158,7 @@ This is the reason Coach Chat exists. You paste in the angry first draft, and it
 
 My own pick would be habit 6, the break with a promise to come back. It sounds the least impressive of the seven, but it's the one that stops a bad argument from turning into a bad week.
 
-My take: don't try all seven at once. Pick the one that made you wince a little when you read it. That's usually the one that will change the most.
+Don't try all seven at once. Pick the one that made you wince a little when you read it. That's usually the one that will change the most.
 
 If you'd rather not do this alone, you can sit down with your partner in [Together](/together/), a guided live talk where an AI mediator slows things down and helps you agree on one fair next step.
 

@@ -2,7 +2,7 @@
 title: "How to keep the spark alive in a long-term relationship: find which spark is fading, then fix that one"
 seo_title: "How to Keep the Spark Alive in a Long-Term Relationship"
 date: 2026-11-20
-updated: 2026-11-26
+updated: 2026-12-18
 description: How to keep the spark alive in a long-term relationship: a 2-minute check to find which of 4 sparks is fading, what research says helps, and a 4-week plan.
 tags: keep the spark alive, long-term relationship
 ---
@@ -117,7 +117,7 @@ It's also fine for a relationship to have quieter seasons. What matters is that 
 
 Bringing this up can feel awkward, especially the desire part. If you want to work out what you're actually asking for first, Coach Chat can help.
 
-My take: sometimes a fading spark is just a tired season, a new baby, a hard job, a move. I'd be gentle with yourselves before deciding it means something bigger.
+Sometimes a fading spark is just a tired season, a new baby, a hard job, a move. I'd be gentle with yourselves before deciding it means something bigger.
 
 When it's hard to talk about this without it turning into a fight, [Together](/together/) can help. It's a live talk for the two of you, with a calm AI mediator that keeps you taking turns so each of you feels heard.
 

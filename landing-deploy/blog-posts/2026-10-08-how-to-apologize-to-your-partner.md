@@ -4,7 +4,7 @@ seo_title: "How to Apologize to Your Partner Sincerely (With Examples)"
 date: 2026-10-08
 description: "How to apologize to your partner sincerely: a 5-step structure based on apology research, real example apologies, and the phrases that make it worse."
 tags: how to apologize to your partner, apology
-updated: 2026-11-26
+updated: 2026-12-18
 ---
 Most of us know how to say "sorry." Fewer of us know how to apologize in a way that makes the other person feel heard. A rushed "sorry, okay?" can leave your partner feeling worse than before, and a long, defensive explanation can do the same. Then you're having a second argument about the apology, on top of the first one. If you're the one waiting for an apology and every attempt to talk turns into a defence, see [why some partners get defensive, and what to say instead](/blog/my-boyfriend-gets-defensive/).
 
@@ -164,7 +164,7 @@ For bigger breaches, like lying, cheating or breaking a major promise, one good 
 
 If apologies keep going nowhere, or the pattern involves disrespect, a couples therapist can help you both see what's happening underneath. And if you just can't find the words, you can draft the apology in Coach Chat first.
 
-My take: an apology that comes with the same behavior a week later slowly teaches your partner that sorry means nothing. Fewer apologies with real change beat many apologies without it.
+An apology that comes with the same behavior a week later slowly teaches your partner that sorry means nothing. Fewer apologies with real change beat many apologies without it.
 
 If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
 

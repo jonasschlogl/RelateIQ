@@ -2,7 +2,7 @@
 title: "Signs your partner is losing interest: what each signal can really mean"
 seo_title: "Signs Your Partner Is Losing Interest, and What They Mean"
 date: 2026-11-18
-updated: 2026-11-26
+updated: 2026-12-18
 description: "Signs your partner is losing interest, decoded: shorter texts, less touch, fewer plans. The likely reasons behind each one, what research says, and what to say."
 tags: signs your partner is losing interest, emotional distance
 ---
@@ -50,6 +50,8 @@ They talk about your future together less than they used to. | yes
 2-3 | Something has shifted | It's not a verdict, but it's worth naming. Try: "I miss how close we were. Can we talk about how things are between us?"
 4-6 | Time for an honest talk | Several signs point the same way. You deserve a clear answer, so ask directly where they are, and listen to what they do, not only what they say.
 :::
+
+Timing matters more than most people think. A 2025 study by Janina Bühler and Ulrich Orth followed 11,295 people across four countries for up to 21 years. In relationships that later ended, satisfaction dropped slowly for years, then fell sharply in the last one to two years before the breakup. The partner who left had usually become unhappy earlier. So if you notice the distance now, you may still be in the slow phase, where an honest conversation can change things.
 
 ## The signals, decoded
 
@@ -142,7 +144,7 @@ Sometimes the honest answer is that they've drifted, or that they're unsure. Tha
 
 If you're dreading that first conversation, you can plan it in Coach Chat first.
 
-My take: asking "are you still in this?" is scary, but not asking is usually worse. Months of guessing cost more than one honest conversation.
+Asking "are you still in this?" is scary, but not asking is usually worse. Months of guessing cost more than one honest conversation.
 
 If the words don't come easily, practice them first in [Partner Practice](/partner-practice/), where an AI plays your partner and gives you a short debrief and a readiness score.
 
@@ -174,6 +176,7 @@ Often it's a sign of a busier life or a more settled phase of the relationship, 
 
 ## Sources
 
+- Bühler, J., & Orth, U. (2025). Terminal decline of satisfaction in romantic relationships: Evidence from four longitudinal studies. *Journal of Personality and Social Psychology*. [Summary from Johannes Gutenberg University Mainz](https://press.uni-mainz.de/transition-point-in-romantic-relationships-signals-the-beginning-of-their-end/)
 - Huston, T. L., Caughlin, J. P., Houts, R. M., Smith, S. E., & George, L. J. (2001). The connubial crucible: Newlywed years as predictors of marital delight, distress, and divorce. *Journal of Personality and Social Psychology*, 80(2), 237-252. Summary in [Psychology Today](https://www.psychologytoday.com/us/articles/200001/will-your-marriage-last)
 - Roberts, J. A., & David, M. E. (2016). My life has become a major distraction from my cell phone: Partner phubbing and relationship satisfaction among romantic partners. *Computers in Human Behavior*, 54, 134-141. Summary on [ScienceDaily](https://www.sciencedaily.com/releases/2015/09/150929142034.htm)
 - Ni, N., Ahrari, S., Zaremohzzabieh, Z., Zarean, M., & Roslan, S. (2025). A meta-analytic study of partner phubbing and its antecedents and consequences. *Frontiers in Psychology*, 16, 1561159. [Read the study](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1561159/full)

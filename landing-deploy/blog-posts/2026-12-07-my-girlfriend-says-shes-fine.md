@@ -2,6 +2,7 @@
 title: "My girlfriend says she's fine but she's not: what's going on and what to say"
 seo_title: "My Girlfriend Says She's Fine But She's Not: What to Say"
 date: 2026-12-07
+updated: 2026-12-18
 description: "Your girlfriend says she's fine but she's clearly not. Why people say \"I'm fine\", what research says about reading a partner, and what to say instead."
 tags: my girlfriend says she's fine but she's not, partner says I'm fine
 ---

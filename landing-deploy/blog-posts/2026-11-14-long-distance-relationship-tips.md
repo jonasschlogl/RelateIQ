@@ -2,7 +2,7 @@
 title: "How to make a long distance relationship work: what helps while apart, during visits and after you close the gap"
 seo_title: "How to Make a Long Distance Relationship Work"
 date: 2026-11-14
-updated: 2026-11-26
+updated: 2026-12-18
 description: "How to make a long distance relationship work: staying close apart, making visits count, and the risky part most guides skip, finally living together."
 tags: long distance relationship tips, LDR
 ---
@@ -105,7 +105,7 @@ Try saying: "I don't regret us. I just don't have a life of my own here yet."
 
 I think this is the most underrated part of long distance. Couples plan for years to be in the same city and then spend almost no time planning what that will actually look like. Once you're in the same place, the next challenge is keeping it fun, and our guide on [how to keep the spark alive](/blog/how-to-keep-the-spark-alive/) helps with that.
 
-My take: people plan the move and forget the adjustment. I'd schedule a check-in a month after you start living close, just to ask each other what's different from what you expected.
+People plan the move and forget the adjustment. I'd schedule a check-in a month after you start living close, just to ask each other what's different from what you expected.
 
 ## Long distance over the holidays
 

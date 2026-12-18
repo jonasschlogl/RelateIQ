@@ -2,7 +2,7 @@
 title: "Am I being breadcrumbed? 9 real questions about being kept on the hook, answered"
 seo_title: "Am I Being Breadcrumbed? 9 Questions, Answered"
 date: 2026-11-10
-updated: 2026-11-26
+updated: 2026-12-18
 description: "Am I being breadcrumbed? How to tell it from someone who's just busy, why it hurts more than a clear no, and what to say. 9 real questions, answered."
 tags: breadcrumbing, mixed signals
 ---
@@ -54,7 +54,7 @@ If only one of these fits, it may be a busy or awkward person. If all three fit 
 
 More common than it feels when you're in it. In a study of 626 adults in Spain, researchers led by Raúl Navarro found that about 36% said they'd been breadcrumbed at least once in the previous year. Here's the part people rarely mention: about **37% admitted they had breadcrumbed someone else**. Most participants hadn't even heard the word before taking the survey.
 
-So breadcrumbing isn't a rare cruelty only certain people commit. It's a common habit, often half-conscious, which makes it easier to stop taking it personally.
+So breadcrumbing is a common habit, often half-conscious, rather than a rare cruelty, which makes it easier to stop taking it personally.
 
 ## 3. "Why does it hurt so much when nothing actually happened?"
 
@@ -107,7 +107,7 @@ You don't owe a speech to someone who has given you crumbs. A short, kind messag
 
 Then mute, archive or unfollow, whatever stops the crumbs from landing. That isn't petty. It protects the progress you've made from the next "hey stranger".
 
-My take: you don't owe anyone a closing speech for a connection they never fully showed up for. Replying less, and slower, is a perfectly fair answer.
+You don't owe anyone a closing speech for a connection they never fully showed up for. Replying less, and slower, is a perfectly fair answer.
 
 ## 8. "Can breadcrumbing happen in a relationship, not just dating?"
 

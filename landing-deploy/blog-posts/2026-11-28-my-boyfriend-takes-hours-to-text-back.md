@@ -76,7 +76,7 @@ A few things that help in the moment:
 - **Put the phone somewhere else for an hour.** Checking doesn't make the reply come faster.
 - **Ask yourself what you'd tell a friend.** Most of us are much kinder and more realistic with friends.
 
-My take: the goal isn't to stop caring about his replies. It's to stop letting a three-hour gap decide how you feel about a relationship that's otherwise good.
+The goal isn't to stop caring about his replies. It's to stop letting a three-hour gap decide how you feel about a relationship that's otherwise good.
 
 ## How to bring it up without sounding needy
 
@@ -112,7 +112,7 @@ Sometimes the texting really is a sign. (If he replies slowly but is [always on 
 - **He gets angry or dismissive when you mention it,** instead of just explaining his side. If every concern turns into a defence, our article on [what to do when your boyfriend gets defensive](/blog/my-boyfriend-gets-defensive/) helps.
 - **He's secretive about his phone** in a way that's new.
 
-None of these is proof of anything on its own. But if several apply, the question isn't really about texting. It's about whether you're both still choosing this relationship, and that deserves a direct conversation.
+None of these is proof of anything on its own. But if several apply, the real question is whether you're both still choosing this relationship, and that deserves a direct conversation.
 
 ## What if you're the slow texter?
 

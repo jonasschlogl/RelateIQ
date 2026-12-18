@@ -2,7 +2,7 @@
 title: "What to text after a fight: 20 messages for every moment, from cooling off to making up"
 seo_title: "What to Text After a Fight: 20 Messages That Actually Help"
 date: 2026-11-24
-updated: 2026-11-26
+updated: 2026-12-18
 description: "What to text after a fight with your boyfriend, girlfriend or partner: 20 messages sorted by situation, when to send them, and what research says text can't do."
 tags: what to text after a fight, text after an argument
 ---
@@ -120,7 +120,7 @@ The goal of every text on this list is to get you into a real conversation, calm
 
 If I had to pick one text from this list, it's the one that names a time to talk. It turns a tense silence into a plan, and it tells your partner the relationship isn't in question.
 
-My take: the best post-fight text often just sets up the talk: "Can we talk tonight? I miss you." It doesn't fix anything, and it doesn't need to.
+The best post-fight text often just sets up the talk: "Can we talk tonight? I miss you." It doesn't fix anything, and it doesn't need to.
 
 ## Quick answers
 

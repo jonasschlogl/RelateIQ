@@ -645,6 +645,7 @@ const TOOL = {
 // mid-article card per post (slug without date); posts not listed keep Coach Chat
 const MID_TOGETHER = ["relationship-problems-that-keep-coming-back", "how-to-fix-a-relationship", "relationship-advice-communication-habits", "deep-questions-to-ask-your-partner", "how-to-rebuild-trust-after-a-fight", "holidays-with-your-partners-family", "how-to-talk-about-money-with-your-partner", "long-distance-relationship-tips", "love-languages", "how-to-rebuild-trust-after-cheating", "how-to-keep-the-spark-alive", "how-to-ask-your-partner-to-move-in-together", "mental-load-in-a-relationship", "relationship-after-baby", "how-to-fight-fair-in-a-relationship", "my-wife-is-always-angry-at-me"];
 const MID_PRACTICE = ["how-to-apologize-to-your-partner", "breadcrumbing", "clear-coding-dating", "meeting-your-partners-parents", "situationship", "signs-your-partner-is-losing-interest", "what-to-say-when-you-hurt-your-partners-feelings", "my-boyfriend-gets-defensive", "silent-treatment-vs-needing-space", "my-girlfriend-says-i-dont-care", "my-boyfriend-takes-hours-to-text-back", "my-boyfriend-never-plans-dates", "my-boyfriend-is-always-on-his-phone", "my-boyfriend-never-apologizes", "my-girlfriend-says-shes-fine", "how-to-talk-to-your-partner-about-sex", "my-boyfriend-has-trust-issues-from-a-previous-relationship", "how-to-apologize-to-your-wife"];
+const SENSITIVE = ["signs-of-a-toxic-relationship", "gaslighting-in-a-relationship", "jealousy-in-a-relationship", "love-bombing", "how-to-rebuild-trust-after-cheating", "should-i-break-up-with-my-partner", "how-to-get-over-a-breakup", "codependent-relationship"];
 const midKindOf = (key) => { const s = key.replace(/^\d{4}-\d{2}-\d{2}-/, ""); return MID_TOGETHER.includes(s) ? "together" : MID_PRACTICE.includes(s) ? "practice" : ""; };
 // cards are built in English; localizeUi translates them for posts in other languages
 function toolCardHtml(k, where, customTitle = "") {
@@ -684,7 +685,10 @@ function enhance(p) {
   const first = h.search(/<h2[\s>]/);
   const mk = midKindOf(p.key);
   if (mk) h = h.replace(/<aside class="tool-card tc-coach tc-mid">[\s\S]*?<\/aside>/, toolCardHtml(mk, "mid"));
-  const insert = prefSource() + glance + toolCard(p);
+  // sensitive topics: no product card inside the article (sidebar and closing box stay)
+  if (SENSITIVE.includes(p.key.replace(/^\d{4}-\d{2}-\d{2}-/, ""))) h = h.replace(/<aside class="tool-card[^"]*tc-mid">[\s\S]*?<\/aside>/, "");
+  // no product card before the reader has read anything (Dec 2026): the mid-article card is enough
+  const insert = prefSource() + glance;
   h = first > 0 ? h.slice(0, first) + insert + "\n" + h.slice(first) : insert + h;
   return { html: h, faq };
 }

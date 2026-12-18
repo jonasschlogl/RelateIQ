@@ -2,6 +2,7 @@
 title: "How to talk to your partner about sex (without it feeling awkward or like criticism)"
 seo_title: "How to Talk to Your Partner About Sex Without It Being Awkward"
 date: 2026-12-09
+updated: 2026-12-18
 description: "How to talk to your partner about sex: when to bring it up, what to say for common situations, and why the way you talk matters more than how often."
 tags: how to talk to your partner about sex, sexual communication
 ---
@@ -66,7 +67,7 @@ Not sure what to say? Talk it through first
 - **Pushing for an answer right away.** Some people need time to think. "You don't have to answer now" is a kind thing to say.
 - **Making it only about sex.** Desire is often tied to how connected you feel the rest of the day. If you feel distant in general, our guide on [how to keep the spark alive](/blog/how-to-keep-the-spark-alive/) is a good place to start.
 
-My take: the most common mistake is waiting until frustration builds up, then raising it all at once. By then, it comes out as criticism. Small, regular check-ins are much easier on both of you.
+The most common mistake is waiting until frustration builds up, then raising it all at once. By then, it comes out as criticism. Small, regular check-ins are much easier on both of you.
 
 If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
 

@@ -2,7 +2,7 @@
 title: "Is jealousy normal in a relationship? 7 myths that make it worse, and what research shows"
 seo_title: "Is Jealousy Normal in a Relationship? 7 Myths, Debunked"
 date: 2026-11-16
-updated: 2026-11-26
+updated: 2026-12-18
 description: "Is jealousy normal in a relationship? Some is. 7 myths that make it worse, checked against research on suspicion and phone checking, and what calms it."
 tags: jealousy in a relationship, insecurity
 ---
@@ -52,7 +52,7 @@ source: [Pew Research Center](https://www.pewresearch.org/internet/2020/05/08/da
 
 ## Myth 2: "If you weren't jealous, you wouldn't care"
 
-There's a grain of truth here, which is why the myth survives. A flash of reactive jealousy often shows you value the relationship. But the line breaks down with the suspicious kind. Constant suspicion isn't proof of love. It's proof of fear, and fear tends to make people controlling rather than closer.
+There's a grain of truth here, which is why the myth survives. A flash of reactive jealousy often shows you value the relationship. But the line breaks down with the suspicious kind. Constant suspicion says more about fear than about love, and fear tends to make people controlling rather than closer.
 
 A partner who never feels a twinge is not necessarily indifferent. And a partner who checks your messages every night is not necessarily more devoted.
 
@@ -60,7 +60,7 @@ A partner who never feels a twinge is not necessarily indifferent. And a partner
 
 This one feels true, because analyzing feels like doing something. But in a study of 199 people in relationships, Rachel Elphinston and colleagues found that jealous *thinking* was linked to lower relationship satisfaction, and that a big part of the link ran through **rumination**: going over the same worries again and again.
 
-In other words, the replaying is not the cure. It's often the mechanism that turns a passing worry into lasting unhappiness. Our guide on [how to stop overthinking in a relationship](/blog/how-to-stop-overthinking-in-a-relationship/) has practical ways to interrupt the loop.
+In other words, replaying often turns a passing worry into lasting unhappiness. Our guide on [how to stop overthinking in a relationship](/blog/how-to-stop-overthinking-in-a-relationship/) has practical ways to interrupt the loop.
 
 > **Try this when the loop starts**
 > Write the worry down in one sentence. Then write one sentence for what you actually know. "He hasn't replied in three hours" is a fact. "He's talking to someone else" is a story. Set a 15-minute "worry slot" for later in the day, and when the thought comes back before then, tell yourself: "Later, not now." It sounds small. It works because it breaks the replaying, not the feeling.
@@ -89,7 +89,7 @@ My take: if you find nothing, the relief lasts about a day. If you find somethin
 
 Social media adds information that would never have reached you otherwise: a like on an old photo, a new follower, a comment from someone you don't know. In a well-known early study, Amy Muise and colleagues found that the more time students spent on Facebook, the more jealousy they reported, and they described a feedback loop. Ambiguous information triggers jealousy, which leads to more checking, which turns up more ambiguous information.
 
-The fix isn't to delete everything. It's to notice when you're scrolling *to look for something* and to stop there.
+You don't have to delete everything. Notice when you're scrolling *to look for something*, and stop there.
 
 ## Myth 6: "Men and women get jealous about completely different things"
 
@@ -103,7 +103,7 @@ Sometimes it does. Often it doesn't. Suspicious jealousy tends to travel with th
 
 But if your partner is regularly secretive, inconsistent or dismissive when you raise concerns, your jealousy may be pointing at something real. Our guide on [trust issues in a relationship](/blog/trust-issues-in-a-relationship/) helps you tell the difference.
 
-My take: a flash of jealousy is just information. It's what you do in the next ten minutes that decides whether it helps or hurts.
+A flash of jealousy is just information. It's what you do in the next ten minutes that decides whether it helps or hurts.
 
 :::tool coach
 Feeling jealous right now? Talk it through before you react

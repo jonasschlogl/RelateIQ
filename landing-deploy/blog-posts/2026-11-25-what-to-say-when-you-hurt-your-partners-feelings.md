@@ -2,7 +2,7 @@
 title: "What to say when your partner says you hurt their feelings: the first five minutes, step by step"
 seo_title: "What to Say When Your Partner Says You Hurt Their Feelings"
 date: 2026-11-25
-updated: 2026-11-26
+updated: 2026-12-18
 description: "What to say when your partner says you hurt their feelings: a 6-step guide for the first five minutes, with exact words, and what to do if you didn't mean it."
 tags: what to say when you hurt your partner's feelings, partner hurt feelings
 ---
@@ -147,7 +147,7 @@ One hurt is a conversation. The same hurt again and again is a pattern worth loo
 
 If I had to keep only one step from this guide, it would be step 2. Repeating back what you heard feels almost too simple, but it changes the whole temperature of the conversation.
 
-My take: if the same comment keeps hurting them, the apology isn't the fix anymore. Changing the habit is. That's the part that rebuilds trust.
+If the same comment keeps hurting them, the apology isn't the fix anymore. Changing the habit is. That's the part that rebuilds trust.
 
 If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
 

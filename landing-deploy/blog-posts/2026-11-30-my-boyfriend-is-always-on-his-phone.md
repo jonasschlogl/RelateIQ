@@ -77,7 +77,7 @@ The way you open this conversation decides most of how it goes. "You're always o
 
 Pick a calm moment, not mid-scroll and not right after he's ignored you. Start with one specific moment rather than a list. "Last night when I was telling you about my sister" is much easier to hear than "every night".
 
-My take: the most useful thing you can do is make your request smaller than you think it should be. "No phones at dinner" works better than "be less on your phone", because he can actually succeed at it, and success is what changes habits.
+The most useful thing you can do is make your request smaller than you think it should be. "No phones at dinner" works better than "be less on your phone", because he can actually succeed at it, and success is what changes habits.
 
 :::tool coach
 Not sure what to say? Talk it through first

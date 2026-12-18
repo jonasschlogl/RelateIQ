@@ -2,7 +2,7 @@
 title: "Is my partner gaslighting me, or is it just a disagreement? 5 questions that tell them apart"
 seo_title: "Is My Partner Gaslighting Me or Is It a Disagreement?"
 date: 2026-11-14
-updated: 2026-11-26
+updated: 2026-12-18
 description: "Is my partner gaslighting me, or is it just a disagreement? 5 questions that tell them apart, what new research found, and what to do if it is gaslighting."
 tags: gaslighting in a relationship, emotional manipulation
 ---
@@ -87,7 +87,7 @@ Sweet's research adds a useful lens. In life-story interviews with 43 women who 
 
 Not all denial is calculated. Some people deny things because they feel ashamed or defensive. The effect can still hurt, and it's still worth addressing. But a pattern that consistently benefits one person and costs the other deserves to be taken seriously.
 
-My take: I think "who benefits" is the most useful of these questions. Ordinary disagreements don't usually leave one person consistently winning and the other consistently doubting themselves.
+I think "who benefits" is the most useful of these questions. Ordinary disagreements don't usually leave one person consistently winning and the other consistently doubting themselves.
 
 :::tool coach
 Second-guessing yourself? Talk it through somewhere neutral

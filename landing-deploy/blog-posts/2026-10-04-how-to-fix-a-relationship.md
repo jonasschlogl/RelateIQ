@@ -4,7 +4,7 @@ seo_title: "Is My Relationship Worth Saving? How to Tell and Fix It"
 date: 2026-10-04
 description: "Is my relationship worth saving? How to tell if it can be fixed, then a calm 6-step plan from stopping the escalation to rebuilding closeness."
 tags: how to fix a relationship, relationship problems
-updated: 2026-11-26
+updated: 2026-12-18
 ---
 When a relationship feels broken, the first instinct is to fix everything at once. Have the big talk, settle every old argument, change how you both behave. It almost always backfires. You end up arguing about the whole relationship instead of one thing you could actually change, and both of you walk away more hopeless than before.
 
@@ -133,7 +133,7 @@ But a relationship needs two people in the long run. If you've been trying alone
 
 For example: "I've been really trying to make things better between us, and I need to know you want that too. What are you willing to do?"
 
-My take: one person can change the tone of a relationship more than they think, but not forever on their own. If you're the only one trying after months, that's worth saying out loud.
+One person can change the tone of a relationship more than they think, but not forever on their own. If you're the only one trying after months, that's worth saying out loud.
 
 ## How long does it take?
 

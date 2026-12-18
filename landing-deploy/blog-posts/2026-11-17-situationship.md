@@ -2,7 +2,7 @@
 title: "Should I stay in a situationship? How to decide whether to stay, define it or walk away"
 seo_title: "Should I Stay in a Situationship? How to Decide"
 date: 2026-11-17
-updated: 2026-11-26
+updated: 2026-12-18
 description: "Should I stay in a situationship? What new research found, a simple guide to decide whether to stay, define it or walk away, and the exact words for each."
 tags: situationship, undefined relationship
 ---
@@ -48,7 +48,7 @@ Psychologists Scott Stanley, Galena Rhoades and Howard Markman described the dif
 
 Their work was about couples [sliding into living together](/blog/how-to-ask-your-partner-to-move-in-together/), but the idea fits situationships perfectly. A situationship is, almost by definition, a relationship nobody has decided on. The guide below is simply a way of turning sliding into deciding, whichever way you decide.
 
-This idea is the one I'd keep. Most situationships aren't anyone's plan. They're a series of small "sure, why not" moments that nobody stopped to question.
+This idea is the one I'd keep. Most situationships grow out of small "sure, why not" moments that nobody stopped to question.
 
 My take: I don't think situationships are the problem. Staying in one by default is. If you've actually chosen it and it works for both of you, that's fine. If you're waiting for it to turn into something, it's time to ask.
 
@@ -119,7 +119,7 @@ If you're months into weekends together and "us" keeps getting avoided, run the 
 
 Try saying: "I've enjoyed these months, and I want a relationship. Do you want that with me?"
 
-My take: walking away from something undefined still counts as a breakup, and it's allowed to hurt like one. Don't let anyone tell you it "wasn't even a real relationship."
+Walking away from something undefined still counts as a breakup, and it's allowed to hurt like one. Don't let anyone tell you it "wasn't even a real relationship."
 
 ## If you're the one who doesn't want more
 

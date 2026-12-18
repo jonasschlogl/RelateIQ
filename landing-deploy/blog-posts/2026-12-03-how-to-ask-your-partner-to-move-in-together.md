@@ -2,6 +2,7 @@
 title: "How to ask your partner to move in together (and make it a real decision, not a slide)"
 seo_title: "How to Ask Your Partner to Move In Together"
 date: 2026-12-03
+updated: 2026-12-18
 description: "How to ask your partner to move in together: what to say, when to bring it up, what to agree on first, and what research says about couples who just slide into it."
 tags: how to ask your partner to move in together, moving in together
 ---
@@ -62,7 +63,7 @@ A yes is the start, not the end. Three areas come up again and again in advice f
 2. **Daily life.** Chores, cleanliness standards, guests, sleep schedules, alone time and what happens to each person's stuff. These sound small, but small daily things are exactly what tends to turn into [the same fight on repeat](/blog/relationship-problems-that-keep-coming-back/). Talk about who will notice and plan these things too, not only who does them, because that [mental load](/blog/mental-load-in-a-relationship/) is the part couples most often forget to split.
 3. **What it means.** Is living together a step toward engagement, an alternative to it, or neither? You don't need the same timeline, but you do need to know if one of you sees it as "the next step" and the other as "cheaper rent".
 
-My take: the third one is the conversation people avoid most, and it's the one that matters most. It's better to have one slightly awkward talk now than to find out a year later that you were living in two different relationships.
+The third one is the conversation people avoid most, and it's the one that matters most. It's better to have one slightly awkward talk now than to find out a year later that you were living in two different relationships.
 
 ## If they say "not yet"
 

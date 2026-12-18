@@ -2,6 +2,7 @@
 title: "My boyfriend gets defensive when I bring something up: why it happens, and what to say instead"
 seo_title: "My Boyfriend Gets Defensive: Why, and What to Say Instead"
 date: 2026-11-26
+updated: 2026-12-18
 description: "My boyfriend gets defensive every time I bring something up. Why it happens, what research says about the first three minutes, and exact words to try tonight."
 tags: my boyfriend gets defensive, defensive partner
 ---
@@ -158,7 +159,7 @@ Most articles on this topic tell you how to word things so he won't get defensiv
 
 **Second, the problem is not that he gets defensive. It's whether he comes back.** Almost everyone gets defensive sometimes. In a healthy relationship, the defensive person cools down and returns: "I thought about what you said, and you're right about the phone thing." That repair is what counts.
 
-My take: if I had to pick one thing to watch, it's that return. A boyfriend who bristles in the moment but comes back the next day is very different from one who never does.
+If I had to pick one thing to watch, it's that return. A boyfriend who bristles in the moment but comes back the next day is very different from one who never does.
 
 ## How do I talk to him about the defensiveness itself?
 

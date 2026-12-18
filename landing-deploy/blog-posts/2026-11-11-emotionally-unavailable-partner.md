@@ -2,7 +2,7 @@
 title: "Why is my partner emotionally unavailable? The 5 different reasons behind it, and what helps with each"
 seo_title: "Why Is My Partner Emotionally Unavailable? 5 Reasons"
 date: 2026-11-11
-updated: 2026-11-26
+updated: 2026-12-18
 description: "Why is my partner emotionally unavailable? It isn't always avoidance. 5 different reasons people shut down, how to tell which one it is, and what helps."
 tags: emotionally unavailable, attachment
 ---
@@ -121,7 +121,7 @@ Whatever the reason, you're allowed to have needs. If you're always the one reac
 
 With a partner who shuts down, the wording matters a lot.
 
-My take: you can be patient with someone's reasons and still decide the relationship doesn't give you enough. Understanding why isn't the same as agreeing to wait forever.
+You can be patient with someone's reasons and still decide the relationship doesn't give you enough. Understanding why isn't the same as agreeing to wait forever.
 
 ## Quick answers
 

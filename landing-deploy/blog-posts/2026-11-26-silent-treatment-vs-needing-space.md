@@ -2,7 +2,7 @@
 title: "Silent treatment vs needing space: 6 differences, and what to say on either side"
 seo_title: "Silent Treatment vs Needing Space: 6 Ways to Tell"
 date: 2026-11-26
-updated: 2026-11-26
+updated: 2026-12-18
 description: "Silent treatment vs needing space: 6 clear differences, a side-by-side table and the words to use whether you're the one going quiet or the one left waiting."
 tags: silent treatment vs needing space, silent treatment in a relationship
 ---
@@ -156,7 +156,7 @@ A lot of articles treat any silence after a fight as the silent treatment, and t
 
 The research points somewhere more useful. Weinstein's studies suggest it's the motive behind silence that shapes how it lands. Dubey's review points out that overwhelm, not strategy, often sits behind it. And attachment styles add a twist: a partner who leans avoidant may need distance to calm down, while a partner who leans anxious experiences that same distance as a threat. Neither is wrong. They need a shared rule for pauses, not a debate about whose reaction is correct. If that sounds like you two, our pieces on [avoidant attachment in a partner](/blog/avoidant-attachment-partner/) and [relationship anxiety](/blog/relationship-anxiety/) go deeper.
 
-My take: if you only change one thing, add the return time. "I'll come back at eight" costs four words, and it turns most of what feels like the silent treatment into ordinary space.
+If you only change one thing, add the return time. "I'll come back at eight" costs four words, and it turns most of what feels like the silent treatment into ordinary space.
 
 If you want help finding those words in the moment, you can describe the situation in Coach Chat and work out what you actually need before you say it.
 

@@ -3,7 +3,7 @@ title: "Avoidant attachment in a partner: 8 signs and how to love someone who ne
 seo_title: "Avoidant Attachment Partner: 8 Signs and How to Love Them"
 date: 2026-11-19
 description: Close one day, distant the next? 8 signs of avoidant attachment in a partner, why they pull away when things get close and how to build closeness without chasing.
-updated: 2026-11-26
+updated: 2026-12-18
 tags: avoidant attachment, needing space
 ---
 You had a lovely weekend together. Then on Monday they go quiet, take longer to reply and seem to need a lot of time alone. You wonder what you did wrong. Nothing, probably. But the pattern keeps repeating.
@@ -90,7 +90,7 @@ Fixing your bike or booking a trip might be how they say "I care". It's real, ev
 In a classic study, Jeffry Simpson, Steven Rholes and Julia Nelligan videotaped 83 dating couples while the woman waited for what she believed would be a stressful experiment. Partners with more avoidant styles behaved differently from more secure partners: they sought less comfort when they were anxious, and gave less support when their partner was anxious.
 
 > **The old alarm behind pulling away**
-> For an avoidant person, needing someone, or being needed, can quietly activate an old alarm: "relying on people leads to disappointment". Pulling away turns that alarm off. It isn't usually a decision about you. It's a learned way of staying safe. That's why pushing harder for closeness often backfires, while calm, steady closeness with room to breathe tends to work much better.
+> For an avoidant person, needing someone, or being needed, can quietly activate an old alarm: "relying on people leads to disappointment". Pulling away turns that alarm off. Usually it's a learned way of staying safe, not a decision about you. That's why pushing harder for closeness often backfires, while calm, steady closeness with room to breathe tends to work much better.
 
 This can turn into a loop. In a 2022 study of 175 couples, Ione Bretaña and colleagues found that more avoidant people withdrew more during conflict, their withdrawal made their partner more demanding or aggressive, and that pattern lowered satisfaction for both. The more one partner pulls back, the harder the other pushes, which makes pulling back feel even more necessary.
 
@@ -142,9 +142,9 @@ Attachment styles can also change. Research suggests that secure, consistent rel
 
 Talking about needs and space without it turning into a fight takes practice. You can plan the conversation in Coach Chat first.
 
-This is the section I'd want every anxious partner to read. Pulling away isn't proof they don't care. It's often proof that caring feels risky to them.
+This is the section I'd want every anxious partner to read. Pulling away often means caring feels risky to them, not that they don't care.
 
-My take: be patient, but not endlessly. Understanding someone's style doesn't mean giving up your own needs. Both of you get to have them.
+Be patient, but not endlessly. Understanding someone's style doesn't mean giving up your own needs. Both of you get to have them.
 
 ## Quick answers
 

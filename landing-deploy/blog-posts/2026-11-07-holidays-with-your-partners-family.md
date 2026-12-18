@@ -130,7 +130,7 @@ What matters most is that you decide together, and that neither of you feels per
 
 If you're bringing your partner home for the first time, see our guide on [meeting your partner's parents](/blog/meeting-your-partners-parents/), and if you're spending the holidays apart, our [long distance relationship tips](/blog/long-distance-relationship-tips/) include ideas for the holidays. When tension spills over between the two of you, [how to apologize to your partner](/blog/how-to-apologize-to-your-partner/) and our guide on [communication habits](/blog/relationship-advice-communication-habits/) can help.
 
-My take: fair doesn't have to mean equal every single year. What matters is that both of you feel the plan was made together, not that the calendar balances to the day.
+Fair doesn't have to mean equal every single year. What matters is that both of you feel the plan was made together, not that the calendar balances to the day.
 
 If you'd rather not do this alone, you can sit down with your partner in [Together](/together/), a guided live talk where an AI mediator slows things down and helps you agree on one fair next step.
 

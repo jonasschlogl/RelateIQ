@@ -2,7 +2,7 @@
 title: "How to rebuild trust after cheating: the 4 stages couples go through, and what each partner does"
 seo_title: "How to Rebuild Trust After Cheating: The 4 Stages"
 date: 2026-11-17
-updated: 2026-11-26
+updated: 2026-12-18
 description: "How to rebuild trust after cheating, stage by stage: what a 2026 study of 3,400 people found about who stays together, and what each partner needs to do."
 tags: rebuild trust after cheating, infidelity
 ---
@@ -89,7 +89,7 @@ Rebuilding trust requires the unfaithful partner to take full responsibility and
 
 A therapist experienced with infidelity can help either way. If you're stuck on what to say, [how to apologize to your partner](/blog/how-to-apologize-to-your-partner/) covers the first apology. For the doubt that lingers afterwards, see [trust issues in a relationship](/blog/trust-issues-in-a-relationship/).
 
-My take: deciding to leave after an affair isn't failing at recovery. Rebuilding is one good outcome, and a clean, honest ending is another.
+Deciding to leave after an affair isn't failing at recovery. Rebuilding is one good outcome, and a clean, honest ending is another.
 
 ## Quick answers
 

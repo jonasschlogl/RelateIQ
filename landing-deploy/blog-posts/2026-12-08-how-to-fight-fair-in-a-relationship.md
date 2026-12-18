@@ -2,6 +2,7 @@
 title: "How to fight fair in a relationship: 7 rules, with lessons from same-sex couples"
 seo_title: "How to Fight Fair in a Relationship: 7 Rules That Work"
 date: 2026-12-08
+updated: 2026-12-18
 description: "How to fight fair in a relationship: 7 practical rules, what to say instead, and what a 12-year study of gay and lesbian couples teaches every couple about conflict."
 tags: how to fight fair in a relationship, fighting fair
 ---
@@ -80,7 +81,7 @@ If the same argument keeps coming back no matter how fairly you fight it, it may
 
 Fighting fair includes what happens after. A short repair, even hours later, keeps a fight from becoming a grudge: "I'm sorry I raised my voice. I care about this, and I care about you more." If you said something you regret, our guide on [what to say when you hurt your partner's feelings](/blog/what-to-say-when-you-hurt-your-partners-feelings/) walks through a real apology.
 
-My take: the repair matters more than the fight. Couples who fight imperfectly but always come back to each other tend to be fine. Couples who never fight but never repair either often aren't.
+The repair matters more than the fight. Couples who fight imperfectly but always come back to each other tend to be fine. Couples who never fight but never repair either often aren't.
 
 If you'd rather not do this alone, you can sit down with your partner in [Together](/together/), a guided live talk where an AI mediator slows things down and helps you agree on one fair next step.
 

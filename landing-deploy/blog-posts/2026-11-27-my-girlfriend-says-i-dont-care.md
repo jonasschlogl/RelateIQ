@@ -35,7 +35,7 @@ Here's the part that frustrates most guys. You do care, and you show it constant
 
 Because there are two kinds of care, and they don't swap for each other. One is practical: fixing, helping, solving. The other is emotional: noticing, understanding, staying with a feeling. When she says you don't care about her feelings, she's talking about the second kind.
 
-Relationship researchers have a name for what she's missing: perceived partner responsiveness. It's the sense that your partner understands you, accepts you and cares about what you're going through. It isn't about how much you do. It's about whether she *feels* understood. In studies by Tatum Jolink, Yen-Ping Chang and Sara Algoe with hundreds of couples, people who felt more understood and cared for by their partner were also more affectionate with them, including more touch in everyday life.
+Relationship researchers have a name for what she's missing: perceived partner responsiveness. It's the sense that your partner understands you, accepts you and cares about what you're going through. What counts is whether she *feels* understood, more than how much you do. In studies by Tatum Jolink, Yen-Ping Chang and Sara Algoe with hundreds of couples, people who felt more understood and cared for by their partner were also more affectionate with them, including more touch in everyday life.
 
 My take: I think most men who hear "you don't care" are actually great at showing up. What they're missing is the half-minute of noticing before the showing up. That's the whole gap, and it's very learnable.
 
@@ -98,9 +98,9 @@ Here's a nuance most articles skip. Some of the best support is the kind your pa
 
 So keep doing the quiet things: making her coffee on stressful mornings, handling the boring errands. They help more than you think.
 
-But don't expect them to fix "you don't care about my feelings". That complaint isn't about whether you help. It's about whether she feels seen. Quiet help and visible attention are two different tools, and she's asking for the second one.
+But don't expect them to fix "you don't care about my feelings". That complaint is about whether she feels seen, not whether you help. Quiet help and visible attention are two different tools, and she's asking for the second one.
 
-My take: if I could give one piece of advice to every guy reading this, it would be to keep the quiet help and add a sentence. Do the thing, and then say the thing: "I could tell today was hard."
+If I could give one piece of advice to every guy reading this, it would be to keep the quiet help and add a sentence. Do the thing, and then say the thing: "I could tell today was hard."
 
 ## If you really struggle to know what you feel or what she feels
 

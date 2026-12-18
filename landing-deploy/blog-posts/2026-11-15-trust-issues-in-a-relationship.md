@@ -2,7 +2,7 @@
 title: "How to get over trust issues in a relationship: why doubt keeps coming back, and what actually helps"
 seo_title: "How to Get Over Trust Issues in a Relationship"
 date: 2026-11-15
-updated: 2026-11-26
+updated: 2026-12-18
 description: "How to get over trust issues in a relationship: why constant reassurance backfires, a self-check for past vs present hurt, and what actually rebuilds trust."
 tags: trust issues in a relationship, rebuilding trust
 ---
@@ -51,7 +51,7 @@ Here's the most practical finding in trust research. In two long-term studies of
 
 They described a cycle. When one partner makes these small, costly choices, the other notices, trusts more, and becomes more willing to depend on the relationship, which in turn makes them more committed and more likely to make those choices too.
 
-Trust, in other words, is not built by promises or by passing tests. It's built by *seeing* care that costs something.
+Trust, in other words, grows when you *see* care that costs something, more than from promises or passed tests.
 
 Psychologists Shallcross and Jeffry Simpson tested this in the lab with "strain tests": conversations where one partner asks for something that costs the other, like moving cities for a job. Partners with high trust were more accommodating, and accommodated *more* when the sacrifice asked of them was bigger. Low-trust partners did the opposite.
 
@@ -129,7 +129,7 @@ When reassurance stops working within hours, change what you're looking at inste
 
 When a wave of doubt hits late at night, writing it out first, in a journal or in Coach Chat, can help you pause the loop. If the patterns are long-standing or connected to past hurt, a therapist can help a lot.
 
-My take: checking their phone feels like it will settle the doubt, and it almost never does. If anything, it teaches your brain that the doubt needed checking.
+Checking their phone feels like it will settle the doubt, and it almost never does. If anything, it teaches your brain that the doubt needed checking.
 
 ## Quick answers
 

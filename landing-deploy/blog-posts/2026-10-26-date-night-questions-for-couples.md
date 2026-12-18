@@ -2,7 +2,7 @@
 title: "Questions to ask on date night: 40 fun and deep questions for couples, plus 5 games"
 seo_title: "40 Questions to Ask on Date Night (Fun, Deep + 5 Games)"
 date: 2026-10-26
-updated: 2026-11-26
+updated: 2026-12-18
 description: "Questions to ask on date night: 40 fun and deep questions for couples, turned into 5 easy games, from the question jar to hot seat. Pick one and start tonight."
 tags: date night questions, questions for couples
 ---
@@ -146,7 +146,7 @@ Not everyone loves questions. Start with this-or-that, which needs almost no eff
 
 If you're apart, every game here works on a video call. More ideas in our [long distance relationship tips](/blog/long-distance-relationship-tips/). And if the evening turns into a conversation about something that's been bothering one of you, our guide to [communication habits](/blog/relationship-advice-communication-habits/) helps keep it kind.
 
-My take: if your partner rolls their eyes at "questions," skip the format and keep the spirit. Ask one good question on a walk. Curiosity doesn't need a card deck.
+If your partner rolls their eyes at "questions," skip the format and keep the spirit. Ask one good question on a walk. Curiosity doesn't need a card deck.
 
 ## Quick answers
 

@@ -2,7 +2,7 @@
 title: "Love bombing: how it unfolds week by week, and how to tell it from real love"
 seo_title: "Love Bombing: Week-by-Week Signs vs Real Love"
 date: 2026-11-10
-updated: 2026-11-26
+updated: 2026-12-18
 description: "Love bombing rarely looks like a red flag at first. Follow one relationship from week 1 to month 3, with the turning points experts describe and what to do."
 tags: love bombing, red flags
 ---
@@ -109,7 +109,7 @@ Saying "let's slow down" to someone who's showering you with attention is hard.
 
 If you only test one thing, test the "no". Say no to something small and watch what happens. Real interest survives a no. Love bombing usually doesn't.
 
-My take: being swept off your feet isn't a red flag on its own. The warning sign is speed plus pressure. Real enthusiasm can wait for you to catch up.
+Being swept off your feet isn't a red flag on its own. The warning sign is speed plus pressure. Real enthusiasm can wait for you to catch up.
 
 ## Quick answers
 

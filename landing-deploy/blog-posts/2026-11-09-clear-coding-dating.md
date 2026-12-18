@@ -2,7 +2,7 @@
 title: "Clear coding in dating: 20 ready-to-send messages for saying what you want"
 seo_title: "Clear Coding in Dating: 20 Ready-to-Send Messages"
 date: 2026-11-09
-updated: 2026-11-26
+updated: 2026-12-18
 description: "Clear coding in dating means saying what you want, kindly and early. 20 ready-to-send messages for every stage, from the first chat to \"what are we?\""
 tags: clear coding, mixed signals
 ---
@@ -17,7 +17,7 @@ Most people agree with clear coding in principle. The hard part is the actual wo
 
 **People are more interested than you expect.** In a series of experiments, Michael Kardas, Amit Kumar and Nicholas Epley found that people consistently underestimated how interested others would be in hearing about them, and expected honest, deeper conversation to be more awkward than it turned out. "Playing it cool" is often protection against a reaction that wouldn't have happened anyway.
 
-**Uncertainty hurts.** Communication researchers Leanne Knobloch and Denise Solomon found that events which made people less sure about a relationship went along with more anger and sadness, while events that brought certainty went with happiness. Mixed signals aren't romantic tension. They're stress.
+**Uncertainty hurts.** Communication researchers Leanne Knobloch and Denise Solomon found that events which made people less sure about a relationship went along with more anger and sadness, while events that brought certainty went with happiness. Mixed signals feel less like romantic tension and more like stress.
 
 **A clear "no" is kinder than vanishing.** In a 2023 experiment, psychologists led by C. M. Leckfor found that people who recalled being ghosted reported feeling worse, less in control and less sure of their own worth, than people who recalled being directly rejected. Clear coding applies to "no, thanks" too.
 
@@ -93,7 +93,7 @@ Clear coding can feel risky, but a direct question usually saves time either way
 
 This is the stage I'd most like people to take seriously. A two-line "I don't think we're a match" costs you a minute and saves the other person days of wondering.
 
-My take: a kind no is one of the most generous things you can give someone you've dated. It costs you a minute and saves them days of wondering.
+A kind no is one of the most generous things you can give someone you've dated. It costs you a minute and saves them days of wondering.
 
 ## What clear coding is not
 

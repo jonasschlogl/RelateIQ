@@ -2,7 +2,7 @@
 title: "Are love languages real? 6 popular beliefs, checked against the research"
 seo_title: "Are Love Languages Real? What the Research Actually Says"
 date: 2026-11-15
-updated: 2026-11-26
+updated: 2026-12-18
 description: "Are love languages real? 6 popular beliefs about the 5 love languages, checked against recent studies, and a more useful way to use the idea in your relationship."
 tags: love languages, showing love
 ---
@@ -83,7 +83,7 @@ The Mostova study found that even empathetic partners weren't automatically good
 
 Try: "It means a lot to me when you tell me what you appreciate about me. I don't need big speeches, just the occasional sentence."
 
-My take: expecting someone to guess is the fastest way to feel unloved by a person who's actually trying. Telling them what lands for you isn't unromantic. It's generous.
+My take: expecting someone to guess is the fastest way to feel unloved by a person who's actually trying. Telling them what lands for you is a generous thing to do.
 
 :::tool coach
 Not sure what your partner needs from you? Talk it through
@@ -107,7 +107,7 @@ Try saying: "I've noticed you do a lot around the house. Thank you. It means mor
 
 For more ideas, see our guide on [how to say "I love you" without words](/blog/how-to-say-i-love-you-without-words/), and for steady signs that someone shows love well, our list of [green flags in a relationship](/blog/green-flags-in-a-relationship/). If you're apart, our [long distance relationship tips](/blog/long-distance-relationship-tips/) cover love from a distance. And if the care is there but the excitement isn't, see [how to keep the spark alive](/blog/how-to-keep-the-spark-alive/).
 
-My take: love languages are a good conversation starter and a bad rulebook. Use them to ask better questions, not to decide what your partner is allowed to need.
+Love languages are a good conversation starter and a bad rulebook. Use them to ask better questions, not to decide what your partner is allowed to need.
 
 If you'd rather not do this alone, you can sit down with your partner in [Together](/together/), a guided live talk where an AI mediator slows things down and helps you agree on one fair next step.
 

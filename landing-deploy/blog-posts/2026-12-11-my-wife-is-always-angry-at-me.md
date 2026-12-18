@@ -51,7 +51,7 @@ That doesn't mean always giving in. It means that when she raises something, you
 
 In practice:
 
-- **Find the real request.** Under "you never help" is often something specific: "I want you to notice what needs doing without me asking." Our article on [the mental load in a relationship](/blog/mental-load-in-a-relationship/) explains why this one comes up so often.
+- **Find the real request.** Under "you never help" is often something specific: "I want you to notice what needs doing without me asking." Our article on [the mental load in a relationship](/blog/mental-load-in-a-relationship/) explains why this one comes up so often. In a 2024 survey of 3,000 US parents, mothers reported handling about 71% of the household's planning and remembering, compared with 45% reported by fathers.
 - **Agree on one concrete change.** Not "I'll try harder", which she's probably heard before. Something she can see: "I'll handle the kids' lunches every weekday, start to finish."
 - **Follow through for weeks, not days.** Trust that's been worn down comes back slowly. One good week won't undo a year of the same fight.
 - **Say what you notice.** "You seem really worn out lately" is very different from "why are you in such a mood?"
@@ -121,6 +121,7 @@ Pick a calm moment, not right after an argument, and start with curiosity: "I've
 
 ## Sources
 
+- Weeks, A. C., & Ruppanner, L. (2024). A typology of US parents' mental loads: Core and episodic cognitive labor. *Journal of Marriage and Family*. [Summary via ScienceDaily](https://www.sciencedaily.com/releases/2024/12/241212150327.htm)
 - Holley, S. R., Sturm, V. E., & Levenson, R. W. (2010). Exploring the basis for gender differences in the demand-withdraw pattern. *Journal of Homosexuality*, 57(5), 666-684. [Full text from the UC Berkeley Psychophysiology Lab](https://bpl.studentorg.berkeley.edu/docs/204-Gender%20Diff%20in%20the%20Demand-Withdraw%20Pattern.pdf)
 - The Gottman Institute: [Self-care for stonewalling, part II: the research](https://www.gottman.com/blog/self-care-stonewalling-part-ii-the-research/)
 - Gottman, J. M., Coan, J., Carrère, S., & Swanson, C. (1998). Predicting marital happiness and stability from newlywed interactions. *Journal of Marriage and the Family*, 60(1), 5-22. [Summary from the University of Washington](https://washington.edu/news/?p=10414)

@@ -2,7 +2,7 @@
 title: "Am I codependent or just a caring partner? How to tell the difference"
 seo_title: "Am I Codependent or Just Caring? 3 Simple Tests"
 date: 2026-11-18
-updated: 2026-11-26
+updated: 2026-12-18
 description: "Am I codependent or just a caring partner? Three simple tests, what research on codependency and self-silencing shows, and what to say when you speak up."
 tags: codependent relationship, people pleasing
 ---
@@ -103,7 +103,7 @@ A simple way to see codependent patterns is to count how often you swallow a pre
 
 Try saying: "I've realized I usually go along with your picks and then feel resentful, which isn't fair on either of us. I'd really like a city trip this time."
 
-My take: start smaller than you think. Saying "I'll let you handle that one" once this week does more than a big promise to change everything.
+Start smaller than you think. Saying "I'll let you handle that one" once this week does more than a big promise to change everything.
 
 :::tool coach
 Not sure what to say? Talk it through first

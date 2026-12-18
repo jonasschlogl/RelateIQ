@@ -4,7 +4,7 @@ seo_title: "Why Do We Keep Having the Same Fight? 5 Real Reasons"
 date: 2026-10-03
 description: "Why do we keep having the same fight? Chores, time, money, closeness: what usually sits underneath the 5 fights couples repeat, and how to break the loop."
 tags: relationship problems, relationship tips
-updated: 2026-11-26
+updated: 2026-12-18
 ---
 If you and your partner keep having the same argument, you're not doing something uniquely wrong. According to the Gottman Institute, 69% of relationship conflicts are about "perpetual problems": lasting differences in personality, needs and habits that may never fully go away. What separates couples who do well from couples who struggle is mostly how they handle those differences, not whether they have them.
 
@@ -69,7 +69,7 @@ Try: "I'm worn out from planning everything. Could you take over dinners on Tues
 
 "You're always on your phone" is rarely about the phone. It's about wanting to feel chosen. Small, regular things tend to work better than one big gesture: dinner without screens, ten minutes at the end of the day where you each say how it went, a weekly [date night](/blog/date-night-questions-for-couples/) that survives a busy week.
 
-Gottman's research gives this a solid basis. In a study that followed newlyweds for six years, couples who stayed married had responded to each other's small bids for attention (a comment, a question, a sigh) 86% of the time. Couples who later divorced had done so only 33% of the time. Attention isn't a luxury. It's the everyday material trust is built from.
+Gottman's research gives this a solid basis. In a study that followed newlyweds for six years, couples who stayed married had responded to each other's small bids for attention (a comment, a question, a sigh) 86% of the time. Couples who later divorced had done so only 33% of the time. Attention is the everyday material trust is built from.
 
 Instead of: "You care more about your phone than about me."
 
@@ -120,7 +120,7 @@ For example: "It feels like when I push, you go quiet, and when you go quiet I p
 
 Often the loop keeps itself going. In a 2022 study of 175 couples, Ione Bretaña and colleagues found that when one partner withdrew during conflict, the other tended to become more demanding or aggressive, and both reactions went with lower satisfaction. One person pulling back makes the other push harder, which makes the first pull back more, and the original topic gets lost.
 
-My take: when a fight repeats word for word, I'd stop debating the topic and ask a different question: "What is this one really about for you?" The answer is usually smaller and softer than the argument.
+When a fight repeats word for word, I'd stop debating the topic and ask a different question: "What is this one really about for you?" The answer is usually smaller and softer than the argument.
 
 :::tool coach
 Not sure what to say? Talk it through first

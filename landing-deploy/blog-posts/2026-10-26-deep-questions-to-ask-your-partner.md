@@ -2,7 +2,7 @@
 title: "Deep questions to ask your boyfriend or girlfriend: 30 questions, and how to answer so they keep talking"
 seo_title: "30 Deep Questions to Ask Your Boyfriend or Girlfriend"
 date: 2026-10-26
-updated: 2026-11-26
+updated: 2026-12-18
 description: "30 deep questions to ask your boyfriend or girlfriend, from easy to deep, plus what research says matters more than the question: how you respond."
 tags: deep questions to ask your partner, questions for couples
 ---
@@ -116,7 +116,7 @@ Something like: "I'm really glad you told me. I need a little while to think abo
 
 If an answer leads to a disagreement, our guide on [communication habits](/blog/relationship-advice-communication-habits/) can help keep it from escalating.
 
-My take: a hard answer is a sign the question worked. If your partner trusted you with something difficult, the most important thing you can say is "thank you for telling me."
+A hard answer is a sign the question worked. If your partner trusted you with something difficult, the most important thing you can say is "thank you for telling me."
 
 ## Make it a habit, not a one-off
 

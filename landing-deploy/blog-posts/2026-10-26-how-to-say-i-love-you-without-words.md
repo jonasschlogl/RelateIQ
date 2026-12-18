@@ -2,7 +2,7 @@
 title: "How to show love without saying it: 25 small ways, for every kind of day"
 seo_title: "25 Ways to Show Love Without Saying It"
 date: 2026-10-26
-updated: 2026-11-26
+updated: 2026-12-18
 description: "How to show love without saying it: 25 small gestures for busy mornings, hard days and long distance, and what research shows people actually notice."
 tags: show love, love languages
 ---
@@ -102,7 +102,7 @@ Then notice what lights them up. And remember Algoe's finding: when *your* partn
 
 If you grew up in a family where affection wasn't shown, gestures can feel awkward at first. Start with the smallest ones: a coffee, a text, a hand on the shoulder. They get easier with practice. If your partner struggles to show affection, our guide on [emotionally unavailable partners](/blog/emotionally-unavailable-partner/) explains some of the reasons why, and what helps.
 
-My take: if gestures don't come naturally to you, pick one small thing and repeat it. Consistency is more romantic than creativity, at least after the first year.
+If gestures don't come naturally to you, pick one small thing and repeat it. Consistency is more romantic than creativity, at least after the first year.
 
 ## Quick answers
 

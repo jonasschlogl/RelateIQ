@@ -2,6 +2,7 @@
 title: "My boyfriend has trust issues from a previous relationship: how to help without losing yourself"
 seo_title: "My Boyfriend Has Trust Issues From a Previous Relationship"
 date: 2026-12-10
+updated: 2026-12-18
 description: "Your boyfriend has trust issues from a previous relationship. Why his past shows up with you, what actually helps, what to say, and where reassurance should stop."
 tags: my boyfriend has trust issues from a previous relationship, trust issues from past relationship
 ---
@@ -81,7 +82,7 @@ Trust issues are painful but workable. Some behavior crosses into something else
 - He punishes you with silence, threats or rage when you don't reassure him enough
 - You feel afraid of how he'll react
 
-That isn't a wound you need to heal for him. It's control, and it tends to get worse, not better. Our guide to [signs of a toxic relationship](/blog/signs-of-a-toxic-relationship/) can help you look at it clearly. If you ever feel unsafe, contact a local domestic abuse helpline or emergency services.
+That's control, not a wound you need to heal for him, and it tends to get worse, not better. Our guide to [signs of a toxic relationship](/blog/signs-of-a-toxic-relationship/) can help you look at it clearly. If you ever feel unsafe, contact a local domestic abuse helpline or emergency services.
 
 ## Quick answers
 

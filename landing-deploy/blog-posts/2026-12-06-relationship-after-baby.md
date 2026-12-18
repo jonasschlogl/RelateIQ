@@ -2,6 +2,7 @@
 title: "Relationship after baby: why it gets harder, and what actually helps"
 seo_title: "Relationship After Baby: Why It Gets Harder and What Helps"
 date: 2026-12-06
+updated: 2026-12-18
 description: "Your relationship after baby feels different, and research says that's normal. Why the first year is so hard on couples, and the small habits that protect you."
 tags: relationship after baby, new parents relationship
 ---
@@ -69,7 +70,7 @@ That translates into small, unglamorous habits:
 
 **Repair quickly after snapping.** You will snap at each other. What matters is coming back to it: "I was short with you earlier. That was the tiredness, not you."
 
-My take: I think the couples who struggle most are often the ones who wait for things to calm down before working on the relationship. The first year doesn't really calm down. Small repairs now are worth more than a perfect conversation in eighteen months.
+I think the couples who struggle most are often the ones who wait for things to calm down before working on the relationship. The first year doesn't really calm down. Small repairs now are worth more than a perfect conversation in eighteen months.
 
 :::tool coach
 Too tired to work out what to say? Talk it through first
@@ -81,7 +82,7 @@ When it's hard to talk about this without it turning into a fight, [Together](/t
 
 Partners who didn't give birth often feel they have to be the steady one, and that their own struggles don't count. They do. In a large 2010 analysis of 43 studies, about 1 in 10 fathers experienced depression during pregnancy or the first year after birth, roughly double the usual rate for men. It peaked when the baby was 3 to 6 months old, and it was linked to the mother's depression too.
 
-It often looks different from what people expect: irritability, withdrawing into work or your phone, feeling like a spare part at home. If that sounds like you, it's worth telling your partner and your doctor. Being honest about how you're doing isn't adding to the load. It's part of carrying it together. Our guide on [how to support your partner when they're stressed](/blog/how-to-support-your-partner-when-stressed/) works in both directions.
+It often looks different from what people expect: irritability, withdrawing into work or your phone, feeling like a spare part at home. If that sounds like you, it's worth telling your partner and your doctor. Being honest about how you're doing is part of carrying the load together. Our guide on [how to support your partner when they're stressed](/blog/how-to-support-your-partner-when-stressed/) works in both directions.
 
 ## When it's more than a rough patch
 

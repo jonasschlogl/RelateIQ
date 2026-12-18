@@ -2,7 +2,7 @@
 title: "Is my relationship toxic? A 3-level check for unhealthy, toxic and controlling"
 seo_title: "Is My Relationship Toxic? A 3-Level Self-Check"
 date: 2026-11-16
-updated: 2026-11-26
+updated: 2026-12-18
 description: "Is my relationship toxic? A 3-level self-check: unhealthy but fixable, toxic patterns, or coercive control, with clear signs and safe next steps for each."
 tags: signs of a toxic relationship, red flags
 ---
@@ -119,7 +119,7 @@ In other words, staying often has more to do with money, children, housing and s
 
 One step that helps many people see a pattern clearly is writing down what happens over a few weeks, as helplines often suggest. Incidents that felt separate, like being mocked in front of friends or having your messages read, can look very different written down together.
 
-My take: if you've been explaining your partner's behavior to yourself for months, that effort is information too. Healthy relationships rarely need that much defending.
+If you've been explaining your partner's behavior to yourself for months, that effort is information too. Healthy relationships rarely need that much defending.
 
 :::tool coach
 Want to think this through privately first?

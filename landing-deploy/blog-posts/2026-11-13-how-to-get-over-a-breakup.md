@@ -2,7 +2,7 @@
 title: "How to get over a breakup: a recovery plan for the first 48 hours, 2 weeks and 3 months"
 seo_title: "How to Get Over a Breakup: 48 Hours, 2 Weeks, 3 Months"
 date: 2026-11-13
-updated: 2026-11-26
+updated: 2026-12-18
 description: "How to get over a breakup, stage by stage: the first 48 hours, the first two weeks and the months after, and why you'll likely recover faster than you fear."
 tags: how to get over a breakup, heartbreak
 ---
@@ -102,7 +102,7 @@ There's no fixed number, and anyone who promises one is guessing. Many people no
 
 If anything in the right column sounds like you, please talk to a doctor or counselor. If you're thinking about ending your life, contact emergency services or a crisis line right away.
 
-My take: there's no deadline for being over someone. If you're slowly having more okay days than bad ones, you're doing it right, even if it's taking longer than you hoped.
+There's no deadline for being over someone. If you're slowly having more okay days than bad ones, you're doing it right, even if it's taking longer than you hoped.
 
 ## If you're the one who ended it
 

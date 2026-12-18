@@ -2,6 +2,7 @@
 title: "My boyfriend never plans dates: 7 real reasons, and what to say about each one"
 seo_title: "My Boyfriend Never Plans Dates: 7 Reasons + What to Say"
 date: 2026-12-01
+updated: 2026-12-18
 description: "My boyfriend never plans dates, and I'm tired of always being the one. 7 real reasons it happens, what research says about date nights, and what to say."
 tags: my boyfriend never plans dates, planning dates in a relationship
 ---
@@ -113,7 +114,7 @@ source: [The Date Night Opportunity](https://wheatley.byu.edu/date-night-report)
 
 Those numbers are correlations, so happy couples may simply go on more dates. But there's experimental evidence too. In a classic set of studies, Arthur Aron and colleagues found that couples who did novel and exciting activities together, rather than just pleasant familiar ones, reported higher relationship quality afterwards. New experiences seem to do something that the usual routine doesn't.
 
-My take: it's not the fancy dinner that matters. It's the feeling that someone thought about you and made time on purpose. That's what you're really asking for, and it's worth saying that part out loud.
+It's not the fancy dinner that matters. It's the feeling that someone thought about you and made time on purpose. That's what you're really asking for, and it's worth saying that part out loud.
 
 ## How to share the planning so it doesn't fall back on you
 
