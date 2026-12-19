@@ -805,6 +805,7 @@ function postPage(ctx, p0, all) {
             <a href="/about/" class="avatar-link" aria-label="About us">${avatar}</a>
             <p>${T(EN.by)} <a href="/about/" class="author" data-umami-event="click-author">${AUTHOR}</a><span class="dot">·</span>${p.updated ? `${T(EN.updated)} ${fmtDate(p.updated, ctx.locale)}` : fmtDate(p.date, ctx.locale)}<span class="dot">·</span>${T(EN.minRead).replace("{n}", p.minutes)}</p>
           </div>
+          <button type="button" class="listen-btn" data-lang="${ctx.prefix ? ctx.locale : "en-US"}" hidden data-umami-event="blog-listen"><span class="lb-ic" aria-hidden="true">▶</span><span class="lb-t">${T("Listen to this article")}</span><span class="lb-m">${Math.max(2, Math.round((p.minutes * 210) / 160))} min</span></button>
           ${toc.length > 2 ? `<details class="toc-mobile"><summary>${T(EN.tocTitle)}</summary><ol>${tocList}</ol></details>` : ""}
           ${hasImgs(p.key) ? `<figure class="article-fig article-hero">${pic(p.key, 1, `<img src="${imgFile(p.key, 1)}" alt="${figAlt(p.key, 1) || attr(p.title)}" width="800" height="450" decoding="async" fetchpriority="high" />`)}</figure>` : ""}
           <div class="article-body">
@@ -1022,6 +1023,29 @@ function build() {
     }
   }
   write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join("\n")}\n</urlset>\n`);
+
+  // llms.txt: a plain list of the site and every English guide, for AI assistants and search agents (Dec 2026)
+  {
+    const en = all.find((c) => !c.prefix) || all[0];
+    const lines = [
+      "# RelationshipAI",
+      "",
+      "> AI relationship coach and research-based relationship guides. Built on the Gottman Method, attachment theory and Nonviolent Communication. Written by Jonáš Schlögl. Not therapy.",
+      "",
+      "## Product",
+      `- [Coach Chat](${SITE}/coach-chat/): talk through a fight or a worry and get calm, concrete next steps`,
+      `- [Partner Practice](${SITE}/partner-practice/): rehearse a hard conversation with an AI that plays your partner`,
+      `- [Together](${SITE}/together/): a live, guided talk with your partner and an AI mediator`,
+      "",
+      "## Topics",
+      ...[["conflict", "Conflict"], ["communication", "Communication"], ["repairing-a-relationship", "Repairing a relationship"], ["attachment-styles", "Attachment styles"], ["overthinking", "Overthinking"]].map(([t, n]) => `- [${n}](${SITE}/blog/topic/${t}/)`),
+      "",
+      "## Guides",
+      ...en.posts.slice().sort((a, b) => (a.date < b.date ? 1 : -1)).map((p) => `- [${p.title}](${SITE}/blog/${p.slug}/): ${p.description}`),
+      "",
+    ];
+    write("llms.txt", lines.join("\n"));
+  }
 
   // redirects for the translated blogs: /<lang>/blog/<english-slug>/ (old URLs, guessed links) go to the
   // translated article when there is one, otherwise to the English article. Rewritten on every build.

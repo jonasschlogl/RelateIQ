@@ -13,17 +13,6 @@ If "my boyfriend is always on his phone when we're together" sounds like your ev
 > **The short answer:**
 > When your boyfriend is always on his phone, the real problem usually isn't the phone. It's that you feel less noticed and less wanted when you're together. Research links a partner's phone use to feeling deprived of affection, and that, not the screen time itself, is what lowers satisfaction. Talk about the feeling and one specific moment, then agree on one small phone-free time together.
 
-## You're not the only one
-
-:::stats How common this is
-51% | of partnered US adults say their partner is often or sometimes distracted by their phone when they're trying to talk
-40% | say they're at least sometimes bothered by how much time their partner spends on their phone
-46.3% | of adults in a Baylor University study said they'd been phubbed by their partner, and 22.6% said it caused conflict
-source: [Pew Research Center](https://www.pewresearch.org/internet/2020/05/08/dating-and-relationships-in-the-digital-age/), 4,860 US adults, October 2019; [Roberts & David](https://news.web.baylor.edu/news/story/2015/baylor-study-cellphones-can-damage-romantic-relationships-lead-depression), 453 US adults
-:::
-
-So about half of people in relationships deal with this. That makes it normal, but not trivial. Small, repeated moments of being half-listened-to add up.
-
 :::check Is his phone use a habit, or a sign?
 kicker: Habit or sign?
 He's on his phone a lot with everyone, not just with you. | no
@@ -35,6 +24,17 @@ It started recently, along with other changes in how he acts. | yes
 2-3 | Worth talking about | Something more than habit may be going on. Bring it up calmly and focus on how it feels to you, not on what he's doing on the phone.
 4-5 | Look at the bigger picture | Several signs point to something he may not want to share. That's worth an honest conversation about trust, not just screen time.
 :::
+
+## You're not the only one
+
+:::stats How common this is
+51% | of partnered US adults say their partner is often or sometimes distracted by their phone when they're trying to talk
+40% | say they're at least sometimes bothered by how much time their partner spends on their phone
+46.3% | of adults in a Baylor University study said they'd been phubbed by their partner, and 22.6% said it caused conflict
+source: [Pew Research Center](https://www.pewresearch.org/internet/2020/05/08/dating-and-relationships-in-the-digital-age/), 4,860 US adults, October 2019; [Roberts & David](https://news.web.baylor.edu/news/story/2015/baylor-study-cellphones-can-damage-romantic-relationships-lead-depression), 453 US adults
+:::
+
+So about half of people in relationships deal with this. That makes it normal, but not trivial. Small, repeated moments of being half-listened-to add up.
 
 ## Why it hurts more than it looks
 

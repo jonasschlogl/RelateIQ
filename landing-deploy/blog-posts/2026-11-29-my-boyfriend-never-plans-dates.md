@@ -13,16 +13,6 @@ If "my boyfriend never plans dates" is how your weekends feel, you're not being 
 > **The short answer:**
 > Most boyfriends who never plan dates aren't uninterested. Usually planning just isn't on their radar, they're afraid of getting it wrong, or they've learned that you'll do it. It changes most often when you ask for something specific ("Can you plan one date this month, start to finish?") instead of something general ("You never plan anything").
 
-## The one thing to try this week
-
-If you only do one thing, make the request small, specific and with a date on it:
-
-"I love our time together, and I've realized I'm usually the one who plans it. Could you plan our next date night, anything you like, sometime before the 15th? I promise I won't take over."
-
-Then really don't take over. No suggesting restaurants, no "just checking", no rescuing it if it's not what you would have picked. The point is that he plans it, not that it's perfect.
-
-My take: I think a lot of couples get stuck because the person who plans also quietly judges the plans. If his first attempt is a pizza and a walk, that's a win. Celebrate the effort, and the plans tend to get better.
-
 :::check Not a planner, or not invested?
 kicker: Quick check
 He says yes and shows up happily when you plan. | no
@@ -35,6 +25,16 @@ You feel like the relationship runs only on your energy. | yes
 2-3 | Worth a conversation | Some signs point to low effort. Tell him how it feels to always be the one planning.
 4-6 | Looks like low investment | When the effort is all yours, it's about more than dates. You deserve a clear talk about what he wants.
 :::
+
+## The one thing to try this week
+
+If you only do one thing, make the request small, specific and with a date on it:
+
+"I love our time together, and I've realized I'm usually the one who plans it. Could you plan our next date night, anything you like, sometime before the 15th? I promise I won't take over."
+
+Then really don't take over. No suggesting restaurants, no "just checking", no rescuing it if it's not what you would have picked. The point is that he plans it, not that it's perfect.
+
+My take: I think a lot of couples get stuck because the person who plans also quietly judges the plans. If his first attempt is a pizza and a walk, that's a win. Celebrate the effort, and the plans tend to get better.
 
 ## How common this really is
 

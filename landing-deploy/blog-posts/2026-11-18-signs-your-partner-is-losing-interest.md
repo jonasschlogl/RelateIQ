@@ -13,6 +13,21 @@ This guide decodes the most common signs, one by one, with the likely explanatio
 > **The short answer:**
 > Signs your partner may be losing interest include shorter replies, less touch, fewer plans and less curiosity about your life. Each can also come from stress, depression or a busy season. Look for a lasting pattern rather than one bad week, check your own anxiety, and then ask calmly.
 
+:::check Losing interest, or just a busy season?
+kicker: Be honest with yourself
+They still start conversations with you about their day. | no
+They've stopped making plans with you. | yes
+Affection has dropped, and they pull back when you reach for them. | yes
+There's an obvious stressor in their life right now, like work, family or health. | no
+When you bring up the distance, they shut the conversation down. | yes
+They talk about your future together less than they used to. | yes
+0-1 | Probably a busy season | The connection still seems to be there. Ask what's weighing on them and what would help, then give it a few weeks.
+2-3 | Something has shifted | It's not a verdict, but it's worth naming. Try: "I miss how close we were. Can we talk about how things are between us?"
+4-6 | Time for an honest talk | Several signs point the same way. You deserve a clear answer, so ask directly where they are, and listen to what they do, not only what they say.
+:::
+
+Timing matters more than most people think. A 2025 study by Janina Bühler and Ulrich Orth followed 11,295 people across four countries for up to 21 years. In relationships that later ended, satisfaction dropped slowly for years, then fell sharply in the last one to two years before the breakup. The partner who left had usually become unhappy earlier. So if you notice the distance now, you may still be in the slow phase, where an honest conversation can change things.
+
 ## What actually predicts a relationship fading
 
 **It's usually not the fights.** In the PAIR Project, Ted Huston and colleagues followed 168 couples from their wedding day for 13 years. What best predicted distress and divorce wasn't conflict. It was the *loss* of early love and affection, especially in the first two years. Couples don't usually argue their way out of love. They drift.
@@ -38,21 +53,6 @@ source: [The Gottman Institute](https://www.gottman.com/blog/turn-toward-instead
 52 studies | and almost 20,000 people in a 2025 meta-analysis linked partner phubbing with lower satisfaction and more conflict
 source: Roberts & David (2016), *Computers in Human Behavior*; 2025 meta-analysis cited in the sources below
 :::
-
-:::check Losing interest, or just a busy season?
-kicker: Be honest with yourself
-They still start conversations with you about their day. | no
-They've stopped making plans with you. | yes
-Affection has dropped, and they pull back when you reach for them. | yes
-There's an obvious stressor in their life right now, like work, family or health. | no
-When you bring up the distance, they shut the conversation down. | yes
-They talk about your future together less than they used to. | yes
-0-1 | Probably a busy season | The connection still seems to be there. Ask what's weighing on them and what would help, then give it a few weeks.
-2-3 | Something has shifted | It's not a verdict, but it's worth naming. Try: "I miss how close we were. Can we talk about how things are between us?"
-4-6 | Time for an honest talk | Several signs point the same way. You deserve a clear answer, so ask directly where they are, and listen to what they do, not only what they say.
-:::
-
-Timing matters more than most people think. A 2025 study by Janina Bühler and Ulrich Orth followed 11,295 people across four countries for up to 21 years. In relationships that later ended, satisfaction dropped slowly for years, then fell sharply in the last one to two years before the breakup. The partner who left had usually become unhappy earlier. So if you notice the distance now, you may still be in the slow phase, where an honest conversation can change things.
 
 ## The signals, decoded
 

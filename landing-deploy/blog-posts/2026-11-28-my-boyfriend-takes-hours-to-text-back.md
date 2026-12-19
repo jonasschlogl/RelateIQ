@@ -15,20 +15,6 @@ If "my boyfriend takes hours to text back" is what you typed into Google, you're
 
 ## Quick check: is this a texting style or a real problem?
 
-Before you decide what his slow replies mean, answer these honestly:
-
-- When you're together, is he attentive and affectionate?
-- Does he usually reply eventually, and does the reply sound like him?
-- Does he make plans with you and follow through?
-- Is he slow with *everyone*, not just you (friends, family, his mom)?
-- Has he always texted like this, since the beginning?
-
-**Mostly yes:** this is very likely a texting style. He's probably not someone who lives on his phone, and that isn't the same as not caring. Skip to [how to bring it up](#how-to-bring-it-up-without-sounding-needy).
-
-**Mostly no:** the slow texting may be part of a bigger pattern, like pulling away or keeping you at arm's length. The texting is the symptom, not the problem. The section [when slow replies are part of something bigger](#when-slow-replies-are-part-of-something-bigger) is for you.
-
-My take: I'd judge a relationship by the in-person moments, not the response times. A boyfriend who's lovely at dinner and terrible at texting is a very different situation from one who's distant in both.
-
 :::check Red flag or just his texting style?
 kicker: 60-second check
 He's been a slow texter since you first met. | no
@@ -41,6 +27,8 @@ When you mentioned it, he got defensive or brushed it off. | yes
 2-3 | Worth a calm conversation | Some signs point to more than habit. Ask without accusing: "I've noticed we text less lately and it's on my mind. Is everything okay with us?"
 4-6 | Look at the bigger picture | Several signs point to distance, not just texting. That's worth a direct talk about where you two stand. Our guide to [signs your partner is losing interest](/blog/signs-your-partner-is-losing-interest/) can help you sort it out.
 :::
+
+My take: I'd judge a relationship by the in-person moments, not the response times. A boyfriend who's lovely at dinner and terrible at texting is a very different situation from one who's distant in both.
 
 ## What research actually says about texting and relationships
 

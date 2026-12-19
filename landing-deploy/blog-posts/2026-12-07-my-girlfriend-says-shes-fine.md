@@ -13,18 +13,6 @@ If your girlfriend says she's fine but she's not, it's tempting to either push u
 > **The short answer:**
 > "I'm fine" usually means "I'm not ready to talk about it yet" or "I'm not sure it's worth explaining", not "I'm testing you." Don't demand an answer or pretend nothing happened. Say what you've noticed, make it clear you want to hear it, and give her an easy way to come back to it later.
 
-## Why people say "I'm fine" when they're not
-
-It's rarely a game. People reach for "fine" for ordinary reasons:
-
-- **They haven't sorted out what they feel yet.** Some people need to think before they can put a feeling into words.
-- **They're tired of explaining.** If the same thing has come up before, saying it again can feel pointless.
-- **They don't want a fight right now.** Before work, at a family dinner or late at night, "fine" can mean "not here, not now."
-- **They're hoping you'll notice on your own.** This one is the most frustrating to be on the other end of, but it usually comes from wanting to feel known, not from wanting to trap you.
-- **It's not about you at all.** A hard day, family stress or worry about something else can look exactly the same from the outside.
-
-That last point matters. Before you search your memory for what you did wrong, leave room for the possibility that you didn't do anything.
-
 :::check Is she really fine?
 kicker: Read the signs
 Her tone or face doesn't match the word "fine". | yes
@@ -37,6 +25,18 @@ She tells you directly when something bothers her, usually. | no
 2-3 | Probably not quite fine | Something may be bothering her. Leave the door open: "Okay. If something's up later, I'm here."
 4-6 | Not fine | Something is likely sitting there. Ask gently, at a good moment: "I get the sense something's bothering you. I'd like to hear it."
 :::
+
+## Why people say "I'm fine" when they're not
+
+It's rarely a game. People reach for "fine" for ordinary reasons:
+
+- **They haven't sorted out what they feel yet.** Some people need to think before they can put a feeling into words.
+- **They're tired of explaining.** If the same thing has come up before, saying it again can feel pointless.
+- **They don't want a fight right now.** Before work, at a family dinner or late at night, "fine" can mean "not here, not now."
+- **They're hoping you'll notice on your own.** This one is the most frustrating to be on the other end of, but it usually comes from wanting to feel known, not from wanting to trap you.
+- **It's not about you at all.** A hard day, family stress or worry about something else can look exactly the same from the outside.
+
+That last point matters. Before you search your memory for what you did wrong, leave room for the possibility that you didn't do anything.
 
 ## Why guessing doesn't work (even when you know her well)
 

@@ -107,3 +107,49 @@
     });
   });
 })();
+
+/* Listen to this article: reads the article aloud with the browser's own speech engine */
+(function () {
+  var btn = document.querySelector(".listen-btn");
+  if (!btn || !("speechSynthesis" in window) || typeof SpeechSynthesisUtterance === "undefined") return;
+  var synth = window.speechSynthesis, lang = btn.getAttribute("data-lang") || "en-US";
+  // only offer it when the device has a voice for this language
+  function check() { var b = lang.slice(0, 2); if (synth.getVoices().some(function (v) { return v.lang && v.lang.slice(0, 2) === b; })) btn.hidden = false; }
+  check(); if (synth.addEventListener) synth.addEventListener("voiceschanged", check);
+  var label = btn.querySelector(".lb-t"), icon = btn.querySelector(".lb-ic"), startText = label.textContent;
+  var queue = [], idx = 0, state = "idle";
+  function collect() {
+    var body = document.querySelector(".article-body"), out = [];
+    var h1 = document.querySelector(".article-main h1"); if (h1) out.push(h1.innerText);
+    body.querySelectorAll("h2, h3, p, li, blockquote").forEach(function (el) {
+      if (el.closest("aside, figure, .chk, .say, .tool-card, .glance, .pref-src, .rb, .sources-box, details")) return;
+      if (el.tagName === "LI" && el.querySelector("p")) return;
+      var t = (el.innerText || "").replace(/\s+/g, " ").trim();
+      if (t && !/^https?:/.test(t)) out.push(t);
+    });
+    var chunks = [];
+    out.forEach(function (t) { (t.match(/[^.!?]+[.!?]+["”’)]*|\S[^.!?]*$/g) || [t]).forEach(function (s) { s = s.trim(); if (s) chunks.push(s); }); });
+    return chunks;
+  }
+  function pickVoice() {
+    var vs = synth.getVoices(), base = lang.slice(0, 2);
+    return vs.filter(function (v) { return v.lang === lang; })[0] || vs.filter(function (v) { return v.lang && v.lang.slice(0, 2) === base; })[0] || null;
+  }
+  function speakNext() {
+    if (state !== "playing") return;
+    if (idx >= queue.length) { stop(); return; }
+    var u = new SpeechSynthesisUtterance(queue[idx]); u.lang = lang; u.rate = 1;
+    var v = pickVoice(); if (v) u.voice = v;
+    u.onend = function () { idx++; speakNext(); };
+    u.onerror = function () { idx++; speakNext(); };
+    synth.speak(u);
+  }
+  function setUi(s) { state = s; icon.textContent = s === "playing" ? "❚❚" : "▶"; label.textContent = s === "playing" ? "Pause" : s === "paused" ? "Resume" : startText; btn.classList.toggle("is-on", s !== "idle"); }
+  function stop() { synth.cancel(); idx = 0; setUi("idle"); }
+  btn.addEventListener("click", function () {
+    if (state === "idle") { queue = collect(); idx = 0; setUi("playing"); synth.cancel(); speakNext(); try { window.umami && umami.track("blog-listen-start"); } catch (e) {} }
+    else if (state === "playing") { synth.cancel(); setUi("paused"); }
+    else { setUi("playing"); speakNext(); }
+  });
+  window.addEventListener("pagehide", function () { synth.cancel(); });
+})();
