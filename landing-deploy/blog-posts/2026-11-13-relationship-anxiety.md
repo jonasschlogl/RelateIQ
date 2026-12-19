@@ -64,7 +64,7 @@ Step 4 is the one I'd underline. Ten minutes doesn't sound like much, but a mess
 
 ## The rest of the day: stopping the loop from growing
 
-**Notice the reassurance loop.** Asking "are we okay?" brings relief for an hour, and then the doubt comes back, often stronger. Research on reassurance-seeking (explained in our guide to [trust issues](/blog/trust-issues-in-a-relationship/)) suggests frequent reassurance-seeking is linked to *lower* trust over time. Instead of asking for reassurance, ask for something specific.
+**Notice the reassurance loop.** Asking "are we okay?" brings relief for an hour, and then the doubt comes back, often stronger. Research on reassurance-seeking (explained in our guide to [trust issues](/blog/trust-issues-in-a-relationship/)) suggests frequent reassurance-seeking is linked to *lower* trust over time. Instead of asking for reassurance, ask for something specific. The same loop can happen with a chatbot: asking an AI "is this a red flag?" five times a night feels like research, but it works like reassurance, and [AI relationship advice](/blog/ai-relationship-advice/) tends to tell you what you hoped to hear.
 Instead of: "Are you sure you're not annoyed with me?"
 For example: "I'm feeling a bit wobbly today. Could we have dinner together tonight?"
 

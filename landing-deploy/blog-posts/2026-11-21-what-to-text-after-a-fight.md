@@ -108,7 +108,7 @@ Not sure what to say? Talk it through first
 - **"We need to talk."** With no context, it sounds like a breakup warning. Add what and when: "Can we talk tonight about this morning?"
 - **"Fine." or "Whatever."** These end the conversation without ending the fight. Your partner will read them as anger or withdrawal.
 - **"I'm sorry you feel that way."** It apologizes for their feelings, not for anything you did. Most people hear it as no apology at all.
-- **The midnight essay.** Long messages sent late, while you're still upset, are the most likely to restart the fight. Write it in your notes app if you need to, then sleep on it.
+- **The midnight essay.** Long messages sent late, while you're still upset, are the most likely to restart the fight. Write it in your notes app if you need to, then sleep on it. If you draft it with ChatGPT or another AI, keep in mind that [AI relationship advice tends to take your side](/blog/ai-relationship-advice/), so ask it how your partner will read the message.
 - **Screenshots to friends.** Venting to a friend is human, but forwarding your partner's private words breaks trust in a way that's hard to undo.
 
 After a fight, the long message you write in the morning is rarely the one to send. A short text that gets you back to the table usually does more than one that tries to win the argument.
