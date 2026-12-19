@@ -10,7 +10,7 @@ Two people can go quiet after the same argument and be doing completely differen
 
 From the outside, and especially from the other side of a closed door, those look identical. That's why "silent treatment vs needing space" is such a common question. If you're the one waiting, you want to know whether to give room or to worry. If you're the one who went quiet, you might be wondering which one you're actually doing.
 
-> **The short answer:**
+> **Short version:**
 > Needing space is a pause you announce, with a reason and a time you'll come back, so you can calm down and talk better. The silent treatment is silence used to punish or pressure: no explanation, no end date, and the other person is left to guess what they did and to fix it.
 
 :::check Needing space, or the silent treatment?
@@ -36,7 +36,7 @@ The silent treatment sits at the far end of that second kind. A 2026 systematic 
 
 But the same review makes a point most articles skip: in adult relationships, going quiet often starts as a way to manage overwhelming emotion, not as a plan to hurt anyone. In one of the interview studies it includes, silence was often driven by emotional overwhelm rather than intentional manipulation. So the honest answer to "Is my partner punishing me?" is: sometimes, and sometimes they're drowning and haven't learned to say so.
 
-My take: I don't think the length of the silence is what matters most. It's whether the other person knows you're coming back. That single detail turns a punishment into a pause.
+The length of the silence matters less than whether the other person knows you're coming back. That single detail turns a punishment into a pause.
 
 Curious what you tend to do when an argument heats up? Try the 2-minute [fight style quiz](/quiz/fight-style/).
 
@@ -162,7 +162,7 @@ If you only change one thing, add the return time. "I'll come back at eight" cos
 
 If you want help finding those words in the moment, you can describe the situation in Coach Chat and work out what you actually need before you say it.
 
-## Quick answers
+## Silence vs space: common questions
 
 ### Is the silent treatment a form of emotional abuse?
 

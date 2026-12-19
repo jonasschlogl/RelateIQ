@@ -10,7 +10,7 @@ Some days you're sure you want to leave. Other days you remember why you fell fo
 
 If you feel torn, you're not weak or indecisive. You're facing one of the hardest decisions there is, and you're facing it with incomplete information, mixed feelings and a lot at stake. This guide won't tell you what to do. Nobody outside your relationship can. What it will do is show you what research has found about this decision, walk you through ten questions that cut through the noise, and help you reach a decision you understand and can stand behind.
 
-> **The short answer:**
+> **Short version:**
 > To decide whether to break up, ask whether you feel safe, still respect your partner, have truly tried to fix things, and want the same big things. A rough patch with mutual effort is different from a long pattern of contempt or disinterest. Fear or control are reasons to get support and leave.
 
 ## Feeling torn is normal
@@ -22,7 +22,7 @@ The most striking result: about half of the people had strong reasons on both si
 > **Why the "right" answer rarely feels clear**
 > We tend to imagine that a "right" decision would feel clear. But relationships aren't one thing. They're dozens of things at once: the person, the shared life, the history, the future you pictured, the friends, the apartment, the routines. Some of those can be wonderful while others are breaking down. Ambivalence is often an accurate reading of a mixed situation. You don't need the mixed feelings to disappear. You need to work out which parts matter most to you.
 
-My take: feeling torn doesn't mean you're bad at deciding. It usually means there are real reasons on both sides, and that deserves time, not a snap decision.
+Feeling torn doesn't mean you're bad at deciding. Usually it means there are real reasons on both sides, and that deserves time, not a snap decision.
 
 Before a big decision, it can help to see what's missing. Our free [relationship check-up quiz](/quiz/relationship-needs/) shows whether you most need more time together, better talks, more fun or more teamwork.
 
@@ -171,7 +171,7 @@ Something like: "I've thought about this for a long time, and I don't think we'r
 
 Then lean on friends and family, and give yourself time to grieve, even if you were the one who left. Breakups hurt, but research summarized by the American Psychological Association shows they can also lead to real personal growth. In one study by psychologist Gary Lewandowski, people who spent 15 to 30 minutes a day for three days writing about the positive sides of their breakup felt better afterwards, especially when the breakup had been mutual. Our guide on [how to get over a breakup](/blog/how-to-get-over-a-breakup/) has more on the weeks after.
 
-## Quick answers
+## Breaking up: questions people ask
 
 ### How do I know if it's just a rough patch?
 

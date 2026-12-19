@@ -10,7 +10,6 @@ A list of date night questions can feel like homework: two people at a restauran
 
 Below are five easy formats, 40 questions to play them with, and a bit of research on why it's worth the effort.
 
-> **The short answer:**
 > The best date night questions mix playful and meaningful ones, and they work even better as games: a question jar, a hot seat round or this-or-that. Shared play and new experiences are linked to closer, happier couples, so the point is to have fun together, not to analyze the relationship.
 
 ## Why date night (and playing) is worth it
@@ -21,7 +20,7 @@ Below are five easy formats, 40 questions to play them with, and a bit of resear
 
 **Conversations go better than you expect.** Research by Michael Kardas, Amit Kumar and Nicholas Epley found that people consistently overestimate how awkward a deeper conversation will be. So if a question feels a bit much in your head, it'll probably land better than you think.
 
-My take: I think the point of these questions isn't the answers. It's the half hour where you're both curious about each other again, which is something busy couples quietly lose.
+My take: the point of these questions isn't the answers. It's the half hour where you're both curious about each other again, which busy couples lose without noticing.
 
 **Try this:** Want a warm-up before the questions? Take the 2-minute [love language quiz](/quiz/love-language/) together and compare your answers.
 
@@ -148,7 +147,7 @@ If you're apart, every game here works on a video call. More ideas in our [long 
 
 If your partner rolls their eyes at "questions," skip the format and keep the spirit. Ask one good question on a walk. Curiosity doesn't need a card deck.
 
-## Quick answers
+## Before your date night
 
 ### What are good questions to ask on a date night?
 

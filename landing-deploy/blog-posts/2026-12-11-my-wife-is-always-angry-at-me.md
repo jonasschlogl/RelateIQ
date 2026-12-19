@@ -10,7 +10,7 @@ You walk in the door and can already tell. A sigh when you put your keys down. A
 
 If your wife is always angry at you, it's tempting to decide she's just an angry person, or that you can never win. Both make it worse. This article looks at what research says usually sits under constant anger in a marriage, why the most common male reaction feeds it, and what to say and do instead. It's written for husbands, but it applies to any partner who feels like the target.
 
-> **The short answer:**
+> **Bottom line:**
 > Constant anger in a marriage usually means one person has been asking for a change for a long time and doesn't feel heard. Going quiet to keep the peace tends to make it louder. What helps is asking what she's been trying to tell you, taking her influence seriously, and following through on something concrete. If her anger is cruel, frightening or controlling, that's a different problem.
 
 ## It's rarely about the towel
@@ -21,7 +21,7 @@ Research on couples points in the same direction. In a 2010 study, psychologists
 
 That's a useful way to look at your situation. Her anger may not be a personality trait. It may be what wanting change looks like after a long time of not getting it.
 
-My take: I think this is the most useful way to see it. "Why is she so angry?" is a hard question. "What does she want to be different?" is one you can actually answer.
+"Why is she so angry?" is a hard question. "What does she want to be different?" is one you can actually answer.
 
 :::check Is her anger about you, or about overload?
 kicker: Look underneath
@@ -99,7 +99,7 @@ Men experience emotional and physical abuse too, and it can be harder to recogni
 /blog/silent-treatment-vs-needing-space/ | Silent treatment vs needing space | Six differences
 :::
 
-## Quick answers
+## What husbands ask next
 
 ### Why is my wife angry at me all the time?
 

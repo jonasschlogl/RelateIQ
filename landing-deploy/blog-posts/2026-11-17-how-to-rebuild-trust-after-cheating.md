@@ -12,7 +12,7 @@ First, many couples do stay together. In a large 2026 survey of 3,429 people who
 
 Second, recovery isn't one moment of forgiveness. It's a process with recognizable stages. In a 2023 study, Stephen Fife and colleagues interviewed 16 couples who had stayed together after sexual infidelity and described their healing as meaningful. Their stories followed four stages: **revelation, initial reactions, stabilizing, and revitalising**. This guide walks through each one, with what each partner needs to do.
 
-> **The short answer:**
+> **Short version:**
 > Rebuilding trust after cheating usually goes through four stages: the revelation, intense reactions, stabilizing, and rebuilding a new relationship. The unfaithful partner needs to end the affair, answer questions honestly and stay consistent. The betrayed partner needs time and room to heal. It usually takes many months, often a year or more.
 
 ## Stage 1: Revelation
@@ -25,7 +25,7 @@ Whether the affair was discovered or confessed, this is the moment the ground di
 
 One way to put it: "I did this. It's my responsibility, not yours. I'll answer your questions honestly."
 
-My take: how the truth comes out matters a lot. If you're the one who cheated, telling the whole story once is painful, but drip-feeding it over months is usually what makes trust impossible to rebuild.
+How the truth comes out matters a lot. If you're the one who cheated, telling the whole story once is painful, but drip-feeding it over months is usually what makes trust impossible to rebuild.
 
 **Quick quiz:** If you're the partner who cheated, the 2-minute [apology style quiz](/quiz/apology-style/) shows how you tend to apologize, and what might be missing.
 
@@ -93,7 +93,7 @@ A therapist experienced with infidelity can help either way. If you're stuck on 
 
 Deciding to leave after an affair isn't failing at recovery. Rebuilding is one good outcome, and a clean, honest ending is another.
 
-## Quick answers
+## After cheating: questions people ask
 
 ### Can trust really be rebuilt after cheating?
 

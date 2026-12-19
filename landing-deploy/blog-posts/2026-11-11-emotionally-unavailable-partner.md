@@ -12,7 +12,7 @@ Pushing someone with an avoidant attachment style for a big talk tends to backfi
 
 So this guide doesn't give you a list of signs. It gives you five different reasons people are emotionally unavailable, how to recognize each one, and what tends to help.
 
-> **The short answer:**
+> **In two sentences:**
 > An emotionally unavailable partner may be avoidant, struggle to name their feelings, have learned that feelings aren't shared, be depleted by stress or depression, or simply not be invested in you. Each reason needs a different response, so watch their patterns and how they react when you ask for closeness.
 
 ## First, what it looks like from your side
@@ -21,7 +21,7 @@ Whatever the reason, the experience for the partner is often similar: you know t
 
 It also tends to create a loop. A large review by Paul Schrodt and colleagues found that the *demand/withdraw* pattern, one partner pushing to talk while the other pulls away, is linked to lower relationship satisfaction for both people. The more you push, the more they withdraw, and the more they withdraw, the more you push. Understanding *why* they withdraw is the first step out of that loop.
 
-My take: the most painful part usually isn't the distance itself. It's not knowing whether it's about you. That's why working out which reason fits matters so much.
+Often the most painful part isn't the distance itself. It's not knowing whether it's about you, which is why working out which reason fits matters so much.
 
 :::stats One reason that's more common than people think
 7.5% | of men in a study of 155 married couples had high alexithymia, real difficulty identifying and describing feelings
@@ -124,7 +124,7 @@ With a partner who shuts down, the wording matters a lot.
 
 You can be patient with someone's reasons and still decide the relationship doesn't give you enough. Understanding why isn't the same as agreeing to wait forever.
 
-## Quick answers
+## More questions about emotional unavailability
 
 ### Can an emotionally unavailable person change?
 

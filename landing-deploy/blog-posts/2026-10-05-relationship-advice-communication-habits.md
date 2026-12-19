@@ -6,11 +6,11 @@ description: "How to communicate better in a relationship: 7 research-based habi
 tags: relationship advice, communication
 updated: 2026-12-18
 ---
-Most relationship advice sounds obvious until you're in the middle of an argument. Then the obvious parts (stay calm, listen, don't say the thing you'll regret) turn out to be the hardest. The good news is that communicating well is a skill, and skills improve through small, specific habits rather than big resolutions.
+Most relationship advice sounds obvious until you're in the middle of an argument. Then the obvious parts (stay calm, listen, don't say the thing you'll regret) turn out to be the hardest. The good news is that communicating well is a skill, and skills improve through specific habits rather than big resolutions.
 
 These seven habits come up again and again in the methods couples therapists use, especially the Gottman Method and Nonviolent Communication. For each one, you'll find what the research says, why it works and what it sounds like in a real conversation.
 
-> **The short answer:**
+> **In short:**
 > The communication habits that change how couples argue are: start soft, describe behavior instead of attacking character, name the need underneath, make one clear request, listen to understand, take a break when flooded and promise to come back, and repair early. Pick one habit and practice it for a week.
 
 ## What decades of couples research found
@@ -41,7 +41,7 @@ Here are the seven habits at a glance.
 | Take a break | Pushing through when flooded | "I need twenty minutes, then I want to finish this." |
 | Repair early | Waiting for them to come round | "Can we start that over? That came out wrong." |
 
-My take: if I had to pick one number from all of this, it would be the 96%. It means the first sentence matters more than how clever your arguments are. That's good news, because a first sentence is easy to practice.
+Of all these numbers, the 96% is the one worth remembering. The first sentence matters more than how clever your arguments are, and a first sentence is something you can practise.
 
 **Try this:** Do you escalate, shut down, people-please or repair? The free 2-minute [conflict style quiz](/quiz/fight-style/) shows your pattern in a fight and one thing to say next time.
 
@@ -96,7 +96,7 @@ And don't be too afraid of being direct. In a study of 61 couples videotaped whi
 
 In a tense moment, try repeating back what you heard before you respond. "So you've had two weeks of late work, and the chores felt like one more demand. Is that right?" You don't have to agree. You only have to show you understood. Most arguments soften once both people feel heard. If your partner has ever told you that you don't care about their feelings, this habit is usually the missing piece, as our guide on [what she means when your girlfriend says you don't care](/blog/my-girlfriend-says-i-dont-care/) explains.
 
-This is also the antidote to defensiveness, another of Gottman's "four horsemen". Defensiveness ("That's not true, you're the one who...") tells your partner their concern doesn't count. Taking responsibility for even a small part ("You're right, I did forget to call") changes the temperature of the conversation. If you're on the other side, and your partner gets defensive every time you raise something, our guide on [what to do when your boyfriend gets defensive](/blog/my-boyfriend-gets-defensive/) has lines that lower the temperature.
+This is also the antidote to defensiveness, another of Gottman's "four horsemen". Defensiveness ("That's not true, you're the one who...") tells your partner their concern doesn't count. Taking responsibility for even a part ("You're right, I did forget to call") changes the temperature of the conversation. If you're on the other side, and your partner gets defensive every time you raise something, our guide on [what to do when your boyfriend gets defensive](/blog/my-boyfriend-gets-defensive/) has lines that lower the temperature.
 
 For example: "Before I answer, let me check I've got it. You felt like I didn't take your plans seriously?"
 
@@ -144,7 +144,7 @@ The Gottman Institute describes contempt as the single biggest predictor of divo
 
 The way you handle conflict depends a lot on what happens between conflicts.
 
-**Turn toward small bids.** A "bid" is any small attempt to connect: "Look at this", a sigh, a question about your day. Turning toward it (looking up, answering, showing interest) builds trust. In Gottman's six-year follow-up of newlyweds, this was one of the clearest differences between couples who stayed together and those who divorced. Small moments like these are also some of the best ways to [say I love you without words](/blog/how-to-say-i-love-you-without-words/).
+**Turn toward small bids.** A "bid" is any small attempt to connect: "Look at this", a sigh, a question about your day. Turning toward it (looking up, answering, showing interest) builds trust. In Gottman's six-year follow-up of newlyweds, this was one of the clearest differences between couples who stayed together and those who divorced. Moments like these are also some of the best ways to [say I love you without words](/blog/how-to-say-i-love-you-without-words/).
 
 **Respond to good news with real enthusiasm.** Psychologist Shelly Gable and her colleagues ran four studies on what happens when people share good news with a partner. When partners responded actively and enthusiastically ("That's amazing, tell me everything!") rather than flatly ("Nice") or by changing the subject, couples reported higher relationship well-being, including more intimacy and greater satisfaction.
 
@@ -162,7 +162,7 @@ Don't try all seven at once. Pick the one that made you wince a little when you 
 
 If you'd rather not do this alone, you can sit down with your partner in [Together](/together/), a guided live talk where an AI mediator slows things down and helps you agree on one fair next step.
 
-## Quick answers
+## What people ask about communicating better
 
 ### What is the most important communication skill in a relationship?
 
@@ -186,7 +186,7 @@ It's a way to open a hard conversation by describing how you feel about a specif
 
 ### How can I communicate better with my partner without fighting?
 
-Start softly, talk about one thing at a time, and describe how you feel instead of what they always do. Pick a calm moment rather than the heat of the argument. Ending with one small, concrete request helps the conversation lead somewhere.
+Start softly, talk about one thing at a time, and describe how you feel instead of what they always do. Pick a calm moment rather than the heat of the argument. Ending with one concrete request helps the conversation lead somewhere.
 
 ## A note on safety
 

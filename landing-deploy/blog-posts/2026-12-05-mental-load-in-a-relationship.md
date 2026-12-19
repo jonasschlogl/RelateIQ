@@ -10,7 +10,7 @@ The dishes get done. The bins go out. On paper, the chores are split. And yet on
 
 That is the mental load in a relationship: the work of noticing, planning and remembering that sits behind every visible task. It doesn't show up on a chore chart, which is exactly why it causes so many fights that seem to be about nothing. This article covers what the research actually found, why the well-meant "just tell me what to do" tends to make things worse, and a simple way to hand over whole jobs instead of single tasks. It's written for both people: the one carrying it, and the one being told they don't see it.
 
-> **The short answer:**
+> **What to know first:**
 > The mental load is the thinking part of running a home: noticing what's needed, working out the options, deciding, and checking it got done. Splitting chores doesn't split it automatically. What helps is handing over whole areas, from noticing to finishing, so one person isn't the household's project manager.
 
 ## The four parts of a job nobody sees
@@ -69,7 +69,7 @@ source: [Pew Research Center](https://www.pewresearch.org/short-reads/2016/11/30
 
 The mental load is the part of chores that's hardest to see, so fights about it rarely sound like fights about it. They sound like "why didn't you notice?", "you never remember anything" or "I can't do everything myself". To the other person, that can feel like being blamed for something they didn't know existed. That's how a quiet imbalance becomes [the same fight on repeat](/blog/relationship-problems-that-keep-coming-back/), and sometimes why a husband ends up feeling that [his wife is always angry at him](/blog/my-wife-is-always-angry-at-me/).
 
-My take: I think the real cost is resentment, not the work itself. Most people can carry a lot. What wears them down is carrying it while being told, directly or not, that it isn't really work.
+The real cost is resentment, not the work itself. Most people can carry a lot. What wears them down is carrying it while being told, directly or not, that it isn't really work.
 
 ## Why "just ask me" doesn't work
 
@@ -138,7 +138,7 @@ If you haven't [moved in together](/blog/how-to-ask-your-partner-to-move-in-toge
 
 If this keeps ending in the same argument, try having the talk in [Together](/together/). You and your partner take turns, an AI mediator says back what it heard, and you finish with one small step you both agree on.
 
-## Quick answers
+## Mental load: common questions
 
 ### Is mental load the same as weaponized incompetence?
 

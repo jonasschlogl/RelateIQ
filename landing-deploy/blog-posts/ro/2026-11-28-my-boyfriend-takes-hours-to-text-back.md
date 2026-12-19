@@ -39,11 +39,11 @@ Ce pare să conteze este potrivirea stilurilor. Psihologa Leora Trub a chestiona
 :::stats De ce răspunsurile durează mai mult decât te aștepți
 53% | dintre adulții din SUA spun că petrec prea mult timp pe telefon
 45% | spun că au încercat să folosească mai puțin telefonul în ultimul an
-20 min până la final de zi | e intervalul de răspuns pe care oamenii îl consideră de obicei rezonabil, într-o cercetare Google
+20 min | e cam cât așteptau oamenii până când lipsa unui răspuns începea să pară nepoliticoasă, într-o cercetare Google
 sursa: [Pew Research Center](https://www.pewresearch.org/short-reads/2026/09/01/about-half-of-americans-say-they-spend-too-much-time-on-their-smartphone/), mai-iunie 2026; Aranda și Baig, cercetare Google prezentată la MobileHCI 2018, via [Fortune](https://fortune.com/2018/09/06/20-minutes-respond-to-text-rude-google-research/)
 :::
 
-Ultimul interval e cel interesant. Chiar și pentru oamenii din acea cercetare, „până la finalul zilei" era un termen normal de răspuns. Unii răspund în două minute, alții în cinci ore, și amândoi cred că sunt rezonabili. Iar când aproape jumătate dintre americani încearcă activ să folosească mai puțin telefonul, un răspuns lent poate însemna exact că el face asta.
+Ultima cifră explică multe. Așteptările pentru un răspuns sunt scurte, mult mai scurte decât ziua reală a celor mai mulți oameni, așa că o pauză de trei ore poate părea nepoliticoasă chiar dacă nu e intenționat. Unii răspund în două minute, alții în cinci ore, și amândoi cred că sunt rezonabili. Iar cu aproape jumătate dintre americani încercând să folosească mai puțin telefonul, un răspuns lent poate însemna exact asta.
 
 :::read Citește și
 /blog/how-to-stop-overthinking-in-a-relationship/ | Cum să nu-ți mai faci atâtea gânduri în relație | Pentru când un mesaj devine o oră de „dar dacă"

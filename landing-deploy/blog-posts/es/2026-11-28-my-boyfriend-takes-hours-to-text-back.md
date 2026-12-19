@@ -39,11 +39,11 @@ Lo que sí parece importar es que los estilos encajen. La psicóloga Leora Trub 
 :::stats Por qué las respuestas tardan más de lo que esperas
 53 % | de los adultos estadounidenses dice que pasa demasiado tiempo con el móvil
 45 % | dice que ha intentado usar menos el móvil en el último año
-de 20 min al final del día | es el margen de respuesta que la gente suele ver como razonable, según una investigación de Google
+20 min | es más o menos lo que la gente esperaba antes de que la falta de respuesta empezara a parecer de mala educación, según una investigación de Google
 fuente: [Pew Research Center](https://www.pewresearch.org/short-reads/2026/09/01/about-half-of-americans-say-they-spend-too-much-time-on-their-smartphone/), mayo y junio de 2026; Aranda y Baig, investigación de Google presentada en MobileHCI 2018, vía [Fortune](https://fortune.com/2018/09/06/20-minutes-respond-to-text-rude-google-research/)
 :::
 
-Ese último margen es el interesante. Incluso para las personas de esa investigación, "antes de que acabe el día" era un plazo normal para contestar. Hay quien responde en dos minutos y quien lo hace en cinco horas, y los dos creen que están siendo razonables. Y con casi la mitad de los estadounidenses intentando usar menos el móvil, una respuesta lenta puede significar justo que él está haciendo eso.
+Esa última cifra explica mucho. Lo que esperamos de una respuesta es muy corto, mucho más corto que el día real de la mayoría, así que un silencio de tres horas puede parecer de mala educación aunque no lo sea. Hay quien responde en dos minutos y quien tarda cinco horas, y los dos creen ser razonables. Y con casi la mitad de los estadounidenses intentando usar menos el móvil, una respuesta lenta puede significar justo eso.
 
 :::read Lecturas relacionadas
 /blog/how-to-stop-overthinking-in-a-relationship/ | Cómo dejar de darle vueltas en pareja | Para cuando un mensaje se convierte en una hora de "y si..."

@@ -9,7 +9,7 @@ You've said sorry. Maybe more than once. And she still looks at you like it didn
 
 If you're trying to figure out how to apologize to your wife and make it land, the problem usually isn't the word "sorry." It's what comes before it, what comes after it, and what happens in the weeks that follow. This guide is written for husbands, and it's built on research about apologies in real marriages, not on scripts that sound good on paper.
 
-> **The short answer:**
+> **In two sentences:**
 > Name exactly what you did and how it affected her, without "if" or "but." Say what you'll do differently, then actually do it. Don't ask for forgiveness on the spot, and don't expect one apology to cancel a pattern she's been living with for months.
 
 ## Why your sorry isn't landing
@@ -20,7 +20,7 @@ That's why "I'm sorry, okay?" so often makes things worse. It answers neither qu
 
 Research backs this up. In a diary study of 60 couples, Karina Schumann found that partners were more likely to forgive when they saw the apology as sincere, and that how sincere an apology seemed depended a lot on how the relationship was going overall. In a strained marriage, the same words count for less. So if things have been tense for a while, expect to do more than you think you should.
 
-My take: I think most husbands underestimate this. If she's heard sorry before and nothing changed, your words now have to work harder. That's not unfair. It's what trust looks like after it's been spent.
+Many husbands underestimate this. If she's heard sorry before and nothing changed, your words now have to work harder. That's not unfair. It's what trust looks like after it's been spent.
 
 ## Men and women often disagree on what needs an apology
 
@@ -92,7 +92,7 @@ An apology is for mistakes, not for keeping the peace at any cost. If you feel a
 /blog/how-to-apologize-to-your-husband/ | How to apologize to your husband | The same question, from her side
 :::
 
-## Quick answers
+## Apologizing to her: what husbands ask
 
 ### How do I apologize to my wife when she's really mad?
 

@@ -10,7 +10,7 @@ Most lists of deep questions to ask your partner hand you 100 questions and stop
 
 So this guide gives you 30 well-chosen questions, sorted by how deep they go and where they work best. Then it covers the part most lists skip: how to respond so the conversation actually goes somewhere.
 
-> **The short answer:**
+> **In two sentences:**
 > Good deep questions to ask your partner start easy and get more personal step by step: memories, hopes, fears, and what you want for your future together. How you respond matters even more than the question, so listen, ask a follow-up, and share something of your own in return.
 
 ## Two things research says before you start
@@ -124,7 +124,7 @@ One deep evening is lovely. A small habit is what actually changes a relationshi
 
 If this keeps ending in the same argument, try having the talk in [Together](/together/). You and your partner take turns, an AI mediator says back what it heard, and you finish with one small step you both agree on.
 
-## Quick answers
+## About asking deep questions
 
 ### What is a good deep question to ask your partner?
 

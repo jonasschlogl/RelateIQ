@@ -678,7 +678,14 @@ function enhance(p) {
   let h = p.html;
   // FAQ: an H2 like "Quick answers" / "FAQ" followed by H3 questions becomes an accordion
   const faq = [];
-  h = h.replace(/(<h2 id="[^"]+">[^<]*(?:quick answers|faq|frequently asked|common questions|respuestas rápidas|preguntas frecuentes|snabba svar|vanliga frågor|răspunsuri rapide|întrebări frecvente|nopeat vastaukset|usein kysyt|snelle antwoorden|veelgestelde vragen)[^<]*<\/h2>)([\s\S]*?)(?=<h2[\s>]|<p><em>|$)/i, (m, head, body) => {
+  // The FAQ heading varies per post, so besides the known labels we also take the last H2
+  // whose section is nothing but 3+ question H3s.
+  let faqRe = /(<h2 id="[^"]+">[^<]*(?:quick answers|faq|frequently asked|common questions|respuestas rápidas|preguntas frecuentes|snabba svar|vanliga frågor|răspunsuri rapide|întrebări frecvente|nopeat vastaukset|usein kysyt|snelle antwoorden|veelgestelde vragen)[^<]*<\/h2>)([\s\S]*?)(?=<h2[\s>]|<p><em>|$)/i;
+  if (!faqRe.test(h)) {
+    const secs = [...h.matchAll(/<h2 id="([^"]+)">[\s\S]*?<\/h2>\s*([\s\S]*?)(?=<h2[\s>]|$)/g)].filter((m) => { const qs = m[2].match(/<h3[^>]*>[\s\S]*?<\/h3>/g) || []; return m[2].trim().startsWith("<h3") && qs.length >= 3 && qs.every((q) => /\?\s*<\/h3>$/.test(q)); });
+    if (secs.length) faqRe = new RegExp(`(<h2 id="${secs[secs.length - 1][1]}">[\\s\\S]*?<\\/h2>)([\\s\\S]*?)(?=<h2[\\s>]|<p><em>|$)`);
+  }
+  h = h.replace(faqRe, (m, head, body) => {
     const parts = body.split(/(?=<h3[\s>])/);
     const pre = parts[0].startsWith("<h3") ? "" : parts.shift();
     const items = parts.map((x) => {

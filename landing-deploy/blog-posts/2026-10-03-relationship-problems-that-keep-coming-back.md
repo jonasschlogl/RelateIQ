@@ -15,7 +15,7 @@ Five problems come up more than any others. In each case, the real issue is usua
 
 ## Why the same problems keep returning
 
-Most recurring fights follow a simple pattern. Something small happens (the dishes, a late reply, a purchase), it touches a deeper need (to feel respected, supported, safe or free), and the conversation stays on the small thing. Because nobody names the need, the conversation can't resolve it, and the need finds the next small thing a few days later.
+Most recurring fights follow a simple pattern. Something small happens (the dishes, a late reply, a purchase), it touches a deeper need (to feel respected, supported, safe or free), and the conversation stays on the surface thing. Because nobody names the need, the conversation can't resolve it, and the need finds the next trigger a few days later.
 
 > **Why the dishes are never just about the dishes**
 > Arguments about surface topics are easier to have than conversations about needs. "You left the dishes again" feels safer to say than "I feel alone in running our life," because the second one makes you vulnerable. But the dishes can never satisfy a need for partnership. So the fight repeats, with new details each time, until someone says the real thing.
@@ -28,7 +28,7 @@ Most recurring fights follow a simple pattern. Something small happens (the dish
 | Different needs for closeness | Feeling wanted versus feeling free of pressure |
 | The same fight, again | Fear of losing connection, or fear of being overwhelmed |
 
-My take: I find the 69% figure freeing rather than depressing. If most fights never fully get solved, the goal stops being "never argue about this again" and becomes "argue about it without hurting each other." That's a goal you can actually reach.
+That 69% figure is more freeing than it sounds. If most fights never fully get solved, the goal stops being "never argue about this again" and becomes "argue about it without hurting each other." That one is reachable.
 
 **Quick quiz:** If the same fight keeps returning, it helps to know your own role in it. The free 2-minute [conflict style quiz](/quiz/fight-style/) shows whether you tend to escalate, shut down, people-please or repair.
 
@@ -54,7 +54,7 @@ You can still laugh together on an ordinary day. | no
 
 ## 1. Chores and the mental load
 
-It looks like a fight about the dishes. Most of the time it's about fairness, and about feeling like your effort gets noticed. That's not a small thing: in a 2007 Pew Research Center survey, 62% of American adults said sharing household chores was very important for a successful marriage, up from 47% in 1990.
+It looks like a fight about the dishes. Most of the time it's about fairness, and about feeling like your effort gets noticed. That's not a minor thing: in a 2007 Pew Research Center survey, 62% of American adults said sharing household chores was very important for a successful marriage, up from 47% in 1990.
 
 In a lot of households one person does the planning as well as the doing: remembering the appointments, noticing the empty fridge, keeping the whole week in their head. That work is invisible, and invisible work is where resentment grows. Researchers call it [the mental load](/blog/mental-load-in-a-relationship/), and it rarely gets fixed by splitting the visible chores alone.
 
@@ -68,7 +68,7 @@ Try: "I'm worn out from planning everything. Could you take over dinners on Tues
 
 ## 2. Not enough time or attention
 
-"You're always on your phone" is rarely about the phone. It's about wanting to feel chosen. Small, regular things tend to work better than one big gesture: dinner without screens, ten minutes at the end of the day where you each say how it went, a weekly [date night](/blog/date-night-questions-for-couples/) that survives a busy week.
+"You're always on your phone" is rarely about the phone. It's about wanting to feel chosen. Regular, ordinary things tend to work better than one big gesture: dinner without screens, ten minutes at the end of the day where you each say how it went, a weekly [date night](/blog/date-night-questions-for-couples/) that survives a busy week.
 
 Gottman's research gives this a solid basis. In a study that followed newlyweds for six years, couples who stayed married had responded to each other's small bids for attention (a comment, a question, a sigh) 86% of the time. Couples who later divorced had done so only 33% of the time. Attention is the everyday material trust is built from.
 
@@ -123,7 +123,7 @@ For example: "It feels like when I push, you go quiet, and when you go quiet I p
 
 Often the loop keeps itself going. In a 2022 study of 175 couples, Ione Bretaña and colleagues found that when one partner withdrew during conflict, the other tended to become more demanding or aggressive, and both reactions went with lower satisfaction. One person pulling back makes the other push harder, which makes the first pull back more, and the original topic gets lost.
 
-When a fight repeats word for word, I'd stop debating the topic and ask a different question: "What is this one really about for you?" The answer is usually smaller and softer than the argument.
+When a fight repeats word for word, I'd stop debating the topic and ask a different question: "What is this one really about for you?" The answer is usually softer than the argument.
 
 :::tool coach
 Not sure what to say? Talk it through first
@@ -150,7 +150,7 @@ If I could only keep one line from this whole article, it would be this: the top
 
 If this keeps ending in the same argument, try having the talk in [Together](/together/). You and your partner take turns, an AI mediator says back what it heard, and you finish with one small step you both agree on.
 
-## Quick answers
+## Questions about fights that keep coming back
 
 ### Why do we keep having the same argument?
 

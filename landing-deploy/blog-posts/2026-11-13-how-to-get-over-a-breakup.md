@@ -10,7 +10,7 @@ Right now it probably feels like this will last forever. Here is something worth
 
 You'll still hurt. But your brain is probably exaggerating how long and how badly. This guide breaks recovery into three stages, because what helps on day two is different from what helps in month two.
 
-> **The short answer:**
+> **In short:**
 > To get over a breakup, get through the first 48 hours with basic care and support, create distance from your ex online, let the feelings come, then rebuild routines and parts of yourself that went quiet. Most people recover faster than they expect, and writing about the breakup can help.
 
 ## Stage 1: the first 48 hours
@@ -25,7 +25,7 @@ The goal here is not to feel better. It's to get through without making things h
 
 **Write one sentence for later.** On your phone: "Remember why this ended: ___." You'll need it in week two.
 
-My take: the first two days are not the time to understand anything. Eat, sleep, call a friend. Making sense of it can wait.
+The first two days are not the time to understand anything. Eat, sleep, call a friend. Making sense of it can wait.
 
 :::read Related reading
 /blog/should-i-break-up-with-my-partner/ | How do you know when to break up? | If you're still deciding
@@ -110,7 +110,7 @@ You're allowed to grieve too. Ending something can still mean losing someone you
 
 And for the 2 am moments when nobody's awake and you're about to text your ex, you can write it to Coach Chat instead. It won't reply with a read receipt.
 
-## Quick answers
+## Getting over it: common questions
 
 ### How long does it take to get over a breakup?
 

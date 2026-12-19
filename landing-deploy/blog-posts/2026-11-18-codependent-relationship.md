@@ -10,7 +10,7 @@ Being the one who notices, helps and holds things together is not a problem. Man
 
 This guide doesn't hand you a label. It gives you three tests that separate generous care from codependency, explains what the research does and does not show, and gives you words for the first, awkward steps back toward yourself.
 
-> **The short answer:**
+> **If you only read one thing:**
 > A codependent relationship is one where caring for your partner has replaced caring for yourself: you silence your needs, feel responsible for their moods, and lose your sense of self. Caring is healthy when you can say no, have a life of your own, and your help is a choice, not a compulsion.
 
 **Try this:** Wondering how much of yourself goes into your relationship? The free 2-minute [codependency quiz](/quiz/codependency/) shows if you're balanced, a people-pleaser, a rescuer or losing yourself.
@@ -68,7 +68,7 @@ Count how many times last week you swallowed a small "actually, I'd prefer..." t
 
 Of the three, I'd start with the "no" test. If saying no to your partner feels dangerous rather than just uncomfortable, that tells you more than any label.
 
-My take: the "would I be okay if they said no?" test is the one I'd start with. Care survives a no. Codependency usually doesn't.
+Start with the "would I be okay if they said no?" test. Care survives a no. Codependency usually doesn't.
 
 :::read Related reading
 /blog/how-to-support-your-partner-when-stressed/ | How to help your partner with stress | Support without carrying it all
@@ -90,9 +90,9 @@ Codependency is a popular word, but a messy scientific concept. It's not a diagn
 
 ## What to do this week
 
-You don't need to overhaul your relationship. Change here starts very small, because every step back toward yourself will feel selfish at first. That feeling is the old rule talking, not the truth.
+You don't need to overhaul your relationship. Change here starts slowly, because every step back toward yourself will feel selfish at first. That feeling is the old rule talking, not the truth.
 
-**Pick one thing to stop managing.** Not the biggest one. Maybe you stop texting them reminders about their own appointments. Let the small consequence happen.
+**Pick one thing to stop managing.** Not the biggest one. Maybe you stop texting them reminders about their own appointments. Let the minor consequence happen.
 
 **Answer one preference honestly.** The next time they ask "Where do you want to eat?", say an actual place.
 
@@ -130,7 +130,7 @@ Sometimes codependent habits grow around a partner who really is struggling, wit
 
 It's also worth knowing that the urge to keep someone close at any cost is closely related to anxious [attachment styles](/blog/how-attachment-styles-work-in-relationships/). Understanding your own style can make the pattern feel less like a personal failing and more like something you learned, and can relearn.
 
-## Quick answers
+## Codependency: common questions
 
 ### What are the signs of a codependent relationship?
 
@@ -142,7 +142,7 @@ No. Love includes caring about your partner and also about yourself. Codependenc
 
 ### Can a codependent relationship be fixed?
 
-Often, yes, if both partners are willing. It usually means building a life of your own again, practicing small honest no's and sharing needs out loud. Counseling helps many people. Our guide on [how to fix a relationship](/blog/how-to-fix-a-relationship/) covers the steps couples take together.
+Often, yes, if both partners are willing. It usually means building a life of your own again, practicing honest no's and sharing needs out loud. Counseling helps many people. Our guide on [how to fix a relationship](/blog/how-to-fix-a-relationship/) covers the steps couples take together.
 
 ### Is codependency linked to attachment styles?
 
@@ -150,7 +150,7 @@ They overlap. People with anxious attachment may cling to a partner to feel safe
 
 ### How do you stop being codependent?
 
-Start small: notice when you swallow a preference, say one of them out loud, and let your partner handle their own problems sometimes. Building a life with your own friends and interests helps a lot. A therapist can help if the pattern runs deep.
+Begin by noticing when you swallow a preference, say one of them out loud, and let your partner handle their own problems sometimes. Building a life with your own friends and interests helps a lot. A therapist can help if the pattern runs deep.
 
 ### What causes codependency?
 

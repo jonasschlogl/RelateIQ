@@ -12,7 +12,7 @@ If that sounds familiar, your partner may have an avoidant attachment style. It'
 
 This guide explains what avoidant attachment looks like, why avoidant partners pull away when things get close, and how to build a closer relationship without chasing or losing yourself.
 
-> **The short answer:**
+> **Bottom line:**
 > An avoidant partner values independence, pulls away after close moments, and finds emotional talks uncomfortable. To love someone with avoidant attachment, don't chase but stay present, make closeness feel safe rather than heavy, ask for what you need clearly, and notice how they show love through actions.
 
 :::check Avoidant, or just not that into you?
@@ -42,7 +42,7 @@ As adults, they often want love and connection, but closeness can also feel unco
 | Sees needing each other as normal | Sees needing others as a weakness |
 | Stays steady after closeness | Pulls back after moments of closeness |
 
-My take: the most helpful shift for me was seeing avoidance as protection, not rejection. Your partner isn't pulling away from you. They're pulling away from a feeling that once wasn't safe.
+It helps to see avoidance as protection, not rejection. Your partner isn't pulling away from you. They're pulling away from a feeling that once wasn't safe.
 
 **Quick quiz:** Curious about your own side of the pattern? The free 2-minute [attachment style quiz](/quiz/attachment-style/) shows whether you lean secure, anxious, avoidant or fearful-avoidant.
 
@@ -147,7 +147,7 @@ This is the section I'd want every anxious partner to read. Pulling away often m
 
 Be patient, but not endlessly. Understanding someone's style doesn't mean giving up your own needs. Both of you get to have them.
 
-## Quick answers
+## Loving an avoidant partner: FAQ
 
 ### What is avoidant attachment?
 

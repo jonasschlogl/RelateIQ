@@ -12,7 +12,7 @@ You're not imagining that it's hard. In the American Psychological Association's
 
 The good news: most holiday stress with a partner's family is predictable, which means it's plannable. Here's a game plan, starting with Thanksgiving and then stage by stage for any family holiday.
 
-> **The short answer:**
+> **In short:**
 > Holidays with your partner's family go best with a plan: agree beforehand on how long you stay, who handles which family, and a signal for when you need a break. Keep some time just for the two of you, let each partner manage their own parents, and save the debrief for after the drive home.
 
 ## Thanksgiving with your partner's family
@@ -52,7 +52,7 @@ Psychologist Terri Apter, who has studied in-law relationships extensively, foun
 
 If you only do one thing from this guide, do this talk. So many holiday blow-ups start with two people who had quietly assumed different plans.
 
-My take: the planning talk is the whole game. I'd have it even if you think you already agree on everything, because the assumptions nobody says out loud are the ones that blow up on day three.
+The planning talk is the whole game. Have it even if you think you already agree on everything, because the assumptions nobody says out loud are the ones that blow up on day three.
 
 :::read Related reading
 /blog/meeting-your-partners-parents/ | Meeting your partner's parents for the first time | What to say in the 12 most awkward moments
@@ -134,7 +134,7 @@ Fair doesn't have to mean equal every single year. What matters is that both of 
 
 If you'd rather not do this alone, you can sit down with your partner in [Together](/together/), a guided live talk where an AI mediator slows things down and helps you agree on one fair next step.
 
-## Quick answers
+## Holiday questions people ask
 
 ### How do married couples split the holidays?
 

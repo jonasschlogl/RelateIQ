@@ -10,7 +10,7 @@ You already spend most nights at one place. A toothbrush moved in months ago, th
 
 That's because it is. This guide covers how to ask your partner to move in together without turning it into a test or a joke, what to settle before either of you says yes, and how to handle "not yet" without it becoming a fight. It starts with the one finding most advice on this topic skips.
 
-> **The short answer:**
+> **Short version:**
 > Ask in person, at a calm moment, with a direct question about what they want, not a hint or a joke. Say why you want it in one sentence. Then treat the answer as the start of a conversation about money, space and what living together means for your future. Couples who talk it through and decide do better than couples who drift into it.
 
 ## First, decide it. Don't slide into it
@@ -21,7 +21,7 @@ Their research suggests that matters. In a 2023 report based on about 1,600 Amer
 
 The same report found something useful about *why* people move in. The most common top reason was simply wanting to spend more time together. People whose main reason was that it "made sense financially" or that they wanted to "test the relationship" were more likely to divorce later.
 
-My take: I think this is the most useful thing you can know before asking. The question isn't only "do you want to live together?" It's "are we both choosing this for reasons we'd be happy to say out loud?" If the honest answer is mostly rent, that's worth admitting to yourself first.
+So the question isn't only "do you want to live together?" It's "are we both choosing this for reasons we'd be happy to say out loud?" If the honest answer is mostly rent, admit that to yourself first.
 
 ## Why people move in together
 
@@ -77,7 +77,7 @@ And if "not yet" stretches into a year of no answer, it's fair to ask again more
 
 If you'd rather not do this alone, you can sit down with your partner in [Together](/together/), a guided live talk where an AI mediator slows things down and helps you agree on one fair next step.
 
-## Quick answers
+## Moving in: questions couples ask
 
 ### When is the right time to move in together?
 

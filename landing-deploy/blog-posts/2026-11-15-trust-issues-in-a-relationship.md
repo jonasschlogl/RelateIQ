@@ -10,7 +10,7 @@ Most people with trust issues know the checklist by heart: checking the phone, e
 
 This guide explains how trust actually forms, according to decades of relationship research, and the quiet loop that can keep doubt alive even in a loving relationship. Then it gives you a way out of the loop.
 
-> **The short answer:**
+> **Short version:**
 > Trust issues often come from past hurt, but they're kept alive by a loop: doubt, reassurance-seeking, short relief, then more doubt. Trust grows through repeated small acts of reliability and care. Check whether the doubt fits your partner's current behavior or older wounds, and work on the loop, not just the feeling.
 
 ## What trust is made of
@@ -23,7 +23,7 @@ In a classic study, psychologists John Rempel, John Holmes and Mark Zanna descri
 
 This is useful because trust issues usually sit in one layer more than the others. Some people trust that their partner is faithful (faith) but not that they'll show up on time (predictability). Others can count on daily reliability but still fear being left one day. Knowing which layer is shaky tells you what to work on.
 
-My take: trust isn't something you decide to feel. It's something you collect, one kept promise at a time, which is why it can't be rushed.
+Trust isn't something you decide to feel. You collect it, one kept promise at a time, which is why it can't be rushed.
 
 :::stats Trust and the phone
 34% | of partnered US adults say they've looked through their partner's phone without their knowledge
@@ -132,7 +132,7 @@ When a wave of doubt hits late at night, writing it out first, in a journal or i
 
 Checking their phone feels like it will settle the doubt, and it almost never does. If anything, it teaches your brain that the doubt needed checking.
 
-## Quick answers
+## Trust issues: what people ask
 
 ### What causes trust issues in a relationship?
 

@@ -6,11 +6,11 @@ updated: 2026-12-18
 description: "How to fight fair in a relationship: 7 practical rules, what to say instead, and what a 12-year study of gay and lesbian couples teaches every couple about conflict."
 tags: how to fight fair in a relationship, fighting fair
 ---
-Every couple argues. The couples who last aren't the ones who never fight. They're the ones whose fights don't leave lasting damage: they can disagree about money, chores or the in-laws and still feel like a team afterwards.
+Every couple argues. The couples who last aren't the ones who never fight. They're the ones whose fights don't leave lasting damage: they can disagree about [money](/blog/how-to-talk-about-money-with-your-partner/), [chores](/blog/mental-load-in-a-relationship/) or the in-laws and still feel like a team afterwards.
 
 This guide covers how to fight fair in a relationship, with seven rules you can use the next time things heat up. Some of the most useful lessons come from an unexpected place: a 12-year study of gay and lesbian couples, who on average handled conflict noticeably better than straight couples in the same research. What they did differently works for any couple.
 
-> **The short answer:**
+> **In short:**
 > Fighting fair means raising the problem gently, sticking to one issue, criticizing the behavior instead of the person, keeping some warmth in the room, taking breaks without walking out, and aiming to solve the problem together instead of winning. None of it means hiding anger. It means not using it as a weapon.
 
 ## What same-sex couples showed researchers
@@ -57,7 +57,7 @@ In heated moments people say things more harshly than they mean. One habit the r
 
 That doesn't mean accepting insults or contempt. It means not answering every irritated tone with your own. If your partner snaps "can you just listen for once?", you can respond to the request instead of the edge: "Okay. I'm listening." Often that alone changes the direction of the fight.
 
-My take: I think this is the most underrated rule on the list. Most fights escalate not because of what was said first, but because each person reacts to the worst-sounding part of the other's sentence.
+This rule gets less attention than it deserves. Most fights escalate not because of what was said first, but because each person reacts to the worst-sounding part of the other's sentence.
 
 ## 6. Take a break, don't walk out
 
@@ -89,7 +89,7 @@ If you'd rather not do this alone, you can sit down with your partner in [Togeth
 
 These rules assume both people feel safe. If arguments involve threats, intimidation, breaking things, controlling where you go or who you see, or you're afraid of how your partner will react, that isn't a communication problem that fair-fighting rules can fix. Please reach out to a local domestic abuse helpline or emergency services.
 
-## Quick answers
+## Fighting fair: quick questions
 
 ### Is it normal for couples to fight a lot?
 
@@ -109,7 +109,7 @@ Stick to one topic, talk about how you feel instead of attacking their character
 
 ### How do you stop fighting dirty in a relationship?
 
-Notice your usual moves, like sarcasm, insults or the silent treatment, and agree on a stop signal for when one of you slips. Apologizing for the way you fought, not just the topic, helps break the habit.
+Notice your usual moves, like sarcasm, insults or the silent treatment, and agree on a stop signal for when one of you slips. [Apologizing](/blog/how-to-apologize-to-your-partner/) for the way you fought, not just the topic, helps break the habit.
 
 ### How do you calm down during an argument?
 

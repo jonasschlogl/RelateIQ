@@ -8,10 +8,10 @@ updated: 2026-12-18
 ---
 When a relationship feels broken, the first instinct is to fix everything at once. Have the big talk, settle every old argument, change how you both behave. It almost always backfires. You end up arguing about the whole relationship instead of one thing you could actually change, and both of you walk away more hopeless than before.
 
-What works better is smaller: a few calm steps, taken in a sensible order. This guide is built on decades of couples research, mostly from John Gottman and his colleagues, who filmed and measured couples for years to see what separates relationships that recover from ones that don't. You'll find the six steps, why each one works, and what it sounds like in real life.
+What works better is slower: a few calm steps, taken in a sensible order. This guide is built on decades of couples research, mostly from John Gottman and his colleagues, who filmed and measured couples for years to see what separates relationships that recover from ones that don't. You'll find the six steps, why each one works, and what it sounds like in real life.
 
-> **The short answer:**
-> To fix a relationship, start small and in order: decide what "better" would look like, stop the criticism and contempt first, talk about one issue at a time, rebuild small daily good moments, and ask what each of you needs. If the same fights keep returning after a few weeks, get help early.
+> **Short version:**
+> To fix a relationship, start small and in order: decide what "better" would look like, stop the criticism and contempt first, talk about one issue at a time, rebuild everyday good moments, and ask what each of you needs. If the same fights keep returning after a few weeks, get help early.
 
 ## First: is your relationship worth saving?
 
@@ -74,7 +74,7 @@ You don't have to be perfect. Just notice which one you slip into most, and prac
 
 I'd put more weight on this step than on any of the others. Most people want to jump straight to the big talk, and that's exactly where it falls apart. Get the contempt out first. Then talk.
 
-My take: if you only manage one step, make it this one. You can't fix anything in the middle of a fight, so learning to pause is what makes every other step possible.
+If you only manage one step, make it this one. Nothing gets fixed in the middle of a fight, so learning to pause is what makes every other step possible.
 
 :::read Related reading
 /blog/relationship-advice-communication-habits/ | How to communicate better in a relationship | 7 habits that change how you argue
@@ -88,11 +88,11 @@ Skip the "state of the relationship" talk. Pick one topic and a calm moment, not
 
 You could say: "I'd like to talk about how we split the housework. I'm not blaming you, I'd just like us to find something that feels fair."
 
-Keep it to one topic, end with one specific agreement, and stop while it's still going well. A short conversation that ends with a small plan builds far more hope than a long one that ends in tears.
+Keep it to one topic, end with one specific agreement, and stop while it's still going well. A short conversation that ends with a concrete plan builds far more hope than a long one that ends in tears.
 
 ## Step 4: Rebuild the good moments
 
-Closeness rarely comes back through one big conversation. It comes back through lots of small moments. Gottman's research found that stable couples keep about five positive interactions for every negative one during conflict, and using this kind of data, he and Robert Levenson predicted which couples would divorce with over 90% accuracy.
+Closeness rarely comes back through one big conversation. It comes back through lots of ordinary moments. Gottman's research found that stable couples keep about five positive interactions for every negative one during conflict, and using this kind of data, he and Robert Levenson predicted which couples would divorce with over 90% accuracy.
 
 Positive moments don't have to be big. A thank-you for something ordinary, a laugh, a hand on the shoulder, a real question about their day. In a study that followed newlyweds for six years, couples who stayed together had responded warmly to each other's small bids for attention 86% of the time, compared with 33% for couples who later divorced.
 
@@ -142,15 +142,15 @@ There's no fixed timeline. Many couples notice a calmer atmosphere within a few 
 
 When it's hard to talk about this without it turning into a fight, [Together](/together/) can help. It's a live talk for the two of you, with a calm AI mediator that keeps you taking turns so each of you feels heard.
 
-## Quick answers
+## Is it worth saving? Common questions
 
 ### Can a broken relationship be fixed?
 
-Often, yes, if both people still want to try and both feel safe. What it takes is less about one big conversation and more about stopping the escalation, rebuilding small good moments and talking about one issue at a time.
+Often, yes, if both people still want to try and both feel safe. What it takes is less about one big conversation and more about stopping the escalation, rebuilding good moments and talking about one issue at a time.
 
 ### Where do I start if everything feels wrong?
 
-Start by stopping things from getting worse: fewer harsh words, more pauses when either of you is flooded. Then pick one small, specific issue to talk about, not the whole relationship at once.
+Start by stopping things from getting worse: fewer harsh words, more pauses when either of you is flooded. Then pick one specific issue to talk about, not the whole relationship at once.
 
 ### Can one person fix a relationship alone?
 
@@ -166,7 +166,7 @@ Ongoing contempt, one partner who has completely checked out, or a relationship 
 
 ### How long does it take to fix a relationship?
 
-There's no fixed timeline, but most couples notice small changes within a few weeks of real effort, and deeper trust takes months. Progress usually isn't a straight line. Look for more good days than bad over time, not perfect weeks.
+There's no fixed timeline, but most couples notice changes within a few weeks of real effort, and deeper trust takes months. Progress usually isn't a straight line. Look for more good days than bad over time, not perfect weeks.
 
 ## A note on safety
 

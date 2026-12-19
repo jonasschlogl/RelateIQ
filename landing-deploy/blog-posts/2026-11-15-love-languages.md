@@ -10,7 +10,6 @@ Words of affirmation, quality time, receiving gifts, acts of service, physical t
 
 The core idea, that people feel loved in different ways and it helps to know how your partner does, is genuinely useful. But several of the popular beliefs built on top of it don't hold up well. Here are six of them, checked against what researchers have actually found.
 
-> **The short answer:**
 > The five love languages are a useful conversation starter, but research doesn't support the idea that everyone has one main language or that matching languages makes couples happier. What helps more is showing love in many ways and paying attention to what your partner specifically appreciates.
 
 ## Belief 1: "Everyone has one main love language"
@@ -83,7 +82,7 @@ The Mostova study found that even empathetic partners weren't automatically good
 
 Try: "It means a lot to me when you tell me what you appreciate about me. I don't need big speeches, just the occasional sentence."
 
-My take: expecting someone to guess is the fastest way to feel unloved by a person who's actually trying. Telling them what lands for you is a generous thing to do.
+Expecting someone to guess is the fastest way to feel unloved by a person who's actually trying. Telling them what lands for you is a generous thing to do.
 
 :::tool coach
 Not sure what your partner needs from you? Talk it through
@@ -111,7 +110,7 @@ Love languages are a good conversation starter and a bad rulebook. Use them to a
 
 If you'd rather not do this alone, you can sit down with your partner in [Together](/together/), a guided live talk where an AI mediator slows things down and helps you agree on one fair next step.
 
-## Quick answers
+## Love languages: quick questions
 
 ### What are the 5 love languages?
 

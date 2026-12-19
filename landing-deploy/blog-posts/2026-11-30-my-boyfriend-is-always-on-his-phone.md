@@ -10,7 +10,7 @@ You're telling him about your day. Halfway through the story, his eyes drop to t
 
 If "my boyfriend is always on his phone when we're together" sounds like your evenings, you're not being needy or old-fashioned. There's a name for this, phubbing (phone + snubbing), and there's a surprising amount of research on what it does to couples. This guide explains why it hurts more than it looks, why he probably doesn't see it, and what to say so the conversation is about the two of you and not about the phone.
 
-> **The short answer:**
+> **Bottom line:**
 > When your boyfriend is always on his phone, the real problem usually isn't the phone. It's that you feel less noticed and less wanted when you're together. Research links a partner's phone use to feeling deprived of affection, and that, not the screen time itself, is what lowers satisfaction. Talk about the feeling and one specific moment, then agree on one small phone-free time together.
 
 :::check Is his phone use a habit, or a sign?
@@ -44,7 +44,7 @@ A 2025 study by Amanda Denes and colleagues at the University of Connecticut loo
 
 That matches what John Gottman calls bids for connection: a story, a sigh, a "look at this". Each one is a small invitation. When his eyes stay on the screen, the bid goes unanswered, and your brain notices even if you don't say anything.
 
-My take: I think this is why "it's just a phone" never settles the argument. You're not upset about the device. You're upset that for a moment you weren't the most interesting thing in the room to the person you most want to be interesting to. That's a completely reasonable thing to feel.
+My take: this is why "it's just a phone" never settles the argument. You're not upset about the device. You're upset that for a moment you weren't the most interesting thing in the room to the person you most want to be interesting to. That's a completely reasonable thing to feel.
 
 **Quick quiz:** Not sure whether what you're missing is time, attention or affection? The 2-minute [relationship needs quiz](/quiz/relationship-needs/) can help you name it before you bring it up.
 
@@ -110,7 +110,7 @@ If this keeps coming up no matter how you phrase it, it may help to look at [why
 
 If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
 
-## Quick answers
+## Phones and couples: common questions
 
 ### Is it normal for my boyfriend to be on his phone all the time?
 

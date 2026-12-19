@@ -6,11 +6,11 @@ updated: 2026-12-18
 description: "How to talk to your partner about sex: when to bring it up, what to say for common situations, and why the way you talk matters more than how often."
 tags: how to talk to your partner about sex, sexual communication
 ---
-You can talk to your partner about money, their family and what to have for dinner. But when it comes to sex, the words seem to disappear. Maybe you want more of it, or less. Maybe there's something you'd like to try, or something that doesn't feel good and you've never said so. And the longer you don't say it, the bigger it gets.
+You can talk to your partner about [money](/blog/how-to-talk-about-money-with-your-partner/), their family and what to have for dinner. But when it comes to sex, the words seem to disappear. Maybe you want more of it, or less. Maybe there's something you'd like to try, or something that doesn't feel good and you've never said so. And the longer you don't say it, the bigger it gets.
 
 You're far from the only one. This guide covers how to talk to your partner about sex in a way that feels safe for both of you: when to bring it up, what to say in the situations that come up most, and what research says actually makes these conversations work. It's written for couples of any gender and at any stage, from a few months in to many years married.
 
-> **The short answer:**
+> **If you only read one thing:**
 > Bring it up outside the bedroom, at a calm moment, and start with something you appreciate. Talk about what you'd like more of rather than what's wrong. Ask questions and really listen to the answers. And treat it as an ongoing conversation, not one big talk you have to get perfect.
 
 ## You're not the only one who finds this hard
@@ -32,7 +32,7 @@ A large 2022 meta-analysis by Allen Mallory pulled together 93 studies with more
 
 The most interesting part is which kind of communication mattered most. It wasn't mainly how often couples talked about sex. It was the quality: whether those conversations felt open, respectful and comfortable. Quality had the strongest link to both sexual and relationship satisfaction. Simply sharing what you like and don't like also helped, but less.
 
-My take: this takes a lot of pressure off. You don't need to become someone who talks about sex constantly. A few honest, kind conversations do more than many awkward ones.
+You don't need to become someone who talks about sex constantly. A few honest, kind conversations do more than many awkward ones.
 
 ## Before you start: three things that help
 
@@ -67,7 +67,7 @@ Not sure what to say? Talk it through first
 - **Pushing for an answer right away.** Some people need time to think. "You don't have to answer now" is a kind thing to say.
 - **Making it only about sex.** Desire is often tied to how connected you feel the rest of the day. If you feel distant in general, our guide on [how to keep the spark alive](/blog/how-to-keep-the-spark-alive/) is a good place to start.
 
-The most common mistake is waiting until frustration builds up, then raising it all at once. By then, it comes out as criticism. Small, regular check-ins are much easier on both of you.
+The most common mistake is waiting until frustration builds up, then raising it all at once. By then, it comes out as criticism, and criticism is the opener that [derails most hard conversations](/blog/relationship-advice-communication-habits/). Small, regular check-ins are much easier on both of you.
 
 If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
 
@@ -77,7 +77,7 @@ Talking helps with a lot, but not with everything. If sex is painful, if desire 
 
 And sex should never involve pressure. If your partner pushes you into things you don't want, makes you feel guilty for saying no, or you feel unsafe, that isn't a communication problem. Our article on [signs of a toxic relationship](/blog/signs-of-a-toxic-relationship/) can help, and local domestic abuse helplines offer confidential support.
 
-## Quick answers
+## Talking about sex: common questions
 
 ### Is it normal for couples to want sex at different amounts?
 

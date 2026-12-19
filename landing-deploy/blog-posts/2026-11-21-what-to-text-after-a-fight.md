@@ -10,7 +10,7 @@ In a 2021 experiment, researchers asked 43 couples to work through a real disagr
 
 That one finding explains most of what goes wrong with the text after a fight. Text is fine for building a bridge back to each other. It's a poor place to have round two. This guide gives you 20 messages for the hours after an argument with your boyfriend, girlfriend or partner, sorted by situation, plus a simple check for when to send them and when to put the phone down.
 
-> **The short answer:**
+> **Short version:**
 > After a fight, text to reconnect, not to keep arguing. Name the pause you need, own your part in one clear sentence, reassure your partner that you still care, and suggest a time to talk properly. Save explanations and the actual disagreement for a calm conversation, ideally in person or by call.
 
 ## What research says about texting after a fight
@@ -25,7 +25,7 @@ A few studies have looked at what happens when couples handle conflict by text, 
 
 Put together: a short, warm text after a fight helps. A long text that tries to settle the disagreement usually doesn't, because it carries the argument without the tone of voice, the face and the small signals that make it land gently.
 
-My take: my rule of thumb is simple. Text to reconnect, talk to resolve. If your message has more than three sentences, it probably belongs in a conversation.
+A simple rule of thumb: text to reconnect, talk to resolve. If your message has more than three sentences, it probably belongs in a conversation.
 
 **Try this:** Want to know how you tend to act in a fight? Try our 2-minute [conflict style quiz](/quiz/fight-style/).
 
@@ -123,7 +123,7 @@ If I had to pick one text from this list, it's the one that names a time to talk
 
 The best post-fight text often just sets up the talk: "Can we talk tonight? I miss you." It doesn't fix anything, and it doesn't need to.
 
-## Quick answers
+## Texting after a fight: FAQ
 
 ### Should I text first after a fight?
 

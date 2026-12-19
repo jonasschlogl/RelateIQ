@@ -10,7 +10,7 @@ Shorter replies. Fewer plans. Less touch. When you notice your partner pulling b
 
 This guide decodes the most common signs, one by one, with the likely explanations for each. First, what research says actually predicts a relationship fading, because it isn't what most people expect.
 
-> **The short answer:**
+> **The quick version:**
 > Signs your partner may be losing interest include shorter replies, less touch, fewer plans and less curiosity about your life. Each can also come from stress, depression or a busy season. Look for a lasting pattern rather than one bad week, check your own anxiety, and then ask calmly.
 
 :::check Losing interest, or just a busy season?
@@ -26,19 +26,19 @@ They talk about your future together less than they used to. | yes
 4-6 | Time for an honest talk | Several signs point the same way. You deserve a clear answer, so ask directly where they are, and listen to what they do, not only what they say.
 :::
 
-Timing matters more than most people think. A 2025 study by Janina Bühler and Ulrich Orth followed 11,295 people across four countries for up to 21 years. In relationships that later ended, satisfaction dropped slowly for years, then fell sharply in the last one to two years before the breakup. The partner who left had usually become unhappy earlier. So if you notice the distance now, you may still be in the slow phase, where an honest conversation can change things.
+Timing matters more than it seems. A 2025 study by Janina Bühler and Ulrich Orth followed 11,295 people across four countries for up to 21 years. In relationships that later ended, satisfaction dropped slowly for years, then fell sharply in the last one to two years before the breakup. The partner who left had usually become unhappy earlier. So if you notice the distance now, you may still be in the slow phase, where an honest conversation can change things.
 
 ## What actually predicts a relationship fading
 
 **It's usually not the fights.** In the PAIR Project, Ted Huston and colleagues followed 168 couples from their wedding day for 13 years. What best predicted distress and divorce wasn't conflict. It was the *loss* of early love and affection, especially in the first two years. Couples don't usually argue their way out of love. They drift.
 
-**It shows up in small moments.** John Gottman's research on newlyweds looked at "bids": small attempts to connect, like a comment, a question or a touch. Couples still together six years later had turned toward each other's bids 86% of the time. Couples who later divorced had done so only 33% of the time.
+**It shows up in everyday moments.** John Gottman's research on newlyweds looked at "bids": small attempts to connect, like a comment, a question or a touch. Couples still together six years later had turned toward each other's bids 86% of the time. Couples who later divorced had done so only 33% of the time.
 
 **The phone plays a part.** In a 2016 study of US adults, James Roberts and Meredith David found that 46% said their partner "phubbed" them (paid attention to their phone instead of them), and that feeling phubbed was linked to more conflict and lower relationship satisfaction. A 2025 meta-analysis pooling 52 studies and almost 20,000 people confirmed the pattern: partner phubbing went with lower relationship satisfaction and more conflict.
 
-So the signs worth watching are not dramatic. They're the small daily ones. That's also good news: small things are fixable.
+So the signs worth watching are not dramatic. They're the daily ones. That's also good news: daily things are fixable.
 
-My take: one quiet week means very little. A slow drift over months means a lot more. I'd look at the trend, not at any single day.
+One quiet week means very little. A slow drift over months means a lot more, so look at the trend, not at any single day.
 
 Want a calmer read of the signs? Our free [is my partner losing interest quiz](/quiz/losing-interest/) shows if they look still invested, busy, drifting or pulling away.
 
@@ -69,7 +69,7 @@ source: Roberts & David (2016), *Computers in Human Behavior*; 2025 meta-analysi
 ### Less physical affection
 
 **Could mean:** stress, a medical issue, medication, body image worries, resentment about something unspoken. Or fading attraction.
-**Look at:** whether all closeness has dropped, or just sex. A drop in sex with warmth intact often points to stress or health. A drop in *all* affection, including hugs and small touches, is more significant.
+**Look at:** whether all closeness has dropped, or just sex. A drop in sex with warmth intact often points to stress or health. A drop in *all* affection, including hugs and casual touches, is more significant.
 
 ### Irritated by small things
 
@@ -133,7 +133,7 @@ Something like: "Things have felt a bit distant between us. Is something on your
 
 Then listen. Their answer might be about work, health, something you did, or the relationship. Each needs a different response, and you won't know which until you ask.
 
-And turn toward them, on purpose, in small ways: respond to their bids, put your own phone away, suggest something you both used to enjoy. Huston's research suggests that protecting affection is what keeps couples together, so don't wait for them to go first. Our list of [deep questions to ask your partner](/blog/deep-questions-to-ask-your-partner/) can help restart real conversations.
+And turn toward them, on purpose, in ordinary ways: respond to their bids, put your own phone away, suggest something you both used to enjoy. Huston's research suggests that protecting affection is what keeps couples together, so don't wait for them to go first. Our list of [deep questions to ask your partner](/blog/deep-questions-to-ask-your-partner/) can help restart real conversations.
 
 Distance is not always about you. Withdrawal, short answers and no interest in plans can also be signs that your partner is struggling, for example with work stress or low mood. Before a "where is this going" talk, it's worth opening with a different question.
 
@@ -149,7 +149,7 @@ Asking "are you still in this?" is scary, but not asking is usually worse. Month
 
 If the words don't come easily, practice them first in [Partner Practice](/partner-practice/), where an AI plays your partner and gives you a short debrief and a readiness score.
 
-## Quick answers
+## Losing interest: what people ask
 
 ### What are the signs my partner is losing interest?
 
@@ -169,7 +169,7 @@ Yes. If they've lost interest in many things, not just you, and seem flat or low
 
 ### How do you rekindle a partner's interest?
 
-Start with curiosity rather than pressure: ask how they're really doing and what they miss in the relationship. Try something new together and bring back small gestures of attention. Interest can't be forced, but it often returns when both people feel seen.
+Start with curiosity rather than pressure: ask how they're really doing and what they miss in the relationship. Try something new together and bring back little gestures of attention. Interest can't be forced, but it often returns when both people feel seen.
 
 ### What does it mean when your partner stops texting you as much?
 

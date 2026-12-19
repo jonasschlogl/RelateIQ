@@ -10,7 +10,7 @@ You pick the restaurant. You find the movie. You remember the concert tickets go
 
 If "my boyfriend never plans dates" is how your weekends feel, you're not being demanding. Being the only one who plans gets tiring, and it can start to feel like you're the only one keeping the relationship interesting. This article walks through the real reasons men often don't plan, what to say about each one, and how to share the planning without nagging.
 
-> **The short answer:**
+> **The quick version:**
 > Most boyfriends who never plan dates aren't uninterested. Usually planning just isn't on their radar, they're afraid of getting it wrong, or they've learned that you'll do it. It changes most often when you ask for something specific ("Can you plan one date this month, start to finish?") instead of something general ("You never plan anything").
 
 :::check Not a planner, or not invested?
@@ -34,7 +34,7 @@ If you only do one thing, make the request small, specific and with a date on it
 
 Then really don't take over. No suggesting restaurants, no "just checking", no rescuing it if it's not what you would have picked. The point is that he plans it, not that it's perfect.
 
-My take: I think a lot of couples get stuck because the person who plans also quietly judges the plans. If his first attempt is a pizza and a walk, that's a win. Celebrate the effort, and the plans tend to get better.
+My take: a lot of couples get stuck because the person who plans also judges the plans. If his first attempt is a pizza and a walk, that's a win. Celebrate the effort, and the plans tend to get better.
 
 ## How common this really is
 
@@ -140,7 +140,7 @@ If you've asked clearly, he agreed, and nothing changed after a few weeks, it's 
 
 If the words don't come easily, practice them first in [Partner Practice](/partner-practice/), where an AI plays your partner and gives you a short debrief and a readiness score.
 
-## Quick answers
+## Questions people ask about date planning
 
 ### Why doesn't my boyfriend plan dates?
 

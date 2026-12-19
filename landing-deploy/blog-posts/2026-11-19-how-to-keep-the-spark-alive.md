@@ -6,13 +6,12 @@ updated: 2026-12-18
 description: How to keep the spark alive in a long-term relationship: a 2-minute check to find which of 4 sparks is fading, what research says helps, and a 4-week plan.
 tags: keep the spark alive, long-term relationship
 ---
-In a random sample of Americans who had been married for more than ten years, about 40% said they were still "very intensely in love". That finding, from a study led by Daniel O'Leary with Bianca Acevedo and Arthur Aron, surprises most people, because we're told that passion always fades. In a second sample from New York, the figure was about 29%. Lower, but still far from rare. If you're not sure how your partner prefers to receive affection, our look at [whether love languages are real](/blog/love-languages/) is a useful starting point.
+In a random sample of Americans who had been married for more than ten years, about 40% said they were still "very intensely in love". That finding, from a study led by Daniel O'Leary with Bianca Acevedo and Arthur Aron, goes against the usual story that passion always fades. In a second sample from New York, the figure was about 29%. Lower, but still far from rare. If you're not sure how your partner prefers to receive affection, our look at [whether love languages are real](/blog/love-languages/) is a useful starting point.
 
 So the spark doesn't have to go. But "the spark" is a vague word, and vague problems get vague advice: more date nights, more surprises, more lingerie. Most lists of tips miss that couples usually lose one *kind* of spark, not all of them at once. A couple can still laugh together every day and feel no desire at all. Another can have plenty of sex and feel like roommates the rest of the week.
 
 This guide starts with a short check to find which spark is fading for you, then explains what research says actually helps with that one.
 
-> **The short answer:**
 > To keep the spark alive in a long-term relationship, first find which kind of spark has faded: novelty, desire, attention or warmth. Then make one small, repeated change in that area, like trying something new together every two weeks or one real question a week, instead of trying everything at once.
 
 ## The 2-minute spark check
@@ -33,7 +32,7 @@ Read each statement and score it: 0 = rarely true, 1 = sometimes, 2 = often. Do 
 
 **Warmth**
 - We touch each other during the day in ways that aren't leading anywhere.
-- We still say thank you and notice the small things.
+- We still say thank you and notice the everyday things.
 
 Add up each pair. The area with the lowest score (0 to 2) is where to start. If two are tied, pick the one that bothers you more. If everything scores 3 or 4, your spark is in decent shape and the 4-week plan below is maintenance, not repair.
 
@@ -41,7 +40,7 @@ Want a second view on what your relationship needs most right now? The free 2-mi
 
 I like this check because it turns a vague, slightly scary feeling into something you can actually work on. "We've lost the spark" is hard to fix. "We haven't tried anything new in months" isn't.
 
-My take: I like this check because "the spark is gone" is too vague to fix. "We never try anything new" or "we stopped asking each other questions" is something you can actually work on this week.
+This check exists because "the spark is gone" is too vague to fix. "We never try anything new" or "we stopped asking each other questions" is something you can work on this week.
 
 ## If novelty is low: break the rut, not the bank
 
@@ -103,11 +102,11 @@ Not sure which spark is fading for you two? Talk it through
 Pick your lowest area and give it four weeks. One change at a time works better than nine at once.
 
 - **Week 1: name it.** Tell your partner what you noticed, without blame. Try: "I miss feeling excited about our weekends. Could we try something new together this month?"
-- **Week 2: one small action.** Do the "try this" step for your area, once.
+- **Week 2: one action.** Do the "try this" step for your area, once.
 - **Week 3: repeat and adjust.** Do it again. Ask each other what felt good and what felt forced.
 - **Week 4: check in.** Score the spark check again. If your area went up by even one point, keep going. If not, try a different action in the same area, or move on to the next lowest.
 
-Long-term couples often score high on warmth and attention but low on novelty: the same Saturday every week. Picking one new thing from each other's list, even something small like cooking a dish you've never made, is often enough to make the weekend feel worth looking forward to again.
+Long-term couples often score high on warmth and attention but low on novelty: the same Saturday every week. Picking one new thing from each other's list, even something as simple as cooking a dish you've never made, is often enough to make the weekend feel worth looking forward to again.
 
 ## When the spark isn't the real problem
 
@@ -121,7 +120,7 @@ Sometimes a fading spark is just a tired season, a new baby, a hard job, a move.
 
 When it's hard to talk about this without it turning into a fight, [Together](/together/) can help. It's a live talk for the two of you, with a calm AI mediator that keeps you taking turns so each of you feels heard.
 
-## Quick answers
+## Keeping the spark: quick questions
 
 ### Is it normal for the spark to fade?
 
@@ -141,7 +140,7 @@ Talk about it as a shared project, not a complaint. "I'd love us to feel closer.
 
 ### What kills the spark in a relationship?
 
-Routine without novelty, constant stress, unresolved resentment and feeling taken for granted are common causes. Very often it fades slowly, without one big reason, which is good news, because small changes can bring it back.
+Routine without novelty, constant stress, unresolved resentment and feeling taken for granted are common causes. Very often it fades slowly, without one big reason, which is good news, because modest changes can bring it back.
 
 ### How do you keep a relationship exciting long term?
 

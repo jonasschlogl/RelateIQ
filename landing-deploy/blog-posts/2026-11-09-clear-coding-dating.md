@@ -10,7 +10,7 @@ Clear coding is the dating trend of simply saying what you want: "I'm looking fo
 
 Most people agree with clear coding in principle. The hard part is the actual words, so they don't sound needy, intense or harsh. That's what this guide is for: 20 messages you can adapt, organized by stage.
 
-> **The short answer:**
+> **The quick version:**
 > Clear coding in dating means saying what you want, kindly and early: what you're looking for, whether you'd like a second date, and "no, thanks" when it isn't a match. It saves both people time, reduces anxiety, and a clear no is kinder than ghosting.
 
 ## Why clarity works better than playing it cool
@@ -110,7 +110,7 @@ Stuck on the wording?
 
 If the words don't come easily, practice them first in [Partner Practice](/partner-practice/), where an AI plays your partner and gives you a short debrief and a readiness score.
 
-## Quick answers
+## Clear coding: quick questions
 
 ### What does clear coding mean in dating?
 

@@ -10,7 +10,7 @@ You sent a message at 11:40. It's now 3:15. He's been online. He posted a story.
 
 If "my boyfriend takes hours to text back" is what you typed into Google, you're probably stuck between two feelings: "I'm overthinking this" and "something feels off." This article helps you work out which one it is, and gives you words to bring it up if it's bothering you, without sounding needy or starting a fight.
 
-> **The short answer:**
+> **If you only read one thing:**
 > Slow replies on their own say very little about how much someone cares. Research suggests that for couples who see each other regularly, how often they text isn't linked to how happy they are. What matters more is whether you're on the same page about texting, and whether he's warm and present when you're together. If those are fine, it's probably a style difference worth talking about, not a red flag.
 
 ## Quick check: is this a texting style or a real problem?
@@ -32,7 +32,7 @@ My take: I'd judge a relationship by the in-person moments, not the response tim
 
 ## What research actually says about texting and relationships
 
-Here's the finding that surprises most people. In a 2021 study of 647 young adults in relationships, Susan Holtzman and colleagues found that more frequent texting was linked to higher relationship satisfaction for couples in long-distance relationships. For couples who lived close to each other, it wasn't. Neither was how responsive their partner was over text.
+Start with the study that changes how this looks. In a 2021 study of 647 young adults in relationships, Susan Holtzman and colleagues found that more frequent texting was linked to higher relationship satisfaction for couples in long-distance relationships. For couples who lived close to each other, it wasn't. Neither was how responsive their partner was over text.
 
 In other words, if you see each other regularly, the texting matters less than it feels like it does. When you're long distance, it matters more, because texting is a big part of how you stay connected.
 
@@ -41,11 +41,11 @@ What does seem to matter is matching styles. Psychologist Leora Trub surveyed 20
 :::stats Why replies take longer than you expect
 53% | of US adults say they spend too much time on their smartphone
 45% | say they've tried to cut back on phone use in the past year
-20 min to end of day | is the reply window people typically see as reasonable, in Google research on texting
-source: [Pew Research Center](https://www.pewresearch.org/short-reads/2026/09/01/about-half-of-americans-say-they-spend-too-much-time-on-their-smartphone/), May to June 2026; Aranda & Baig, Google research presented at MobileHCI 2018, via [Fortune](https://fortune.com/2018/09/06/20-minutes-respond-to-text-rude-google-research/)
+20 min | is roughly how long people waited before a missing reply started to feel rude, in Google research on texting
+source: [Pew Research Center](https://www.pewresearch.org/short-reads/2026/09/01/about-half-of-americans-say-they-spend-too-much-time-on-their-smartphone/), May to June 2026; Google research presented at MobileHCI 2018, via [Fortune](https://fortune.com/2018/09/06/20-minutes-respond-to-text-rude-google-research/)
 :::
 
-That last range is the interesting one. Even the people in that research saw "by the end of the day" as a normal reply window. Some people reply in two minutes, others in five hours, and both think they're being reasonable. And with almost half of Americans actively trying to use their phones less, a slow reply might mean he's doing exactly that.
+That last number explains a lot. Expectations for a reply are short, much shorter than most people's actual days, so a three-hour gap can feel rude even when it isn't meant that way. Some people reply in two minutes, others in five hours, and both think they're being reasonable. And with almost half of Americans actively trying to use their phones less, a slow reply might mean he's doing exactly that.
 
 :::read Related reading
 /blog/how-to-stop-overthinking-in-a-relationship/ | How to stop overthinking in a relationship | For when one text turns into an hour of what-ifs
@@ -109,7 +109,7 @@ If your partner has told you your replies make them anxious, a little effort goe
 
 Before the real conversation, you can try it out in [Partner Practice](/partner-practice/). The AI answers in character as your partner, so you can test a few ways of saying it and walk in calmer.
 
-## Quick answers
+## Slow texting: quick questions
 
 ### Why does a guy take hours to text back?
 

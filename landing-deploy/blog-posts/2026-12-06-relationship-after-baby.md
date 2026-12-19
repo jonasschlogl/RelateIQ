@@ -8,10 +8,10 @@ tags: relationship after baby, new parents relationship
 ---
 You love this baby more than you thought was possible. You also haven't had a full conversation with your partner in weeks that wasn't about feeds, diapers or whose turn it is. Somewhere between the third night wake-up and the fifth "I'm fine", the two of you started to feel more like co-workers on a night shift than a couple.
 
-If that sounds familiar, your relationship after baby isn't broken. It's going through the most researched rough patch in couple psychology. This article covers what that research actually found, why new parents end up fighting about things they never fought about before, and a few small habits that make a real difference. It's written for both of you, including the partner who thinks they're supposed to be the steady one.
+If that sounds familiar, your relationship after baby isn't broken. It's going through the most researched rough patch in couple psychology. This article covers what that research actually found, why new parents end up fighting about things they never fought about before, and a few habits that make a real difference. It's written for both of you, including the partner who thinks they're supposed to be the steady one.
 
 > **The short answer:**
-> Most couples feel less satisfied with their relationship in the first year after a baby, so you're not doing it wrong. The drop is usually driven by exhaustion, unequal load and losing the small moments of connection, not by falling out of love. What helps most is staying curious about each other, sharing the invisible work, and saying what you need directly instead of through sarcasm.
+> Most couples feel less satisfied with their relationship in the first year after a baby, so you're not doing it wrong. The drop is usually driven by exhaustion, unequal load and losing the everyday moments of connection, not by falling out of love. What helps most is staying curious about each other, sharing the invisible work, and saying what you need directly instead of through sarcasm.
 
 ## What the research found
 
@@ -29,17 +29,17 @@ Two things stand out. The drop was common, but not universal: a third of new mot
 
 A larger study by Brian Doss and colleagues at the University of Denver followed 218 couples for eight years. Most couples saw their relationship satisfaction fall after their first child, and the drop came more suddenly than it did for couples without children. A 2022 meta-analysis of 49 studies found the same shape: a medium drop from pregnancy to the baby's first birthday, then a smaller decline in the second year.
 
-My take: I find this more reassuring than depressing. If you feel distant from your partner six months in, you're not uniquely failing. You're inside a pattern that most couples go through, and that means there are known ways through it.
+That's more reassuring than it sounds. If you feel distant from your partner six months in, you're not uniquely failing. You're inside a pattern most couples go through, and there are known ways through it.
 
 ## Why new parents fight more
 
 The fights after a baby often look petty from the outside. They're usually about three bigger things.
 
-**Exhaustion.** Sleep loss makes everyone more irritable and less patient, and it makes it harder to read your partner generously. A comment that would have been funny before now sounds like criticism.
+**Exhaustion.** Sleep loss makes everyone more irritable and less patient, and it makes it harder to read your partner generously. A comment that would have been funny before now sounds like criticism, which is where a few [rules for fighting fair](/blog/how-to-fight-fair-in-a-relationship/) earn their keep.
 
 **Unequal load.** A baby adds a huge amount of work, and much of it is invisible: remembering the vaccination, noticing the diapers are running low, tracking when the last feed was. When one partner carries most of that thinking, resentment builds fast. Our article on [the mental load in a relationship](/blog/mental-load-in-a-relationship/) explains why "just tell me what to do" rarely fixes it.
 
-**Losing the "us".** Before the baby, you had small moments of connection without planning them: a coffee together, a joke in the kitchen, ten minutes on the sofa. Those quietly disappear. Nobody decides to stop being a couple. There's just no time left over.
+**Losing the "us".** Before the baby, you had moments of connection without planning them: a coffee together, a joke in the kitchen, ten minutes on the sofa. Those quietly disappear. Nobody decides to stop being a couple. There's just no time left over.
 
 That's why so many fights after a baby are really about something else. "You left the bottles in the sink again" often means "I feel alone in this".
 
@@ -60,7 +60,7 @@ A few lines that work better than hints or sarcasm:
 
 The same University of Washington study also looked at the couples whose satisfaction held steady. What predicted it wasn't money or how easy the baby was. It was the husband's fondness for his wife, and how aware both partners stayed of each other and of their relationship. In other words, couples who kept noticing and liking each other did better.
 
-That translates into small, unglamorous habits:
+That translates into unglamorous habits:
 
 **Keep a daily ten minutes.** Not a date night, which is often unrealistic in the first months. Ten minutes a day where you ask each other one question that isn't about the baby. "What was the hardest part of your day?" counts.
 
@@ -70,7 +70,7 @@ That translates into small, unglamorous habits:
 
 **Repair quickly after snapping.** You will snap at each other. What matters is coming back to it: "I was short with you earlier. That was the tiredness, not you."
 
-I think the couples who struggle most are often the ones who wait for things to calm down before working on the relationship. The first year doesn't really calm down. Small repairs now are worth more than a perfect conversation in eighteen months.
+I think the couples who struggle most are often the ones who wait for things to calm down before working on the relationship. The first year doesn't really calm down. Quick repairs now are worth more than a perfect conversation in eighteen months.
 
 :::tool coach
 Too tired to work out what to say? Talk it through first
@@ -94,11 +94,11 @@ Tiredness and bickering are normal. Some things are not something to wait out:
 
 Postnatal depression and anxiety affect both mothers and fathers and are treatable. Your doctor, midwife or your baby's pediatrician is a good first step. If you ever feel unsafe, contact local emergency services or a domestic abuse helpline.
 
-## Quick answers
+## New parents ask
 
 ### When does a relationship get better after a baby?
 
-For many couples, things begin to ease after the first year as sleep improves and routines settle. Research suggests the steepest drop is in the first year, with a smaller decline in the second. It doesn't bounce back on its own, though. Couples who keep small habits of connection recover faster.
+For many couples, things begin to ease after the first year as sleep improves and routines settle. Research suggests the steepest drop is in the first year, with a smaller decline in the second. It doesn't bounce back on its own, though. Couples who keep daily habits of connection recover faster.
 
 ### Is it normal not to want sex after having a baby?
 
@@ -106,7 +106,7 @@ Yes, for both partners. Exhaustion, hormones, recovery and feeling "touched out"
 
 ### Should we try couples therapy in the first year?
 
-If you're stuck in the same fight on repeat or feel more like enemies than a team, yes. It's not a sign of failure. Many couples find a few sessions early on easier than trying to fix years of resentment later.
+If you're stuck in [the same fight on repeat](/blog/relationship-problems-that-keep-coming-back/) or feel more like enemies than a team, yes. It's not a sign of failure. Many couples find a few sessions early on easier than trying to fix years of resentment later.
 
 ### Why do couples fight more after having a baby?
 

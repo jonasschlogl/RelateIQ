@@ -10,7 +10,7 @@ Most of us know how to say "sorry." Fewer of us know how to apologize in a way t
 
 The good news is that apologizing is a skill, and researchers have studied what makes an apology work. This guide covers what they found, why it works, a simple structure you can use tonight and real examples for the situations couples run into most often.
 
-> **The short answer:**
+> **The quick version:**
 > To apologize to your partner, name exactly what you did, take responsibility without "if" or "but", acknowledge how it affected them, offer a concrete repair and give them time. Research found that taking responsibility and offering to repair matter most, while asking for forgiveness on the spot matters least.
 
 ## Why a good apology matters more than you think
@@ -39,7 +39,7 @@ They found that acknowledging responsibility was the most important element, and
 
 There's a caution worth keeping in mind: this was an experiment where people rated written apologies, and real life, with real hurt and history, is messier. Still, it matches what many couples therapists see. The apologies that work are about the other person's experience and what you'll do next, not about getting relief for yourself.
 
-My take: the part most people skip is the repair offer. "I'm sorry" closes the moment, but "here's what I'll do differently" is what rebuilds trust over the next few weeks.
+The part people skip most often is the repair offer. "I'm sorry" closes the moment. "Here's what I'll do differently" is what rebuilds trust over the next few weeks.
 
 :::read Related reading
 /blog/what-to-say-when-you-hurt-your-partners-feelings/ | What to say when your partner says you hurt their feelings | The first five minutes, step by step
@@ -168,7 +168,7 @@ An apology that comes with the same behavior a week later slowly teaches your pa
 
 If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
 
-## Quick answers
+## Apologizing: what people ask
 
 ### Is it okay to apologize over text?
 

@@ -39,11 +39,11 @@ Sen sijaan tyylien yhteensopivuus näyttää merkitsevän. Psykologi Leora Trub 
 :::stats Miksi vastaukset viipyvät pidempään kuin odotat
 53 % | yhdysvaltalaisista aikuisista sanoo käyttävänsä liikaa aikaa puhelimellaan
 45 % | sanoo yrittäneensä vähentää puhelimen käyttöä viimeisen vuoden aikana
-20 min tai päivän loppuun | on vastausaika, jota ihmiset yleensä pitävät kohtuullisena Googlen tutkimuksen mukaan
+20 min | on suunnilleen se aika, jonka jälkeen vastauksen puuttuminen alkoi tuntua epäkohteliaalta Googlen tutkimuksessa
 lähde: [Pew Research Center](https://www.pewresearch.org/short-reads/2026/09/01/about-half-of-americans-say-they-spend-too-much-time-on-their-smartphone/), touko- ja kesäkuu 2026; Aranda ja Baig, MobileHCI 2018 -konferenssissa esitelty Googlen tutkimus, [Fortunen](https://fortune.com/2018/09/06/20-minutes-respond-to-text-rude-google-research/) kautta
 :::
 
-Viimeinen aikahaarukka on kiinnostava. Jopa tuon tutkimuksen ihmisille "päivän loppuun mennessä" oli normaali vastausaika. Jotkut vastaavat kahdessa minuutissa, toiset viidessä tunnissa, ja molemmat pitävät itseään kohtuullisina. Ja kun lähes puolet amerikkalaisista yrittää aktiivisesti käyttää puhelinta vähemmän, hidas vastaus voi tarkoittaa, että hän tekee juuri sitä.
+Viimeinen luku selittää paljon. Odotukset vastaukselle ovat lyhyitä, paljon lyhyempiä kuin useimpien todelliset päivät, joten kolmen tunnin tauko voi tuntua epäkohteliaalta, vaikka sitä ei olisi tarkoitettu niin. Toiset vastaavat kahdessa minuutissa, toiset viidessä tunnissa, ja molemmat pitävät itseään kohtuullisina. Ja kun lähes puolet amerikkalaisista yrittää käyttää puhelinta vähemmän, hidas vastaus voi tarkoittaa juuri sitä.
 
 :::read Lue myös
 /blog/how-to-stop-overthinking-in-a-relationship/ | Ylianalysointi parisuhteessa | Kun yhdestä viestistä tulee tunnin jossittelu

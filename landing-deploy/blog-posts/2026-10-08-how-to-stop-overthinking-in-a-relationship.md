@@ -12,7 +12,7 @@ If that sounds familiar, you're far from alone. Overthinking in a relationship i
 
 This guide explains what's going on in your head and body when you overthink, what research says about how often our worries actually come true, and seven specific things you can do instead of replaying the same thoughts again.
 
-> **The short answer:**
+> **Bottom line:**
 > To stop overthinking in a relationship, notice the spiral early, name it as anxiety rather than evidence, calm your body first, write down other possible explanations, and wait before sending anything. Most worries never come true. If a worry keeps returning, raise it once, calmly and specifically, with your partner.
 
 ## Why overthinking feels like problem solving (but isn't)
@@ -82,7 +82,7 @@ Instead of "Why do you even bother replying?", try "Your 'ok' threw me a bit. Ev
 
 ### 1. Name the loop
 
-The first step is small: notice that you're in it. "I'm doing the what-if thing again" is enough. Naming it puts a little distance between you and the thought, so it feels more like something your mind is doing than a fact you've discovered.
+The first step is simple: notice that you're in it. "I'm doing the what-if thing again" is enough. Naming it puts a little distance between you and the thought, so it feels more like something your mind is doing than a fact you've discovered.
 
 ### 2. Calm your body before you think harder
 
@@ -124,7 +124,7 @@ Say it simply: "Could you send me a quick message when you're running late? It r
 
 This technique is often called worry postponement, and it's widely used in cognitive behavioral therapy. Instead of fighting every worry as it appears, you set aside a fixed window, for example 15 to 30 minutes in the early evening, and tell yourself "I'll think about this then." When a worry shows up at 2 pm, you jot it down and let it wait.
 
-A small preliminary study by Shannon McGowan and Evelyn Behar found that people who practiced scheduled worry time reported less worry than a comparison group. Many people also notice that by the time the window arrives, most of the worries feel smaller, and the ones that still matter are easier to look at calmly.
+A small preliminary study by Shannon McGowan and Evelyn Behar found that people who practiced scheduled worry time reported less worry than a comparison group. Many people also notice that by the time the window arrives, most of the worries have shrunk, and the ones that still matter are easier to look at calmly.
 
 > **Why delaying a worry works better than fighting it**
 > Worry postponement doesn't ask you to stop worrying, which almost never works. It only asks you to delay it. That teaches your brain two things: that a worrying thought doesn't need an immediate response, and that you can feel uncertain for a few hours and be okay. Both lessons weaken the spiral over time.
@@ -173,7 +173,7 @@ You could say: "I sometimes overthink when I don't hear from you. It's my thing 
 
 ## If your partner is the one who overthinks
 
-If you're reading this because your partner overthinks, a few small things make a big difference. Small, predictable signals ("in a meeting, call you at 6") cost you seconds and save them hours. Reassurance works best when it's offered before they ask. And it's fair to have limits: you can be kind and steady without checking in every hour.
+If you're reading this because your partner overthinks, a few things make a big difference. Predictable signals ("in a meeting, call you at 6") cost you seconds and save them hours. Reassurance works best when it's offered before they ask. And it's fair to have limits: you can be kind and steady without checking in every hour.
 
 ## When to get extra support
 
@@ -181,7 +181,7 @@ If overthinking is constant, affects your sleep or work, or comes with panic, a 
 
 When your mind is racing at 11 pm and you don't want to wake anyone up, you can also write it out in Coach Chat. It helps you split what you actually know from what you're imagining, before you send anything.
 
-## Quick answers
+## Overthinking, answered briefly
 
 ### Is overthinking in a relationship a sign of anxiety?
 

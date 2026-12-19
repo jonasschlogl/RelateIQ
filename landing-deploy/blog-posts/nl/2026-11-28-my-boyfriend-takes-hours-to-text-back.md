@@ -39,11 +39,11 @@ Wat wel lijkt te tellen, is dat jullie stijlen bij elkaar passen. Psycholoog Leo
 :::stats Waarom reacties langer duren dan je verwacht
 53% | van de Amerikaanse volwassenen zegt te veel tijd op de smartphone te besteden
 45% | zegt het afgelopen jaar te hebben geprobeerd minder op de telefoon te zitten
-20 min tot einde dag | is het reactievenster dat mensen meestal redelijk vinden, volgens onderzoek van Google
+20 min | is ongeveer hoe lang mensen wachtten voordat een uitblijvend antwoord onbeleefd begon te voelen, volgens onderzoek van Google
 bron: [Pew Research Center](https://www.pewresearch.org/short-reads/2026/09/01/about-half-of-americans-say-they-spend-too-much-time-on-their-smartphone/), mei tot juni 2026; Aranda en Baig, onderzoek van Google gepresenteerd op MobileHCI 2018, via [Fortune](https://fortune.com/2018/09/06/20-minutes-respond-to-text-rude-google-research/)
 :::
 
-Dat laatste venster is het interessante. Zelfs voor de mensen in dat onderzoek was "voor het einde van de dag" een normale reactietijd. Sommige mensen reageren binnen twee minuten, anderen na vijf uur, en allebei vinden ze zichzelf redelijk. En nu bijna de helft van de Amerikanen actief probeert minder op de telefoon te zitten, kan een trage reactie betekenen dat hij precies dat doet.
+Dat laatste getal verklaart veel. De verwachting voor een antwoord is kort, veel korter dan de echte dag van de meeste mensen, dus drie uur stilte kan onbeleefd voelen, ook als het niet zo bedoeld is. Sommige mensen reageren binnen twee minuten, anderen na vijf uur, en allebei vinden ze zichzelf redelijk. En nu bijna de helft van de Amerikanen minder op hun telefoon probeert te zitten, kan een traag antwoord betekenen dat hij precies dat doet.
 
 :::read Lees ook
 /blog/how-to-stop-overthinking-in-a-relationship/ | Stoppen met piekeren in je relatie | Als één appje een uur 'wat als' wordt

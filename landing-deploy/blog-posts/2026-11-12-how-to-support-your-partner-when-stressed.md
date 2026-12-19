@@ -6,7 +6,7 @@ updated: 2026-12-18
 description: "How to help your partner with stress: what to say for work stress, family pressure and burnout, what to skip, and why the best support often goes unnoticed."
 tags: support your partner when stressed, stress in relationships
 ---
-Here is a finding that surprises most people. In a classic study of couples where one partner was preparing for a major exam, the support that helped the most was often support the stressed partner **didn't even notice**. The other partner had done something helpful, but the stressed partner hadn't registered it as "being supported".
+Start with a counterintuitive result. In a classic study of couples where one partner was preparing for a major exam, the support that helped the most was often support the stressed partner **didn't even notice**. The other partner had done something helpful, but the stressed partner hadn't registered it as "being supported".
 
 That says a lot about how to help someone who's under pressure. Big, visible rescue missions can backfire. Quiet, well-matched help usually works better. This guide gives you words for the most common kinds of stress, plus the thinking behind them, so you can adapt rather than recite.
 
@@ -25,7 +25,7 @@ Why? Being obviously helped can carry a hidden message: *you can't cope on your 
 
 This is the finding I'd most want people to know about support. The urge is to make it visible, to show you care. Often the kindest thing is the help they barely notice.
 
-My take: the best support often doesn't look like support at all. Making dinner without being asked can do more than a long pep talk, especially on the worst days. Practical help works best alongside a few words that name how they feel, though. If you do a lot and still hear "you don't care", see [my girlfriend says I don't care about her feelings](/blog/my-girlfriend-says-i-dont-care/).
+The best support often doesn't look like support at all. Making dinner without being asked can do more than a long pep talk, especially on the worst days. Practical help works best alongside a few words that name how they feel, though. If you do a lot and still hear "you don't care", see [my girlfriend says I don't care about her feelings](/blog/my-girlfriend-says-i-dont-care/).
 
 :::stats How much support people are missing
 69% | of US adults say they needed more emotional support in the past year than they received
@@ -140,7 +140,7 @@ If stress is leading to more arguments, a few [communication habits](/blog/relat
 
 If you're not sure what to say, you can think it through in Coach Chat first.
 
-## Quick answers
+## Supporting a stressed partner: FAQ
 
 ### What should I say to my partner when they're stressed?
 

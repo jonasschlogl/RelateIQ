@@ -10,7 +10,7 @@ Breadcrumbing is when someone gives you just enough attention to keep you intere
 
 These are the ones people ask most, answered as honestly as research allows.
 
-> **The short answer:**
+> **If you only read one thing:**
 > Breadcrumbing is when someone gives you just enough attention to keep you interested, with no real intention of a relationship. Signs include sporadic messages, vague plans that never happen, and contact when they're bored. It's best handled by asking once directly, then stepping back if their actions don't change.
 
 :::stats How common breadcrumbing is
@@ -66,7 +66,7 @@ Breadcrumbing is uncertainty on a drip. Each crumb restarts hope, each silence r
 > **Why a clear "no" can feel better than a maybe**
 > A "no" hurts once, and then you can grieve and move on. A maybe never gives you that ending. Your attention stays on the other person because the story isn't finished. That's not weakness. It's how almost everyone reacts to an open loop.
 
-My take: I think breadcrumbing hurts because hope is tiring. You're not upset about one late text. You're upset about months of waiting to find out where you stand.
+My take: breadcrumbing hurts because hope is tiring. You're not upset about one late text. You're upset about months of waiting to find out where you stand.
 
 :::read Related reading
 /blog/situationship/ | Situationship | Stay, define it or leave
@@ -124,7 +124,7 @@ Writing that "are we doing this or not?" message is the hardest part.
 
 Before the real conversation, you can try it out in [Partner Practice](/partner-practice/). The AI answers in character as your partner, so you can test a few ways of saying it and walk in calmer.
 
-## Quick answers
+## Breadcrumbing FAQ
 
 ### What does breadcrumbing mean?
 

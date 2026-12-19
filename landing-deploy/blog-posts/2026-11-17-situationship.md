@@ -10,7 +10,7 @@ You see each other most weekends, text daily, maybe sleep over. But nobody has s
 
 You probably already know you're in one. The harder question is what to do about it. This guide helps with exactly that: a short look at what researchers have found, then a decision guide with three paths and the words for each.
 
-> **The short answer:**
+> **In short:**
 > A situationship is a romantic or sexual connection without a clear label or commitment. To decide what to do, ask what you want and whether you're sliding or deciding. Then either stay and say so out loud, ask to define it, or walk away if your needs won't be met.
 
 :::check Situationship, or the start of a relationship?
@@ -51,7 +51,7 @@ Their work was about couples [sliding into living together](/blog/how-to-ask-you
 
 This idea is the one I'd keep. Most situationships grow out of small "sure, why not" moments that nobody stopped to question.
 
-My take: I don't think situationships are the problem. Staying in one by default is. If you've actually chosen it and it works for both of you, that's fine. If you're waiting for it to turn into something, it's time to ask.
+My take: situationships aren't the problem. Staying in one by default is. If you've actually chosen it and it works for both of you, fine. If you're waiting for it to turn into something, it's time to ask.
 
 :::read Related reading
 /blog/clear-coding-dating/ | Clear coding in dating | 20 ready-to-send messages for saying what you want
@@ -134,7 +134,7 @@ The "what are we?" message is the one people rewrite ten times. Talking it throu
 
 Before the real conversation, you can try it out in [Partner Practice](/partner-practice/). The AI answers in character as your partner, so you can test a few ways of saying it and walk in calmer.
 
-## Quick answers
+## Situationship FAQ
 
 ### What is a situationship?
 

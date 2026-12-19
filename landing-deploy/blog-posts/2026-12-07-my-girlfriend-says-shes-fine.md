@@ -10,7 +10,7 @@ You ask what's wrong. She says "nothing, I'm fine." But the replies are shorter,
 
 If your girlfriend says she's fine but she's not, it's tempting to either push until she tells you or take her word for it and wait. Both usually make it worse. This article looks at why people say "I'm fine" when they aren't, what research says about how well partners actually read each other, and what to say that makes it easier for her to open up.
 
-> **The short answer:**
+> **Short version:**
 > "I'm fine" usually means "I'm not ready to talk about it yet" or "I'm not sure it's worth explaining", not "I'm testing you." Don't demand an answer or pretend nothing happened. Say what you've noticed, make it clear you want to hear it, and give her an easy way to come back to it later.
 
 :::check Is she really fine?
@@ -34,7 +34,7 @@ It's rarely a game. People reach for "fine" for ordinary reasons:
 - **They're tired of explaining.** If the same thing has come up before, saying it again can feel pointless.
 - **They don't want a fight right now.** Before work, at a family dinner or late at night, "fine" can mean "not here, not now."
 - **They're hoping you'll notice on your own.** This one is the most frustrating to be on the other end of, but it usually comes from wanting to feel known, not from wanting to trap you.
-- **It's not about you at all.** A hard day, family stress or worry about something else can look exactly the same from the outside.
+- **It's not about you at all.** A hard day, family stress or worry about something else can look exactly the same from the outside. If it turns out to be stress, here is [how to help a partner who's stressed](/blog/how-to-support-your-partner-when-stressed/).
 
 That last point matters. Before you search your memory for what you did wrong, leave room for the possibility that you didn't do anything.
 
@@ -42,11 +42,11 @@ That last point matters. Before you search your memory for what you did wrong, l
 
 Most people believe that the longer they're with someone, the better they get at reading them. Research suggests that belief is shakier than it feels.
 
-In a 2011 study, psychologists at Williams College and the University of Chicago had 24 married couples sit back to back and say everyday phrases that could mean different things, like "it's getting hot in here." Their spouse had to work out what they meant. So did a stranger. Spouses were no more accurate than strangers, but the speakers were much more confident their spouse had understood. The researchers called this the closeness-communication bias. One of them, Nicholas Epley, summed it up as an "illusion of insight."
+In a 2011 study, psychologists at Williams College and the University of Chicago had 24 married couples sit back to back and say everyday phrases that could mean different things, like "it's getting hot in here." Their spouse had to work out what they meant. So did a stranger. Spouses were no more accurate than strangers, but the speakers were much more confident their spouse had understood. The researchers called this the closeness-communication bias. It's one reason [communicating better](/blog/relationship-advice-communication-habits/) is less about talking more and more about checking what you heard. One of them, Nicholas Epley, summed it up as an "illusion of insight."
 
 A 2025 study adds a useful twist. Researchers followed 327 couples for 35 days and asked each partner every day how they felt and how they thought their partner felt. Partners were fairly good at noticing when the other's mood went up or down, but they often got the details wrong. Two findings stand out for "I'm fine" moments. When people actually said their feelings out loud, their partner read them more accurately. And when a partner slightly overestimated how upset they were, people tended to feel more cared for, not less.
 
-My take: I find this freeing. You're not supposed to read her mind, and you probably can't, however long you've been together. Your job isn't to guess right. It's to make it safe for her to tell you, and to take "something's off" seriously instead of brushing it aside.
+That takes some pressure off. You're not supposed to read her mind, and you probably can't, however long you've been together. Your job is to make it safe for her to tell you, and to take "something's off" seriously instead of brushing it aside.
 
 ## What not to say
 
@@ -97,7 +97,7 @@ That last question matters. Maybe she's said things before and felt brushed off.
 
 If the words don't come easily, practice them first in [Partner Practice](/partner-practice/), where an AI plays your partner and gives you a short debrief and a readiness score.
 
-## Quick answers
+## "I'm fine": more questions
 
 ### Should I keep asking until she tells me?
 

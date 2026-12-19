@@ -12,8 +12,8 @@ It's worth doing better. In a study of more than 4,500 couples, Jeffrey Dew, Son
 
 This guide gives you a simple structure for a calm "money date", a look at what research says about common money set-ups, and words for the four situations couples find hardest.
 
-> **The short answer:**
-> To talk about money with your partner, choose a calm time and start with stories and goals before numbers. Then share the facts honestly and make one or two small decisions, like a no-need-to-ask spending amount. Regular short money dates prevent most money fights.
+> **Bottom line:**
+> To talk about money with your partner, choose a calm time and start with stories and goals before numbers. Then share the facts honestly and make one or two concrete decisions, like a no-need-to-ask spending amount. Regular short money dates prevent most money fights.
 
 ## What research says before you start
 
@@ -23,7 +23,7 @@ This guide gives you a simple structure for a calm "money date", a look at what 
 
 **How you set up accounts may matter.** In an experiment with 230 engaged or newly married couples, Jenny Olson and colleagues randomly assigned couples to open a joint account, keep separate accounts, or do what they liked. Over two years, couples who merged into a joint account maintained their relationship quality, while the other groups showed declines. The researchers caution that a joint account isn't right for everyone, especially where there's financial instability or a risk of control.
 
-My take: the hidden-spending number doesn't surprise me. Most people don't hide money because they're dishonest. They hide it because the conversation feels harder than the secret. Making the conversation easier is the real fix.
+The hidden-spending number isn't really about dishonesty. People hide money because the conversation feels harder than the secret. Make the conversation easier and the secret loses its point.
 
 **Try this:** Do you go quiet or push harder when money talk gets tense? The 2-minute [fight style quiz](/quiz/fight-style/) helps you both know what to expect.
 
@@ -57,7 +57,7 @@ Now the practical part. Share honestly, without judgment.
 
 ### Round 4: One decision (10 minutes)
 
-Don't try to solve everything. Make one or two small decisions:
+Don't try to solve everything. Make one or two decisions:
 
 - A "no need to ask" amount: purchases under this can be made without checking in.
 - One shared goal for the next three months.
@@ -118,11 +118,11 @@ Try saying: "I want to talk about how we split costs. 50/50 leaves me stretched,
 
 Take a break when either of you feels flooded, and come back to it later. Our guide to [communication habits](/blog/relationship-advice-communication-habits/) has ways to keep arguments from escalating, and if something hurtful was said, [how to apologize to your partner](/blog/how-to-apologize-to-your-partner/) can help. If money is part of a bigger stress, see our guide on [supporting your partner when they're stressed](/blog/how-to-support-your-partner-when-stressed/). And if you're about to move in together after long distance, money is one of the big topics to cover first, see our [long distance relationship tips](/blog/long-distance-relationship-tips/).
 
-If you only agree on one thing in your first money date, make it the no-need-to-ask amount. It removes a surprising number of small fights.
+If you only agree on one thing in your first money date, make it the no-need-to-ask amount. It removes a surprising number of petty fights.
 
-If this keeps ending in the same argument, try having the talk in [Together](/together/). You and your partner take turns, an AI mediator says back what it heard, and you finish with one small step you both agree on.
+If this keeps ending in the same argument, try having the talk in [Together](/together/). You and your partner take turns, an AI mediator says back what it heard, and you finish with one step you both agree on.
 
-## Quick answers
+## Money talks: what couples ask
 
 ### When should couples talk about money?
 

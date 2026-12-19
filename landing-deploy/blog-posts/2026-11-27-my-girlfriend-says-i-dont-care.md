@@ -10,7 +10,7 @@ You do care. You drove across town when her car broke down. You fixed the thing 
 
 If you've typed "my girlfriend says I don't care about her feelings" into a search bar, you're probably confused, a bit hurt and not sure what you're supposed to do differently. This guide is for you. It explains what she usually means, why the things you do for her don't always land, and what to say the next time it comes up.
 
-> **The short answer:**
+> **In short:**
 > When she says you don't care about her feelings, she usually isn't saying you don't love her. She's saying that when she shares something, she doesn't feel heard. The fix is rarely doing more for her. It's noticing her feelings out loud, before you try to fix anything.
 
 ## What she says, what she often means, what to try
@@ -37,7 +37,7 @@ Because there are two kinds of care, and they don't swap for each other. One is 
 
 Relationship researchers have a name for what she's missing: perceived partner responsiveness. It's the sense that your partner understands you, accepts you and cares about what you're going through. What counts is whether she *feels* understood, more than how much you do. In studies by Tatum Jolink, Yen-Ping Chang and Sara Algoe with hundreds of couples, people who felt more understood and cared for by their partner were also more affectionate with them, including more touch in everyday life.
 
-My take: I think most men who hear "you don't care" are actually great at showing up. What they're missing is the half-minute of noticing before the showing up. That's the whole gap, and it's very learnable.
+Plenty of men who hear "you don't care" are great at showing up. What's missing is the half-minute of noticing before the showing up. That's the whole gap, and it's very learnable.
 
 :::stats Why this conversation is so hard to have
 34% | of people in relationships say they avoid talking about emotions or emotional needs
@@ -58,7 +58,7 @@ So if you find feelings hard to talk about, you're not unusual. About a third of
 
 You might think the answer is a long, serious conversation about feelings. Sometimes it is. But most of the time, feeling cared for is built in small moments that take seconds.
 
-John Gottman calls these moments "bids": a sigh, a comment about her day, "look at this", a story about her coworker. Each one is a small invitation to connect. You can turn toward it (react, ask, look up from your phone) or miss it.
+John Gottman calls these moments "bids": a sigh, a comment about her day, "look at this", a story about her coworker. Each one is an invitation to connect. You can turn toward it (react, ask, look up from your phone) or miss it.
 
 In Gottman's research with newlyweds, the difference was striking when he followed up six years later:
 
@@ -122,7 +122,7 @@ If you're the one who keeps saying "you don't care", it can help to be more spec
 
 If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
 
-## Quick answers
+## What guys usually ask next
 
 ### Why does my girlfriend think I don't care about her?
 
@@ -130,7 +130,7 @@ Usually because she shares something and doesn't feel heard. You might jump to f
 
 ### How do I show my girlfriend I care about her feelings?
 
-Before you fix anything, say back what you heard: "That sounds really stressful. You felt left out." Then ask: "Do you want ideas, or do you want me to just listen?" Small moments like this, repeated, matter more than one big gesture.
+Before you fix anything, say back what you heard: "That sounds really stressful. You felt left out." Then ask: "Do you want ideas, or do you want me to just listen?" Moments like this, repeated, matter more than one big gesture.
 
 ### What do I say when my girlfriend says I don't care?
 
@@ -138,7 +138,7 @@ Don't argue with the feeling. Try: "I do care, and I'm sorry it hasn't felt that
 
 ### What do I do when my girlfriend feels neglected?
 
-Ask her what would help her feel more cared for, and listen for specific things. Small, regular gestures like checking in during the day, putting your phone away when she talks and remembering details matter more than occasional big ones.
+Ask her what would help her feel more cared for, and listen for specific things. Regular gestures like checking in during the day, putting your phone away when she talks and remembering details matter more than occasional big ones.
 
 ### Why does my girlfriend say I don't listen?
 

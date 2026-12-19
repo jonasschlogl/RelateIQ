@@ -10,7 +10,7 @@ Relationship anxiety is the constant background question: *are we okay?* A slow 
 
 You probably don't need another list of signs. You need something to do when it hits. So this guide is a toolkit in three time-scales: the next two minutes, the rest of the day, and the next month. First, three research findings that make the toolkit make sense.
 
-> **The short answer:**
+> **If you only read one thing:**
 > To manage relationship anxiety, name the feeling, slow your breathing, list other explanations and wait before sending anything. During the day, swap reassurance-seeking for specific requests. Over a month, tell your partner calmly what helps and collect evidence of their care. Persistent anxiety may need a therapist.
 
 ## Three things worth knowing
@@ -21,7 +21,7 @@ You probably don't need another list of signs. You need something to do when it 
 
 **It can soften over time.** In long-term research following people over decades, William Chopik and colleagues found that attachment anxiety tended to decrease with age, and being in a committed relationship was linked to becoming more secure. Relationship anxiety is a pattern, not a life sentence.
 
-My take: the most useful thing to remember is that anxiety feels exactly the same whether something is wrong or not. The feeling is real, but it isn't evidence.
+Worth remembering on a bad night: anxiety feels exactly the same whether something is wrong or not. The feeling is real, but it isn't evidence.
 
 Anxiety in relationships is often linked to attachment. The free 2-minute [attachment style quiz](/quiz/attachment-style/) can show whether that's part of your pattern.
 
@@ -117,7 +117,7 @@ A useful check: does the anxiety appear mostly when your partner *does* somethin
 
 If a spiral hits late at night, you can talk it through in Coach Chat before it turns into a 1 am message, and check how a text will land before sending it.
 
-## Quick answers
+## Relationship anxiety: your questions
 
 ### Is relationship anxiety normal?
 

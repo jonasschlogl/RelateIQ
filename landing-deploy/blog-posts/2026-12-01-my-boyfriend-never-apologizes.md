@@ -10,7 +10,6 @@ He forgot the dinner with your parents. Or he snapped at you in front of friends
 
 If "my boyfriend never apologizes" is something you've typed more than once, you're probably tired of being the one who says sorry first, even when it wasn't your fault. This guide explains why some people find it so hard to apologize, how to tell which kind of "never sorry" you're dealing with, and what to say that has a real chance of changing it.
 
-> **The short answer:**
 > Most people who rarely apologize aren't heartless. Apologizing feels like a threat to how they see themselves, they underestimate how much it would help, or they genuinely don't see the problem the way you do. You'll get further by asking for one specific acknowledgment ("I need to hear that you get why that hurt") than by demanding the word "sorry". If he refuses to ever take responsibility and blames you for everything, that's a different problem, and it's worth taking seriously.
 
 ## Which kind of "never sorry" is it?
@@ -36,7 +35,7 @@ Most people recognize the first three, often a mix of them. The fourth is rarer,
 
 **Some men simply notice fewer offenses.** In a well-known pair of studies, Schumann and Michael Ross found that men apologized less often than women mainly because they rated the same offenses as less serious. When men thought they'd done something wrong, they apologized about as often as women did. So "he never apologizes" can sometimes mean "he genuinely didn't register it as a big deal".
 
-My take: I find that last finding oddly hopeful. If part of the problem is that he doesn't see the impact, then explaining the impact is something you can actually do. You can't make someone feel guilty, but you can help them see.
+That last finding is oddly hopeful. If part of the problem is that he doesn't see the impact, explaining the impact is something you can actually do. You can't make someone feel guilty, but you can help them see.
 
 Are you the one who always says sorry first? The 2-minute [apology style quiz](/quiz/apology-style/) shows how you tend to apologize, and it's even more useful if he takes it too.
 
@@ -90,7 +89,7 @@ Before the real conversation, you can try it out in [Partner Practice](/partner-
 
 An occasional stubborn streak is common. But if your partner never takes responsibility, regularly tells you that you're too sensitive or remembering things wrong, and leaves you apologizing for his behavior, that pattern deserves a closer look. Our guides on [whether your relationship is toxic](/blog/signs-of-a-toxic-relationship/) and [how to tell gaslighting from a disagreement](/blog/gaslighting-in-a-relationship/) can help. If you ever feel afraid of your partner, contact a local domestic violence helpline. In the US, the National Domestic Violence Hotline is available at 1-800-799-7233.
 
-## Quick answers
+## When he won't apologize: FAQ
 
 ### Why can't my boyfriend say sorry?
 

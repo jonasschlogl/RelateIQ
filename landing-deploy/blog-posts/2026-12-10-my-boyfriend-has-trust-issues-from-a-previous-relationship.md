@@ -10,7 +10,7 @@ He asks who you were texting. He goes quiet when you mention a coworker. When yo
 
 If your boyfriend has trust issues from a previous relationship, you're in a tricky spot. You want to be patient with something that clearly hurt him, but you also didn't do anything wrong. This article looks at why a past betrayal shows up in a new relationship, what research says actually helps, what to say when you're tired of proving yourself, and where reassurance should stop.
 
-> **The short answer:**
+> **The quick version:**
 > His mistrust comes from what happened before, not from you, and research shows suspicion often carries over from one relationship into the next. You can help by being consistent and responsive, but you can't fix it by proving yourself over and over. The healing is his to do, ideally with your support and sometimes with a therapist. Checking your phone, tracking you or cutting you off from friends is not a trust issue anymore. It's control.
 
 ## Why his past shows up in your relationship
@@ -36,7 +36,7 @@ In practice, that means two things:
 - **Your part: be steady and responsive.** Do what you say you'll do. Tell him when plans change. Take his feelings seriously even when you disagree with his conclusions. Consistency over months builds more trust than any single big reassurance.
 - **His part: work on the belief itself.** Noticing when an old fear is firing, telling you about it instead of acting on it, and, if it's strong, working on it with a therapist. You can't do this part for him.
 
-My take: I think this is the most important line in the whole article. If you're doing all the work and he isn't, you'll both end up exhausted and he won't feel any safer. Trust after betrayal gets rebuilt by the person who was hurt, with a partner who's patient, not by the partner alone.
+If you take one line from this article, take this one. If you're doing all the work and he isn't, you'll both end up exhausted and he won't feel any safer. Trust after betrayal gets rebuilt by the person who was hurt, with a partner who's patient, not by the partner alone.
 
 ## What to say when you're tired of proving yourself
 
@@ -89,7 +89,7 @@ That's control, not a wound you need to heal for him, and it tends to get worse,
 /blog/how-to-rebuild-trust-after-cheating/ | Rebuilding trust after cheating | The four stages couples go through
 :::
 
-## Quick answers
+## Questions partners ask
 
 ### Can someone with trust issues from a past relationship change?
 

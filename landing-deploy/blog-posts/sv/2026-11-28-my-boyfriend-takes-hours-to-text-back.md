@@ -39,11 +39,11 @@ Det som däremot verkar spela roll är att stilarna matchar. Psykologen Leora Tr
 :::stats Varför svaren dröjer längre än du tror
 53 % | av vuxna amerikaner säger att de lägger för mycket tid på mobilen
 45 % | säger att de har försökt minska sin mobilanvändning det senaste året
-20 min till dagens slut | är det svarsfönster som människor brukar se som rimligt, enligt forskning från Google
+20 min | är ungefär hur länge folk väntade innan ett uteblivet svar började kännas oartigt, enligt forskning från Google
 källa: [Pew Research Center](https://www.pewresearch.org/short-reads/2026/09/01/about-half-of-americans-say-they-spend-too-much-time-on-their-smartphone/), maj till juni 2026; Aranda och Baig, forskning från Google presenterad på MobileHCI 2018, via [Fortune](https://fortune.com/2018/09/06/20-minutes-respond-to-text-rude-google-research/)
 :::
 
-Det sista spannet är det intressanta. Även människorna i den forskningen såg "innan dagen är slut" som ett normalt svarsfönster. Vissa svarar på två minuter, andra på fem timmar, och båda tycker att de är rimliga. Och när nästan hälften av amerikanerna aktivt försöker använda mobilen mindre kan ett långsamt svar betyda att han gör precis det.
+Den sista siffran förklarar mycket. Förväntningarna på ett svar är korta, mycket kortare än de flestas verkliga dagar, så tre timmars tystnad kan kännas oartigt även när det inte är menat så. Vissa svarar på två minuter, andra efter fem timmar, och båda tycker att de är rimliga. Och när nästan hälften av amerikanerna försöker använda mobilen mindre kan ett långsamt svar betyda att han gör precis det.
 
 :::read Läs också
 /blog/how-to-stop-overthinking-in-a-relationship/ | Sluta övertänka i relationen | När ett sms blir en timme av tänk om

@@ -10,7 +10,7 @@ Red flags get all the attention. But if you've been through a difficult relation
 
 This guide lists nine green flags in a relationship, but with a twist: for each one, there's a simple way to actually notice it, in early dating or years in. Several come from research on what separates thriving couples from the rest.
 
-> **The short answer:**
+> **What to know first:**
 > The clearest green flags in a relationship are a partner who is genuinely happy about your good news, supports your goals without taking over, tells you calmly when something is wrong, repairs quickly after conflict, respects your need for a pause, and leaves you feeling calmer and more like yourself.
 
 :::check How many green flags does your relationship have?
@@ -122,7 +122,7 @@ Most of these are skills, not personality traits. Pick one to practice this week
 
 If overthinking makes it hard to trust a good relationship, see [how to stop overthinking in a relationship](/blog/how-to-stop-overthinking-in-a-relationship/).
 
-## Quick answers
+## Green flags: common questions
 
 ### What are the biggest green flags in a relationship?
 

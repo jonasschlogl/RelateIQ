@@ -12,7 +12,7 @@ Philosopher Kate Abramson, author of *On Gaslighting*, put it simply in a 2026 N
 
 So how do you tell the difference? These five questions help.
 
-> **The short answer:**
+> **The quick version:**
 > Gaslighting is a pattern of making someone doubt their own memory, perception or sanity, usually to gain control. Ordinary disagreement leaves room for two versions of events. Gaslighting attacks your mind rather than the event, repeats over time, and leaves you confused and dependent on the other person's version.
 
 :::stats How common psychological aggression is
@@ -48,7 +48,7 @@ In gaslighting, only one version of reality is allowed, and it's never yours. Ev
 | "I didn't mean it that way, sorry it hurt." | "You're way too sensitive. Nobody else would be upset." |
 | You both sometimes concede | You always end up apologizing |
 
-My take: two people remembering the same evening differently is completely normal. The question isn't whose memory is right. It's whether your version is allowed to exist at all.
+Two people remembering the same evening differently is completely normal. The question isn't whose memory is right. It's whether your version is allowed to exist at all.
 
 **Try this:** If you're not sure how worried to be, the 2-minute [toxic relationship check-up](/quiz/toxic-relationship/) gives you a calmer, wider view.
 
@@ -112,7 +112,7 @@ Writing things down as they happen also helps, wherever you do it. Our guide on 
 
 It's a good sign that you're asking. Watch for these habits in yourself: dismissing your partner's feelings as "too sensitive", insisting your memory is always right, or turning their complaint into a conversation about their flaws. Try instead: "I don't remember it that way, but I believe it felt that way to you. Tell me more."
 
-## Quick answers
+## Gaslighting: common questions
 
 ### What's the difference between gaslighting and disagreeing?
 

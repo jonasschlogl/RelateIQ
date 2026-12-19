@@ -10,7 +10,7 @@ You've probably seen the terms before: anxious attachment, avoidant attachment, 
 
 This guide explains where attachment styles come from, what the studies actually found, what each style tends to look like in dating and long-term relationships, and why the pattern you have today isn't a life sentence. It also explains the *why* behind each pattern, because once you understand why your body reacts the way it does, it becomes much easier to change what you do next.
 
-> **The short answer:**
+> **If you only read one thing:**
 > Attachment styles describe how people handle closeness and fear of losing it. Secure people are comfortable with both, anxious people fear abandonment, avoidant people protect their independence, and fearful-avoidant people want closeness but fear it. Styles are tendencies, not fixed labels, and they can become more secure over time.
 
 ## Where attachment theory comes from
@@ -136,7 +136,7 @@ A few caveats are worth knowing:
 
 Good everyday moments seem to matter, not just big life events. In a 2022 study of 151 new dating couples and 168 newlywed couples, Deniz Bayraktaroglu and colleagues found that on days with more positive moments with their partner, people's avoidance went down over the following weeks, partly because those moments lifted their mood. The same positive moments did not reduce attachment anxiety, which may need reassurance that is more consistent and direct.
 
-My take: I find this the most hopeful part of attachment research. Your style is a starting point, not a sentence, and a steady relationship can slowly change it.
+This is the most hopeful part of attachment research. Your style is a starting point, not a sentence, and a steady relationship can slowly change it.
 
 ## Common myths about attachment styles
 
@@ -196,7 +196,7 @@ Pick a calm moment and each answer three questions: When I feel disconnected, wh
 
 RelationshipAI is built around these ideas, so if you're stuck on what to say in one specific situation, you can work it through there. Just don't treat it as a diagnosis. It can't give you one, and neither can a quiz.
 
-## Quick answers
+## Attachment styles: your questions
 
 ### Can your attachment style change?
 

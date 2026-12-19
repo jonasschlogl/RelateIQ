@@ -6,11 +6,11 @@ updated: 2026-12-18
 description: "Meeting your boyfriend's or girlfriend's parents for the first time? What to say in the 12 most awkward moments, what to talk about, and tips for him and her."
 tags: meeting your partner's parents, meeting the parents
 ---
-Most advice about meeting your partner's parents says the same things: dress nicely, bring flowers, be yourself. Fine, but that isn't what keeps people awake the night before. What keeps them awake is the *moments*: the silence after "So, what do you do?", the question about marriage, the political comment from Dad.
+Dress nicely, bring flowers, be yourself. You already know that part about meeting your partner's parents. What keeps people awake the night before is the *moments*: the silence after "So, what do you do?", the question about marriage, the political comment from Dad.
 
 This guide is built around those moments. First, a quick look at why it's worth getting right. Then twelve awkward situations with words you can actually use.
 
-> **The short answer:**
+> **What to know first:**
 > When meeting your partner's parents, ask your partner beforehand about family rules and sensitive topics, arrive with a small gift, learn names, offer to help, and keep answers to awkward questions short and friendly. Their approval matters for couples, so aim to be warm and respectful rather than perfect.
 
 ## Why their opinion matters (and the myth it busts)
@@ -173,7 +173,7 @@ Brief both sides. Tell your parents one or two things your partner loves talking
 
 If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
 
-## Quick answers
+## Meeting the parents: quick questions
 
 ### What should I say when meeting my boyfriend's parents for the first time?
 

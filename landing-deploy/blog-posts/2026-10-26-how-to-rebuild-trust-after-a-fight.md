@@ -23,13 +23,13 @@ If the fight was heated, the most useful thing you can do tonight is often nothi
 
 A 2026 study points the same way. Following 378 married couples through ten days of diaries, Asya Saydam and Jaime Hsu found that a better night's sleep generally predicted less marital strain the next day, with the strongest link for women married to men and for people in same-sex marriages.
 
-**Leave one small signal.** A goodnight, a glass of water on their side of the bed, a "we'll figure it out". It says: the relationship is still here, even if the conversation isn't over. If you're apart, our list of [what to text after a fight](/blog/what-to-text-after-a-fight/) has the exact words.
+**Leave one signal.** A goodnight, a glass of water on their side of the bed, a "we'll figure it out". It says: the relationship is still here, even if the conversation isn't over. If you're apart, our list of [what to text after a fight](/blog/what-to-text-after-a-fight/) has the exact words.
 
 Want to see your own pattern in arguments? The free 2-minute [conflict style quiz](/quiz/fight-style/) shows whether you escalate, shut down, people-please or repair.
 
 I'll be honest, this is the advice people push back on most. Going to bed without fixing it feels wrong. But a calm conversation at breakfast beats a third round at 1 am almost every time.
 
-My take: going to bed angry gets a bad reputation. I'd rather you sleep on it and talk calmly in the morning than force a 1 a.m. resolution that neither of you will remember well.
+Going to bed angry has a bad reputation it doesn't fully deserve. Sleeping on it and talking calmly in the morning beats forcing a 1 a.m. resolution neither of you will remember well.
 
 ## The next morning: repair
 
@@ -88,7 +88,7 @@ Seven minutes. Done.
 
 ### Reconnect on purpose
 
-After a fight, couples often avoid each other a little, even when it's resolved. Do something deliberately warm together: a walk, a meal, a film on the sofa. Small moments of turning toward each other, responding to a comment, a touch, a question, rebuild closeness faster than any big conversation. Our guide on [how to say "I love you" without words](/blog/how-to-say-i-love-you-without-words/) has ideas.
+After a fight, couples often avoid each other a little, even when it's resolved. Do something deliberately warm together: a walk, a meal, a film on the sofa. Moments of turning toward each other, responding to a comment, a touch, a question, rebuild closeness faster than any big conversation. Our guide on [how to say "I love you" without words](/blog/how-to-say-i-love-you-without-words/) has ideas.
 
 If you try the 21-minute exercise separately, compare notes afterwards somewhere neutral, like a walk or a drive. It's common to find you both describe the fight from the outside in a similar way, as two tired people who both feel unheard. That shared view is what turns the other person back from an enemy into a partner.
 
@@ -116,11 +116,11 @@ Some people find it easier to rehearse the morning-after conversation first.
 
 When it's hard to talk about this without it turning into a fight, [Together](/together/) can help. It's a live talk for the two of you, with a calm AI mediator that keeps you taking turns so each of you feels heard.
 
-## Quick answers
+## After the fight: quick questions
 
 ### Is it normal to feel distant after a big argument?
 
-Yes. Many couples feel a bit careful and distant for a day or two after a fight. Deliberate small moments of warmth help close the gap.
+Yes. Many couples feel a bit careful and distant for a day or two after a fight. Deliberate moments of warmth help close the gap.
 
 ### Should we talk about the fight right away?
 
@@ -136,7 +136,7 @@ Often, yes. A fight that ends in genuine repair can show both of you that the re
 
 ### How do you reconnect after a bad fight?
 
-Start with a small repair, like a short apology or a hug, before trying to solve the issue. Then, once you're both calm, talk about what happened from the outside, as if describing it to a friend. Doing something ordinary together afterwards helps too.
+Start with a quick repair, like a short apology or a hug, before trying to solve the issue. Then, once you're both calm, talk about what happened from the outside, as if describing it to a friend. Doing something ordinary together afterwards helps too.
 
 ### How long does it take to get over a big fight?
 

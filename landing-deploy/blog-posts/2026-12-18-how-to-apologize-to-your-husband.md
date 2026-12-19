@@ -7,14 +7,13 @@ tags: how to apologize to your husband, apology to husband
 ---
 You know you were out of line. You want to make it right. But when you try, he goes quiet, says "it's fine" in a voice that means it isn't, or leaves the room.
 
-Most advice on how to apologize to your husband assumes the problem is finding the right words. Often it isn't. It's the timing, the length and what happens when he doesn't respond the way you hoped. This guide is about those three things.
+When you apologize to your husband, the right words are usually the easy part. It's the timing, the length and what happens when he doesn't respond the way you hoped. This guide is about those three things.
 
-> **The short answer:**
 > Wait until he's calm, then keep it short: what you did, that you understand it hurt, and what you'll do differently. Don't ask him to talk it through right away. If he goes quiet, give him time and a clear way back in.
 
 ## First, timing: why he might not be able to hear it yet
 
-Julie Gottman has said that in their research, about 80 to 85% of the partners who shut down during conflict were men, and that it tended to be harder for them to come out of that state once their heart rate and stress response were up. She describes it as being "flooded": the body is in fight-or-flight, and listening becomes very hard.
+Julie Gottman has said that in their research, about 80 to 85% of the partners who shut down during conflict were men, and that it tended to be harder for them to come out of that state once their heart rate and stress response were up. She describes it as being "flooded": the body is in fight-or-flight, and listening becomes very hard. It's the same reason couples who [fight fair](/blog/how-to-fight-fair-in-a-relationship/) agree on breaks.
 
 That doesn't mean every husband reacts this way, or that men can't handle emotional talks. It means an apology delivered in the middle of the storm often bounces off. The same words, twenty minutes or a few hours later, can land completely differently.
 
@@ -22,11 +21,11 @@ A practical sign: if he's tense, short or avoiding eye contact, he's probably no
 
 Try saying: "I want to apologize properly. Not now if you need a minute. Can we talk after dinner?"
 
-My take: I think a lot of apologies fail not because they're wrong, but because they're delivered too early, when the other person is still in defense mode.
+A lot of apologies fail not because they're wrong, but because they arrive too early, while the other person is still in defense mode.
 
 ## The 30-second apology
 
-Long apologies often turn into explanations, and explanations sound like excuses. Aim for something you can say in about 30 seconds. In a study of 755 people, Roy Lewicki and colleagues found that the two parts of an apology that mattered most were taking responsibility and offering to repair, so those are the parts to keep.
+Long apologies often turn into explanations, and explanations sound like excuses. Aim for something you can say in about 30 seconds. In a study of 755 people, Roy Lewicki and colleagues found that the two parts of an apology that mattered most were taking responsibility and offering to repair, so those are the parts to keep. The [full guide to apologizing to a partner](/blog/how-to-apologize-to-your-partner/) has a simple five-step structure with full examples.
 
 **Name what you did.** One sentence, specific.
 
@@ -92,7 +91,7 @@ If you're nervous about how to say it, rehearse it first in [Partner Practice](/
 
 Apologies are for mistakes, not for keeping the peace at any cost. If you feel afraid of your husband, or find yourself apologizing for things you didn't do just to avoid his anger, that's not a communication problem. In the US, the National Domestic Violence Hotline (1-800-799-7233) is free and confidential.
 
-## Quick answers
+## Apologizing to him: quick questions
 
 ### How do I apologize to my husband when he's really angry?
 Don't try to fix it in the heat of the moment. Say one short sentence, like "I'm sorry, I want to talk about this when we're both calmer", and come back to it later with the full apology.

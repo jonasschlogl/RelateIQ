@@ -42,7 +42,7 @@ These are patterns many couples fall into, especially under stress. They hurt, a
 
 **Next step:** a calm, specific conversation, and maybe couples counseling. Our guides to [communication habits](/blog/relationship-advice-communication-habits/) and [relationship problems that keep coming back](/blog/relationship-problems-that-keep-coming-back/) are good starting points.
 
-My take: most relationships go through Level 1 stretches. What matters is whether both of you can name it and work on it. A rough patch you can talk about is very different from one you're afraid to mention.
+Most relationships go through Level 1 stretches. What matters is whether both of you can name it and work on it. A rough patch you can talk about is very different from one you're afraid to mention.
 
 :::stats How common controlling behavior is
 27.2% | of US women have experienced coercive control or entrapment by an intimate partner in their lifetime
@@ -134,7 +134,7 @@ For Level 3, an app isn't the answer. Please contact a helpline.
 
 If you decide to end things, our guides on [whether to break up](/blog/should-i-break-up-with-my-partner/) and [how to get over a breakup](/blog/how-to-get-over-a-breakup/) can help, and our guide to [codependency](/blog/codependent-relationship/) explains why caring can sometimes keep you stuck.
 
-## Quick answers
+## Toxic or just hard? Common questions
 
 ### What are the signs of a toxic relationship?
 

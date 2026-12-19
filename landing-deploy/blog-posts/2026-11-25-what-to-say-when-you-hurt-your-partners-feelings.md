@@ -10,7 +10,7 @@ When psychologist Mark Leary and his colleagues asked 164 people about a time th
 
 That's useful to know in the moment your partner says, "That really hurt me." Your instinct is to answer the question "Was I wrong?" Their real question is usually different: "Do I still matter to you?" This guide walks you through the first five minutes, step by step, with words you can use, including what to say when you honestly didn't mean it.
 
-> **The short answer:**
+> **What to know first:**
 > When your partner says you hurt their feelings, don't explain yet. Stop what you're doing, repeat back what you heard, acknowledge how it landed, ask what hurt most, and tell them they matter to you. Only after they feel understood should you share what you meant, and then apologize for the impact even if the intent was different.
 
 ## Why the first minute matters more than the apology
@@ -25,7 +25,7 @@ Three findings explain why the start of this conversation carries so much weight
 
 Put simply: before your partner can hear your side, they need to feel heard and valued. Skipping that step is how a small hurt becomes a long fight.
 
-My take: the hardest part is not explaining yourself straight away. Your intentions matter, but they land much better after your partner feels heard, not before.
+The hardest part is not explaining yourself straight away. Your intentions matter, but they land much better after your partner feels heard, not before.
 
 Want to know how you tend to apologize? Our 2-minute [apology style quiz](/quiz/apology-style/) can show you.
 
@@ -151,7 +151,7 @@ If the same comment keeps hurting them, the apology isn't the fix anymore. Chang
 
 If you're nervous about how to say it, rehearse it first in [Partner Practice](/partner-practice/). An AI plays your partner, reacts the way a real person might, and tells you afterwards what landed and what made things tense.
 
-## Quick answers
+## When you've hurt them: common questions
 
 ### What should I say when my partner says I hurt their feelings?
 

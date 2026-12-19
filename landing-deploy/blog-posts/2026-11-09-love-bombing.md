@@ -10,7 +10,6 @@ Love bombing is hard to spot for a simple reason: at the start, it feels exactly
 
 So instead of another list, this guide walks through the stages people most often describe afterwards, from the first week to the third month. At each stage you'll see what it typically looks like, what it feels like, what is actually happening, and what you can do. Then we'll look at how to tell it apart from someone who is simply very keen.
 
-> **The short answer:**
 > Love bombing is intense flattery, gifts and constant contact early on, used to create fast attachment and later control. It often turns into criticism, pressure and hot-and-cold behavior once you're invested. The key difference from real enthusiasm is how they react when you set a boundary or say no.
 
 :::check Love bombing, or someone who's just very keen?
@@ -112,7 +111,7 @@ If you only test one thing, test the "no". Say no to something small and watch w
 
 Being swept off your feet isn't a red flag on its own. The warning sign is speed plus pressure. Real enthusiasm can wait for you to catch up.
 
-## Quick answers
+## Love bombing: what people ask
 
 ### How long does love bombing last?
 

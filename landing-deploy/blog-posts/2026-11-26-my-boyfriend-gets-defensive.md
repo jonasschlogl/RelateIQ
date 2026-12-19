@@ -23,7 +23,7 @@ These work better than most of what people reach for in the moment. Copy them, p
 
 The pattern behind all three: one specific thing, no verdict about who he is, and a clear signal that you're on his side.
 
-My take: most people try to win the argument about whether they're allowed to be upset. I'd skip that fight completely. You don't need him to agree you're right before he can hear you.
+Skip the argument about whether you're allowed to be upset. You don't need him to agree you're right before he can hear you.
 
 :::check A defensive habit, or something bigger?
 kicker: Habit or bigger?
@@ -184,7 +184,7 @@ Defensiveness is about protecting yourself. It becomes something else when the g
 
 If any of this sounds familiar, the issue isn't your wording, and no script will fix it.
 
-## Quick answers
+## Other things people ask about defensiveness
 
 ### Should I just stop bringing things up?
 
