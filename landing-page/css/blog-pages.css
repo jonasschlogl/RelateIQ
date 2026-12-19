@@ -394,3 +394,9 @@ body.spg .article-cta .cta-more { color: #3b2218 !important; font-weight: 700; t
 .listen-btn .lb-ic { width: 30px; height: 30px; border-radius: 50%; background: #3b2218; color: #fff3e2; display: inline-flex; align-items: center; justify-content: center; font-size: 11px; letter-spacing: -1px; }
 .listen-btn .lb-m { font-weight: 500; opacity: .65; }
 .listen-btn.is-on { background: #f58fab; border-color: transparent; }
+.listen-btn { position: relative; overflow: hidden; }
+.listen-btn .lb-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: rgba(59,34,24,.08); }
+.listen-btn .lb-bar i { display: block; height: 100%; width: 0; background: #3b2218; transition: width .25s linear; }
+.listen-btn .lb-m { font-variant-numeric: tabular-nums; }
+.listen-rate { margin: 2px 0 18px 8px; padding: 10px 14px; border-radius: 99px; border: 1.5px solid rgba(59,34,24,.18); background: #fff; color: #3b2218; font: 700 14px "DM Sans", sans-serif; cursor: pointer; vertical-align: top; }
+.listen-rate[hidden] { display: none; }
