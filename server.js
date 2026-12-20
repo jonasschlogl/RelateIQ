@@ -373,7 +373,7 @@ function isEmailVerificationEnforced() {
 const FREE_LIFETIME_ATTACHMENT_LIMIT = 3; // files/photos a Free account can ever attach, combined across all conversations
 const FREE_PRACTICE_MAX_USER_MESSAGES = 8; // user messages in a Free account's one rehearsal; then it closes
 const FREE_LIFETIME_EXPORT_LIMIT = 1; // therapist-summary exports a Free account can generate in total
-const FREE_LIFETIME_PRACTICE_CONVERSATIONS = 1; // Partner Practice rehearsals a Free account can start
+const FREE_MONTHLY_PRACTICE_CONVERSATIONS = 1; // Partner Practice rehearsals a Free account can start per calendar month
 
 // Partner profiles (Practice mode) allowed per plan — omit a plan here (e.g.
 // "premium") to leave it unlimited.
@@ -432,7 +432,7 @@ function modelForPlan(plan) {
 // Pro gets the strong model here too, not just Premium. Free stays on the
 // fast model, which is a small, deliberate exception rather than an
 // oversight: Free gets exactly one lifetime rehearsal (see
-// FREE_LIFETIME_PRACTICE_CONVERSATIONS below) to try the feature, so the
+// FREE_MONTHLY_PRACTICE_CONVERSATIONS below) to try the feature, so the
 // cost of upgrading that single try is negligible either way, and it's
 // still a meaningful reason to upgrade off Free. Premium's edge over Pro
 // stays in Coach Chat and unlimited partner profiles (see
@@ -2190,7 +2190,7 @@ function publicUser(user) {
     // before these fields existed.
     attachments: user.plan === "free" ? { used: user.lifetimeAttachmentCount || 0, limit: FREE_LIFETIME_ATTACHMENT_LIMIT } : null,
     practiceConversations:
-      user.plan === "free" ? { used: user.lifetimePracticeConversations || 0, limit: FREE_LIFETIME_PRACTICE_CONVERSATIONS } : null,
+      user.plan === "free" ? { used: freePracticeUsedThisMonth(user.id), limit: FREE_MONTHLY_PRACTICE_CONVERSATIONS, period: "month" } : null,
     exportSummaries:
       user.plan === "free" ? { used: listDocs(user.id, "export").length, limit: FREE_LIFETIME_EXPORT_LIMIT } : null,
     emailVerified: !!user.emailVerifiedAt,
@@ -2290,6 +2290,14 @@ function adminMiddleware(req, res, next) {
 // total. A marker doc is written per export (so deleting the conversation
 // doesn't give the export back); summaries generated before markers existed
 // still count via the conversations themselves.
+// Free plan: Partner Practice rehearsals started this calendar month. One
+// marker doc per rehearsal (key = "YYYY-MM") so deleting the conversation
+// doesn't hand the rehearsal back.
+function freePracticeUsedThisMonth(userId) {
+  const mk = monthKey();
+  return listDocs(userId, "practicestart").filter((d) => d.key === mk).length;
+}
+
 function freeExportsUsed(db, userId) {
   const markers = listDocs(userId, "export").length;
   const legacy = (db.conversations || []).filter((c) => c.userId === userId && c.therapistSummary).length;
@@ -3058,6 +3066,18 @@ registerTogetherRoutes(app, {
   generateId,
   track,
   sendPush: (userId, payload) => sendPushToUser(userId, payload),
+  monthlyUsage: {
+    // Returns an error message when a paid user is over the monthly fair-use limit, else null.
+    blockedMessage: (user) => {
+      const limit = monthlyLimitFor(user.plan);
+      if (!limit) return null;
+      const used = user.usageMonthly && user.usageMonthly.month === monthKey() ? user.usageMonthly.count : 0;
+      return used >= limit
+        ? `You've reached this month's fair-use limit of ${limit} AI messages on your plan. It resets on the 1st. If you regularly need more, get in touch and we'll sort something out.`
+        : null;
+    },
+    bump: (user) => incrementUserMonthlyUsage(user.id, monthKey()),
+  },
 });
 
 registerPlanShareRoutes(app, { authMiddleware, getUserById, generateId, track, appUrl: APP_URL });
@@ -4438,13 +4458,13 @@ app.post("/api/billing/portal", authMiddleware, async (req, res) => {
 
 // ---------------------------------------------------------------------------
 // Message check: paste a text before you send it and see how it may land,
-// with rewrites. Plans: Free 2 checks a day (the public tools give 1 a day as a teaser), Pro 10 a day with
+// with rewrites. Plans: Free shares the 8 daily messages with Coach Chat (the public tools give 1 a day as a teaser), Pro 10 a day with
 // 2 rewrites (legacy), the single paid plan 40 a day with 3 rewrites on the advanced
 // model, tailored to the person (their profile) and what has worked before.
 // Only a counter marker is stored (doc kind "mcheck"), never the text itself.
 // ---------------------------------------------------------------------------
 
-const MESSAGE_CHECK_LIMITS = { free: { perDay: 2 }, pro: { perDay: 10 }, premium: { perDay: 40 } };
+const MESSAGE_CHECK_LIMITS = { free: { perDay: FREE_DAILY_LIMIT }, pro: { perDay: 10 }, premium: { perDay: 40 } };
 
 function messageCheckUsage(user) {
   const docs = listDocs(user.id, "mcheck");
@@ -4489,14 +4509,14 @@ app.post("/api/message-check", authMiddleware, async (req, res) => {
       return res.status(403).json({
         error:
           user.plan === "free"
-            ? `You've used today's ${usage.limit} free message checks. They reset tomorrow. Pro gives you ${MESSAGE_CHECK_LIMITS.premium.perDay} a day.`
+            ? `You've used today's ${usage.limit} free messages. They reset tomorrow. Pro gives you ${MESSAGE_CHECK_LIMITS.premium.perDay} message checks a day.`
             : `You've used today's ${usage.limit} message checks. They reset tomorrow.`,
         messageCheckLimit: true,
         upgradeRequired: true,
         usage,
       });
     }
-    if (isOverDailyLimit(user, res, { skipFreeDaily: user.plan === "free" })) return;
+    if (isOverDailyLimit(user, res)) return;
 
     const labels = premium ? ["Calmer", "More direct", "Warmer"] : ["Calmer", "More direct"];
     const mcMode = TRY_MODES[Object.prototype.hasOwnProperty.call(TRY_MODES, b.mode) ? b.mode : "tone"];
@@ -4529,7 +4549,7 @@ app.post("/api/message-check", authMiddleware, async (req, res) => {
 
     saveDoc({ id: generateId("mchk"), userId: user.id, kind: "mcheck", key: generateId("mk"), title: "", data: {} });
     track("message_check", user.id);
-    if (user.plan !== "free") bumpUsage(user, mcModel);
+    bumpUsage(user, mcModel);
 
     res.json({
       read: asStr(raw.read, 400),
@@ -5196,9 +5216,9 @@ app.post("/api/conversations", authMiddleware, async (req, res) => {
       return res.status(400).json({ error: "Select or create a partner profile to start a practice conversation." });
     }
 
-    if (req.user.plan === "free" && (req.user.lifetimePracticeConversations || 0) >= FREE_LIFETIME_PRACTICE_CONVERSATIONS) {
+    if (req.user.plan === "free" && freePracticeUsedThisMonth(req.user.id) >= FREE_MONTHLY_PRACTICE_CONVERSATIONS) {
       return res.status(403).json({
-        error: `The Free plan includes ${FREE_LIFETIME_PRACTICE_CONVERSATIONS} Partner Practice rehearsal${FREE_LIFETIME_PRACTICE_CONVERSATIONS === 1 ? "" : "s"} to try it out. Upgrade to Pro for unlimited Partner Practice.`,
+        error: `The Free plan includes ${FREE_MONTHLY_PRACTICE_CONVERSATIONS} Partner Practice rehearsal${FREE_MONTHLY_PRACTICE_CONVERSATIONS === 1 ? "" : "s"} a month. It comes back on the 1st, or upgrade to Pro for unlimited Partner Practice.`,
         upgradeRequired: true,
       });
     }
@@ -5286,6 +5306,7 @@ app.post("/api/conversations", authMiddleware, async (req, res) => {
   if (isPractice) createRehearsalNote(req.user.id, conv, partner);
   if (isPractice && req.user.plan === "free") {
     incrementUserColumn(req.user.id, "lifetimePracticeConversations", 1);
+    saveDoc({ id: generateId("doc"), userId: req.user.id, kind: "practicestart", key: monthKey(), title: conv.title || "", data: {} });
   }
   res.json(
     isPractice && req.user.plan === "free"

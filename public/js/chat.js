@@ -1727,11 +1727,11 @@ async function renderPracticeSetup() {
   renderPartnerList();
 }
 
-// Free-plan-only "N of LIMIT free rehearsals left" banner on the Practice
+// Free-plan-only "N of LIMIT free rehearsals left this month" banner on the Practice
 // setup screen (task #92) — shown BEFORE anyone picks a partner, so hitting
-// FREE_LIFETIME_PRACTICE_CONVERSATIONS is never a surprise 403 after
+// FREE_MONTHLY_PRACTICE_CONVERSATIONS is never a surprise 403 after
 // already filling out a scenario and picking someone to practice with.
-// Pro/Pro have no lifetime cap (practiceConversations is null for
+// Pro/Pro have no cap (practiceConversations is null for
 // them — see publicUser in server.js), so this stays hidden. Once the free
 // rehearsal(s) are used up, this doubles as the primary "upgrade" nudge for
 // Practice mode, right where someone would otherwise hit a dead end.
@@ -1752,8 +1752,8 @@ function renderPracticeLimitBanner(user) {
   const textSpan = document.createElement("span");
   textSpan.textContent =
     remaining > 0
-      ? `Free plan: ${remaining} of ${pc.limit} practice rehearsal${pc.limit === 1 ? "" : "s"} left.`
-      : `You've used your free Partner Practice rehearsal${pc.limit === 1 ? "" : "s"}. Upgrade to Pro for unlimited practice.`;
+      ? `Free plan: ${remaining} of ${pc.limit} practice rehearsal${pc.limit === 1 ? "" : "s"} left this month.`
+      : `You've used this month's free Partner Practice rehearsal${pc.limit === 1 ? "" : "s"}. It comes back on the 1st, or upgrade to Pro for unlimited practice.`;
   banner.appendChild(textSpan);
 
   if (remaining <= 0) {
@@ -2132,8 +2132,8 @@ async function selectPartnerAndStart(partnerId) {
     }
     const result = await startPracticeConversation({ partnerProfileId: partnerId, scenario, intensity, roleSwap, planFirst, memory: practiceMemory === null ? undefined : (practiceMemory.mode === "all" ? null : practiceMemory) });
     if (!result.ok) {
-      // Most commonly the free-plan lifetime-practice limit (see
-      // FREE_LIFETIME_PRACTICE_CONVERSATIONS in server.js) — the banner
+      // Most commonly the free-plan monthly practice limit (see
+      // FREE_MONTHLY_PRACTICE_CONVERSATIONS in server.js) — the banner
       // above the partner list already warns about this ahead of time (see
       // renderPracticeLimitBanner), this is the graceful catch for anyone
       // who clicks anyway (or hit the limit via a rehearsal in another tab).
@@ -2985,7 +2985,7 @@ function appendPracticeDebrief(debrief, ctx) {
 }
 
 // "Try again" on the practice debrief card (task #91). Free-plan users
-// only get FREE_LIFETIME_PRACTICE_CONVERSATIONS rehearsal(s) total, so this
+// only get FREE_MONTHLY_PRACTICE_CONVERSATIONS rehearsal(s) a month, so this
 // can legitimately fail with the same upgrade-required shape sendMessage
 // already handles — reuses showComposerError (with its "Try Pro free"
 // button) rather than a bare alert() for that specific case, since the
