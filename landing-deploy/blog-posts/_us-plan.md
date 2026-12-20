@@ -22,6 +22,7 @@ Pick the next task from the top of this list unless something better shows up in
 - [ ] my husband doesn't help with anything (links to mental load)
 
 ## Done
+- [x] divorce-month (2026-12-20): seasonal, new area (marriage/divorce), own analysis of state divorce data; links from holidays + should-i-break-up
 - [x] ai-relationship-advice (2026-12-19)
 - [x] how-to-apologize-to-your-husband (2026-12-18)
 - [x] how-to-apologize-to-your-wife (2026-12-18)
