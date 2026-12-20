@@ -117,6 +117,8 @@ When you do debrief, start with what went well, then one thing each of you would
 
 Try: "I'm glad we went. I loved seeing your dad with the kids. Next year, could we stay two nights instead of four?"
 
+If the holidays left you questioning the whole relationship, give it a few weeks. January has a reputation as [divorce month](/blog/divorce-month/), but the data tells a calmer story.
+
 ## How to split the holidays fairly when you're married or dating
 
 There's no single fair way. Couples commonly:
