@@ -15,13 +15,14 @@ Pick the next task from the top of this list unless something better shows up in
 
 ## 2. New articles (narrow variants with impressions)
 - [x] how to apologize to your wife: done 2026-12-18, how-to-apologize-to-your-wife. Husband: done 2026-12-18, how-to-apologize-to-your-husband. (GSC: 4 variants at 18-49) and how to apologize to your husband (47.5). Main post sits at 64; "how to apologize sincerely in a relationship" has the most impressions of any query (15, pos 77): also put "sincerely" into the main post title.
-- [ ] signs your husband is losing interest (63) + "signs your long distance boyfriend is losing interest" (65) as a section.
+- [x] (2026-12-21, signs-your-husband-is-losing-interest + 5 translations) signs your husband is losing interest (63) + "signs your long distance boyfriend is losing interest" (65) as a section.
 - [ ] how to know if you should break up (many variants at 35-81: "how to know if you should break up", "when to know to break up", "should i break up"). Retitle should-i-break-up-with-my-partner first; new post only if it stays past 50.
 - [x] (2026-12-19, ai-relationship-advice + 5 translations) AI relationship advice: is it any good, and how to use it ("ai relationship advice" 14 impr pos 33, "relationship ai advice" 23 with a click, "using ai for relationship advice" 9, "ai relationship coach" 79). Honest guide with limits; links to Coach Chat.
 - [ ] how to explain relationship anxiety to your partner
 - [ ] my husband doesn't help with anything (links to mental load)
 
 ## Done
+- [x] signs-your-husband-is-losing-interest (2026-12-21): own review of top 5 results; links from signs-your-partner + my-wife-angry
 - [x] divorce-month (2026-12-20): seasonal, new area (marriage/divorce), own analysis of state divorce data; links from holidays + should-i-break-up
 - [x] ai-relationship-advice (2026-12-19)
 - [x] how-to-apologize-to-your-husband (2026-12-18)

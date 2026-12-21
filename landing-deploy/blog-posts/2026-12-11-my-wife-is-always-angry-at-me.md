@@ -81,7 +81,7 @@ If this keeps ending in the same argument, try having the talk in [Together](/to
 
 Sometimes the anger really isn't mostly about the marriage. Work stress, caring for children or aging parents, money worries, poor sleep, depression and hormonal changes can all show up as irritability, and the closest person often gets the worst of it.
 
-That doesn't make it okay to be constantly snapped at. But it changes the conversation. "You've seemed really stressed and short-tempered for a while, and I'm worried about you" opens a door that "you're always angry at me" closes. If low mood or irritability lasts more than a couple of weeks, it's worth encouraging her to talk to a doctor.
+That doesn't make it okay to be constantly snapped at. But it changes the conversation. "You've seemed really stressed and short-tempered for a while, and I'm worried about you" opens a door that "you're always angry at me" closes. If low mood or irritability lasts more than a couple of weeks, it's worth encouraging her to talk to a doctor. The same is true the other way around: in men, depression often shows up as anger and withdrawal, as our guide to [signs your husband is losing interest](/blog/signs-your-husband-is-losing-interest/) explains.
 
 ## When anger crosses a line
 

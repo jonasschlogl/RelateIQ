@@ -143,6 +143,8 @@ Try saying: "You've seemed really flat lately. How are you, honestly?"
 
 Sometimes the honest answer is that they've drifted, or that they're unsure. That hurts, but it's information you can work with. Many couples find their way back with effort on both sides, sometimes with a couples therapist. If your partner says they don't know how they feel, give it a little time, but not unlimited time. Our guides on [emotionally unavailable partners](/blog/emotionally-unavailable-partner/) and [whether to break up](/blog/should-i-break-up-with-my-partner/) may help you decide what you need.
 
+If you're married and the distance is coming from your husband, our guide to [signs your husband is losing interest](/blog/signs-your-husband-is-losing-interest/) looks at how depression, stress and a marriage on autopilot can look the same from the outside.
+
 If you're dreading that first conversation, you can plan it in Coach Chat first.
 
 Asking "are you still in this?" is scary, but not asking is usually worse. Months of guessing cost more than one honest conversation.
