@@ -1252,6 +1252,28 @@ function wireEmptyMemory() {
   });
 }
 
+// "Coach remembers": a small line on the empty Coach screen so it is clear this is not a blank chatbot. Hidden when there is nothing to show.
+async function loadMemoryCard() {
+  try {
+    const res = await authFetch("/api/memory");
+    if (!res.ok) return;
+    const mem = await safeJson(res);
+    if (!mem || mem.empty || !mem.sections) return;
+    const pick = [];
+    ["facts", "themes", "patterns", "openThreads"].forEach((k) => (mem.sections[k] || []).forEach((i) => { if (i && i.text && pick.length < 2 && !pick.includes(i.text)) pick.push(i.text); }));
+    const host = document.querySelector("#empty-state");
+    if (!pick.length || !host || host.querySelector(".co-mem")) return;
+    const short = (t) => { t = String(t).replace(/\s+/g, " ").trim(); return t.length > 64 ? t.slice(0, 61).trimEnd() + "\u2026" : t; };
+    const card = document.createElement("a");
+    card.className = "co-mem";
+    card.href = "know.html";
+    card.innerHTML = '<span class="cm-h"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 00-3.6 10.8c.4.4.6.9.6 1.4V16h6v-.8c0-.5.2-1 .6-1.4A6 6 0 0012 3zM9.5 19.5h5M10.5 22h3"/></svg>Coach remembers</span><span class="cm-list">' +
+      pick.map((t) => '<span data-no-i18n>' + escapeHtml(short(t)) + "</span>").join("") + '</span><span class="cm-all">See all</span>';
+    const anchor = host.querySelector(".eb-mem");
+    host.insertBefore(card, anchor || null);
+  } catch (e) { /* the empty screen works fine without it */ }
+}
+
 function renderEmptyState() {
   const chatDiv = document.getElementById("chat");
   // Coach Chat with no conversation yet: a greeting, the three small tools, and the message box below.
@@ -1282,6 +1304,7 @@ function renderEmptyState() {
       })
     );
     wireEmptyMemory();
+    loadMemoryCard();
     const inp0 = document.getElementById("input");
     if (inp0 && window.matchMedia("(min-width: 901px)").matches) inp0.focus();
     return;
@@ -2525,15 +2548,9 @@ function appendMessage(role, text, animate, ctx, attachments, messageId, feedbac
   textEl.className = "msg-text";
   bubble.appendChild(textEl);
 
-  // Coach Chat only — a drafted message to copy is specifically a Coach
-  // Chat behavior (see extractDraftedMessages above), not something Partner
-  // Practice's in-character roleplay replies do.
-  if (!isUser && !isPractice && text) {
-    const drafts = extractDraftedMessages(text);
-    if (drafts.length > 0) {
-      bubble.appendChild(buildCopyDraftRow(drafts));
-    }
-  }
+  // Coach Chat only: a message the coach drafts for the person to send is shown as a "You could send" card with a Copy button
+  // (see renderWithDraftCards). Partner Practice's in-character replies stay plain text.
+  const useDraftCards = !isUser && !isPractice && !!text && extractDraftedMessages(text).length > 0;
 
   // Coach Chat only (not Practice — see buildFeedbackButtons) and only once
   // the server has actually assigned this message an id (older messages
@@ -2554,7 +2571,9 @@ function appendMessage(role, text, animate, ctx, attachments, messageId, feedbac
 
   if (text) {
     if (animate) {
-      typeText(textEl, text);
+      typeText(textEl, text, 12, useDraftCards ? () => renderWithDraftCards(textEl, text) : null);
+    } else if (useDraftCards) {
+      renderWithDraftCards(textEl, text);
     } else {
       textEl.innerText = text;
     }
@@ -2933,7 +2952,7 @@ async function retryPracticeConversation(ctx, btn) {
   }
 }
 
-function typeText(element, text, speed = 12) {
+function typeText(element, text, speed = 12, onDone) {
   let i = 0;
   element.innerText = "";
   function typing() {
@@ -2941,9 +2960,64 @@ function typeText(element, text, speed = 12) {
       element.innerText += text[i] === " " ? " " : text[i];
       i++;
       setTimeout(typing, speed);
+    } else if (onDone) {
+      onDone();
     }
   }
   typing();
+}
+
+// A reply with drafted messages: ordinary text stays as it is, every quoted draft becomes a card ("You could send") with one Copy button.
+function renderWithDraftCards(el, text) {
+  el.textContent = "";
+  QUOTE_LINE_RE.lastIndex = 0;
+  let last = 0;
+  let m;
+  const addText = (t) => {
+    t = t.replace(/^\s*\n/, "").replace(/\n\s*$/, "");
+    if (!t.trim()) return;
+    const d = document.createElement("div");
+    d.className = "msg-seg";
+    d.textContent = t;
+    el.appendChild(d);
+  };
+  while ((m = QUOTE_LINE_RE.exec(text))) {
+    const content = m[1].trim();
+    if (!(content.length >= 8 && content.includes(" "))) continue;
+    addText(text.slice(last, m.index));
+    el.appendChild(buildDraftCard(content));
+    last = m.index + m[0].length;
+  }
+  addText(text.slice(last));
+}
+
+function buildDraftCard(draft) {
+  const card = document.createElement("div");
+  card.className = "draft-card";
+  const top = document.createElement("div");
+  top.className = "dc-top";
+  const lab = document.createElement("span");
+  lab.className = "dc-label";
+  lab.textContent = "You could send";
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "dc-copy";
+  btn.textContent = "Copy";
+  btn.addEventListener("click", () => {
+    if (!navigator.clipboard) { showComposerError("Couldn't copy automatically. Please select the text manually."); return; }
+    navigator.clipboard.writeText(draft).then(() => {
+      btn.textContent = "Copied";
+      btn.classList.add("done");
+      setTimeout(() => { btn.textContent = "Copy"; btn.classList.remove("done"); }, 1800);
+    }).catch(() => showComposerError("Couldn't copy automatically. Please select the text manually."));
+  });
+  top.appendChild(lab);
+  top.appendChild(btn);
+  const p = document.createElement("p");
+  p.textContent = draft;
+  card.appendChild(top);
+  card.appendChild(p);
+  return card;
 }
 
 // ---- Read it, inside Coach --------------------------------------------------

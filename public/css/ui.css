@@ -528,3 +528,52 @@ body.ui #tg-room { max-width: 760px; padding: 0 20px; }
 .ui .tool-shortcuts button:focus-visible { outline: 2px solid var(--ui-pink-d); outline-offset: 2px; }
 body.ui.v2-coach:not(:has(#empty-state)):not(.tool-on) .tool-shortcuts { display: flex; }
 @media (max-width: 900px) { .ui .tool-shortcuts { width: calc(100% - 24px); margin-bottom: 8px; } }
+
+/* ===== polish: reply cards, "Coach remembers", calm motion ===== */
+.ui .msg-seg { white-space: pre-wrap; overflow-wrap: anywhere; }
+.ui .msg-seg + .draft-card, .ui .draft-card + .msg-seg { margin-top: 12px; }
+.ui .draft-card { margin: 12px 0 4px; padding: 14px 16px 16px; border-radius: 16px; background: #fff; border: 1px solid var(--ui-line2); box-shadow: 0 1px 2px rgba(59, 34, 24, .04), 0 10px 26px -18px rgba(59, 34, 24, .3); position: relative; }
+.ui .draft-card::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 3px; border-radius: 0 3px 3px 0; background: linear-gradient(180deg, var(--ui-butter), var(--ui-pink)); }
+.ui .dc-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+.ui .dc-label { font: 700 11px "DM Sans", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--ui-pink-d); }
+.ui .dc-copy { height: 30px; padding: 0 14px; border-radius: 99px; border: 1px solid var(--ui-line2); background: var(--ui-bg); color: var(--ui-ink); font: 600 13px "DM Sans", sans-serif; cursor: pointer; transition: background .15s, border-color .15s; }
+.ui .dc-copy:hover { background: var(--ui-ink); color: #fff; border-color: var(--ui-ink); }
+.ui .dc-copy.done { background: var(--ui-butter-s); border-color: var(--ui-butter); color: var(--ui-ink); }
+.ui .draft-card p { margin: 0; white-space: pre-wrap; font: 400 16px/1.6 "DM Sans", sans-serif; color: var(--ui-ink); }
+
+.ui .co-mem { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; max-width: 640px; margin: 22px auto 0; padding: 10px 14px; border-radius: 16px; background: rgba(255, 255, 255, .7); border: 1px solid var(--ui-line); text-decoration: none; color: var(--ui-ink2); font: 500 13px "DM Sans", sans-serif; text-align: left; transition: border-color .15s, background .15s; animation: uiRise .5s .25s ease both; }
+.ui .co-mem:hover { background: #fff; border-color: var(--ui-line2); }
+.ui .co-mem .cm-h { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; color: var(--ui-ink); }
+.ui .co-mem .cm-h svg { width: 16px; height: 16px; fill: none; stroke: var(--ui-pink-d); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.ui .co-mem .cm-list { display: flex; flex-wrap: wrap; gap: 6px; flex: 1; min-width: 0; }
+.ui .co-mem .cm-list span { padding: 3px 10px; border-radius: 99px; background: var(--ui-soft); color: var(--ui-ink2); font-weight: 500; }
+.ui .co-mem .cm-all { margin-left: auto; color: var(--ui-pink-d); font-weight: 600; }
+.ui .co-sub::before { content: ""; display: inline-block; width: 14px; height: 14px; margin: -3px 7px 0 0; vertical-align: middle; background: currentColor; opacity: .7; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='11' width='16' height='10' rx='2'/%3E%3Cpath d='M8 11V7a4 4 0 018 0v4'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='11' width='16' height='10' rx='2'/%3E%3Cpath d='M8 11V7a4 4 0 018 0v4'/%3E%3C/svg%3E") center / contain no-repeat; }
+
+/* soft moving colour behind the greeting (only on the empty Coach screen) */
+.ui.v2-coach .chat-wrapper { isolation: isolate; overflow: hidden; }
+body.ui.v2-coach:has(#empty-state) .chat-wrapper::before { content: ""; position: absolute; z-index: -1; pointer-events: none; top: -12%; left: 8%; right: 8%; height: 75%; background: radial-gradient(40% 55% at 30% 40%, rgba(249, 217, 138, .5), transparent 70%), radial-gradient(38% 50% at 70% 30%, rgba(245, 143, 171, .34), transparent 70%), radial-gradient(34% 45% at 55% 70%, rgba(248, 199, 163, .4), transparent 70%); filter: blur(24px); animation: uiAurora 22s ease-in-out infinite alternate; }
+
+@keyframes uiAurora { 0% { transform: translate3d(-3%, 0, 0) scale(1); } 100% { transform: translate3d(4%, 5%, 0) scale(1.12); } }
+@keyframes uiRise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes uiMeter { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes uiShimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+
+.ui .message-row { animation: uiRise .35s ease both; }
+.ui .co-hello, .ui .co-sub { animation: uiRise .5s ease both; }
+.ui .co-sub { animation-delay: .06s; }
+.ui .co-tool { animation: uiRise .5s ease both; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.ui .co-tool.t1 { animation-delay: .1s; } .ui .co-tool.t2 { animation-delay: .16s; } .ui .co-tool.t3 { animation-delay: .22s; }
+.ui .co-tool:hover { transform: translateY(-3px); }
+.ui .co-tool:hover .ic { transform: scale(1.06) rotate(-3deg); }
+.ui .co-tool .ic { transition: transform .25s ease; }
+.ui .co-starters { animation: uiRise .5s .3s ease both; }
+.ui .tr-meter i.on { transform-origin: left center; animation: uiMeter .5s .15s ease both; }
+.ui .tr-busy { background: linear-gradient(100deg, transparent 20%, rgba(249, 217, 138, .35) 50%, transparent 80%) 200% 0 / 200% 100%; border-radius: 10px; animation: uiShimmer 1.6s linear infinite; }
+.ui .tr-card, .ui .tr { animation: uiRise .4s ease both; }
+
+@media (prefers-reduced-motion: reduce) {
+  body.ui.v2-coach:has(#empty-state) .chat-wrapper::before { animation: none; }
+  .ui .message-row, .ui .co-hello, .ui .co-sub, .ui .co-tool, .ui .co-starters, .ui .co-mem, .ui .tr-meter i.on, .ui .tr-busy, .ui .tr-card, .ui .tr { animation: none !important; }
+  .ui .co-tool, .ui .co-tool .ic { transition: none; }
+}
