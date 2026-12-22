@@ -3020,6 +3020,33 @@ function buildDraftCard(draft) {
   return card;
 }
 
+// "Your chat at a glance": a few numbers worked out in the browser from an uploaded chat (nothing extra is sent anywhere).
+function appendChatStatsCard(st) {
+  try {
+    const chatDiv = document.getElementById("chat");
+    if (!chatDiv || !st || !st.messages) return;
+    const H = ChatParse.human;
+    const pct = (a, b) => (a + b ? Math.round((a / (a + b)) * 100) : 50);
+    const row = (label, a, b, fmt) => {
+      const pa = pct(a, b);
+      return '<div class="cs-row"><div class="cs-lab">' + label + '</div><div class="cs-bar"><i style="width:' + pa + '%"></i></div><div class="cs-vals"><span><b>' + fmt(a) + "</b> You</span><span>" + escapeHtml(st.otherName) + " <b>" + fmt(b) + "</b></span></div></div>";
+    };
+    const num = (n) => String(n);
+    let html = '<div class="cs-h">Your chat at a glance</div>' + row("Messages", st.messages.you, st.messages.other, num);
+    if (st.reply && st.reply.you != null && st.reply.other != null) {
+      const ry = Math.max(st.reply.you, 1), ro = Math.max(st.reply.other, 1);
+      html += '<div class="cs-row"><div class="cs-lab">Usually replies within</div><div class="cs-vals cs-plain"><span><b>' + H(st.reply.you) + "</b> You</span><span>" + escapeHtml(st.otherName) + " <b>" + H(st.reply.other) + "</b></span></div></div>";
+    }
+    if (st.starts && (st.starts.you || st.starts.other)) html += row("Starts the conversation", st.starts.you, st.starts.other, num);
+    if (st.longest) html += '<div class="cs-note">Longest silence: ' + H(st.longest.gap) + "</div>";
+    const row_ = document.createElement("div");
+    row_.className = "message-row ai chat-stats-row";
+    row_.innerHTML = '<div class="chat-stats">' + html + "</div>";
+    chatDiv.appendChild(row_);
+    chatDiv.scrollTop = chatDiv.scrollHeight;
+  } catch (e) { /* the numbers are a bonus */ }
+}
+
 // ---- Read it, inside Coach --------------------------------------------------
 // Uploading a chat happens inside the Coach chat itself: pick the file, it is sent to Coach, and Coach asks what the person wants from it.
 function openReadIt() { document.getElementById("chat-file-input")?.click(); }
@@ -3049,6 +3076,7 @@ async function onChatFilesSelected(e) {
   await sendMessage({
     message: r.summary,
     chatUpload: { source: r.source, count: r.count, names: r.names, you: r.you, from: r.from, to: r.to, text: r.text },
+    chatStats: r.stats || null,
   });
 }
 
@@ -3157,6 +3185,7 @@ async function sendMessage(opts) {
   clearPendingAttachments();
 
   const userBubble = appendMessage("user", message, false, currentConvCtx, attachmentsForDisplay);
+  if (opts && opts.chatStats) appendChatStatsCard(opts.chatStats);
   const thinkingText = currentConvCtx.mode === "practice" ? `${currentConvCtx.partnerName || "Your partner"} is typing…` : "RelationshipAI is thinking…";
   const thinkingBubble = appendMessage("assistant", thinkingText, false, currentConvCtx);
   thinkingBubble.classList.add("is-thinking");
@@ -3352,6 +3381,30 @@ function renderUsageBadge(user) {
       : "Today's free messages are used up. They reset tomorrow, or upgrade to Pro for no daily cap";
   badge.classList.toggle("usage-badge-low", remaining <= 1);
   badge.style.display = "inline-flex";
+  renderLimitNote(remaining);
+}
+
+// Free plan, 1 or 2 messages left today: one soft line above the message box (the full dialog only opens when the limit is reached).
+function renderLimitNote(remaining) {
+  let n = document.getElementById("limit-note");
+  let dismissed = false;
+  try { dismissed = sessionStorage.getItem("rai_limit_note_x") === new Date().toISOString().slice(0, 10) + ":" + remaining; } catch (e) {}
+  if (!(remaining > 0 && remaining <= 2) || dismissed) { if (n) n.remove(); return; }
+  const text = '<span><b>' + remaining + (remaining === 1 ? " free message" : " free messages") + ' left today.</b> Pro removes the daily limit.</span>';
+  if (!n) {
+    n = document.createElement("div");
+    n.id = "limit-note";
+    n.className = "limit-note";
+    const anchor = document.getElementById("tool-shortcuts") || document.getElementById("input-area");
+    if (!anchor || !anchor.parentNode) return;
+    anchor.parentNode.insertBefore(n, anchor);
+  }
+  n.innerHTML = text + '<span style="display:flex;gap:6px;align-items:center"><button type="button" class="ln-go">Try Pro free</button><button type="button" class="ln-x" aria-label="Dismiss">&#10005;</button></span>';
+  n.querySelector(".ln-go").addEventListener("click", () => startCheckout("pro"));
+  n.querySelector(".ln-x").addEventListener("click", () => {
+    try { sessionStorage.setItem("rai_limit_note_x", new Date().toISOString().slice(0, 10) + ":" + remaining); } catch (e) {}
+    n.remove();
+  });
 }
 
 async function refreshPlanBadge() {

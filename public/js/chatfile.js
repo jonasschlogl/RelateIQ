@@ -65,6 +65,7 @@
         you: you ? ChatParse.firstName(you) : null,
         from: parsed.from || null,
         to: parsed.to || null,
+        stats: (function () { try { return you ? ChatParse.stats(parsed, you, 0) : null; } catch (e) { return null; } })(),
         summary: "Uploaded a chat: " + f.count.toLocaleString("en-GB") + " messages between " + names.join(" and ") + (parsed.speakers.length > 2 ? " and others" : "") + (span ? ", " + span : "") + ".",
       };
     }

@@ -577,3 +577,38 @@ body.ui.v2-coach:has(#empty-state) .chat-wrapper::before { content: ""; position
   .ui .message-row, .ui .co-hello, .ui .co-sub, .ui .co-tool, .ui .co-starters, .ui .co-mem, .ui .tr-meter i.on, .ui .tr-busy, .ui .tr-card, .ui .tr { animation: none !important; }
   .ui .co-tool, .ui .co-tool .ic { transition: none; }
 }
+
+/* help page: the phone icon inside the round call button */
+.ui .hc-call .v2-ico { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.ui .hc-call { color: #fff3e2; }
+
+/* "Your chat at a glance" after uploading a chat */
+.ui .message-row.chat-stats-row { padding-left: 0; }
+.ui .chat-stats { width: 100%; max-width: 520px; padding: 18px 20px 16px; border-radius: 20px; background: #fff; border: 1px solid var(--ui-line); box-shadow: var(--ui-shadow); }
+.ui .cs-h { font: 700 11px "DM Sans", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--ui-pink-d); margin-bottom: 12px; }
+.ui .cs-row { margin-bottom: 14px; }
+.ui .cs-lab { font: 600 13px "DM Sans", sans-serif; color: var(--ui-ink2); margin-bottom: 6px; }
+.ui .cs-bar { height: 8px; border-radius: 99px; background: #f4b8c4; overflow: hidden; }
+.ui .cs-bar i { display: block; height: 100%; background: var(--ui-ink); border-radius: 99px; transform-origin: left; animation: uiMeter .7s .1s ease both; }
+.ui .cs-vals { display: flex; justify-content: space-between; margin-top: 6px; font: 400 13px "DM Sans", sans-serif; color: var(--ui-muted); }
+.ui .cs-vals b { color: var(--ui-ink); font-weight: 700; }
+.ui .cs-plain { margin-top: 0; }
+.ui .cs-note { font: 400 13px "DM Sans", sans-serif; color: var(--ui-muted); padding-top: 10px; border-top: 1px solid var(--ui-line); }
+@media (prefers-reduced-motion: reduce) { .ui .cs-bar i { animation: none; } }
+
+/* dialogs and the "all conversations" window */
+.history-modal-card .history-modal-search, .modal-card .history-modal-search { height: 44px; padding: 0 16px; border-radius: 14px; border: 1px solid var(--ui-line2); background: var(--ui-bg); font: 400 15px "DM Sans", sans-serif; color: var(--ui-ink); box-shadow: none; outline: none; }
+.history-modal-card .history-modal-search:focus { border-color: rgba(59, 34, 24, .5); background: #fff; box-shadow: 0 0 0 3px rgba(245, 143, 171, .25); outline: none; }
+.history-modal-card .history-modal-header h3 { font: 600 20px "Fraunces", Georgia, serif; letter-spacing: -.01em; }
+.dialog-card .btn:focus-visible { outline: 2px solid rgba(59, 34, 24, .55); outline-offset: 2px; }
+.dialog-card .dialog-message { font: 500 16px/1.55 "DM Sans", system-ui, sans-serif; }
+.modal-overlay { background: rgba(59, 34, 24, .38); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+
+/* a gentle note above the message box when the free messages run low */
+.ui .limit-note { flex: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; width: calc(100% - 40px); max-width: 760px; margin: 0 auto 10px; padding: 9px 12px 9px 16px; border-radius: 14px; background: var(--ui-butter-s); border: 1px solid rgba(249, 217, 138, .8); font: 500 13.5px "DM Sans", sans-serif; color: var(--ui-ink); animation: uiRise .4s ease both; }
+.ui .limit-note b { font-weight: 700; }
+.ui .limit-note button { flex: none; height: 30px; padding: 0 14px; border-radius: 99px; border: 0; background: var(--ui-ink); color: #fff; font: 600 13px "DM Sans", sans-serif; cursor: pointer; }
+.ui .limit-note button:hover { background: var(--ui-pink-d); }
+.ui .limit-note .ln-x { background: transparent; color: var(--ui-muted); height: 28px; width: 28px; padding: 0; font-size: 14px; }
+.ui .limit-note .ln-x:hover { background: rgba(59, 34, 24, .08); color: var(--ui-ink); }
+@media (max-width: 900px) { .ui .limit-note { width: calc(100% - 24px); font-size: 13px; } }

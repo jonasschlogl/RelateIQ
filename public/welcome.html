@@ -17,6 +17,14 @@
   <link rel="stylesheet" href="css/app-theme.css?v=26" />
   <script src="js/i18n.js?v=1"></script>
   <script defer src="https://cloud.umami.is/script.js" data-website-id="62eda2bd-4092-439e-9668-755fa2ca5aea"></script>
+  <style>
+    .welcome-coach { display: flex; flex-direction: column; align-items: center; gap: 4px; max-width: 520px; margin: 22px auto 0; padding: 16px 22px; border-radius: 20px; background: #fff; border: 1px solid rgba(59,34,24,.14); color: #3b2218; text-decoration: none; text-align: center; transition: transform .2s ease, box-shadow .2s ease; }
+    .welcome-coach:hover { transform: translateY(-2px); box-shadow: 0 14px 30px -18px rgba(59,34,24,.4); }
+    .welcome-coach b { font: 700 15px "DM Sans", sans-serif; }
+    .welcome-coach span { font: 400 13.5px/1.4 "DM Sans", sans-serif; color: #7d675b; }
+    .welcome-opt { transition: transform .2s ease; } .welcome-opt:hover { transform: translateY(-3px); }
+    @media (prefers-reduced-motion: reduce) { .welcome-coach, .welcome-opt { transition: none; } }
+  </style>
 </head>
 <body class="welcome-body">
 
@@ -37,7 +45,7 @@
       </a>
     </div>
 
-    <a class="welcome-skip" href="chat.html?new=1" data-umami-event="welcome-talk">Or talk something through with your coach</a>
+    <a class="welcome-coach" href="chat.html?new=1" data-umami-event="welcome-talk"><b>Not sure yet? Just talk it through with Coach</b><span>Tell it what happened. It remembers, so you only explain once.</span></a>
     <p class="welcome-note">Private to you. Not a replacement for therapy.</p>
   </main>
 
