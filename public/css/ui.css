@@ -612,3 +612,7 @@ body.ui.v2-coach:has(#empty-state) .chat-wrapper::before { content: ""; position
 .ui .limit-note .ln-x { background: transparent; color: var(--ui-muted); height: 28px; width: 28px; padding: 0; font-size: 14px; }
 .ui .limit-note .ln-x:hover { background: rgba(59, 34, 24, .08); color: var(--ui-ink); }
 @media (max-width: 900px) { .ui .limit-note { width: calc(100% - 24px); font-size: 13px; } }
+
+/* Coach scrolls and gives a little with the finger like the other pages, even when there is little on the screen */
+.ui.v2-coach .chat-messages::before { content: ""; float: left; width: 0; height: calc(100% + 2px); }
+.ui.v2-coach .chat-messages { overscroll-behavior-y: auto; -webkit-overflow-scrolling: touch; }
