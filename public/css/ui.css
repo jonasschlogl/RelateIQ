@@ -15,6 +15,8 @@
   --ui-ok-s: #e7f4ec;
   --ui-warn-s: #fcf1dc;
   --ui-bar: #f4b8c4;
+  --ui-me-bg: #fcebf0;
+  --ui-me-line: rgba(229, 113, 138, .18);
   color-scheme: light;
   --ui-ink: #3b2218;
   --ui-ink2: #5e4336;
@@ -48,7 +50,7 @@ body.ui.app-side { padding-left: var(--ui-side-w); }
 .ui .v2-side { position: fixed; inset: 0 auto 0 0; width: var(--ui-side-w); z-index: 60; background: var(--ui-side); color: var(--ui-ink); border-right: 1px solid var(--ui-line); padding: 18px 12px 12px; display: flex; flex-direction: column; gap: 4px; height: 100vh; height: 100dvh; overflow: hidden; }
 .ui .v2-brand { display: flex; align-items: center; gap: 10px; padding: 4px 10px 14px; color: var(--ui-ink); text-decoration: none; font: 600 21px/1 "Fraunces", Georgia, serif; font-variation-settings: "SOFT" 100, "WONK" 0; letter-spacing: -.02em; }
 .ui .v2-brand b { font-weight: 600; color: inherit; }
-.ui .v2-brand img { width: 36px; height: 36px; border-radius: 11px; box-shadow: 0 8px 16px -8px rgba(59, 34, 24, .55); }
+.ui .v2-brand img { width: 36px; height: 36px; border-radius: 0; box-shadow: none; background: none; }
 .ui .v2-side-nav { display: flex; flex-direction: column; gap: 2px; }
 .ui .v2-si { display: flex; align-items: center; gap: 12px; height: 42px; padding: 0 12px; border-radius: 12px; font: 600 14.5px "DM Sans", sans-serif; color: var(--ui-ink2); text-decoration: none; background: none; border: 0; cursor: pointer; transition: background .15s, color .15s; }
 .ui .v2-si:hover { background: rgba(59, 34, 24, .06); color: var(--ui-ink); }
@@ -141,7 +143,7 @@ body.ui.v2-coach { overflow: hidden; margin: 0; background: var(--ui-bg); }
 .ui.v2-coach .sidebar-top-row { display: flex; align-items: center; justify-content: space-between; padding: 0 6px; }
 .ui.v2-coach .sidebar-top-row .brand { display: inline-flex; align-items: center; gap: 10px; font: 600 21px/1 "Fraunces", Georgia, serif; font-variation-settings: "SOFT" 100, "WONK" 0; letter-spacing: -.02em; color: var(--ui-ink); text-decoration: none; }
 .ui.v2-coach .sidebar-top-row .brand span { color: inherit; }
-.ui.v2-coach .sidebar-top-row .brand img { width: 34px; height: 34px; border-radius: 10px; box-shadow: 0 8px 16px -8px rgba(59, 34, 24, .55); }
+.ui.v2-coach .sidebar-top-row .brand img { width: 34px; height: 34px; border-radius: 0; box-shadow: none; }
 .ui.v2-coach .sidebar-close-btn { background: none; border: 0; font-size: 18px; color: var(--ui-ink2); cursor: pointer; padding: 8px; }
 .ui.v2-coach .sidebar-tools, .ui.v2-coach .sidebar-bottom { display: none; }
 .ui.v2-coach .sidebar-bottom { display: block; margin-top: auto; padding-top: 8px; border-top: 1px solid var(--ui-line); }
@@ -202,7 +204,7 @@ html.is-embed #readit-btn, html.is-embed #tools-btn { display: none; }
 .ui .message-row { display: flex; flex-direction: column; margin: 0 0 26px; position: relative; }
 .ui .message-row.user { align-items: flex-end; }
 .ui .message-row .message-role-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-.ui .user-msg { max-width: min(82%, 560px); background: var(--ui-butter-s); border: 1px solid rgba(249, 217, 138, .75); color: var(--ui-ink); border-radius: 20px 20px 6px 20px; padding: 11px 16px; font: 400 16px/1.55 "DM Sans", sans-serif; box-shadow: none; }
+.ui .user-msg { max-width: min(82%, 560px); background: var(--ui-me-bg); border: 1px solid var(--ui-me-line); color: var(--ui-ink); border-radius: 20px 20px 6px 20px; padding: 11px 16px; font: 400 16px/1.55 "DM Sans", sans-serif; box-shadow: none; }
 .ui .ai-msg, .ui .partner-msg { background: transparent; border: 0; border-radius: 0; box-shadow: none; padding: 2px 0 0; max-width: 100%; color: var(--ui-ink); font: 400 16px/1.7 "DM Sans", sans-serif; }
 .ui .partner-msg { background: var(--ui-peach-s); border-radius: 6px 20px 20px 20px; padding: 11px 16px; }
 .ui .msg-text { white-space: pre-wrap; overflow-wrap: anywhere; }
@@ -685,6 +687,8 @@ body.ui.v2-coach:has(#empty-state) .chat-wrapper::before { content: ""; position
   --ui-ok-s: rgba(116, 203, 159, .14);
   --ui-warn-s: rgba(232, 171, 87, .15);
   --ui-bar: rgba(245, 143, 171, .35);
+  --ui-me-bg: rgba(245, 143, 171, .22);
+  --ui-me-line: rgba(245, 143, 171, .38);
   --ui-shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 8px 24px -12px rgba(0, 0, 0, .6);
   /* the older stylesheets read these */
   --bg: #17110e; --bg-elevated: #251c17; --surface: #2b211b; --surface-hover: #33271f;
