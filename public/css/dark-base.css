@@ -1,0 +1,300 @@
+/* generated: dark-mode counterparts of the older stylesheets (app-theme, v2, dialog, read, sos, together). Zero extra specificity. */
+/* app-theme.css */
+:where(:root[data-theme="dark"]) h1, :where(:root[data-theme="dark"]) h2, :where(:root[data-theme="dark"]) h3, :where(:root[data-theme="dark"]) h4 { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .btn-gradient:hover:not(:disabled), :where(:root[data-theme="dark"]) .btn-primary:hover:not(:disabled) { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .btn-ghost:hover { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .on-dark .btn-ghost:hover, :where(:root[data-theme="dark"]) .sidebar .btn-ghost:hover { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .dashboard-card input[type="text"], :where(:root[data-theme="dark"]) .dashboard-card input[type="email"], :where(:root[data-theme="dark"]) .dashboard-card input[type="password"], :where(:root[data-theme="dark"]) .dashboard-card textarea, :where(:root[data-theme="dark"]) .dashboard-card select, :where(:root[data-theme="dark"]) .partner-form input, :where(:root[data-theme="dark"]) .partner-form textarea, :where(:root[data-theme="dark"]) .partner-form select, :where(:root[data-theme="dark"]) .modal-card input, :where(:root[data-theme="dark"]) .modal-card textarea, :where(:root[data-theme="dark"]) .modal-card select, :where(:root[data-theme="dark"]) .mc-card textarea, :where(:root[data-theme="dark"]) .mc-card select, :where(:root[data-theme="dark"]) .sos-card textarea, :where(:root[data-theme="dark"]) .sos-card select, :where(:root[data-theme="dark"]) .checkin-answer { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .site-nav-app { background: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .nav-more-menu { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .site-nav-app .nav-links .nav-more-menu a, :where(:root[data-theme="dark"]) .nav-links .nav-more-menu a:not(.btn) { color: var(--ui-ink) !important; }
+@media (max-width: 1060px) {
+:where(:root[data-theme="dark"]) .site-nav-app .nav-links.open { background: var(--ui-ink); }
+}
+:where(:root[data-theme="dark"]) .usage-box { background: rgba(255, 238, 224, 0.07); }
+:where(:root[data-theme="dark"]) .profile-card .btn-gradient { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .profile-card .btn-gradient:hover:not(:disabled) { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .checkin-card .btn-gradient, :where(:root[data-theme="dark"]) .checkin-card .btn-primary { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .checkin-card textarea, :where(:root[data-theme="dark"]) .checkin-card .checkin-answer { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .streak-badge { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .referral-box { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .mode-card h3 { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .mode-card p { color: rgba(245, 233, 223, 0.86); }
+:where(:root[data-theme="dark"]) .mode-card .mode-card-icon { background: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .mode-card .mode-card-tag, :where(:root[data-theme="dark"]) .mode-card .plan-tag { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .modal-card { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .modal-overlay { background: rgba(255, 238, 224, 0.45); }
+:where(:root[data-theme="dark"]) .chat-item-menu { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .chat-item-menu-item { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .dash-hero::after { background: rgba(255, 238, 224, .07); }
+:where(:root[data-theme="dark"]) .dash-hello { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .dash-lead { color: rgba(245, 233, 223, 0.88); }
+:where(:root[data-theme="dark"]) .dash-start { background: var(--ui-ink) !important; }
+:where(:root[data-theme="dark"]) .dash-start:hover { background: var(--ui-card) !important; color: var(--ui-ink) !important; }
+:where(:root[data-theme="dark"]) .dash-meta { color: rgba(245, 233, 223, 0.8); }
+:where(:root[data-theme="dark"]) .dash-meta a { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .conversation-row:hover { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .dash-settings > summary span { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .dash-settings > summary::after { background: var(--ui-ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff3e2' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") center / 16px no-repeat; }
+:where(:root[data-theme="dark"]) .dash-settings-body .dashboard-card:not(.profile-card):not(.danger-zone) { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .sidebar { background: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #new-chat-btn:hover { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .sidebar-toggle { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .usage-badge { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .empty-chat::before { background: var(--ui-ink) url(/logo-mark.svg) center / 60% no-repeat; }
+:where(:root[data-theme="dark"]) .empty-starter, :where(:root[data-theme="dark"]) .empty-chat .btn-ghost { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .user-msg { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .message-row.ai .message-role-label { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .ai-msg { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .message-row.partner .message-role-label { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .try-card .btn-gradient, :where(:root[data-theme="dark"]) .try-card .btn-primary { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .copy-draft-row .btn, :where(:root[data-theme="dark"]) .ai-msg .btn-ghost { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .input-area { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .input-area textarea { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .attach-btn:hover, :where(:root[data-theme="dark"]) .mic-btn:hover { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #send-btn { background: var(--ui-ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff3e2' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 19V5M5 12l7-7 7 7'/%3E%3C/svg%3E") center / 20px no-repeat; }
+:where(:root[data-theme="dark"]) .quality-btn[aria-pressed="true"], :where(:root[data-theme="dark"]) .quality-btn.active { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .pb-tabs a:hover { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .pb-tabs a.is-current { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .pb-premium-lock .btn-gradient, :where(:root[data-theme="dark"]) .focus-locked .btn-gradient { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .pb-premium-lock .pb-lock, :where(:root[data-theme="dark"]) .focus-locked .pb-lock { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .share-link-box, :where(:root[data-theme="dark"]) .pb-note-box { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .summary-paper { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .auth-card { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .auth-card h1 { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .auth-card .text-muted { color: rgba(245, 233, 223, 0.82); }
+:where(:root[data-theme="dark"]) .auth-card label { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .auth-card input[type="email"], :where(:root[data-theme="dark"]) .auth-card input[type="password"], :where(:root[data-theme="dark"]) .auth-card input[type="text"] { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .auth-card .btn-gradient { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .welcome-brand { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .welcome-txt small { color: rgba(245, 233, 223, 0.86); }
+:where(:root[data-theme="dark"]) .welcome-skip { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .auth-card .auth-fine { color: rgba(245, 233, 223, 0.74); }
+:where(:root[data-theme="dark"]) .auth-card .auth-sent { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .auth-card .auth-code-links { color: rgba(245, 233, 223, 0.58); }
+:where(:root[data-theme="dark"]) .auth-card .auth-link:disabled { color: rgba(245, 233, 223, 0.53); }
+:where(:root[data-theme="dark"]) .auth-card .auth-google { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .auth-card .auth-or { color: rgba(245, 233, 223, 0.63); }
+:where(:root[data-theme="dark"]) .auth-card .auth-or::before, :where(:root[data-theme="dark"]) .auth-card .auth-or::after { background: rgba(255, 238, 224, 0.16); }
+:where(:root[data-theme="dark"]) .checkin-answer textarea { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .ctx-chip { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .ctx-chip.is-on { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .empty-tool-ico { background: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .empty-tool strong { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .empty-tool > span:last-child { color: rgba(245, 233, 223, 0.86); }
+:where(:root[data-theme="dark"]) .practice-more > summary { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .chat-wrapper { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .ai-msg { background: var(--ui-card); border: 1.5px solid rgba(255, 238, 224, 0.12); }
+:where(:root[data-theme="dark"]) .ai-msg .try-card { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .ai-msg .copy-draft-row .btn { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .partner-msg.is-thinking .msg-text::before { background: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .practice-setup-intro p { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .practice-limit-banner { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .practice-setup-card p, :where(:root[data-theme="dark"]) .practice-setup-partners p { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .practice-setup-card .practice-setup-field-label, :where(:root[data-theme="dark"]) .practice-setup-partners > .practice-setup-field-label { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .practice-setup-card .practice-setup-field-label .text-muted { color: rgba(245, 233, 223, 0.78); }
+:where(:root[data-theme="dark"]) .practice-setup-card > .practice-setup-field:first-child > .practice-setup-field-label::before, :where(:root[data-theme="dark"]) .practice-setup-partners > .practice-setup-field-label::before { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .practice-setup-card input[type="text"], :where(:root[data-theme="dark"]) .practice-setup-partners input, :where(:root[data-theme="dark"]) .practice-setup-partners textarea, :where(:root[data-theme="dark"]) .practice-setup-partners select { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .practice-setup-card input[type="text"]:focus, :where(:root[data-theme="dark"]) .practice-setup-partners input:focus, :where(:root[data-theme="dark"]) .practice-setup-partners textarea:focus, :where(:root[data-theme="dark"]) .practice-setup-partners select:focus { border-color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .practice-setup-card input::placeholder, :where(:root[data-theme="dark"]) .practice-setup-partners input::placeholder, :where(:root[data-theme="dark"]) .practice-setup-partners textarea::placeholder { color: rgba(245, 233, 223, 0.58); }
+:where(:root[data-theme="dark"]) .scenario-library-toggle { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .scenario-chip { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .scenario-chip:hover { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .practice-more { border-top: 2px solid rgba(255, 238, 224, .18); }
+:where(:root[data-theme="dark"]) .practice-more > summary { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .practice-more > summary small, :where(:root[data-theme="dark"]) .practice-more > summary::after { color: rgba(245, 233, 223, 0.83); }
+:where(:root[data-theme="dark"]) .intensity-option { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .intensity-option:hover { border-color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .intensity-option.is-active { background: var(--ui-ink); border-color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .intensity-option-desc, :where(:root[data-theme="dark"]) .role-swap-desc { color: rgba(245, 233, 223, 0.8); }
+:where(:root[data-theme="dark"]) .role-swap-title { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .practice-setup-card .switch-track { background: rgba(255, 238, 224, .28); }
+:where(:root[data-theme="dark"]) .practice-setup-card .switch-thumb { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .practice-setup-card .switch input:checked ~ .switch-track { background: var(--ui-ink); border-color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .partner-card { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .partner-card:hover { border-color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .partner-card-avatar { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .partner-card .partner-name { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .partner-card .partner-context { color: rgba(245, 233, 223, 0.78); }
+:where(:root[data-theme="dark"]) .partner-learn-meta, :where(:root[data-theme="dark"]) .partner-learn-toggle { color: rgba(245, 233, 223, 0.83); }
+:where(:root[data-theme="dark"]) .practice-setup-partners .btn-ghost { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .practice-setup-partners .partner-form label { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .practice-setup-partners .partner-form label .text-muted { color: rgba(245, 233, 223, 0.78); }
+:where(:root[data-theme="dark"]) .practice-setup-partners .partner-form .btn-gradient { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .practice-setup-partners .partner-form .btn-ghost { background: rgba(255, 238, 224, .12); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #message-page .mc-card .practice-setup-field-label { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #message-page .mc-card textarea, :where(:root[data-theme="dark"]) #message-page .mc-card select { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #message-page .mc-card textarea:focus, :where(:root[data-theme="dark"]) #message-page .mc-card select:focus { border-color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #message-page .mc-card textarea::placeholder { color: rgba(245, 233, 223, 0.58); }
+:where(:root[data-theme="dark"]) #message-page .mc-theirs { background: rgba(255, 238, 224, .07); }
+:where(:root[data-theme="dark"]) #message-page .mc-theirs summary { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #message-page .mc-theirs summary .text-muted { color: rgba(245, 233, 223, 0.8); }
+:where(:root[data-theme="dark"]) #message-page .mc-note { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #message-page .mc-note a { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #message-page .pb-lock { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) #message-page #mc-go { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) #message-page .mc-usage { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #message-page .form-error { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .mc-steps li:nth-child(3) { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .mc-steps b { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) #message-page .mc-read { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) #message-page .mc-risk { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #message-page .mc-version { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) #message-page .mc-version p { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #message-page .mc-version-head strong { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #message-page .mc-version .btn-ghost { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) #message-page .mc-version-locked { border: 2px dashed rgba(255, 238, 224, .4); }
+:where(:root[data-theme="dark"]) #message-page .mc-version-locked p { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #message-page .mc-sub, :where(:root[data-theme="dark"]) #message-page .mc-checks, :where(:root[data-theme="dark"]) #message-page .mc-reply, :where(:root[data-theme="dark"]) #message-page .mc-tip { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #message-page .mc-sub { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) #message-page .mc-checks { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) #message-page .mc-reply { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) #message-page .mc-tip { background: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .tool-page .dashboard-card p, :where(:root[data-theme="dark"]) .tool-page .dashboard-card .text-muted { color: rgba(245, 233, 223, 0.88); }
+:where(:root[data-theme="dark"]) .tool-page .dashboard-card h2, :where(:root[data-theme="dark"]) .tool-page .dashboard-card h3 { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .tool-page .dashboard-card .section-tag, :where(:root[data-theme="dark"]) .dashboard-card .section-tag { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .tool-page .dashboard-card textarea, :where(:root[data-theme="dark"]) .tool-page .dashboard-card input[type="text"], :where(:root[data-theme="dark"]) .tool-page .dashboard-card select { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .tool-page .dashboard-card textarea:focus, :where(:root[data-theme="dark"]) .tool-page .dashboard-card input:focus, :where(:root[data-theme="dark"]) .tool-page .dashboard-card select:focus { border-color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .tool-page .dashboard-card .btn-gradient, :where(:root[data-theme="dark"]) .tool-page .dashboard-card .btn-primary { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .tool-page .dashboard-card .btn-ghost { background: var(--ui-card-a); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .tool-page .dashboard-card .btn-ghost:hover:not(:disabled) { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .tool-page .pb-lock, :where(:root[data-theme="dark"]) .tool-page .dashboard-card .pb-lock { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .pb-choice { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .pb-choice:hover { border-color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .pb-choice.is-picked { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .tool-page > div > .dashboard-card-header .btn-primary { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) #sos-page .practice-setup-field-label, :where(:root[data-theme="dark"]) #sos-page .sos-card > h2 { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #sos-page .sos-circle { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #sos-page .sos-list li { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #sos-page .sos-list li::marker { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #sos-page .mc-version { background: var(--ui-card); border-left: 8px solid var(--ui-ink); }
+:where(:root[data-theme="dark"]) #sos-page .mc-version p { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #sos-page .mc-version .btn-ghost { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .pb-steps li { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .pb-steps .pb-step-num { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .pb-steps span:not(.pb-step-num) { color: rgba(245, 233, 223, 0.86); }
+:where(:root[data-theme="dark"]) .pb-meta { color: rgba(245, 233, 223, 0.8); }
+:where(:root[data-theme="dark"]) .pb-note-box textarea { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .checkin-card p, :where(:root[data-theme="dark"]) .checkin-card .text-muted, :where(:root[data-theme="dark"]) .checkin-card label { color: rgba(245, 233, 223, 0.93); }
+:where(:root[data-theme="dark"]) .checkin-card .section-tag { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .checkin-card h2, :where(:root[data-theme="dark"]) .checkin-card .checkin-question { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .checkin-card .btn-ghost { background: var(--ui-card-a); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .checkin-card .btn-ghost:hover:not(:disabled) { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .checkin-card .btn-gradient, :where(:root[data-theme="dark"]) .checkin-card .btn-primary { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .couple-history-toggle, :where(:root[data-theme="dark"]) #daily-page > .btn-ghost, :where(:root[data-theme="dark"]) #daily-page .btn-ghost.btn-sm { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .couple-answer-block, :where(:root[data-theme="dark"]) .couple-history-entry { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .share-card-main h3 { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .share-card-main p { color: rgba(245, 233, 223, 0.86); }
+:where(:root[data-theme="dark"]) #share-list-view .dashboard-card-header .btn-primary { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .share-item-row { background: var(--ui-card); }
+@media screen {
+:where(:root[data-theme="dark"]) .summary-header h1 { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .summary-header .summary-subtitle { color: rgba(245, 233, 223, 0.93); }
+:where(:root[data-theme="dark"]) .summary-section { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) #insights-state .btn-gradient, :where(:root[data-theme="dark"]) #summary-state .btn-gradient, :where(:root[data-theme="dark"]) .summary-paper .btn-gradient { background: var(--ui-ink); color: var(--ui-on-ink); }
+}
+:where(:root[data-theme="dark"]) .pb-tabs a.is-current { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .pb-tabs a .pb-lock { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .rv-chip { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .rv-score { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .rv-theme p, :where(:root[data-theme="dark"]) .rv-note, :where(:root[data-theme="dark"]) .rv-list { color: rgba(245, 233, 223, 0.93); }
+:where(:root[data-theme="dark"]) .yr-bar-fill { background: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .yr-bar-val, :where(:root[data-theme="dark"]) .yr-bar-label { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .dash-simple #convos-card .conversation-row { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .dash-simple #convos-card .conversation-row:hover { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .dash-simple #convos-card .conversation-row .text-muted, :where(:root[data-theme="dark"]) .dash-simple #convos-card .conversation-row span { color: rgba(245, 233, 223, 0.83); }
+:where(:root[data-theme="dark"]) .dash-simple #convos-card .btn-primary { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .convo-empty { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .dash-simple #checkin-card .dashboard-card-header h2 { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .dash-settings > summary small { color: rgba(245, 233, 223, 0.86); }
+:where(:root[data-theme="dark"]) .modes-more > summary, :where(:root[data-theme="dark"]) details.modes-more > summary { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .summary-header .summary-brand, :where(:root[data-theme="dark"]) .summary-header .summary-brand span { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .checkin-card p, :where(:root[data-theme="dark"]) .checkin-card .text-muted { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .pb-lock-list li::before { border-color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .dash-simple #convos-card .conversation-row, :where(:root[data-theme="dark"]) .dash-simple #convos-card .conversation-row * { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .checkin-card .checkin-question, :where(:root[data-theme="dark"]) #daily-page .checkin-question { color: var(--ui-ink) !important; }
+:where(:root[data-theme="dark"]) .dash-settings input[type="checkbox"], :where(:root[data-theme="dark"]) .dashboard-card input[type="checkbox"] { border: 2px solid var(--ui-ink); background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .dash-settings input[type="checkbox"]:checked, :where(:root[data-theme="dark"]) .dashboard-card input[type="checkbox"]:checked { background: var(--ui-ink) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f9d98a' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 13px no-repeat; }
+:where(:root[data-theme="dark"]) .dash-settings .btn-ghost { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .lang-list, :where(:root[data-theme="dark"]) .lang-switch-sidebar .lang-list { background: var(--ui-ink); }
+
+/* v2.css */
+:where(:root[data-theme="dark"]) body.v2 { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) body.v2.v2-dark { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .v2-btn.dk { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .v2-btn.gh { border: 2px solid var(--ui-ink); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .v2-card.cr { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .v2-card.co { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .v2-card.w { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .v2-card .v2-kicker.on-col { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .v2-chip { background: rgba(255, 238, 224, .08); }
+:where(:root[data-theme="dark"]) .v2-x { background: rgba(255, 238, 224, .08); }
+:where(:root[data-theme="dark"]) .v2-field { border: 2px solid var(--ui-ink); background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .v2-opt { border: 2px solid var(--ui-ink); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .v2-opt.on { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .v2-seg { background: rgba(255, 238, 224, .08); }
+:where(:root[data-theme="dark"]) .v2-seg button { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .v2-seg button.on { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .v2-bub.l { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .v2-dots i { background: rgba(255, 238, 224, .2); }
+:where(:root[data-theme="dark"]) .v2-spin { border: 3px solid rgba(255, 238, 224, .2); }
+
+/* dialog.css */
+:where(:root[data-theme="dark"]) .modal-overlay { background: rgba(255, 238, 224, .45); }
+:where(:root[data-theme="dark"]) .modal-card { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .dialog-message { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .dialog-card .btn { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .dialog-input { border: 2px solid rgba(255, 238, 224, .25); background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .dialog-input:focus { border-color: var(--ui-ink); }
+
+/* read.css */
+:where(:root[data-theme="dark"]) .rd-drop { border: 2px dashed var(--ui-ink); }
+:where(:root[data-theme="dark"]) .rd-drop-ic { background: var(--ui-card-a); }
+:where(:root[data-theme="dark"]) .rd-thumb { border: 2px solid var(--ui-ink); background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .rd-thumb button { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .rd-get-row i { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .rd-safety a { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .rd-mini span { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .rd-reply-text { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .rd-share { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .rd-chat-box { background: var(--ui-card); border: 1.5px solid var(--ui-ink); }
+:where(:root[data-theme="dark"]) .rd-arc { color: var(--ui-ink); }
+
+/* sos.css */
+:where(:root[data-theme="dark"]) .help-select select { border: 2px solid var(--ui-ink); background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .hc-t small { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .hc-call { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .orb .lab { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .sos-letter { background: var(--ui-card); border: 2px solid var(--ui-ink); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .td { background: var(--ui-card-a); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .td i { border: 2px solid var(--ui-ink); }
+:where(:root[data-theme="dark"]) .td.ok i { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .sos-words p { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .sos-out .ver { background: var(--ui-card-a); }
+:where(:root[data-theme="dark"]) .sos-out .ver p { color: var(--ui-ink); }
+
+/* together.css */
+:where(:root[data-theme="dark"]) .tg-label { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .tg-ack a { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .tg-item { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .tg-item:hover { border-color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .tg-menu { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .tg-menu button, :where(:root[data-theme="dark"]) .tg-menu a { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .tg-menu button:hover, :where(:root[data-theme="dark"]) .tg-menu a:hover { background: rgba(255, 238, 224, .06); }
+:where(:root[data-theme="dark"]) .tg-banner a { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .tg-msg.theirs { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .tg-msg.ai { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .tg-msg.typing { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .tg-composer { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .tg-send { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) #tg-room.closed .tg-head { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .tg-how li { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .tg-sbtn.dk { background: var(--ui-ink); color: var(--ui-on-ink); }
+:where(:root[data-theme="dark"]) .tg-steps i { background: rgba(255, 238, 224, .12); }
+:where(:root[data-theme="dark"]) .tg-steps i.done { background: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .tg-step-label b { color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .tg-chips button { background: var(--ui-card); color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .tg-chips button:hover { border-color: var(--ui-ink); }
+:where(:root[data-theme="dark"]) .tg-msg.ai > img { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .tg-ty { background: var(--ui-card); }
+:where(:root[data-theme="dark"]) .tg-soft { color: var(--ui-ink); }

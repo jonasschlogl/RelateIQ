@@ -13,6 +13,12 @@ document.addEventListener("DOMContentLoaded", function () {
   }
   var st = document.getElementById("me-style");
   if (st && window.CoachStyle) CoachStyle.mount(st);
+  var th = document.getElementById("me-theme");
+  if (th && window.AppTheme) {
+    var paint = function () { th.querySelectorAll("[data-theme-set]").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.themeSet === AppTheme.get())); }); };
+    th.querySelectorAll("[data-theme-set]").forEach(function (b) { b.addEventListener("click", function () { AppTheme.set(b.dataset.themeSet); paint(); }); });
+    paint();
+  }
   var out = document.getElementById("me-logout");
   if (out) out.addEventListener("click", function () { logout(); });
 });

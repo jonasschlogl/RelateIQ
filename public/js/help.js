@@ -25,7 +25,7 @@
   function row(cls, title, item, fallback, boxed) {
     var r = document.createElement("div");
     r.className = "hc v2-card " + cls;
-    if (boxed) r.style.boxShadow = "inset 0 0 0 2px var(--cocoa)";
+    if (boxed) r.style.boxShadow = "inset 0 0 0 2px var(--ui-ink)";
     if (!(item && item.v)) r.classList.add("fb");
     var left = document.createElement("div");
     left.className = "hc-t";
