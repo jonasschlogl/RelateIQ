@@ -43,7 +43,7 @@
   }).join("");
   var side =
     '<aside class="v2-side no-print" id="v2-side">' +
-    '<a class="v2-brand" href="chat.html"><img src="logo-mark.svg" alt="" width="30" height="30" /><span>Relationship<b>AI</b></span></a>' +
+    '<a class="v2-brand" href="chat.html"><img src="logo-tile.svg" alt="" width="36" height="36" /><span>Relationship<b>AI</b></span></a>' +
     '<nav class="v2-side-nav" aria-label="Main">' + links +
     '<a href="admin.html" id="nav-admin" class="v2-si" style="display:none">' + svg("admin") + "<span>Admin</span></a></nav>" +
     '<div class="v2-hist-slot" id="v2-hist-slot"></div>' +

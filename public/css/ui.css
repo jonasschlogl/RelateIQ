@@ -36,8 +36,9 @@ body.ui :focus-visible { outline: 2px solid var(--ui-pink-d); outline-offset: 2p
 /* ------------------------------------------------------------------ menu */
 body.ui.app-side { padding-left: var(--ui-side-w); }
 .ui .v2-side { position: fixed; inset: 0 auto 0 0; width: var(--ui-side-w); z-index: 60; background: var(--ui-side); color: var(--ui-ink); border-right: 1px solid var(--ui-line); padding: 18px 12px 12px; display: flex; flex-direction: column; gap: 4px; height: 100vh; height: 100dvh; overflow: hidden; }
-.ui .v2-brand { display: flex; align-items: center; gap: 9px; padding: 4px 10px 14px; color: var(--ui-ink); text-decoration: none; font: 600 19px "Fraunces", Georgia, serif; letter-spacing: -.01em; }
-.ui .v2-brand b { font-weight: 600; color: var(--ui-pink-d); }
+.ui .v2-brand { display: flex; align-items: center; gap: 10px; padding: 4px 10px 14px; color: var(--ui-ink); text-decoration: none; font: 600 21px/1 "Fraunces", Georgia, serif; font-variation-settings: "SOFT" 100, "WONK" 0; letter-spacing: -.02em; }
+.ui .v2-brand b { font-weight: 600; color: inherit; }
+.ui .v2-brand img { width: 36px; height: 36px; border-radius: 11px; box-shadow: 0 8px 16px -8px rgba(59, 34, 24, .55); }
 .ui .v2-side-nav { display: flex; flex-direction: column; gap: 2px; }
 .ui .v2-si { display: flex; align-items: center; gap: 12px; height: 42px; padding: 0 12px; border-radius: 12px; font: 600 14.5px "DM Sans", sans-serif; color: var(--ui-ink2); text-decoration: none; background: none; border: 0; cursor: pointer; transition: background .15s, color .15s; }
 .ui .v2-si:hover { background: rgba(59, 34, 24, .06); color: var(--ui-ink); }
@@ -55,7 +56,7 @@ body.ui.app-side { padding-left: var(--ui-side-w); }
 .ui .v2-lang-slot .lang-switch > summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; height: 36px; padding: 0 12px; border-radius: 99px; border: 1px solid var(--ui-line2); color: var(--ui-ink2); background: #fff; }
 .ui .v2-lang-slot .lang-switch > summary::-webkit-details-marker { display: none; }
 .ui .v2-lang-slot .lang-switch > summary svg { width: 16px; height: 16px; }
-.ui .v2-lang-slot .lang-list { list-style: none; margin: 0; padding: 8px; position: absolute; left: 0; bottom: calc(100% + 8px); z-index: 80; display: grid; grid-template-columns: repeat(2, minmax(120px, 1fr)); gap: 2px; background: #fff; color: var(--ui-ink); border-radius: 16px; border: 1px solid var(--ui-line); box-shadow: 0 18px 50px rgba(59, 34, 24, .2); max-height: min(70vh, 460px); overflow-y: auto; width: max-content; }
+.ui .v2-lang-slot .lang-list { list-style: none; margin: 0; padding: 8px; position: absolute; left: 0; right: auto; top: auto; bottom: calc(100% + 8px); z-index: 80; display: grid; grid-template-columns: repeat(2, minmax(120px, 1fr)); gap: 2px; background: #fff; color: var(--ui-ink); border-radius: 16px; border: 1px solid var(--ui-line); box-shadow: 0 18px 50px rgba(59, 34, 24, .2); max-height: min(70vh, 460px); overflow-y: auto; width: 236px; grid-template-columns: repeat(2, 1fr); }
 .ui .v2-lang-slot .lang-list a { display: block; padding: 9px 14px; border-radius: 10px; color: var(--ui-ink); text-decoration: none; white-space: nowrap; }
 .ui .v2-lang-slot .lang-list a:hover { background: var(--ui-bg); }
 .ui .v2-lang-slot .lang-list a[aria-current="true"] { background: var(--ui-butter); font-weight: 700; }
@@ -128,8 +129,9 @@ body.ui.v2-coach { overflow: hidden; margin: 0; background: var(--ui-bg); }
 .ui.v2-coach .sidebar-backdrop.open { opacity: 1; pointer-events: auto; }
 .ui.v2-coach .sidebar-top { margin: 0 0 8px; display: flex; flex-direction: column; gap: 10px; }
 .ui.v2-coach .sidebar-top-row { display: flex; align-items: center; justify-content: space-between; padding: 0 6px; }
-.ui.v2-coach .sidebar-top-row .brand { font: 600 19px "Fraunces", Georgia, serif; color: var(--ui-ink); text-decoration: none; }
-.ui.v2-coach .sidebar-top-row .brand span { color: var(--ui-pink-d); }
+.ui.v2-coach .sidebar-top-row .brand { display: inline-flex; align-items: center; gap: 10px; font: 600 21px/1 "Fraunces", Georgia, serif; font-variation-settings: "SOFT" 100, "WONK" 0; letter-spacing: -.02em; color: var(--ui-ink); text-decoration: none; }
+.ui.v2-coach .sidebar-top-row .brand span { color: inherit; }
+.ui.v2-coach .sidebar-top-row .brand img { width: 34px; height: 34px; border-radius: 10px; box-shadow: 0 8px 16px -8px rgba(59, 34, 24, .55); }
 .ui.v2-coach .sidebar-close-btn { background: none; border: 0; font-size: 18px; color: var(--ui-ink2); cursor: pointer; padding: 8px; }
 .ui.v2-coach .sidebar-tools, .ui.v2-coach .sidebar-bottom { display: none; }
 .ui.v2-coach .sidebar-bottom { display: block; margin-top: auto; padding-top: 8px; border-top: 1px solid var(--ui-line); }
@@ -190,9 +192,6 @@ html.is-embed #readit-btn, html.is-embed #tools-btn { display: none; }
 .ui .message-row { display: flex; flex-direction: column; margin: 0 0 26px; position: relative; }
 .ui .message-row.user { align-items: flex-end; }
 .ui .message-row .message-role-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-.ui .message-row.ai, .ui .message-row.partner { padding-left: 44px; }
-.ui .message-row.ai::before, .ui .message-row.partner::before { content: ""; position: absolute; left: 0; top: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--ui-soft) url(/logo-mark.svg) center / 66% no-repeat; border: 1px solid var(--ui-line); }
-.ui .message-row.partner::before { background: var(--ui-peach-s); content: attr(data-initial); display: grid; place-items: center; font: 700 13px "DM Sans", sans-serif; color: var(--ui-ink); }
 .ui .user-msg { max-width: min(82%, 560px); background: var(--ui-butter-s); border: 1px solid rgba(249, 217, 138, .75); color: var(--ui-ink); border-radius: 20px 20px 6px 20px; padding: 11px 16px; font: 400 16px/1.55 "DM Sans", sans-serif; box-shadow: none; }
 .ui .ai-msg, .ui .partner-msg { background: transparent; border: 0; border-radius: 0; box-shadow: none; padding: 2px 0 0; max-width: 100%; color: var(--ui-ink); font: 400 16px/1.7 "DM Sans", sans-serif; }
 .ui .partner-msg { background: var(--ui-peach-s); border-radius: 6px 20px 20px 20px; padding: 11px 16px; }
@@ -329,8 +328,7 @@ body.plan-free .quality-row { display: none; }
   .ui .empty-blank, .ui .empty-chat { padding-top: 3vh; }
   .ui .chat-disclaimer { margin: 6px 16px 8px; font-size: 11.5px; }
   .ui .message-row.ai, .ui .message-row.partner { padding-left: 0; }
-  .ui .message-row.ai::before, .ui .message-row.partner::before { display: none; }
-}
+  }
 @media (min-width: 901px) {
   .ui.v2-coach .chat-wrapper { left: var(--ui-side-w); }
   body.ui.v2-coach.app-side { padding-left: 0; }
@@ -520,3 +518,13 @@ body.ui #tg-room { max-width: 760px; padding: 0 20px; }
 .ui .hub-forget { flex: none; background: none; border: 0; color: var(--ui-muted); font: 600 13px "DM Sans", sans-serif; cursor: pointer; padding: 6px 10px; border-radius: 99px; }
 .ui .hub-forget:hover { background: #fdf0ed; color: var(--ui-bad); }
 .ui .kn-foot { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 18px; flex-wrap: wrap; }
+
+/* tool shortcuts above the message box: the three small tools are one tap away at any point of a chat */
+.ui .tool-shortcuts { display: none; flex: none; width: calc(100% - 40px); max-width: 760px; margin: 0 auto 10px; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+.ui .tool-shortcuts::-webkit-scrollbar { display: none; }
+.ui .tool-shortcuts button { flex: none; display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 14px 0 11px; border-radius: 99px; border: 1px solid var(--ui-line2); background: #fff; color: var(--ui-ink2); font: 600 13px "DM Sans", sans-serif; cursor: pointer; white-space: nowrap; transition: background .15s, border-color .15s, color .15s; }
+.ui .tool-shortcuts button svg { width: 16px; height: 16px; color: var(--ui-pink-d); }
+.ui .tool-shortcuts button:hover { background: var(--ui-soft); color: var(--ui-ink); border-color: rgba(59, 34, 24, .3); }
+.ui .tool-shortcuts button:focus-visible { outline: 2px solid var(--ui-pink-d); outline-offset: 2px; }
+body.ui.v2-coach:not(:has(#empty-state)):not(.tool-on) .tool-shortcuts { display: flex; }
+@media (max-width: 900px) { .ui .tool-shortcuts { width: calc(100% - 24px); margin-bottom: 8px; } }
