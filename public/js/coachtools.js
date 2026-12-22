@@ -1,0 +1,190 @@
+// Coach tools: the + menu in the message box, and the two small checks that live inside Coach:
+//   "Check a message" (tone) and "Review an apology". Both call /api/message-check and show the answer as a card in the chat.
+// "Upload a chat" is handled by chat.js (the file picker), the menu only opens it.
+// Loaded before chat.js. chat.js calls CoachTools.active() / CoachTools.send() from sendMessage().
+(function () {
+  var TOOLS = {
+    tone: {
+      label: "Check a message",
+      hint: "Paste the message you are about to send. I tell you how it may land.",
+      placeholder: "Paste the message you want to send…",
+      kick: "Message check",
+    },
+    apology: {
+      label: "Review an apology",
+      hint: "Paste your apology. I check it against what makes apologies work.",
+      placeholder: "Paste your apology…",
+      kick: "Apology review",
+    },
+  };
+  var mode = null;
+  var busy = false;
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
+
+  function closeMenu() {
+    var m = $("tools-menu"), b = $("tools-btn");
+    if (m) m.hidden = true;
+    if (b) b.setAttribute("aria-expanded", "false");
+  }
+
+  function open(next) {
+    if (!TOOLS[next]) return;
+    mode = next;
+    var t = TOOLS[next];
+    var area = $("input-area");
+    if (area) area.classList.add("tool-on");
+    document.body.classList.add("tool-on");
+    if ($("tool-chip-label")) $("tool-chip-label").textContent = t.label;
+    if ($("tool-hint")) $("tool-hint").textContent = t.hint;
+    var inp = $("input");
+    if (inp) { inp.placeholder = t.placeholder; inp.focus(); }
+    closeMenu();
+    // a tool works without a conversation; the page may need the composer shown
+    if (typeof showComposer === "function") showComposer(true);
+  }
+
+  function close() {
+    mode = null;
+    var area = $("input-area");
+    if (area) area.classList.remove("tool-on");
+    document.body.classList.remove("tool-on");
+    var th = $("tool-theirs");
+    if (th) th.classList.remove("open");
+    var tt = $("tool-theirs-text");
+    if (tt) tt.value = "";
+    var inp = $("input");
+    if (inp && typeof composerPlaceholder === "function") inp.placeholder = composerPlaceholder(typeof currentMode !== "undefined" ? currentMode : "coach");
+  }
+
+  function riskInfo(risk) {
+    if (risk === "low") return { text: "Likely to land well", n: 1 };
+    if (risk === "high") return { text: "Likely to escalate", n: 3 };
+    return { text: "Could land badly", n: 2 };
+  }
+
+  function meter(n) {
+    var h = "";
+    for (var i = 1; i <= 3; i++) h += "<i" + (i <= n ? ' class="on"' : "") + "></i>";
+    return '<span class="tr-meter" aria-hidden="true">' + h + "</span>";
+  }
+
+  function renderResult(card, d, t, draft) {
+    var r = riskInfo(d.risk);
+    var h = '<div class="tr-head"><span class="tr-kick">' + esc(t.kick) + '</span><span class="tr-tag ' + esc(d.risk) + '">' + meter(r.n) + esc(r.text) + "</span></div>";
+    h += '<p class="tr-draft">' + esc(draft) + "</p>";
+    h += '<p class="tr-read">' + esc(d.read) + "</p>";
+    if (d.subtext) h += '<p class="tr-sub"><b>They may hear:</b> \u201C' + esc(d.subtext) + "\u201D</p>";
+    if (d.flags && d.flags.length) h += '<ul class="tr-flags">' + d.flags.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>";
+    if (d.checks && d.checks.length) {
+      h += '<ul class="tr-checks">' + d.checks.map(function (c) {
+        return '<li class="' + (c.ok ? "ok" : "no") + '"><span class="m">' + (c.ok ? "\u2713" : "\u2715") + "</span><span>" + esc(c.label) + (c.note ? "<small>" + esc(c.note) + "</small>" : "") + "</span></li>";
+      }).join("") + "</ul>";
+    }
+    h += '<div class="tr-vers">' + (d.versions || []).map(function (v, i) {
+      return '<div class="tr-ver"><span class="lab">' + esc(v.label) + "</span><p>" + esc(v.text) + '</p><button type="button" data-copy="' + i + '">Copy</button></div>';
+    }).join("") + "</div>";
+    var extra = "";
+    if (d.reply) extra += "<div><b>They would probably answer</b>" + esc(d.reply) + "</div>";
+    if (d.tip) extra += "<div><b>Tip</b>" + esc(d.tip) + "</div>";
+    if (extra) h += '<div class="tr-extra">' + extra + "</div>";
+    h += '<div class="tr-foot"><button type="button" data-act="again">Check another</button><button type="button" data-act="coach">Talk about this with Coach</button></div>';
+    card.innerHTML = h;
+    card.querySelectorAll("[data-copy]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var txt = (d.versions[Number(b.dataset.copy)] || {}).text || "";
+        var done = function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1600); };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, done); else done();
+      });
+    });
+    card.querySelector('[data-act="again"]').addEventListener("click", function () {
+      var m = mode || "tone";
+      open(m);
+      var inp = $("input"); if (inp) { inp.value = ""; inp.dispatchEvent(new Event("input", { bubbles: true })); inp.focus(); }
+    });
+    card.querySelector('[data-act="coach"]').addEventListener("click", function () {
+      close();
+      var inp = $("input");
+      if (!inp) return;
+      inp.value = "I want to talk about this message: \u201C" + draft.slice(0, 600) + "\u201D ";
+      inp.dispatchEvent(new Event("input", { bubbles: true }));
+      inp.focus();
+    });
+  }
+
+  async function send() {
+    if (busy || !mode) return;
+    var inp = $("input");
+    var draft = (inp ? inp.value : "").trim();
+    var t = TOOLS[mode];
+    if (draft.length < 3) { if (typeof showComposerError === "function") showComposerError(mode === "apology" ? "Paste the apology you want to review." : "Paste the message you are thinking of sending."); return; }
+    if (typeof freeDailyLimitReached === "function" && freeDailyLimitReached()) { if (typeof showDailyLimitUpgradeModal === "function") await showDailyLimitUpgradeModal(); return; }
+    var theirs = ($("tool-theirs-text") || {}).value || "";
+    var chat = $("chat");
+    if (!chat) return;
+    var empty = $("empty-state"); if (empty) empty.remove();
+    var card = document.createElement("div");
+    card.className = "tr";
+    card.innerHTML = '<div class="tr-head"><span class="tr-kick">' + esc(t.kick) + '</span></div><p class="tr-draft">' + esc(draft) + '</p><div class="tr-busy" style="margin-top:14px"><span class="tr-spin"></span>Reading it carefully\u2026</div>';
+    chat.appendChild(card);
+    chat.scrollTop = chat.scrollHeight;
+    busy = true;
+    var sendBtn = $("send-btn"); if (sendBtn) sendBtn.disabled = true;
+    var keepMode = mode;
+    try {
+      var res = await authFetch("/api/message-check", { method: "POST", body: JSON.stringify({ draft: draft, theirMessage: theirs.trim() || undefined, mode: mode }) });
+      var data = await safeJson(res);
+      if (!res.ok) {
+        card.innerHTML = '<div class="tr-head"><span class="tr-kick">' + esc(t.kick) + '</span></div><p class="tr-read">' + esc(data.error || "Couldn't check that right now. Please try again.") + "</p>" +
+          (data.upgradeRequired ? '<div class="tr-foot"><button type="button" data-act="pro">Try Pro free</button></div>' : "");
+        var pro = card.querySelector('[data-act="pro"]');
+        if (pro) pro.addEventListener("click", function () { if (typeof startCheckout === "function") startCheckout("pro"); });
+      } else {
+        renderResult(card, data, t, draft);
+        if (inp) { inp.value = ""; inp.dispatchEvent(new Event("input", { bubbles: true })); }
+        if (typeof refreshPlanBadge === "function") refreshPlanBadge();
+      }
+    } catch (e) {
+      card.innerHTML = '<div class="tr-head"><span class="tr-kick">' + esc(t.kick) + '</span></div><p class="tr-read">Couldn\u2019t check that right now. Please try again.</p>';
+    }
+    busy = false;
+    mode = keepMode;
+    if (sendBtn) sendBtn.disabled = false;
+    try { card.scrollIntoView({ block: "start", behavior: "smooth" }); } catch (e) { chat.scrollTop = chat.scrollHeight; }
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var btn = $("tools-btn"), menu = $("tools-menu");
+    if (btn && menu) {
+      btn.addEventListener("click", function (e) {
+        e.stopPropagation();
+        var show = menu.hidden;
+        menu.hidden = !show;
+        btn.setAttribute("aria-expanded", String(show));
+      });
+      menu.addEventListener("click", function (e) {
+        var b = e.target.closest("button");
+        if (!b) return;
+        if (b.dataset.tool) open(b.dataset.tool);
+        closeMenu();
+      });
+      document.addEventListener("click", function (e) { if (!menu.hidden && !menu.contains(e.target)) closeMenu(); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") { closeMenu(); } });
+    }
+    var x = $("tool-chip-x");
+    if (x) x.addEventListener("click", close);
+    var tg = $("tool-theirs-toggle");
+    if (tg) tg.addEventListener("click", function () {
+      var th = $("tool-theirs"); th.classList.toggle("open");
+      if (th.classList.contains("open")) { var t = $("tool-theirs-text"); if (t) t.focus(); }
+    });
+    // the cards on the empty screen
+    document.addEventListener("click", function (e) {
+      var c = e.target.closest && e.target.closest("[data-opentool]");
+      if (c) { e.preventDefault(); open(c.dataset.opentool); }
+    });
+  });
+
+  window.CoachTools = { open: open, close: close, send: send, active: function () { return !!mode; } };
+})();

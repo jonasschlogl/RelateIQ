@@ -30,7 +30,7 @@ document.addEventListener("DOMContentLoaded", () => {
     track("auth-already-signed-in");
     const plan = consumePendingPlan();
     if (plan) startCheckout(plan);
-    else window.location.replace(afterLoginUrl("dashboard.html"));
+    else window.location.replace(afterLoginUrl("chat.html"));
     return;
   }
 
@@ -198,7 +198,7 @@ document.addEventListener("DOMContentLoaded", () => {
           codeSubmit.textContent = "Redirecting to checkout…";
           startCheckout(pendingPlan);
         } else {
-          window.location.href = afterLoginUrl(data.isNew ? "welcome.html" : "dashboard.html");
+          window.location.href = afterLoginUrl(data.isNew ? "welcome.html" : "chat.html");
         }
       } catch (err) {
         showError(err.message);
@@ -303,7 +303,7 @@ document.addEventListener("DOMContentLoaded", () => {
           btn.textContent = "Redirecting to checkout…";
           startCheckout(pendingPlan);
         } else {
-          window.location.href = afterLoginUrl("dashboard.html");
+          window.location.href = afterLoginUrl("chat.html");
         }
       } catch (err) {
         showError(err.message);
@@ -385,7 +385,7 @@ document.addEventListener("DOMContentLoaded", () => {
         setSession(data.token, data.user);
         if (introText) introText.textContent = "Password updated. Taking you to your dashboard…";
         resetPasswordForm.style.display = "none";
-        window.location.href = "dashboard.html";
+        window.location.href = "chat.html";
       } catch (err) {
         showError(err.message);
         btn.disabled = false;

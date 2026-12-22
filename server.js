@@ -14,11 +14,9 @@ import {
   loadDb,
   generateId,
   getUserById,
-  withSharedPlan,
   getDb,
   getUserByEmail,
   getUserByStripeCustomerId,
-  getUserByReferralCode,
   saveUser,
   deleteUserCascade,
   incrementUserUsage,
@@ -41,27 +39,10 @@ import {
   removeLastMessageIfMatch,
   savePartnerProfile,
   deletePartnerProfile,
-  saveCheckin,
-  saveShare,
-  deleteShare,
-  getShareByToken,
-  saveSoloAnswer,
-  saveSoloAnswerIfAbsent,
   savePushSubscription,
   deletePushSubscription,
   deletePushSubscriptionsForUser,
   getPushSubscriptionsForUser,
-  getEmailJobs,
-  setEmailJobField,
-  createExperiment,
-  getExperiment,
-  listExperimentsForUser,
-  getExperimentByMessage,
-  countActiveExperiments,
-  resolveExperiment,
-  deleteExperiment,
-  getDueExperimentReminders,
-  markExperimentReminded,
   saveDoc,
   getDoc,
   getDocByKey,
@@ -74,12 +55,8 @@ import {
 } from "./lib/store.js";
 import * as Mem from "./lib/memory.js";
 import { sendEmail, emailShell, escapeForEmail } from "./lib/email.js";
-import { registerProgramRoutes } from "./lib/program.js";
-import { registerTodayRoutes } from "./lib/today.js";
 import { registerV2Routes, clipText, condenseChat, MAX_READ_TEXT_FREE, MAX_READ_TEXT_PAID } from "./lib/v2.js";
-import { registerInviteRoutes } from "./lib/invite.js";
 import { registerTogetherRoutes } from "./lib/together.js";
-import { registerPlanShareRoutes } from "./lib/planshare.js";
 import webpush from "web-push";
 
 dotenv.config();
@@ -183,7 +160,6 @@ app.post("/api/billing/webhook", express.raw({ type: "application/json" }), asyn
       const userId = session.client_reference_id || session.metadata?.userId;
       const user = getUserById(userId);
       if (user && session.subscription) {
-        const wasFree = user.plan === "free" || !user.plan;
         user.stripeCustomerId = session.customer;
         user.stripeSubscriptionId = session.subscription;
         user.subscriptionStatus = "active";
@@ -192,13 +168,6 @@ app.post("/api/billing/webhook", express.raw({ type: "application/json" }), asyn
         saveUser(user);
         track(session.metadata?.trial === "1" ? "trial_started" : "paid", user.id);
 
-        // First time this user has ever converted to paid — this is the
-        // one moment a referral reward can fire, so it can't be triggered
-        // more than once per referred user.
-        if (wasFree && session.metadata?.plan) {
-          const priceId = PLAN_TO_STRIPE_PRICE[session.metadata.plan];
-          if (priceId) await grantReferralRewardIfDue(user, priceId);
-        }
       }
     } else if (event.type === "customer.subscription.updated") {
       const sub = event.data.object;
@@ -268,23 +237,26 @@ app.get(["/", "/index.html"], (req, res) => {
   const q = req.originalUrl.indexOf("?");
   res.redirect(302, "/login.html" + (q >= 0 ? req.originalUrl.slice(q) : ""));
 });
-// Pages of features that were removed (the app is Coach + Together now). Old links, emails and
+// Pages of features that were removed (the app is Coach, Partner Practice and Together). Old links, emails and
 // bookmarks land somewhere useful instead of a 404.
 const REMOVED_PAGES = {
+  "dashboard.html": "/chat.html",
   "message.html": "/chat.html?read=1",
   "try.html": "/chat.html?read=1",
-  "practice.html": "/chat.html?mode=practice",
+  "read-1.html": "/chat.html?read=1",
   "prep.html": "/chat.html",
-  "sos.html": "/chat.html?upset=1",
-  "ask.html": "/dashboard.html",
-  "daily.html": "/dashboard.html",
-  "insights.html": "/dashboard.html",
-  "pack.html": "/dashboard.html",
-  "playbook.html": "/dashboard.html",
-  "program.html": "/dashboard.html",
-  "review.html": "/dashboard.html",
-  "wrapped.html": "/dashboard.html",
-  "invite.html": "/dashboard.html",
+  "sos.html": "/help.html",
+  "ask.html": "/chat.html",
+  "daily.html": "/chat.html",
+  "insights.html": "/chat.html",
+  "pack.html": "/chat.html",
+  "program.html": "/chat.html",
+  "review.html": "/chat.html",
+  "wrapped.html": "/chat.html",
+  "invite.html": "/chat.html",
+  "share.html": "/chat.html",
+  "partner-view.html": "/chat.html",
+  "plan-invite.html": "/chat.html",
 };
 app.get(Object.keys(REMOVED_PAGES).map((p) => "/" + p), (req, res) => {
   res.redirect(302, REMOVED_PAGES[req.path.slice(1)]);
@@ -601,7 +573,7 @@ if (!process.env.DB_PATH) {
   );
 }
 if (!process.env.RESEND_API_KEY) {
-  console.warn("⚠️  RESEND_API_KEY is not set, check-in reminder and weekly digest emails will not be sent.");
+  console.warn("⚠️  RESEND_API_KEY is not set, verification, password-reset and follow-up emails will not be sent.");
 }
 if (!process.env.ADMIN_EMAILS) {
   console.warn("⚠️  ADMIN_EMAILS is not set, the /admin.html growth dashboard will refuse everyone.");
@@ -850,83 +822,6 @@ function findStockPhrase(reply) {
   return m ? m[0].trim().slice(0, 60) : null;
 }
 
-// The user's own attachment style (user.attachmentStyle — see
-// ATTACHMENT_STYLES below): when known, the coach is told how THIS specific
-// person tends to experience closeness/conflict, so "give them space" vs.
-// "name things out loud rather than assuming" isn't generic advice — it's
-// calibrated to them, the same way a human coach who knew this about a
-// client would adjust their approach without making a diagnosis out of it.
-// Note: this used to be set by an in-app Attachment Style Quiz; that quiz
-// was removed at Jonas's request (existing data wiped, no way left to set
-// it), so user.attachmentStyle is now permanently null and this block is
-// effectively inert — left in place (fully null-checked below) rather than
-// deleted, since it costs nothing to keep and a future "set your own
-// attachment style" entry point would only need to populate the field.
-// `partner` is optional — the specific partner profile this Coach Chat
-// conversation has been tagged to (conv.aboutPartnerId, set via the
-// coach-tag-bar in chat.js / PATCH /api/conversations/:id), when one is
-// set. Reuses buildPartnerContextBlock so the coach's advice is grounded in
-// the actual person being discussed — their real traits, attachment style, and
-// whatever RelationshipAI has learned about them — instead of staying generic
-// about "a partner." This is the single biggest lever for making Coach
-// Chat feel personalized rather than templated: a human coach who already
-// knows who you're talking about gives different advice than one hearing
-// about a stranger every time.
-// Recent daily check-in answers (see the check-in routes further below) —
-// short, self-reported, and genuinely CURRENT: they're written between
-// Coach Chat visits, about how things have actually been, so they're real
-// signal a human coach who "remembered what you said last time" would use,
-// not something inferrable from the conversation history alone. Capped to a
-// handful of recent answered days so a long-time user's whole check-in
-// history doesn't dominate the prompt; skipped days carry nothing to add.
-const RECENT_CHECKIN_COUNT = 5;
-const RECENT_CHECKIN_MAX_AGE_DAYS = 30;
-
-function buildRecentCheckinContext(checkins, userId) {
-  const cutoffMs = Date.now() - RECENT_CHECKIN_MAX_AGE_DAYS * 24 * 60 * 60 * 1000;
-  const recent = (checkins || [])
-    .filter((c) => c.userId === userId && c.answer && !c.skipped && new Date(c.date).getTime() >= cutoffMs)
-    .sort((a, b) => new Date(b.date) - new Date(a.date))
-    .slice(0, RECENT_CHECKIN_COUNT);
-  if (recent.length === 0) return "";
-  return recent
-    .map((c) => {
-      const scoreNote = typeof c.score === "number" ? ` (self-rated connection that day: ${c.score}/10)` : "";
-      return `${c.date}, "${c.question}"\nTheir answer: ${c.answer}${scoreNote}`;
-    })
-    .join("\n\n");
-}
-
-// The Insights feature (separate page, user-triggered or a weekly digest —
-// see generateInsightsRaw) mines the same past Coach Chat history as
-// relationshipMemory below, but produces a different shape: named, titled
-// patterns with their own short description, rather than one summary
-// paragraph. The two are refreshed independently and won't always say
-// exactly the same thing, so both are worth surfacing rather than picking
-// one — this one is the more specific of the two when it's present.
-function buildInsightsContext(user) {
-  const patterns = user?.insights?.patterns;
-  if (!Array.isArray(patterns) || patterns.length === 0) return "";
-  return patterns
-    .filter((p) => p && p.title)
-    .map((p) => `- ${p.title}${p.description ? `: ${p.description}` : ""}`)
-    .join("\n");
-}
-
-function buildPlaybookContext(userId) {
-  let rows = [];
-  try {
-    rows = listExperimentsForUser(userId).slice(0, 12);
-  } catch {
-    return "";
-  }
-  if (!rows.length) return "";
-  const label = { active: "still trying", worked: "worked", didnt_help: "didn't help", not_tried: "never got to it" };
-  return rows
-    .map((r) => `- "${String(r.text).slice(0, 160)}", ${label[r.status] || r.status}${r.note ? ` (their note: ${String(r.note).slice(0, 120)})` : ""}`)
-    .join("\n");
-}
-
 // What the coach can recall from this user's OTHER Coach Chat conversations,
 // as plain excerpts (no extra model call): the newest few in more detail,
 // older ones as their opening and the user's latest words. Practice
@@ -1079,7 +974,7 @@ function lifeProfileBlock(user) {
   return `\n\nWHAT THE USER CHOSE TO TELL US ABOUT THEMSELVES (optional, self-reported, possibly incomplete or out of date). ${L.join(" ")}\nUse this quietly so the advice fits their real situation. Anything they say in the conversation overrides it. Never recite this back as a list, never mention a quiz or a profile, and never assume traits from gender or age: use gender only for correct grammar in gendered languages and for relevance. If their partner's pronouns are not given above, still do not guess them.`;
 }
 
-function buildCoachSystemPrompt(user, partner, recentCheckinContext, playbookContext, pastChatsContext, memoryOpts = {}) {
+function buildCoachSystemPrompt(user, partner, pastChatsContext, memoryOpts = {}) {
   const styleKey = user?.attachmentStyle;
   const style = styleKey ? ATTACHMENT_STYLES[styleKey] : null;
   const memory = (user?.relationshipMemory || "").trim();
@@ -1106,24 +1001,11 @@ function buildCoachSystemPrompt(user, partner, recentCheckinContext, playbookCon
 HARD LIMITS ON USING EARLIER CHATS. They are background, not today's facts. (1) Each new chat starts from what the user writes now. Do not assume that today's problem involves the same person, the same situation or the same events as an earlier chat, and never state something as fact about today that is only in an old excerpt. When you want to use an old detail, ask about it: "Last time you mentioned X, is that still the case?" (2) Never turn an unrelated question into a conversation about an old serious topic. If an earlier chat contained something serious such as violence, a threat or self-harm and today's message is about something else, answer today's question as a normal coach would, and at most add one short, gentle line asking how that earlier situation is now, only if it truly bears on today's topic. Do not treat the earlier excerpt as an ongoing emergency, do not stop coaching, and do not give safety advice that today's message does not call for. (3) Names, events and quotes from old excerpts may belong to other people or situations, so never mix them into today's advice unless the user connects them. (4) A single old mention is not a pattern. Name a pattern only when it clearly shows up more than once.`;
   }
 
-  const insightsContext = memoryOpts.noInsights ? "" : buildInsightsContext(user);
-  if (insightsContext) {
-    prompt += `\n\nRecurring patterns RelationshipAI's Insights feature has already named for this user, from looking across several of their Coach Chat conversations (titled and more specific than the standing summary above, treat it as another angle on the same continuity, not a separate fact to bring up on its own):\n${insightsContext}`;
-  }
-
   if (memoryOpts.rehearsalOutcomes) {
     prompt += `\n\nHard talks this user rehearsed in Practice and then told you how the real talk went:\n${memoryOpts.rehearsalOutcomes}\nUse this like a coach who remembers. Bring it up only when it fits what they say now, never as the whole reply and never twice. If a talk went badly, help them make sense of it first and do not push them into another attempt. If it went well, notice what worked. Never quote their words back verbatim.`;
   }
 
-  if (recentCheckinContext) {
-    prompt += `\n\nThis user's own recent daily check-in answers, a short, optional prompt they answer on their own, outside any conversation with you, so this is real current signal about how things have actually been between visits:\n${recentCheckinContext}\nUse this the way a coach would remember what a client mentioned last session (to pick up a thread or notice things have changed) but only if it's actually relevant to what they're talking about now, and never quote an answer back verbatim or make them feel monitored.`;
-  }
-
-  prompt += `\n\nPLAYBOOK. RelationshipAI has a "Playbook" where the user can save one small real-life experiment from your advice, try it, and later record whether it helped. When (and only when) your reply gives the user ONE concrete, small thing to actually try within the next few days (a specific sentence to say, a question to ask, a pause to take, a boundary to state), end your reply with a final separate line in exactly this form:\n[[try: <that one action in a single short plain sentence, addressed to the user as "you", max 140 characters, in the same language as the rest of your reply>]]\nSkip the line for general reflection, validation, any reply in which you are still asking questions to understand the situation, and any reply where you do not yet know the situation well enough to suggest something that fits. At most one per reply. Never mention or explain this line to the user, the app turns it into a button.`;
-
-  if (playbookContext) {
-    prompt += `\n\nThis user's Playbook (experiments they chose to try after earlier advice):\n${playbookContext}\nUse this like a coach who remembers: if an experiment is still active and it's relevant, ask lightly how it went; lean on what has worked for them, and don't suggest again something that didn't help. Don't recite the list back.`;
-  }
+  prompt += `\n\nTRY THIS. When (and only when) your reply gives the user ONE concrete, small thing to actually try within the next few days (a specific sentence to say, a question to ask, a pause to take, a boundary to state), end your reply with a final separate line in exactly this form:\n[[try: <that one action in a single short plain sentence, addressed to the user as "you", max 140 characters, in the same language as the rest of your reply>]]\nSkip the line for general reflection, validation, any reply in which you are still asking questions to understand the situation, and any reply where you do not yet know the situation well enough to suggest something that fits. At most one per reply. Never mention or explain this line to the user, the app turns it into a button.`;
 
   const partnerBlock = buildPartnerContextBlock(partner);
   if (partnerBlock) {
@@ -1327,39 +1209,6 @@ Rules:
 - If the rehearsal was too short or too shallow to say anything specific and honest, keep each field brief and general rather than inventing detail, but still fill in all three.
 - readiness is one honest number, not a grade of the person: be consistent (a calm, clear, blame-free attempt that landed well is 7+; getting defensive, accusing or avoiding the point is lower). Don't default to the middle.
 - Write EVERY field (wentWell, watchFor, tip) in the language the user's own messages are written in. Detect it automatically, even if the text has no accents or diacritics. The labels in the transcript (such as "You" and the partner's name) are English labels only, so ignore them when deciding the language. Never mix languages and never default to English unless the user wrote in English. Do not ask about the language or mention it.`;
-
-const INSIGHTS_SYSTEM_PROMPT = `You are looking across several separate AI relationship-coaching conversations from the SAME user, spread out over time, to notice recurring patterns, not summarizing any single conversation. Think of this the way a therapist would after seeing a client several times and starting to notice "we keep coming back to this."
-
-Respond with ONLY a JSON object, no other text before or after it, in exactly this shape:
-{"patterns": [{"title": "<short label for the pattern, 3-6 words, in the user's language>", "description": "<2-3 plain-text sentences describing the pattern and, if it's reasonably clear, a gentle guess at why it might keep showing up>"}], "note": "<1-2 short, warm, non-clinical sentences overall, or an empty string if nothing meaningful stood out>"}
-
-Rules:
-- Only include a pattern if it genuinely shows up across more than one of the conversations below, never invent one just to fill space. Returning fewer than 4 patterns, or even zero, is completely fine if that's honestly what's there.
-- Never diagnose a mental health or relationship condition, and never use clinical jargon or labels the user hasn't used themselves.
-- Never quote a conversation word-for-word, paraphrase everything.
-- Return at most 4 patterns, ordered by how often they show up.
-- Write everything in the same language the conversations are mostly written in, detect it automatically, the same way ChatGPT does.
-- Speak to the user informally and in the singular (for example "ty" in Slovak or Czech, "du" in German), never the formal or plural "you". Never guess the partner's gender: say "your partner" or use their name, unless the conversations clearly use a pronoun for them, and be consistent within your answer.`;
-
-// Builds a compact, per-conversation digest across several Coach Chat
-// conversations for the insights prompt above. Caps both how many
-// conversations are considered and how much of each is included, so this
-// stays a bounded, affordable request even for a very active user — this
-// is about spotting recurring themes, not a full transcript review.
-function buildInsightsDigest(conversations) {
-  const recent = conversations.slice(0, 15); // caller sorts newest-first
-  return recent
-    .map((conv, i) => {
-      const date = conv.createdAt ? String(conv.createdAt).slice(0, 10) : "undated";
-      const userLines = (conv.messages || [])
-        .filter((m) => m.role === "user")
-        .slice(0, 12)
-        .map((m) => String(m.content || "").slice(0, 300))
-        .filter(Boolean);
-      return `Conversation ${i + 1} (${date}):\n${userLines.join("\n") || "(no text)"}`;
-    })
-    .join("\n\n---\n\n");
-}
 
 // ---------------------------------------------------------------------------
 // Practice Mode: learning a partner profile from the user's own past Coach
@@ -2134,30 +1983,6 @@ function compatText(a, b) {
   );
 }
 
-const CHECKIN_QUESTIONS = [
-  "What's one small thing your partner did recently that you appreciated, even if you didn't say it out loud?",
-  "Is there something you've been meaning to bring up but keep putting off? What's stopping you?",
-  "On a scale of 1-10, how connected have you felt to your partner this week, and what would move that number up by one point?",
-  "What's a need of yours that's gone unspoken lately?",
-  "When did you last feel truly listened to by your partner? What made it feel that way?",
-  "Is there a small resentment building up that's still small enough to name calmly?",
-  "What's one thing you could do today to make your partner's day a little easier?",
-  "How did you handle the last disagreement you had, and is there anything you'd do differently now?",
-  "What's something about your relationship you're quietly grateful for right now?",
-  "Have you and your partner had any real, undistracted time together this week?",
-  "What's a boundary you've been meaning to set, with your partner or with someone else?",
-  "If your partner described how you've been lately in one word, what do you think they'd say?",
-  "What's one assumption you're making about your partner right now that you haven't actually checked?",
-  "How are you doing outside of the relationship (sleep, stress, work)? It shapes more of this than it gets credit for.",
-  "What's one thing you wish your partner understood about you that they might not fully grasp yet?",
-];
-
-function checkinQuestionForDate(dateKey) {
-  let hash = 0;
-  for (const ch of dateKey) hash = (hash * 31 + ch.charCodeAt(0)) >>> 0;
-  return CHECKIN_QUESTIONS[hash % CHECKIN_QUESTIONS.length];
-}
-
 // ---------------------------------------------------------------------------
 // helpers
 // ---------------------------------------------------------------------------
@@ -2168,7 +1993,6 @@ function publicUser(user) {
     email: user.email,
     name: user.name,
     plan: user.plan,
-    planShared: user.sharedFrom ? { by: user.sharedFrom.name } : null,
     createdAt: user.createdAt,
     usage: user.usage,
     usageLimit: FREE_DAILY_LIMIT,
@@ -2256,7 +2080,6 @@ function authMiddleware(req, res, next) {
     const db = loadDb();
     const user = db.users.find((u) => u.id === payload.sub);
     if (!user) return res.status(401).json({ error: "Invalid session." });
-    withSharedPlan(user); // a partner's shared paid plan applies for this request only
     req.user = user;
     req.db = db;
     const activeKey = `${user.id}:${todayKey()}`;
@@ -2385,245 +2208,6 @@ function bumpUsage(user, model, opts = {}) {
   }
 }
 
-// ---------------------------------------------------------------------------
-// Referrals — invite a friend, both get a free month once they subscribe
-// ---------------------------------------------------------------------------
-
-function generateUniqueReferralCode(db) {
-  let code;
-  do {
-    code = crypto.randomBytes(4).toString("hex");
-  } while (db.users.some((u) => u.referralCode === code));
-  return code;
-}
-
-// Ensures a Stripe customer exists for this user and applies a negative
-// balance transaction to it — Stripe automatically applies a credit balance
-// to the customer's *next* invoice, whether or not they have an active
-// subscription yet, so this works even for a referrer who's still on Free.
-async function creditOneMonth(targetUser, amountCents, currency, description) {
-  let customerId = targetUser.stripeCustomerId;
-  if (!customerId) {
-    const customer = await stripe.customers.create({
-      email: targetUser.email,
-      name: targetUser.name,
-      metadata: { userId: targetUser.id },
-    });
-    customerId = customer.id;
-    targetUser.stripeCustomerId = customerId;
-  }
-  await stripe.customers.createBalanceTransaction(customerId, {
-    amount: -Math.abs(amountCents),
-    currency,
-    description,
-  });
-}
-
-// Called right after a user's checkout completes for the very first time
-// (free -> paid). If they were referred, credits BOTH accounts one free
-// month — valued at the price of the plan that was just subscribed to,
-// since that's the plan action that actually triggered the reward. Never
-// fires twice for the same referred user (referralRewardGranted guards it).
-async function grantReferralRewardIfDue(user, priceId) {
-  if (!stripe || !user.referredBy || user.referralRewardGranted) return;
-  const referrer = getUserById(user.referredBy);
-  if (!referrer) return;
-
-  try {
-    const price = await stripe.prices.retrieve(priceId);
-    const amount = price?.unit_amount;
-    const currency = price?.currency || "eur";
-    if (!amount) return;
-
-    await creditOneMonth(user, amount, currency, "Thanks for joining through a RelationshipAI invite, 1 month on us");
-    await creditOneMonth(referrer, amount, currency, "Thanks for inviting a friend to RelationshipAI, 1 month on us");
-
-    user.referralRewardGranted = true;
-    saveUser(user);
-    saveUser(referrer);
-  } catch (err) {
-    console.error("Referral reward error:", err);
-  }
-}
-
-// ---------------------------------------------------------------------------
-// Check-in streak
-// ---------------------------------------------------------------------------
-
-function dateKeyFor(date) {
-  return date.toISOString().slice(0, 10);
-}
-
-// Counts consecutive answered days up to today. If today isn't answered
-// yet, counting starts from yesterday instead — so an in-progress streak
-// doesn't visibly drop to 0 before the day is even over.
-function computeCheckinStreak(checkins, userId) {
-  const answeredDates = new Set(
-    checkins.filter((c) => c.userId === userId && !c.skipped && (c.answer || typeof c.score === "number")).map((c) => c.date)
-  );
-  if (!answeredDates.size) return 0;
-
-  const cursor = new Date();
-  if (!answeredDates.has(dateKeyFor(cursor))) {
-    cursor.setUTCDate(cursor.getUTCDate() - 1);
-  }
-
-  let streak = 0;
-  while (answeredDates.has(dateKeyFor(cursor))) {
-    streak += 1;
-    cursor.setUTCDate(cursor.getUTCDate() - 1);
-  }
-  return streak;
-}
-
-// ---------------------------------------------------------------------------
-// Playbook — small real-life experiments from Coach advice. The Coach ends a
-// reply with a [[try: ...]] line (stripped server-side, see the messages
-// route); the user taps "I'll try it", and a reminder two days later asks
-// how it went. Free: one experiment at a time and the last 7 days of
-// results; Pro+: any number at once and the full history; Premium also gets
-// an AI read of their whole playbook.
-// ---------------------------------------------------------------------------
-
-const PLAYBOOK_REMIND_AFTER_MS = 2 * 24 * 60 * 60 * 1000;
-const PLAYBOOK_LIMITS = {
-  free: { maxActive: 1, historyDays: null },
-  pro: { maxActive: 50, historyDays: null },
-  premium: { maxActive: 50, historyDays: null },
-};
-function playbookLimitsFor(user) {
-  return PLAYBOOK_LIMITS[user.plan] || PLAYBOOK_LIMITS.free;
-}
-function publicExperiment(r) {
-  return {
-    id: r.id,
-    text: r.text,
-    status: r.status,
-    note: r.note || null,
-    conversationId: r.conversationId || null,
-    createdAt: r.createdAt,
-    resolvedAt: r.resolvedAt || null,
-  };
-}
-
-app.get("/api/playbook", authMiddleware, (req, res) => {
-  const limits = playbookLimitsFor(req.user);
-  const all = listExperimentsForUser(req.user.id);
-  const cutoff = limits.historyDays ? Date.now() - limits.historyDays * 86400000 : null;
-  const active = all.filter((r) => r.status === "active").map(publicExperiment);
-  const resolved = all.filter((r) => r.status !== "active");
-  const visible = resolved.filter((r) => !cutoff || new Date(r.resolvedAt || r.createdAt).getTime() >= cutoff);
-  res.json({
-    plan: req.user.plan,
-    maxActive: limits.maxActive,
-    historyDays: limits.historyDays,
-    active,
-    worked: visible.filter((r) => r.status === "worked").map(publicExperiment),
-    didntHelp: visible.filter((r) => r.status === "didnt_help").map(publicExperiment),
-    notTried: visible.filter((r) => r.status === "not_tried").map(publicExperiment),
-    hiddenCount: resolved.length - visible.length,
-    totalResolved: resolved.length,
-  });
-});
-
-app.post("/api/playbook", authMiddleware, (req, res) => {
-  try {
-    const { text, conversationId, messageId } = req.body || {};
-    const clean = String(text || "").replace(/\s+/g, " ").trim().slice(0, 200);
-    if (clean.length < 3) return res.status(400).json({ error: "Write what you want to try first." });
-
-    const existing = getExperimentByMessage(req.user.id, messageId ? String(messageId) : null);
-    if (existing) return res.json({ experiment: publicExperiment(existing), already: true });
-
-    const limits = playbookLimitsFor(req.user);
-    if (countActiveExperiments(req.user.id) >= limits.maxActive) {
-      return res.status(403).json({
-        error:
-          req.user.plan === "free"
-            ? "You're already trying one thing. Finish it first, or upgrade to Pro to try several at once."
-            : "You have a lot of experiments running. Finish a few first.",
-        upgrade: req.user.plan === "free",
-      });
-    }
-
-    const now = new Date();
-    const row = createExperiment({
-      id: generateId("exp"),
-      userId: req.user.id,
-      text: clean,
-      conversationId: conversationId ? String(conversationId) : null,
-      messageId: messageId ? String(messageId) : null,
-      createdAt: now.toISOString(),
-      remindAt: new Date(now.getTime() + PLAYBOOK_REMIND_AFTER_MS).toISOString(),
-    });
-    res.json({ experiment: publicExperiment(row) });
-  } catch (err) {
-    console.error("Create experiment error:", err);
-    res.status(500).json({ error: "Couldn't save that. Please try again." });
-  }
-});
-
-app.post("/api/playbook/:id/result", authMiddleware, (req, res) => {
-  const row = getExperiment(req.params.id);
-  if (!row || row.userId !== req.user.id) return res.status(404).json({ error: "Not found." });
-  const { result, note } = req.body || {};
-  if (!["worked", "didnt_help", "not_tried"].includes(result)) {
-    return res.status(400).json({ error: "Pick how it went." });
-  }
-  const saved = resolveExperiment(row.id, result, String(note || "").trim().slice(0, 500), new Date().toISOString());
-  res.json({ experiment: publicExperiment(saved) });
-});
-
-app.delete("/api/playbook/:id", authMiddleware, (req, res) => {
-  const row = getExperiment(req.params.id);
-  if (!row || row.userId !== req.user.id) return res.status(404).json({ error: "Not found." });
-  deleteExperiment(row.id);
-  res.json({ ok: true });
-});
-
-// Premium: an AI read of the whole playbook — what keeps working, what
-// doesn't, and what to try next. Needs a few finished experiments first.
-app.post("/api/playbook/summary", authMiddleware, async (req, res) => {
-  if (req.user.plan !== "premium") {
-    return res.status(403).json({ error: "The playbook analysis is part of Pro.", upgrade: true });
-  }
-  if (isOverDailyLimit(req.user, res)) return;
-  const done = listExperimentsForUser(req.user.id).filter((r) => r.status !== "active");
-  if (done.length < 3) {
-    return res.status(400).json({ error: "Finish at least 3 experiments first, then I can spot what works for you." });
-  }
-  try {
-    const lines = done
-      .slice(0, 40)
-      .map((r) => `- "${r.text}" → ${r.status}${r.note ? ` (note: ${r.note})` : ""} [${(r.createdAt || "").slice(0, 10)}]`)
-      .join("\n");
-    const completion = await openai.chat.completions.create({
-      model: modelForPlan(req.user.plan),
-      temperature: 0.5,
-      messages: [
-        {
-          role: "system",
-          content:
-            "You read a person's relationship 'playbook': small real-life experiments they tried, each marked worked / didnt_help / not_tried. Write in plain, warm, simple words in the language their notes and experiments are written in (detect it automatically, even if the text has no accents; use English only if they wrote in English; never mix languages), max 120 words, no headings, no bullet points beyond 3 short lines. Say: what tends to work for them, what doesn't, anything they keep not getting to, and ONE next thing to try. Be specific to the list, never generic, never diagnose.",
-        },
-        { role: "user", content: lines },
-      ],
-    });
-    bumpUsage(req.user);
-    res.json({ summary: completion.choices[0]?.message?.content?.trim() || "" });
-  } catch (err) {
-    console.error("Playbook summary error:", err.message);
-    res.status(500).json({ error: "Couldn't read your playbook right now. Please try again." });
-  }
-});
-
-// ---------------------------------------------------------------------------
-// Premium tools: monthly review, hard-talk planner, therapist pack. All three
-// are Premium-only, run on the strong model, and store their results in the
-// docs table (see lib/store.js). Numbers (averages, counts, trends) are always
-// computed here from real data; the AI only writes the words around them.
-// ---------------------------------------------------------------------------
-
 function requirePremium(req, res) {
   if (req.user.plan === "premium") return true;
   res.status(403).json({ error: "This is part of Pro.", upgrade: true, plan: req.user.plan });
@@ -2652,228 +2236,13 @@ const asList = (v, n, max = 300) => (Array.isArray(v) ? v.map((x) => asStr(x, ma
 const asPairs = (v, n, a, b) =>
   Array.isArray(v) ? v.map((x) => ({ [a]: asStr(x?.[a], 300), [b]: asStr(x?.[b], 600) })).filter((x) => x[a]).slice(0, n) : [];
 
-function monthTitle(key) {
-  return new Date(key + "-01T00:00:00Z").toLocaleString("en-US", { month: "long", year: "numeric", timeZone: "UTC" });
-}
 function monthRange(key) {
   const start = new Date(key + "-01T00:00:00Z");
   const end = new Date(Date.UTC(start.getUTCFullYear(), start.getUTCMonth() + 1, 1));
   return { startMs: start.getTime(), endMs: end.getTime(), fromDate: start.toISOString().slice(0, 10), toDate: new Date(end.getTime() - 1).toISOString().slice(0, 10) };
 }
-function previousMonthKey() {
-  const d = new Date();
-  return new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth() - 1, 1)).toISOString().slice(0, 7);
-}
-
-// Self-reported connection scores from the daily check-in, summarized.
-function checkinStats(checkins, userId, fromDate, toDate) {
-  const answered = (checkins || []).filter(
-    (c) =>
-      c.userId === userId && (c.answer || typeof c.score === "number") && !c.skipped && (!fromDate || c.date >= fromDate) && (!toDate || c.date <= toDate)
-  );
-  const scored = answered.filter((c) => typeof c.score === "number").sort((a, b) => (a.date < b.date ? -1 : 1));
-  const avg = (arr) => (arr.length ? Math.round((arr.reduce((t, c) => t + c.score, 0) / arr.length) * 10) / 10 : null);
-  let trend = null;
-  let firstAvg = null;
-  let lastAvg = null;
-  if (scored.length >= 4) {
-    const half = Math.floor(scored.length / 2);
-    firstAvg = avg(scored.slice(0, half));
-    lastAvg = avg(scored.slice(-half));
-    const diff = lastAvg - firstAvg;
-    trend = diff >= 0.7 ? "up" : diff <= -0.7 ? "down" : "steady";
-  }
-  return { answeredDays: answered.length, scoredDays: scored.length, average: avg(scored), firstAvg, lastAvg, trend, answers: answered.filter((c) => c.answer).slice(-12) };
-}
-
-function userLinesDigest(convs, maxConvs, maxLines, maxChars) {
-  return convs
-    .slice(0, maxConvs)
-    .map((c) => {
-      const lines = (c.messages || [])
-        .filter((m) => m.role === "user")
-        .slice(0, maxLines)
-        .map((m) => asStr(m.content, maxChars))
-        .filter(Boolean);
-      return `Conversation "${asStr(c.title, 80)}" (${String(c.createdAt || "").slice(0, 10)}):\n${lines.join("\n") || "(no text)"}`;
-    })
-    .join("\n\n---\n\n");
-}
-
-function experimentLines(rows) {
-  const label = { active: "still trying", worked: "WORKED", didnt_help: "DIDN'T HELP", not_tried: "never got to it" };
-  return rows.map((r) => `- "${asStr(r.text, 160)}" -> ${label[r.status] || r.status}${r.note ? ` (their note: ${asStr(r.note, 140)})` : ""}`).join("\n");
-}
-
 // ------------------------------ monthly review ------------------------------
 
-const MONTHLY_REVIEW_PROMPT = `You write a person's private monthly relationship review inside an AI coaching app. You are given what they actually did this month: Coach Chat messages they wrote, daily check-in answers and self-rated connection scores, small experiments they tried (their "Playbook") and how those went, and a standing memory note. Write like a thoughtful coach summing up a month with a client: warm, specific, plain, never clinical.
-
-Respond with ONLY a JSON object in exactly this shape:
-{"headline": "<one sentence capturing the month, max 25 words>", "themes": [{"title": "<3-6 words>", "description": "<2-3 sentences, specific to what they wrote>"}], "progress": "<2-3 sentences on how things moved this month. Use the numbers given if there are any, never invent numbers>", "whatWorked": ["<short, from experiments marked WORKED or clearly working things>"], "whatDidnt": ["<short, from experiments that DIDN'T HELP or kept coming up unresolved>"], "nextStep": "<ONE concrete small thing to try next month>", "note": "<one warm closing sentence>"}
-
-Rules:
-- Ground everything in the material below. Never invent events, people or numbers. If a section has nothing real to say, return an empty list or an empty string for it.
-- At most 3 themes, 3 items each in whatWorked/whatDidnt.
-- Never diagnose, never use clinical labels the user hasn't used, never quote messages word for word.
-- An experiment marked "still trying" has not had its chance yet: never list it under whatDidnt.
-- Write in the language the user mostly writes in (detect it automatically). Speak to them informally, in the singular (for example "ty" in Slovak or Czech, "du" in German, "tu" in French), never the formal or plural "you".`;
-
-function buildMonthlyInput(db, user, key) {
-  const { startMs, endMs, fromDate, toDate } = monthRange(key);
-  const convs = db.conversations
-    .filter((c) => c.userId === user.id && c.mode !== "practice" && (c.messages || []).some((m) => m.role === "user"))
-    .filter((c) => {
-      const t = new Date(c.updatedAt || c.createdAt).getTime();
-      return t >= startMs && t < endMs;
-    })
-    .sort((a, b) => new Date(b.updatedAt || b.createdAt) - new Date(a.updatedAt || a.createdAt));
-  const rehearsals = db.conversations.filter((c) => {
-    if (c.userId !== user.id || c.mode !== "practice") return false;
-    const t = new Date(c.createdAt).getTime();
-    return t >= startMs && t < endMs && (c.messages || []).some((m) => m.role === "user");
-  });
-  const stats = checkinStats(db.checkins, user.id, fromDate, toDate);
-  const exps = listExperimentsForUser(user.id).filter((r) => {
-    const t = new Date(r.resolvedAt || r.createdAt).getTime();
-    return t >= startMs && t < endMs;
-  });
-  const activity = convs.length + rehearsals.length + stats.answeredDays + exps.length;
-  return { convs, rehearsals, stats, exps, activity };
-}
-
-async function generateMonthlyReview(db, user, key) {
-  const input = buildMonthlyInput(db, user, key);
-  if (input.activity < 3) return { notEnoughData: true, activity: input.activity };
-  const { stats } = input;
-  const scoreLine = stats.scoredDays
-    ? `Self-rated connection (1-10) on ${stats.scoredDays} days: average ${stats.average}${stats.trend ? `; first half ${stats.firstAvg}, second half ${stats.lastAvg} (trend: ${stats.trend})` : ""}.`
-    : "No connection scores this month.";
-  const parts = [
-    `Month: ${monthTitle(key)}`,
-    `Coach Chat conversations: ${input.convs.length}. Practice rehearsals: ${input.rehearsals.length}. Check-in days answered: ${stats.answeredDays}.`,
-    scoreLine,
-    input.convs.length ? `What they wrote in Coach Chat:\n${userLinesDigest(input.convs, 8, 6, 250)}` : "",
-    stats.answers.length ? `Check-in answers:\n${stats.answers.map((c) => `${c.date}: ${asStr(c.answer, 250)}${typeof c.score === "number" ? ` (${c.score}/10)` : ""}`).join("\n")}` : "",
-    input.exps.length ? `Playbook experiments this month:\n${experimentLines(input.exps)}` : "",
-    user.relationshipMemory ? `Standing memory note: ${asStr(user.relationshipMemory, 600)}` : "",
-  ].filter(Boolean);
-  const raw = await aiJson(MONTHLY_REVIEW_PROMPT, parts.join("\n\n"), 0.5);
-  const review = {
-    headline: asStr(raw.headline, 220),
-    themes: asPairs(raw.themes, 3, "title", "description"),
-    progress: asStr(raw.progress, 700),
-    whatWorked: asList(raw.whatWorked, 3),
-    whatDidnt: asList(raw.whatDidnt, 3),
-    nextStep: asStr(raw.nextStep, 400),
-    note: asStr(raw.note, 300),
-  };
-  if (!review.headline && !review.themes.length && !review.progress) throw new Error("Empty review");
-  return {
-    review,
-    stats: {
-      conversations: input.convs.length,
-      rehearsals: input.rehearsals.length,
-      checkinDays: stats.answeredDays,
-      averageScore: stats.average,
-      trend: stats.trend,
-      firstAvg: stats.firstAvg,
-      lastAvg: stats.lastAvg,
-      experimentsWorked: input.exps.filter((e) => e.status === "worked").length,
-      experimentsTried: input.exps.filter((e) => e.status !== "active").length,
-    },
-  };
-}
-
-function saveMonthlyReview(userId, key, result) {
-  const existing = getDocByKey(userId, "monthly", key);
-  return saveDoc({
-    id: existing?.id || generateId("doc"),
-    userId,
-    kind: "monthly",
-    key,
-    title: monthTitle(key),
-    data: { review: result.review, stats: result.stats, generatedAt: new Date().toISOString() },
-    createdAt: existing?.createdAt,
-    notifiedAt: existing?.notifiedAt || null,
-  });
-}
-function publicMonthly(d) {
-  return { key: d.key, title: d.title, ...d.data };
-}
-
-app.get("/api/review", authMiddleware, (req, res) => {
-  const current = new Date().toISOString().slice(0, 7);
-  if (req.user.plan !== "premium") return res.json({ plan: req.user.plan, locked: true, current });
-  const docs = listDocs(req.user.id, "monthly");
-  res.json({ plan: "premium", current, previous: previousMonthKey(), reviews: docs.map(publicMonthly) });
-});
-
-app.post("/api/review", authMiddleware, async (req, res) => {
-  if (!requirePremium(req, res)) return;
-  try {
-    const key = String((req.body || {}).month || new Date().toISOString().slice(0, 7));
-    if (!/^\d{4}-\d{2}$/.test(key) || key > new Date().toISOString().slice(0, 7)) {
-      return res.status(400).json({ error: "Pick a month that has already started." });
-    }
-    const regenerate = !!(req.body || {}).regenerate;
-    const existing = getDocByKey(req.user.id, "monthly", key);
-    if (existing && !regenerate) return res.json({ ...publicMonthly(existing), cached: true });
-    if (isOverDailyLimit(req.user, res)) return;
-    const result = await generateMonthlyReview(req.db, req.user, key);
-    if (result.notEnoughData) {
-      return res.json({ notEnoughData: true, activity: result.activity, key, title: monthTitle(key) });
-    }
-    const saved = saveMonthlyReview(req.user.id, key, result);
-    bumpUsage(req.user);
-    res.json({ ...publicMonthly(saved), cached: false });
-  } catch (err) {
-    console.error("Monthly review error:", err.message);
-    res.status(500).json({ error: "Couldn't write your review right now. Please try again." });
-  }
-});
-
-// Background: on the 1st-onward (09:00 UTC+), every Premium user without a
-// review of LAST month gets one written and a notification. A failed attempt
-// is remembered in memory so a broken month doesn't retry every 15 minutes.
-const monthlyReviewFailed = new Set();
-async function runMonthlyReviews() {
-  const now = new Date();
-  if (now.getUTCHours() < 9) return;
-  const key = previousMonthKey();
-  const db = loadDb();
-  const todo = db.users
-    .filter((u) => u.plan === "premium" && !getDocByKey(u.id, "monthly", key) && !monthlyReviewFailed.has(`${u.id}:${key}`))
-    .slice(0, 10);
-  for (const user of todo) {
-    try {
-      const result = await generateMonthlyReview(db, user, key);
-      if (result.notEnoughData) {
-        monthlyReviewFailed.add(`${user.id}:${key}`);
-        continue;
-      }
-      const saved = saveMonthlyReview(user.id, key, result);
-      const title = monthTitle(key);
-      if (user.email && user.emailWeeklyDigest !== false) {
-        const html = emailShell({
-          unsubscribeUrl: unsubscribeLink(user, "digest"),
-          bodyHtml: `
-            <p>Hey ${escapeForEmail(user.name)},</p>
-            <p>Your ${escapeForEmail(title)} review is ready:</p>
-            <p style="font-style:italic; color:#d1a05a;">"${escapeForEmail(result.review.headline)}"</p>
-            <p><a href="${APP_URL}/review.html" style="display:inline-block; margin-top:8px; background:linear-gradient(135deg,#d1a05a,#a8455c); color:#1a1410; text-decoration:none; padding:10px 20px; border-radius:100px; font-weight:600;">Read your review →</a></p>
-          `,
-        });
-        await sendEmail({ to: user.email, subject: `Your ${title} review`, html });
-      }
-      await sendPushToUser(user.id, { title: `Your ${title} review is ready`, body: result.review.headline || "See how the month went.", url: "/review.html" });
-      saveDoc({ ...saved, notifiedAt: new Date().toISOString() });
-    } catch (err) {
-      monthlyReviewFailed.add(`${user.id}:${key}`);
-      console.error(`Monthly review failed for ${user.id}:`, err.message);
-    }
-  }
-}
 // Monthly review emails are switched off: the feature was removed (the app is Coach + Together).
 // setInterval(() => runMonthlyReviews().catch(...), 15 * 60 * 1000).unref();
 
@@ -2887,7 +2256,6 @@ Respond with ONLY a JSON object in exactly this shape:
 Rules:
 - Be specific to THIS situation; no generic relationship advice that would fit anyone.
 - Give 3 reactions that are realistic for the person described. They are guesses, not predictions: phrase them as "they might..." (in the language of the plan).
-- Use what's known about what worked or failed before (the Playbook) when it applies; never repeat something that didn't help them.
 - If the situation involves abuse, fear for safety or self-harm, keep the plan gentle and do not mention helplines or phone numbers.
 - Warm, plain, short sentences. Never diagnose. Address the user informally and in the singular (for example "ty" in Slovak or Czech, "du" in German), never the formal or plural "you". Write the whole plan in the language of the topic text the user typed, even if the background about the person is in another language.`;
 
@@ -2912,7 +2280,6 @@ app.post("/api/talks", authMiddleware, async (req, res) => {
     const withName = partner ? partner.name : asStr(b.withName, 60) || "them";
     if (isOverDailyLimit(req.user, res)) return;
 
-    const playbook = buildPlaybookContext(req.user.id);
     const partnerBlock = partner ? buildPartnerContextBlock(partner) : "";
     const raw = await aiJson(
       HARD_TALK_PROMPT,
@@ -2923,7 +2290,6 @@ app.post("/api/talks", authMiddleware, async (req, res) => {
         fear ? `What they're afraid will happen: ${fear}` : "",
         partnerBlock ? `What's known about ${withName}:\n${partnerBlock}` : "",
         req.user.relationshipMemory ? `Background on the user's story: ${asStr(req.user.relationshipMemory, 600)}` : "",
-        playbook ? `What they've tried before (Playbook):\n${playbook}` : "",
         `LANGUAGE: write EVERY field of the JSON (summary, goal, bestTime, opening, keyPoints, avoid, reactions, ifHeated, afterwards) in the same language as the "What it's about" text above, even if that text has no accents or special characters. Do not mix languages and do not use English unless that text is English.`,
       ]
         .filter(Boolean)
@@ -3007,41 +2373,9 @@ app.delete("/api/talks/:id", authMiddleware, (req, res) => {
   res.json({ ok: true });
 });
 
-// ------------------------------ program (6-week path) ------------------------------
-
-registerProgramRoutes(app, {
-  authMiddleware,
-  saveDoc,
-  getDocByKey,
-  deleteDoc,
-  generateId,
-  aiJson,
-  asStr,
-  asList,
-  isOverDailyLimit,
-  bumpUsage,
-  track,
-  buildPartnerContextBlock,
-  buildPlaybookContext,
-  modelFor: budgetedModelForPlan,
-});
-
-// ------------------------------ today + ask your partner ------------------------------
-
-registerTodayRoutes(app, {
-  authMiddleware,
-  getDocByKey,
-  listDocs,
-  listExperiments: listExperimentsForUser,
-  getOpenThreads: (userId) => loadMemoryDoc(userId).mem.openThreads || [],
-  listInvites: (userId) => listDocs(userId, "invite"),
-  todayKey,
-});
-
 registerV2Routes(app, {
   authMiddleware,
   openai,
-  listDocs,
   saveDoc,
   generateId,
   track,
@@ -3050,16 +2384,13 @@ registerV2Routes(app, {
   bumpUsage,
   standardModel: STANDARD_MODEL,
   strongModelFor,
-  computeCheckinStreak,
-  todayKey,
-  listExperiments: listExperimentsForUser,
 });
 
 registerTogetherRoutes(app, {
   jwt,
   JWT_SECRET,
   getDb,
-  getUserById: (id) => withSharedPlan(getUserById(id)),
+  getUserById,
   openai,
   model: STANDARD_MODEL,
   strongModel: PREMIUM_MODEL,
@@ -3078,118 +2409,6 @@ registerTogetherRoutes(app, {
     },
     bump: (user) => incrementUserMonthlyUsage(user.id, monthKey()),
   },
-});
-
-registerPlanShareRoutes(app, { authMiddleware, getUserById, generateId, track, appUrl: APP_URL });
-
-registerInviteRoutes(app, {
-  authMiddleware,
-  saveDoc,
-  getDocByKindKey,
-  listDocs,
-  getDoc,
-  deleteDoc,
-  generateId,
-  asStr,
-  track,
-  getUser: getUserById,
-});
-
-// ------------------------------ therapist pack ------------------------------
-
-const THERAPIST_PACK_PROMPT = `You prepare a short "story so far" briefing that a person can hand to their own therapist or counselor, written from the person's own notes in an AI relationship-coaching app: what they wrote in Coach Chat across months, daily check-in answers and self-rated connection scores, small experiments they tried and how they went, and a standing memory note. Write for a professional reader who has 5 minutes: factual, neutral, skimmable, in the person's perspective ("They describe...", "They say...").
-
-Respond with ONLY a JSON object in exactly this shape:
-{"overview": "<3-4 sentences: who they are in this relationship context, what brings them to work on it, what has been the main focus>", "background": "<3-5 sentences of relevant history and context they have mentioned>", "patterns": [{"title": "<3-6 words>", "description": "<2-3 sentences on a recurring pattern in how they describe things>"}], "whatHelped": ["<things they tried that worked>"], "whatDidntHelp": ["<things that did not help>"], "currentConcerns": ["<what they are struggling with now, short>"], "questionsForTherapist": ["<3-4 good questions they could bring to a session, in their voice>"]}
-
-Rules:
-- Only what is in the material. Never invent facts, diagnoses, dates or people. If a section has nothing, return an empty string or empty list.
-- This is the person's own account, not an assessment. Never diagnose and never use clinical labels the person hasn't used.
-- At most 4 patterns, 5 items per list. Never quote messages word for word.
-- Write EVERY field in the language the user mostly writes in (detect it automatically, even if their text has no accents). Do not mix languages and do not default to English. Never guess the partner's gender; use their name or "their partner" unless the notes clearly use a pronoun.`;
-
-app.get("/api/pack", authMiddleware, (req, res) => {
-  if (req.user.plan !== "premium") return res.json({ plan: req.user.plan, locked: true });
-  const d = getDocByKey(req.user.id, "pack", "main");
-  res.json({ plan: "premium", pack: d ? { ...d.data, id: d.id, updatedAt: d.updatedAt } : null });
-});
-
-app.post("/api/pack", authMiddleware, async (req, res) => {
-  if (!requirePremium(req, res)) return;
-  try {
-    const regenerate = !!(req.body || {}).regenerate;
-    const existing = getDocByKey(req.user.id, "pack", "main");
-    if (existing && !regenerate) return res.json({ ...existing.data, id: existing.id, updatedAt: existing.updatedAt, cached: true });
-
-    const db = req.db;
-    const convs = db.conversations
-      .filter((c) => c.userId === req.user.id && c.mode !== "practice" && (c.messages || []).some((m) => m.role === "user"))
-      .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
-    const exps = listExperimentsForUser(req.user.id).filter((r) => r.status !== "active");
-    const stats = checkinStats(db.checkins, req.user.id, null, null);
-    if (convs.length + exps.length + stats.answeredDays < 3) {
-      return res.json({ notEnoughData: true, activity: convs.length + exps.length + stats.answeredDays });
-    }
-    if (isOverDailyLimit(req.user, res)) return;
-
-    const oldest = convs.length ? String(convs[convs.length - 1].createdAt).slice(0, 10) : null;
-    const scoreLine = stats.scoredDays
-      ? `Self-rated connection (1-10) on ${stats.scoredDays} days, overall average ${stats.average}${stats.trend ? `; earlier ${stats.firstAvg}, recently ${stats.lastAvg} (trend: ${stats.trend})` : ""}.`
-      : "";
-    const raw = await aiJson(
-      THERAPIST_PACK_PROMPT,
-      [
-        `Coach Chat conversations: ${convs.length}${oldest ? ` (since ${oldest})` : ""}. Check-in days answered: ${stats.answeredDays}.`,
-        scoreLine,
-        convs.length ? `What they wrote (newest first):\n${userLinesDigest(convs, 25, 6, 250)}` : "",
-        stats.answers.length ? `Recent check-in answers:\n${stats.answers.map((c) => `${c.date}: ${asStr(c.answer, 250)}`).join("\n")}` : "",
-        exps.length ? `Experiments they tried:\n${experimentLines(exps.slice(0, 30))}` : "",
-        req.user.relationshipMemory ? `Standing memory note: ${asStr(req.user.relationshipMemory, 800)}` : "",
-        Array.isArray(req.user.insights?.patterns) && req.user.insights.patterns.length ? `Patterns noticed earlier:\n${buildInsightsContext(req.user)}` : "",
-      ]
-        .filter(Boolean)
-        .join("\n\n"),
-      0.4
-    );
-    const pack = {
-      overview: asStr(raw.overview, 900),
-      background: asStr(raw.background, 1200),
-      patterns: asPairs(raw.patterns, 4, "title", "description"),
-      whatHelped: asList(raw.whatHelped, 5),
-      whatDidntHelp: asList(raw.whatDidntHelp, 5),
-      currentConcerns: asList(raw.currentConcerns, 5),
-      questionsForTherapist: asList(raw.questionsForTherapist, 4),
-      numbers: {
-        conversations: convs.length,
-        since: oldest,
-        checkinDays: stats.answeredDays,
-        averageScore: stats.average,
-        trend: stats.trend,
-        firstAvg: stats.firstAvg,
-        lastAvg: stats.lastAvg,
-        experimentsTried: exps.length,
-        experimentsWorked: exps.filter((e) => e.status === "worked").length,
-      },
-      generatedAt: new Date().toISOString(),
-    };
-    if (!pack.overview && !pack.patterns.length) {
-      return res.status(500).json({ error: "Couldn't prepare the pack right now. Please try again." });
-    }
-    const saved = saveDoc({
-      id: existing?.id || generateId("doc"),
-      userId: req.user.id,
-      kind: "pack",
-      key: "main",
-      title: "Therapist pack",
-      data: pack,
-      createdAt: existing?.createdAt,
-    });
-    bumpUsage(req.user);
-    res.json({ ...saved.data, id: saved.id, updatedAt: saved.updatedAt, cached: false });
-  } catch (err) {
-    console.error("Therapist pack error:", err.message);
-    res.status(500).json({ error: "Couldn't prepare the pack right now. Please try again." });
-  }
 });
 
 // ---------------------------------------------------------------------------
@@ -3237,7 +2456,7 @@ function authRateLimit(req, res, next) {
 
 app.post("/api/auth/register", authRateLimit, (req, res) => {
   try {
-    const { email, password, name, referralCode, acceptedTerms } = req.body || {};
+    const { email, password, name, acceptedTerms } = req.body || {};
     if (!email || !password) {
       return res.status(400).json({ error: "Email and password are required." });
     }
@@ -3254,11 +2473,6 @@ app.post("/api/auth/register", authRateLimit, (req, res) => {
       return res.status(409).json({ error: "An account with this email already exists." });
     }
 
-    let referrer = null;
-    if (referralCode) {
-      referrer = getUserByReferralCode(String(referralCode).trim().toLowerCase()) || null;
-    }
-
     const user = {
       id: generateId("user"),
       email: normalizedEmail,
@@ -3271,8 +2485,8 @@ app.post("/api/auth/register", authRateLimit, (req, res) => {
       stripeCustomerId: null,
       stripeSubscriptionId: null,
       subscriptionStatus: null,
-      referralCode: generateUniqueReferralCode(db),
-      referredBy: referrer ? referrer.id : null,
+      referralCode: null,
+      referredBy: null,
       referralRewardGranted: false,
       emailCheckinReminders: true,
       emailWeeklyDigest: true,
@@ -3422,10 +2636,8 @@ function loginCodeHmac(email, nonce, code) {
 }
 const looksLikeEmail = (e) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e) && e.length <= 254;
 
-function createPasswordlessUser({ email, name, referralCode }) {
+function createPasswordlessUser({ email, name }) {
   const db = loadDb();
-  let referrer = null;
-  if (referralCode) referrer = getUserByReferralCode(String(referralCode).trim().toLowerCase()) || null;
   return {
     id: generateId("user"),
     email,
@@ -3437,8 +2649,8 @@ function createPasswordlessUser({ email, name, referralCode }) {
     stripeCustomerId: null,
     stripeSubscriptionId: null,
     subscriptionStatus: null,
-    referralCode: generateUniqueReferralCode(db),
-    referredBy: referrer ? referrer.id : null,
+    referralCode: null,
+    referredBy: null,
     referralRewardGranted: false,
     emailCheckinReminders: true,
     emailWeeklyDigest: true,
@@ -3495,7 +2707,7 @@ app.post("/api/auth/email-code", authRateLimit, async (req, res) => {
 
 app.post("/api/auth/email-code/verify", authRateLimit, (req, res) => {
   try {
-    const { challenge, referralCode, acceptedTerms, name } = req.body || {};
+    const { challenge, acceptedTerms, name } = req.body || {};
     const code = String((req.body || {}).code || "").replace(/\s+/g, "");
     const expired = () => res.status(400).json({ error: "That code has expired. Please request a new one.", expired: true });
     if (!challenge || !/^\d{6}$/.test(code)) return res.status(400).json({ error: "Enter the 6-digit code from your email." });
@@ -3524,7 +2736,7 @@ app.post("/api/auth/email-code/verify", authRateLimit, (req, res) => {
       if (acceptedTerms !== true) {
         return res.status(400).json({ error: "Please accept the Terms of Service and Privacy Policy to create an account." });
       }
-      user = createPasswordlessUser({ email, name, referralCode });
+      user = createPasswordlessUser({ email, name });
       isNew = true;
     } else if (!user.emailVerifiedAt) {
       user.emailVerifiedAt = new Date().toISOString(); // they just proved they own this inbox
@@ -3625,7 +2837,7 @@ app.get("/api/auth/google/callback", authRateLimit, async (req, res) => {
 
     let user = getUserByEmail(email);
     let isNew = false;
-    if (!user) { user = createPasswordlessUser({ email, name: idp.name || idp.given_name, referralCode: st.ref }); isNew = true; }
+    if (!user) { user = createPasswordlessUser({ email, name: idp.name || idp.given_name }); isNew = true; }
     else if (!user.emailVerifiedAt) user.emailVerifiedAt = new Date().toISOString();
     saveUser(user);
     if (isNew) track("signup", user.id, { via: "google" });
@@ -3790,24 +3002,8 @@ app.get("/api/me/export", authMiddleware, (req, res) => {
     relationshipMemoryUpdatedAt: user.relationshipMemoryAt || null,
     memoryNotes: Mem.publicMemory(loadMemoryDoc(user.id).mem).sections,
     partnerProfiles,
-    playbook: listExperimentsForUser(user.id).map(publicExperiment),
-    monthlyReviews: listDocs(user.id, "monthly").map((d) => ({ month: d.key, ...d.data })),
     hardTalkPlans: listDocs(user.id, "talk").map((d) => ({ id: d.id, createdAt: d.createdAt, ...d.data })),
-    therapistPack: getDocByKey(user.id, "pack", "main")?.data || null,
-    yearReviews: listDocs(user.id, "yearly").map((d) => ({ key: d.key, ...d.data })),
-    weeklyFocus: listDocs(user.id, "focus").map((d) => ({ week: d.key, ...d.data })),
-    gestureIdeas: listDocs(user.id, "ideas").map((d) => ({ week: d.key, ...d.data })),
     messageChecks: listDocs(user.id, "mcheck").map((d) => ({ id: d.id, createdAt: d.createdAt, ...d.data })),
-    afterAFight: listDocs(user.id, "sos").map((d) => ({ id: d.id, createdAt: d.createdAt, ...d.data })),
-    checkIns: db.checkins
-      .filter((c) => c.userId === user.id)
-      .map((c) => ({ date: c.date, question: c.question, answer: c.answer || null, score: c.score ?? null, skipped: !!c.skipped })),
-    dailyQuestionAnswers: db.soloAnswers
-      .filter((a) => a.userId === user.id)
-      .map((a) => ({ date: a.date, question: a.question, answer: a.answer || null, answeredAt: a.answeredAt || null })),
-    shares: db.shares
-      .filter((sh) => sh.userId === user.id)
-      .map((sh) => ({ id: sh.id, title: sh.title || null, createdAt: sh.createdAt, items: sh.items || [] })),
     conversations,
   };
 
@@ -3861,21 +3057,6 @@ app.delete("/api/account", authMiddleware, (req, res) => {
   }
 });
 
-app.post("/api/me/email-preferences", authMiddleware, (req, res) => {
-  const { checkinReminders, weeklyDigest } = req.body || {};
-  if (checkinReminders !== undefined) req.user.emailCheckinReminders = !!checkinReminders;
-  if (weeklyDigest !== undefined) req.user.emailWeeklyDigest = !!weeklyDigest;
-  saveUser(req.user);
-  res.json({
-    emailCheckinReminders: req.user.emailCheckinReminders !== false,
-    emailWeeklyDigest: req.user.emailWeeklyDigest !== false,
-  });
-});
-
-// ---------------------------------------------------------------------------
-// Referrals
-// ---------------------------------------------------------------------------
-
 // What the coach remembers: viewable and removable by the user.
 app.get("/api/memory", authMiddleware, (req, res) => {
   const { doc, mem } = loadMemoryDoc(req.user.id);
@@ -3905,23 +3086,6 @@ app.post("/api/memory/clear", authMiddleware, (req, res) => {
   mem.processed = Mem.baselineProcessed(listConversationsForUser(req.user.id));
   saveMemory(req.user.id, doc, mem);
   res.json(Mem.publicMemory(mem));
-});
-
-app.get("/api/referrals", authMiddleware, (req, res) => {
-  const db = req.db;
-  // Backfills a code for accounts created before this feature existed.
-  if (!req.user.referralCode) {
-    req.user.referralCode = generateUniqueReferralCode(db);
-    saveUser(req.user);
-  }
-
-  const referred = db.users.filter((u) => u.referredBy === req.user.id);
-  res.json({
-    code: req.user.referralCode,
-    link: `${APP_URL}/register.html?ref=${req.user.referralCode}`,
-    referredCount: referred.length,
-    rewardedCount: referred.filter((u) => u.referralRewardGranted).length,
-  });
 });
 
 // ---------------------------------------------------------------------------
@@ -4044,24 +3208,6 @@ app.post("/api/events", (req, res) => {
   res.status(204).end();
 });
 
-// ---------------------------------------------------------------------------
-// Try Message check without an account (the "aha" before sign-up). Same coach
-// prompt, the fast model, two rewrites, nothing stored. Limited per IP per day
-// and globally per day so it cannot be used to run up the AI bill.
-// ---------------------------------------------------------------------------
-const TRY_PER_IP_PER_DAY = Number(process.env.TRY_PER_IP_PER_DAY) || 1;
-const TRY_GLOBAL_PER_DAY = Number(process.env.TRY_GLOBAL_PER_DAY) || 300;
-const tryState = { day: "", global: 0, ips: new Map() };
-function tryRoll() {
-  const today = todayKey();
-  if (tryState.day !== today) {
-    tryState.day = today;
-    tryState.global = 0;
-    tryState.ips = new Map();
-  }
-}
-const tryLeft = (ip) => Math.max(0, TRY_PER_IP_PER_DAY - (tryState.ips.get(ip) || 0));
-
 // Focused modes for the free tool pages (/tools/...) and blog widgets: same check, plus a
 // mode-specific checklist, what the other person will hear between the lines, their likely
 // reply and one tip. Without a mode the public check behaves exactly as before.
@@ -4100,64 +3246,6 @@ Also add these keys to the same JSON object:
 const modeChecks = (raw, m) => (Array.isArray(raw.checks) ? raw.checks : []).slice(0, m.checks.length)
   .map((c) => ({ label: asStr(c?.label, 80), ok: c?.ok === true || c?.ok === "true", note: asStr(c?.note, 140) }))
   .filter((c) => c.label);
-
-app.get("/api/public/message-check", (req, res) => {
-  tryRoll();
-  res.json({ remaining: tryState.global >= TRY_GLOBAL_PER_DAY ? 0 : tryLeft(req.ip || "unknown") });
-});
-
-app.post("/api/public/message-check", async (req, res) => {
-  try {
-    tryRoll();
-    const ip = req.ip || "unknown";
-    if (tryLeft(ip) <= 0) {
-      return res.status(429).json({ error: "You've used your free checks for today. Create a free account to keep going.", needAccount: true, remaining: 0 });
-    }
-    if (tryState.global >= TRY_GLOBAL_PER_DAY) {
-      return res.status(429).json({ error: "The free try is busy right now. Create a free account to check your message.", needAccount: true, remaining: 0 });
-    }
-    const b = req.body || {};
-    const draft = asStr(b.draft, 800);
-    if (draft.length < 3) return res.status(400).json({ error: "Paste the message you're thinking of sending." });
-    // Count the attempt up front so parallel requests cannot bypass the limit.
-    tryState.global += 1;
-    tryState.ips.set(ip, (tryState.ips.get(ip) || 0) + 1);
-    const mode = Object.prototype.hasOwnProperty.call(TRY_MODES, b.mode) ? TRY_MODES[b.mode] : null;
-    const labels = mode ? mode.labels.slice(0, 1) : ["Calmer", "More direct"];
-    let raw;
-    try {
-      raw = await aiJson(
-        MESSAGE_CHECK_PROMPT + (mode ? tryModePrompt(mode, false) : ""),
-        [`Version labels to produce, in order: ${labels.join(", ")}`, `The message they are thinking of sending:\n"""\n${draft}\n"""`].join("\n\n"),
-        0.6,
-        STANDARD_MODEL
-      );
-    } catch (e) {
-      tryState.global = Math.max(0, tryState.global - 1);
-      tryState.ips.set(ip, Math.max(0, (tryState.ips.get(ip) || 1) - 1));
-      throw e;
-    }
-    const versions = asPairs(raw.versions, labels.length, "label", "text").map((v, i) => ({ label: v.label || labels[i], text: v.text }));
-    if (!versions.length || !asStr(raw.read, 400)) {
-      tryState.global = Math.max(0, tryState.global - 1);
-      tryState.ips.set(ip, Math.max(0, (tryState.ips.get(ip) || 1) - 1));
-      return res.status(500).json({ error: "Couldn't check that right now. Please try again." });
-    }
-    const risk = ["low", "medium", "high"].includes(String(raw.risk).toLowerCase()) ? String(raw.risk).toLowerCase() : "medium";
-    const anonId = typeof b.anonId === "string" ? b.anonId.replace(/[^a-z0-9_-]/gi, "").slice(0, 40) : null;
-    track("try_check", null, null, anonId);
-    const out = { read: asStr(raw.read, 400), risk, flags: asList(raw.flags, 3, 200), versions, remaining: tryLeft(ip) };
-    if (mode) {
-      out.subtext = asStr(raw.subtext, 200);
-      out.checks = modeChecks(raw, mode);
-      out.locked = { versionLabel: mode.labels[1] }; // shown blurred: second version, likely reply, tip
-    }
-    res.json(out);
-  } catch (err) {
-    console.error("Public message check error:", err.message);
-    res.status(500).json({ error: "Couldn't check that right now. Please try again." });
-  }
-});
 
 // Last 30 days: how far people get. "people" = distinct users (or anonymous
 // visitors for the pre-signup steps). Day-2 return = signed up at least 2 days
@@ -4204,8 +3292,7 @@ app.get("/api/admin/stats", authMiddleware, adminMiddleware, (req, res) => {
   const payingCount = (planCounts.pro || 0) + (planCounts.premium || 0);
   const conversionRate = totalUsers ? payingCount / totalUsers : 0;
 
-  // "Active this week" = did something (sent a coach/practice message, or
-  // checked in) in the last 7 days. The closest proxy to WAU this app has,
+  // "Active this week" = did something (sent a coach/practice message) in the last 7 days. The closest proxy to WAU this app has,
   // since there's no separate session/analytics tracking.
   const activeUserIds = new Set();
   db.conversations.forEach((c) => {
@@ -4215,19 +3302,11 @@ app.get("/api/admin/stats", authMiddleware, adminMiddleware, (req, res) => {
     }, 0);
     if (lastMsgAt && now - lastMsgAt < 7 * DAY) activeUserIds.add(c.userId);
   });
-  db.checkins.forEach((c) => {
-    if (c.date && now - new Date(c.date).getTime() < 7 * DAY) activeUserIds.add(c.userId);
-  });
 
-  const referredTotal = db.users.filter((u) => u.referredBy).length;
-  const referredRewarded = db.users.filter((u) => u.referralRewardGranted).length;
 
   const conversationsTotal = db.conversations.length;
   const coachConvos = db.conversations.filter((c) => c.mode !== "practice").length;
   const practiceConvos = conversationsTotal - coachConvos;
-
-  const sharesTotal = db.shares.length;
-  const shareItemsTotal = db.shares.reduce((sum, s) => sum + (s.items ? s.items.length : 0), 0);
 
   // Coach Chat reply quality — thumbs up/down captured per message (see
   // PATCH /api/conversations/:id/messages/:messageId/feedback). Walked
@@ -4271,13 +3350,9 @@ app.get("/api/admin/stats", authMiddleware, adminMiddleware, (req, res) => {
     payingCount,
     conversionRate,
     activeThisWeek: activeUserIds.size,
-    referredTotal,
-    referredRewarded,
     conversationsTotal,
     coachConvos,
     practiceConvos,
-    sharesTotal,
-    shareItemsTotal,
     pushSubCount: db.pushSubscriptions.length,
     funnel: buildFunnel(db),
     signupsByDay,
@@ -4343,8 +3418,8 @@ app.post("/api/billing/checkout", authMiddleware, async (req, res) => {
       line_items: [{ price: priceId, quantity: 1 }],
       allow_promotion_codes: true,
       ...(eligibleForTrial ? { subscription_data: { trial_period_days: TRIAL_DAYS } } : {}),
-      success_url: `${APP_URL}/dashboard.html?upgraded=1`,
-      cancel_url: `${APP_URL}/dashboard.html`,
+      success_url: `${APP_URL}/account.html?upgraded=1`,
+      cancel_url: `${APP_URL}/account.html`,
       metadata: { userId: user.id, plan, trial: eligibleForTrial ? "1" : "0" },
     });
 
@@ -4443,7 +3518,7 @@ app.post("/api/billing/portal", authMiddleware, async (req, res) => {
     }
     const portalSession = await stripe.billingPortal.sessions.create({
       customer: user.stripeCustomerId,
-      return_url: `${APP_URL}/dashboard.html`,
+      return_url: `${APP_URL}/account.html`,
     });
     res.json({ url: portalSession.url });
   } catch (err) {
@@ -4522,7 +3597,6 @@ app.post("/api/message-check", authMiddleware, async (req, res) => {
     const mcMode = TRY_MODES[Object.prototype.hasOwnProperty.call(TRY_MODES, b.mode) ? b.mode : "tone"];
     const partner = premium && b.partnerProfileId ? req.db.partnerProfiles.find((p) => p.id === b.partnerProfileId && p.userId === user.id) : null;
     const partnerBlock = partner ? buildPartnerContextBlock(partner) : "";
-    const playbook = premium ? buildPlaybookContext(user.id) : "";
 
     const raw = await aiJson(
       MESSAGE_CHECK_PROMPT + tryModePrompt(mcMode, true),
@@ -4533,7 +3607,6 @@ app.post("/api/message-check", authMiddleware, async (req, res) => {
         `The message they are thinking of sending:\n"""\n${draft}\n"""`,
         partnerBlock ? `What's known about ${partner.name}:\n${partnerBlock}` : "",
         premium && user.relationshipMemory ? `Background on the user's story: ${asStr(user.relationshipMemory, 600)}` : "",
-        playbook ? `What they've tried before (Playbook):\n${playbook}` : "",
       ]
         .filter(Boolean)
         .join("\n\n"),
@@ -4560,489 +3633,12 @@ app.post("/api/message-check", authMiddleware, async (req, res) => {
       reply: asStr(raw.reply, 240),
       tip: asStr(raw.tip, 260),
       checks: modeChecks(raw, mcMode),
-      tailored: !!(premium && (partner || playbook || user.relationshipMemory)),
+      tailored: !!(premium && (partner || user.relationshipMemory)),
       usage: messageCheckUsage(user),
     });
   } catch (err) {
     console.error("Message check error:", err.message);
     res.status(500).json({ error: "Couldn't check that right now. Please try again." });
-  }
-});
-
-// ---------------------------------------------------------------------------
-// After a fight (SOS): a calm-down guide for everyone (static, no AI), plus a
-// personal message to reach out with. Pro: 3 messages a month. Premium: no
-// practical limit, advanced model, tailored to the person and what has worked
-// before, and a "how are things?" nudge the next day. Only a counter marker
-// is stored (doc kind "sos"), never what happened.
-// ---------------------------------------------------------------------------
-
-const SOS_LIMITS = { pro: { perMonth: 3 }, premium: { perDay: 30 } };
-
-function sosUsage(user) {
-  const lim = SOS_LIMITS[user.plan];
-  if (!lim) return null;
-  const docs = listDocs(user.id, "sos");
-  if (lim.perMonth) {
-    const month = new Date().toISOString().slice(0, 7);
-    return { used: docs.filter((d) => String(d.createdAt || "").slice(0, 7) === month).length, limit: lim.perMonth, period: "month" };
-  }
-  const today = new Date().toISOString().slice(0, 10);
-  return { used: docs.filter((d) => String(d.createdAt || "").slice(0, 10) === today).length, limit: lim.perDay, period: "day" };
-}
-
-const SOS_PROMPT = `Someone has just had a fight or a hard moment with their partner (or someone close) and is using a private AI relationship-coaching app to calm down and reach out well. You get a little about what happened (may be empty) and what they want right now. Be warm, steady and brief.
-
-Respond with ONLY a JSON object in exactly this shape:
-{"first": "<what to do in the next hour to settle, 1-2 short sentences, concrete>", "say": "<a short message or sentence they can send or say, in their own voice, that opens the door without blaming or re-arguing>", "alsoOk": "<a second, even shorter option>", "dontDo": ["<2-3 specific things not to do right now>"], "later": "<one sentence on when and how to come back to the actual issue once both are calm>"}
-
-Rules:
-- Match what they want: "reconnect" = a warm opening; "apologize" = a clear, specific, non-defensive apology for THEIR part only, no "but"; "space" = a kind message that asks for time and says when they will come back, without punishing silence.
-- No manipulation, no scoring points, no demands. Plain words, short sentences. Reply in the language the user writes in (English if unclear). Address the user informally and in the singular (for example "ty" in Slovak or Czech, "du" in German), never the formal or plural "you".
-- If anything suggests fear for safety, violence, abuse, or self-harm, do not coach the reconciliation: say gently in "first" that this matters and that talking to someone they trust can help, without mentioning helplines or phone numbers, and keep the rest minimal.`;
-
-app.get("/api/sos", authMiddleware, (req, res) => {
-  const partners =
-    req.user.plan === "premium"
-      ? req.db.partnerProfiles.filter((p) => p.userId === req.user.id).map((p) => ({ id: p.id, name: p.name }))
-      : [];
-  res.json({ plan: req.user.plan, usage: sosUsage(req.user), partners });
-});
-
-app.post("/api/sos", authMiddleware, async (req, res) => {
-  try {
-    const user = req.user;
-    if (user.plan === "free") {
-      return res.status(403).json({ error: "A personal message to reach out with is part of Pro.", sosLocked: true, upgradeRequired: true });
-    }
-    const b = req.body || {};
-    const what = asStr(b.what, 800);
-    const want = ["reconnect", "apologize", "space"].includes(b.want) ? b.want : "reconnect";
-    const usage = sosUsage(user);
-    if (usage.used >= usage.limit) {
-      return res.status(403).json({
-        error: usage.period === "month" ? `You've used your ${usage.limit} messages for this month. They reset on the 1st.` : `You've used today's ${usage.limit} messages. They reset tomorrow.`,
-        sosLimit: true,
-        upgradeRequired: true,
-        usage,
-      });
-    }
-    if (isOverDailyLimit(user, res)) return;
-
-    const premium = user.plan === "premium";
-    const sosModel = premium ? strongModelFor(user) : STANDARD_MODEL;
-    const partner = premium && b.partnerProfileId ? req.db.partnerProfiles.find((p) => p.id === b.partnerProfileId && p.userId === user.id) : null;
-    const partnerBlock = partner ? buildPartnerContextBlock(partner) : "";
-    const playbook = premium ? buildPlaybookContext(user.id) : "";
-
-    const raw = await aiJson(
-      SOS_PROMPT,
-      [
-        `What they want right now: ${want}`,
-        partner ? `The other person: ${partner.name}` : "",
-        what ? `What happened:\n"""\n${what}\n"""` : "What happened: (they didn't say)",
-        partnerBlock ? `What's known about ${partner.name}:\n${partnerBlock}` : "",
-        premium && user.relationshipMemory ? `Background on the user's story: ${asStr(user.relationshipMemory, 600)}` : "",
-        playbook ? `What they've tried before (Playbook):\n${playbook}` : "",
-      ]
-        .filter(Boolean)
-        .join("\n\n"),
-      0.6,
-      sosModel
-    );
-    const result = {
-      first: asStr(raw.first, 400),
-      say: asStr(raw.say, 500),
-      alsoOk: asStr(raw.alsoOk, 300),
-      dontDo: asList(raw.dontDo, 3, 200),
-      later: asStr(raw.later, 300),
-    };
-    if (!result.say && !result.first) return res.status(500).json({ error: "Couldn't put that together right now. Please try again." });
-
-    // Premium: nudge the next day to ask how things are.
-    const followUpAt = premium ? new Date(Date.now() + 20 * 60 * 60 * 1000).toISOString() : null;
-    saveDoc({
-      id: generateId("sos"),
-      userId: user.id,
-      kind: "sos",
-      key: generateId("sk"),
-      title: "",
-      data: { followUpAt, withName: partner ? partner.name : null },
-    });
-    bumpUsage(user, sosModel);
-    track("sos_message", user.id);
-    res.json({ ...result, followUp: !!followUpAt, tailored: !!(premium && (partner || playbook || user.relationshipMemory)), usage: sosUsage(user) });
-  } catch (err) {
-    console.error("SOS error:", err.message);
-    res.status(500).json({ error: "Couldn't put that together right now. Please try again." });
-  }
-});
-
-async function runSosFollowUps() {
-  const hour = new Date().getUTCHours();
-  if (hour < 8 || hour >= 20) return;
-  const due = getDueDocsByFollowUp("sos", new Date().toISOString());
-  for (const d of due) {
-    saveDoc({ ...d, notifiedAt: new Date().toISOString() });
-    const user = getUserById(d.userId);
-    if (!user || user.plan !== "premium") continue;
-    const who = d.data.withName ? ` with ${d.data.withName}` : "";
-    try {
-      if (user.email && user.emailCheckinReminders !== false) {
-        const html = emailShell({
-          unsubscribeUrl: unsubscribeLink(user, "checkin"),
-          bodyHtml: `
-            <p>Hey ${escapeForEmail(user.name)},</p>
-            <p>Yesterday was a hard moment${escapeForEmail(who)}. How are things today?</p>
-            <p>If it helps, we can talk it through, or plan how to bring the real issue up now that things are calmer.</p>
-            <p><a href="${APP_URL}/chat.html" style="display:inline-block; margin-top:8px; background:linear-gradient(135deg,#d1a05a,#a8455c); color:#1a1410; text-decoration:none; padding:10px 20px; border-radius:100px; font-weight:600;">Check in →</a></p>
-          `,
-        });
-        await sendEmail({ to: user.email, subject: "How are things today?", html });
-      }
-      await sendPushToUser(user.id, { title: "How are things today?", body: `Yesterday was hard${who}. Want to talk it through?`, url: "/chat.html" });
-    } catch (err) {
-      console.error("SOS follow-up failed:", err.message);
-    }
-  }
-}
-
-// ---------------------------------------------------------------------------
-// This week's focus: one small, concrete thing to focus on this week, made
-// from recent check-ins, Playbook results and (Premium) conversations and
-// background. Pro: the one-sentence focus, on the Playbook page and in the
-// weekly email. Premium: also why it fits them, when to try it, a recap of
-// last week, advanced model, and a Monday push. Stored as docs of kind
-// "focus", one per week (key = the Monday's date).
-// ---------------------------------------------------------------------------
-
-function focusWeekKey(d = new Date()) {
-  const t = new Date(Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate()));
-  t.setUTCDate(t.getUTCDate() - ((t.getUTCDay() + 6) % 7));
-  return t.toISOString().slice(0, 10);
-}
-
-const FOCUS_PROMPT = `You pick ONE small focus for the coming week for someone working on their relationship, inside a private AI coaching app. You get a little about how their recent days have gone, what they have already tried (and what worked or did not), and sometimes background.
-
-Respond with ONLY a JSON object in exactly this shape:
-{"headline": "<ONE concrete, small thing to focus on this week, one sentence, starting with a verb, doable in a few minutes at a time>", "why": "<why this fits THEM, 1-2 plain sentences based on what they shared>", "when": "<one specific moment this week to try it, one sentence>"}
-
-Rules:
-- Small and specific beats big and vague. Never repeat something that did not help them; build on what worked.
-- No blame, no diagnosis, no tactics to "win". Plain, warm, short sentences. Address the user informally and in the singular (for example "ty" in Slovak or Czech, "du" in German), never the formal or plural "you".
-- LANGUAGE: write "headline", "why" and "when" in the language that MOST of the user's own words below are written in (their check-in answers, what they tried, and what they wrote in Coach Chat). Count only the user's own words; ignore the English labels and headings that frame them. If there are no user words or it is a tie, use English.
-- Never guess the partner's gender. Say "your partner" (or their name if given) and avoid he, him, she and her unless the text you were given clearly uses that pronoun.
-- If there is hardly any information, choose a gentle, universally useful starter (e.g. one genuine question and listening without fixing) and say so in "why".`;
-
-async function generateWeeklyFocus(db, user) {
-  const premium = user.plan === "premium";
-  const to = new Date().toISOString().slice(0, 10);
-  const from = new Date(Date.now() - 14 * 86400000).toISOString().slice(0, 10);
-  const stats = checkinStats(db.checkins, user.id, from, to);
-  const exps = listExperimentsForUser(user.id).slice(0, 8);
-  const convs = premium
-    ? db.conversations
-        .filter((c) => c.userId === user.id && c.mode !== "practice" && (c.messages || []).some((m) => m.role === "user"))
-        .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt))
-    : [];
-  // If they have exactly one partner profile, use the name (never guess gender).
-  const myPartners = (db.partnerProfiles || []).filter((p) => p.userId === user.id);
-  const input = [
-    myPartners.length === 1 && myPartners[0].name ? `Their partner is called ${asStr(myPartners[0].name, 60)}.` : "",
-    stats.answeredDays
-      ? `Check-ins, last 2 weeks: ${stats.answeredDays} answered${stats.average != null ? `, average connection ${stats.average}/10` : ""}${stats.trend ? `, trend ${stats.trend}` : ""}.\n${stats.answers
-          .slice(-6)
-          .map((c) => `${c.date}: ${asStr(c.answer, 200)}`)
-          .join("\n")}`
-      : "",
-    exps.length ? `What they tried before:\n${experimentLines(exps)}` : "",
-    convs.length ? `What they wrote in Coach Chat lately:\n${userLinesDigest(convs, 3, 4, 220)}` : "",
-    premium && user.relationshipMemory ? `Background on their story: ${asStr(user.relationshipMemory, 600)}` : "",
-  ]
-    .filter(Boolean)
-    .join("\n\n");
-  const raw = await aiJson(FOCUS_PROMPT, input || "(no information yet)", 0.6, premium ? PREMIUM_MODEL : STANDARD_MODEL);
-  const headline = asStr(raw.headline, 220);
-  if (!headline) throw new Error("empty focus");
-  return { headline, why: asStr(raw.why, 400), when: asStr(raw.when, 250) };
-}
-
-async function ensureWeeklyFocus(db, user) {
-  const key = focusWeekKey();
-  let doc = getDocByKey(user.id, "focus", key);
-  if (doc) return doc;
-  const f = await generateWeeklyFocus(db, user);
-  doc = saveDoc({ id: generateId("focus"), userId: user.id, kind: "focus", key, title: f.headline.slice(0, 80), data: f });
-  return doc;
-}
-
-function focusRecap(userId) {
-  const prevKey = focusWeekKey(new Date(Date.now() - 7 * 86400000));
-  const prev = getDocByKey(userId, "focus", prevKey);
-  const since = new Date(Date.now() - 7 * 86400000).toISOString();
-  const rows = listExperimentsForUser(userId).filter((e) => e.resolvedAt && e.resolvedAt >= since);
-  if (!prev && !rows.length) return null;
-  return {
-    headline: prev ? prev.data.headline : null,
-    worked: rows.filter((e) => e.status === "worked").length,
-    didntHelp: rows.filter((e) => e.status === "didnt_help").length,
-  };
-}
-
-app.get("/api/focus", authMiddleware, async (req, res) => {
-  const user = req.user;
-  if (user.plan === "free") return res.json({ plan: "free", locked: true });
-  try {
-    const doc = await ensureWeeklyFocus(req.db, user);
-    const d = doc.data;
-    const premium = user.plan === "premium";
-    res.json({
-      plan: user.plan,
-      week: doc.key,
-      headline: d.headline,
-      why: premium ? d.why : null,
-      when: premium ? d.when : null,
-      recap: premium ? focusRecap(user.id) : null,
-    });
-  } catch (err) {
-    console.error("Focus error:", err.message);
-    res.status(500).json({ error: "Couldn't put together this week's focus right now." });
-  }
-});
-
-// Premium: a Monday push with the week's focus.
-async function runWeeklyFocusPush() {
-  const now = new Date();
-  if (now.getUTCDay() !== 1 || now.getUTCHours() < 8 || now.getUTCHours() >= 20) return;
-  const key = focusWeekKey(now);
-  const db = loadDb();
-  const todo = db.users
-    .filter((u) => u.plan === "premium" && !(getDocByKey(u.id, "focus", key) || {}).notifiedAt && !weeklyFocusFailed.has(`${u.id}:${key}`))
-    .slice(0, 10);
-  for (const user of todo) {
-    try {
-      const doc = await ensureWeeklyFocus(db, user);
-      await sendPushToUser(user.id, { title: "Your focus for this week", body: doc.data.headline, url: "/playbook.html" });
-      saveDoc({ ...doc, notifiedAt: new Date().toISOString() });
-    } catch (err) {
-      weeklyFocusFailed.add(`${user.id}:${key}`);
-      console.error(`Weekly focus failed for ${user.id}:`, err.message);
-    }
-  }
-}
-const weeklyFocusFailed = new Set();
-
-// ---------------------------------------------------------------------------
-// Ideas for this week: small gestures and simple dates. Pro: 3 ideas a week.
-// Premium: 5, tailored to the person (their profile), the user's story and
-// what has worked before, with unlimited refreshes. Free: a teaser. Stored as
-// docs of kind "ideas" (key = the week's Monday).
-// ---------------------------------------------------------------------------
-
-const IDEAS_PROMPT = `You suggest small gestures and simple dates for someone who wants to feel closer to their partner, inside a private AI relationship-coaching app. You get how many ideas to give, sometimes what is known about the partner and about what has worked for this person before, and ideas already shown this week (do not repeat those).
-
-Respond with ONLY a JSON object in exactly this shape:
-{"ideas": [{"title": "<3-6 words>", "how": "<one concrete sentence on what to do, specific enough to just do it>", "effort": "<5 min | 30 min | an evening | a weekend>"}]}
-
-Rules:
-- Mix mostly small gestures (a few minutes, free or cheap) with one or two simple dates. Low cost by default.
-- Specific beats generic: use the partner's known traits and the user's story when given; otherwise pick things that work for most people.
-- Never manipulative, never grand-gesture-to-win-someone-back. Plain, warm words. Reply in the language the user writes in (English if unclear). Address the user informally and in the singular (for example "ty" in Slovak or Czech, "du" in German), never the formal or plural "you".
-- Never guess the partner's gender. Use the partner's name or "your partner" and avoid he, him, she and her unless the text you were given clearly uses that pronoun.`;
-
-async function generateIdeas(db, user, avoidTitles = []) {
-  const premium = user.plan === "premium";
-  const partner = premium
-    ? db.partnerProfiles.filter((p) => p.userId === user.id).sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt))[0] || null
-    : null;
-  const exps = premium ? listExperimentsForUser(user.id).filter((e) => e.status === "worked").slice(0, 6) : [];
-  const raw = await aiJson(
-    IDEAS_PROMPT,
-    [
-      `Number of ideas: ${premium ? 5 : 3}`,
-      partner ? `The partner: ${partner.name}\n${buildPartnerContextBlock(partner)}` : "",
-      premium && user.relationshipMemory ? `Background on the user's story: ${asStr(user.relationshipMemory, 600)}` : "",
-      exps.length ? `Things that worked for them before:\n${exps.map((e) => `- ${asStr(e.text, 140)}`).join("\n")}` : "",
-      avoidTitles.length ? `Already shown, do not repeat: ${avoidTitles.join("; ")}` : "",
-    ]
-      .filter(Boolean)
-      .join("\n\n"),
-    0.8,
-    premium ? PREMIUM_MODEL : STANDARD_MODEL
-  );
-  const items = (Array.isArray(raw.ideas) ? raw.ideas : [])
-    .map((x) => ({ title: asStr(x?.title, 60), how: asStr(x?.how, 260), effort: asStr(x?.effort, 30) }))
-    .filter((x) => x.title && x.how)
-    .slice(0, premium ? 5 : 3);
-  if (!items.length) throw new Error("no ideas");
-  return { items, forName: partner ? partner.name : null };
-}
-
-function publicIdeas(user, doc) {
-  return {
-    plan: user.plan,
-    week: doc.key,
-    ideas: doc.data.items,
-    forName: user.plan === "premium" ? doc.data.forName || null : null,
-    canRefresh: user.plan === "premium",
-  };
-}
-
-app.get("/api/ideas", authMiddleware, async (req, res) => {
-  const user = req.user;
-  if (user.plan === "free") return res.json({ plan: "free", locked: true });
-  try {
-    const key = focusWeekKey();
-    let doc = getDocByKey(user.id, "ideas", key);
-    if (!doc) {
-      const g = await generateIdeas(req.db, user);
-      doc = saveDoc({ id: generateId("ideas"), userId: user.id, kind: "ideas", key, title: "", data: { ...g, shown: g.items.map((i) => i.title), refreshes: 0 } });
-    }
-    res.json(publicIdeas(user, doc));
-  } catch (err) {
-    console.error("Ideas error:", err.message);
-    res.status(500).json({ error: "Couldn't find ideas right now." });
-  }
-});
-
-app.post("/api/ideas/refresh", authMiddleware, async (req, res) => {
-  if (!requirePremium(req, res)) return;
-  try {
-    const user = req.user;
-    if (isOverDailyLimit(user, res)) return;
-    const key = focusWeekKey();
-    const doc = getDocByKey(user.id, "ideas", key);
-    const shown = doc ? doc.data.shown || [] : [];
-    if ((doc ? doc.data.refreshes || 0 : 0) >= 30) {
-      return res.status(429).json({ error: "That's plenty of ideas for this week. Try some of them first." });
-    }
-    const g = await generateIdeas(req.db, user, shown.slice(-15));
-    const saved = saveDoc({
-      id: doc ? doc.id : generateId("ideas"),
-      userId: user.id,
-      kind: "ideas",
-      key,
-      title: "",
-      data: { ...g, shown: [...shown, ...g.items.map((i) => i.title)].slice(-30), refreshes: (doc ? doc.data.refreshes || 0 : 0) + 1 },
-    });
-    bumpUsage(user);
-    res.json(publicIdeas(user, saved));
-  } catch (err) {
-    console.error("Ideas refresh error:", err.message);
-    res.status(500).json({ error: "Couldn't find new ideas right now." });
-  }
-});
-
-// ---------------------------------------------------------------------------
-// Your year so far (Premium): the monthly reviews rolled into one story.
-// Numbers are computed here; the AI writes the words. Stored as a doc of kind
-// "yearly" (key = the year). Shown at the bottom of the Monthly review page.
-// ---------------------------------------------------------------------------
-
-const YEAR_PROMPT = `You write a person's private "year so far" relationship recap inside an AI coaching app. You get facts about their year (counts, connection scores per month, the headline of each monthly review they have, and what their small experiments showed). Write like a thoughtful coach looking back over a year with a client: warm, specific, honest, never clinical.
-
-Respond with ONLY a JSON object in exactly this shape:
-{"headline": "<one sentence capturing the year so far, max 25 words>", "chapters": [{"title": "<3-6 words>", "description": "<2-3 sentences grounded in the material>"}], "biggestShift": "<2-3 sentences on what changed most, using only the numbers given>", "whatWorked": ["<short>"], "lookingAhead": "<2 sentences: the one thing to carry into the next months>", "note": "<one warm closing sentence>"}
-
-Rules:
-- Ground everything in the material. Never invent events, people or numbers. Leave a section empty if there is nothing real to say.
-- At most 4 chapters and 4 items in whatWorked. Never diagnose; avoid clinical labels. Write in the language the material is written in (English if unclear).`;
-
-function buildYearInput(db, user, year) {
-  const from = `${year}-01-01`;
-  const to = new Date().toISOString().slice(0, 10);
-  const startMs = Date.UTC(year, 0, 1);
-  const convs = db.conversations.filter((c) => c.userId === user.id && c.mode !== "practice" && (c.messages || []).some((m) => m.role === "user") && new Date(c.createdAt).getTime() >= startMs);
-  const rehearsals = db.conversations.filter((c) => c.userId === user.id && c.mode === "practice" && (c.messages || []).some((m) => m.role === "user") && new Date(c.createdAt).getTime() >= startMs);
-  const stats = checkinStats(db.checkins, user.id, from, to);
-  const exps = listExperimentsForUser(user.id).filter((e) => new Date(e.createdAt).getTime() >= startMs);
-  const months = [];
-  for (let m = 1; m <= 12; m++) {
-    const key = `${year}-${String(m).padStart(2, "0")}`;
-    const r = monthRange(key);
-    if (r.startMs > Date.now()) break;
-    const st = checkinStats(db.checkins, user.id, r.fromDate, r.toDate);
-    months.push({ key, label: monthTitle(key).split(" ")[0].slice(0, 3), avg: st.average, days: st.answeredDays });
-  }
-  const reviews = listDocs(user.id, "monthly").filter((d) => String(d.key).startsWith(String(year)));
-  const activity = convs.length + rehearsals.length + stats.answeredDays + exps.length;
-  return { convs, rehearsals, stats, exps, months, reviews, activity };
-}
-
-async function generateYearRecap(db, user, year) {
-  const input = buildYearInput(db, user, year);
-  if (input.activity < 10) return { notEnoughData: true };
-  const { stats } = input;
-  const parts = [
-    `Year: ${year} (so far)`,
-    `Coach Chat conversations: ${input.convs.length}. Practice rehearsals: ${input.rehearsals.length}. Check-in days answered: ${stats.answeredDays}.`,
-    stats.scoredDays
-      ? `Self-rated connection (1-10) on ${stats.scoredDays} days: average ${stats.average}${stats.trend ? `; first half of the year ${stats.firstAvg}, second half ${stats.lastAvg} (trend: ${stats.trend})` : ""}.`
-      : "No connection scores this year.",
-    input.months.some((m) => m.avg != null) ? `Average connection by month: ${input.months.filter((m) => m.avg != null).map((m) => `${m.label} ${m.avg}`).join(", ")}.` : "",
-    input.reviews.length ? `Monthly review headlines:\n${input.reviews.sort((a, b) => (a.key < b.key ? -1 : 1)).map((d) => `${monthTitle(d.key)}: ${asStr(d.data.review?.headline, 200)}`).join("\n")}` : "",
-    input.exps.length ? `Playbook experiments this year:\n${experimentLines(input.exps.slice(0, 20))}` : "",
-    user.relationshipMemory ? `Standing memory note: ${asStr(user.relationshipMemory, 600)}` : "",
-  ].filter(Boolean);
-  const raw = await aiJson(YEAR_PROMPT, parts.join("\n\n"), 0.5);
-  const recap = {
-    headline: asStr(raw.headline, 220),
-    chapters: asPairs(raw.chapters, 4, "title", "description"),
-    biggestShift: asStr(raw.biggestShift, 600),
-    whatWorked: asList(raw.whatWorked, 4),
-    lookingAhead: asStr(raw.lookingAhead, 400),
-    note: asStr(raw.note, 300),
-  };
-  if (!recap.headline && !recap.chapters.length) throw new Error("Empty recap");
-  return {
-    recap,
-    stats: {
-      conversations: input.convs.length,
-      rehearsals: input.rehearsals.length,
-      checkinDays: stats.answeredDays,
-      averageScore: stats.average,
-      trend: stats.trend,
-      firstAvg: stats.firstAvg,
-      lastAvg: stats.lastAvg,
-      experimentsWorked: input.exps.filter((e) => e.status === "worked").length,
-      experimentsTried: input.exps.filter((e) => e.status !== "active").length,
-      months: input.months,
-    },
-  };
-}
-
-app.get("/api/year", authMiddleware, (req, res) => {
-  if (req.user.plan !== "premium") return res.json({ plan: req.user.plan, locked: true });
-  const year = new Date().getUTCFullYear();
-  const doc = getDocByKey(req.user.id, "yearly", String(year));
-  const input = buildYearInput(req.db, req.user, year);
-  res.json({ plan: "premium", year, ready: input.activity >= 10, recap: doc ? { ...doc.data, generatedAt: doc.updatedAt } : null });
-});
-
-app.post("/api/year", authMiddleware, async (req, res) => {
-  if (!requirePremium(req, res)) return;
-  try {
-    if (isOverDailyLimit(req.user, res)) return;
-    const year = new Date().getUTCFullYear();
-    const result = await generateYearRecap(req.db, req.user, year);
-    if (result.notEnoughData) {
-      return res.status(400).json({ error: "There isn't enough yet for a year recap. A few more weeks of chats and check-ins and I'll have a lot more to work with." });
-    }
-    const existing = getDocByKey(req.user.id, "yearly", String(year));
-    const saved = saveDoc({
-      id: existing ? existing.id : generateId("year"),
-      userId: req.user.id,
-      kind: "yearly",
-      key: String(year),
-      title: `${year} so far`,
-      data: result,
-      createdAt: existing?.createdAt,
-    });
-    bumpUsage(req.user);
-    res.json({ plan: "premium", year, ready: true, recap: { ...saved.data, generatedAt: saved.updatedAt } });
-  } catch (err) {
-    console.error("Year recap error:", err.message);
-    res.status(500).json({ error: "Couldn't write your year recap right now. Please try again." });
   }
 });
 
@@ -5496,12 +4092,12 @@ async function runRehearsalFollowUps() {
             <p>Hey ${escapeForEmail(user.name)},</p>
             <p>A couple of days ago you rehearsed a hard conversation${escapeForEmail(who)}. Did you have the real one?</p>
             <p>Tell me how it went. It takes ten seconds, and we pick up from there.</p>
-            <p><a href="${APP_URL}/dashboard.html" style="display:inline-block; margin-top:8px; background:linear-gradient(135deg,#d1a05a,#a8455c); color:#1a1410; text-decoration:none; padding:10px 20px; border-radius:100px; font-weight:600;">Tell me how it went →</a></p>
+            <p><a href="${APP_URL}/chat.html" style="display:inline-block; margin-top:8px; background:linear-gradient(135deg,#d1a05a,#a8455c); color:#1a1410; text-decoration:none; padding:10px 20px; border-radius:100px; font-weight:600;">Tell me how it went →</a></p>
           `,
         });
         await sendEmail({ to: user.email, subject: "How did the talk go?", html });
       }
-      await sendPushToUser(user.id, { title: "How did the talk go?", body: "You rehearsed a hard conversation. Did you have it?", url: "/dashboard.html" });
+      await sendPushToUser(user.id, { title: "How did the talk go?", body: "You rehearsed a hard conversation. Did you have it?", url: "/chat.html" });
     } catch (err) {
       console.error("Rehearsal follow-up failed:", err.message);
     }
@@ -5530,84 +4126,6 @@ app.delete("/api/conversations/:id", authMiddleware, (req, res) => {
   if (!conv) return res.status(404).json({ error: "Conversation not found." });
   deleteConversation(conv.id);
   res.json({ ok: true });
-});
-
-// ---------------------------------------------------------------------------
-// Natural voice for Partner Practice (paid plans): speech -> text and text ->
-// speech through OpenAI, so Slovak/Czech/etc. are understood and the partner
-// sounds like a person instead of the browser's robot voice. The browser
-// falls back to its own speech tools when these endpoints fail or are not
-// available, so a model name that is not enabled never breaks a rehearsal.
-// ---------------------------------------------------------------------------
-const VOICE_STT_MODEL = process.env.VOICE_STT_MODEL || "gpt-4o-transcribe";
-const VOICE_TTS_MODEL = process.env.VOICE_TTS_MODEL || "gpt-4o-mini-tts";
-const VOICE_TTS_VOICES = { f: process.env.VOICE_TTS_VOICE_F || "coral", m: process.env.VOICE_TTS_VOICE_M || "onyx" };
-const VOICE_DAILY_CAP = Number(process.env.VOICE_DAILY_CAP) || 400; // calls per user per day, each way
-const voiceUse = new Map(); // `${userId}:${kind}:${YYYY-MM-DD}` -> count
-function voiceGate(req, res, kind) {
-  const user = (req.db.users || []).find((u) => u.id === req.user.id);
-  if (!user) {
-    res.status(401).json({ error: "Please sign in again." });
-    return null;
-  }
-  if (user.plan === "free") {
-    res.status(403).json({ error: "Natural voice is part of Pro.", upgradeRequired: true });
-    return null;
-  }
-  const day = new Date().toISOString().slice(0, 10);
-  const key = `${user.id}:${kind}:${day}`;
-  const n = voiceUse.get(key) || 0;
-  if (n >= VOICE_DAILY_CAP) {
-    res.status(429).json({ error: "Voice limit for today reached. You can keep typing." });
-    return null;
-  }
-  voiceUse.set(key, n + 1);
-  if (voiceUse.size > 5000) for (const k of voiceUse.keys()) if (!k.endsWith(day)) voiceUse.delete(k);
-  return user;
-}
-
-app.post("/api/voice/transcribe", authMiddleware, async (req, res) => {
-  if (!voiceGate(req, res, "stt")) return;
-  try {
-    const { audio, mime } = req.body || {};
-    if (typeof audio !== "string" || !audio) return res.status(400).json({ error: "No audio." });
-    const b64 = audio.includes(",") ? audio.slice(audio.indexOf(",") + 1) : audio;
-    const buf = Buffer.from(b64, "base64");
-    if (buf.length < 800) return res.json({ text: "" });
-    if (buf.length > 8 * 1024 * 1024) return res.status(413).json({ error: "That recording is too long." });
-    const type = String(mime || "audio/webm").split(";")[0].trim().toLowerCase();
-    const ext = type.includes("mp4") || type.includes("aac") ? "mp4" : type.includes("ogg") ? "ogg" : type.includes("wav") ? "wav" : type.includes("mpeg") ? "mp3" : "webm";
-    const file = await toFile(buf, `speech.${ext}`, { type });
-    const out = await openai.audio.transcriptions.create({ file, model: VOICE_STT_MODEL });
-    res.json({ text: String((out && out.text) || "").trim() });
-  } catch (err) {
-    console.error("Voice transcribe error:", err.message);
-    res.status(502).json({ error: "Couldn't understand the audio." });
-  }
-});
-
-app.post("/api/voice/speak", authMiddleware, async (req, res) => {
-  if (!voiceGate(req, res, "tts")) return;
-  try {
-    const text = String((req.body && req.body.text) || "").replace(/\s+/g, " ").trim().slice(0, 1500);
-    if (!text) return res.status(400).json({ error: "Nothing to say." });
-    const voice = req.body && req.body.voice === "m" ? VOICE_TTS_VOICES.m : VOICE_TTS_VOICES.f;
-    const base = { model: VOICE_TTS_MODEL, voice, input: text, response_format: "mp3" };
-    const instructions =
-      "Speak like a real person in an emotional conversation with their partner: natural pace, small pauses, warm and human, never like a narrator or an assistant. Let the feeling of the words come through, and keep the same language as the text.";
-    let speech;
-    try {
-      speech = await openai.audio.speech.create(VOICE_TTS_MODEL.includes("gpt-4o") ? { ...base, instructions } : base);
-    } catch (e) {
-      if (!base.model.includes("gpt-4o")) throw e;
-      speech = await openai.audio.speech.create(base);
-    }
-    const out = Buffer.from(await speech.arrayBuffer());
-    res.set({ "Content-Type": "audio/mpeg", "Cache-Control": "no-store" }).send(out);
-  } catch (err) {
-    console.error("Voice speak error:", err.message);
-    res.status(502).json({ error: "Couldn't create the voice." });
-  }
 });
 
 app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => {
@@ -5812,7 +4330,6 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
   // would say next.
   // The memory the person chose for this chat: all of it (default), none, or only the chats they picked.
   const memMode = (conv.memory && conv.memory.mode) || "all";
-  const recentCheckinContext = isPractice || memMode !== "all" ? "" : buildRecentCheckinContext(db.checkins, user.id);
   const systemPrompt = isPractice
     ? buildPartnerSystemPrompt({
         name: conv.partnerName || "your partner",
@@ -5829,10 +4346,8 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
     : buildCoachSystemPrompt(
         memMode === "all" ? user : { ...user, relationshipMemory: "" },
         taggedPartner,
-        recentCheckinContext,
-        buildPlaybookContext(user.id),
         memMode === "none" ? "" : buildPastChatsContext(db, user.id, conv.id, memMode === "selected" ? conv.memory.chatIds || [] : null),
-        { noInsights: memMode !== "all", rehearsalOutcomes: memMode === "all" ? buildRehearsalOutcomesContext(user.id) : "" }
+        { rehearsalOutcomes: memMode === "all" ? buildRehearsalOutcomesContext(user.id) : "" }
       );
 
   // Only the very first message of a conversation gets a generated title —
@@ -6295,124 +4810,6 @@ app.patch("/api/conversations/:id/debrief/feedback", authMiddleware, (req, res) 
   res.json({ ok: true, feedback: conv.practiceDebriefFeedback });
 });
 
-// ---------------------------------------------------------------------------
-// Insights — looks across a user's Coach Chat conversations (not Practice,
-// which is rehearsal rather than real events) for recurring patterns.
-// Cached on the user record and regenerated on demand, same shape as the
-// therapist summary above.
-// ---------------------------------------------------------------------------
-
-const INSIGHTS_MIN_CONVERSATIONS = 3;
-
-app.post("/api/insights", authMiddleware, async (req, res) => {
-  try {
-    // Insights is a Pro feature (see the pricing table), so Free accounts
-    // get a locked state instead of a generated analysis.
-    if (req.user.plan === "free") return res.json({ plan: "free", locked: true });
-    const db = req.db;
-    const user = db.users.find((u) => u.id === req.user.id);
-
-    const coachConversations = db.conversations
-      .filter(
-        (c) => c.userId === req.user.id && c.mode !== "practice" && (c.messages || []).some((m) => m.role === "user")
-      )
-      .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
-
-    if (coachConversations.length < INSIGHTS_MIN_CONVERSATIONS) {
-      return res.json({
-        notEnoughData: true,
-        conversationCount: coachConversations.length,
-        needed: INSIGHTS_MIN_CONVERSATIONS,
-      });
-    }
-
-    const regenerate = !!(req.body && req.body.regenerate);
-    if (user.insights && !regenerate) {
-      return res.json({
-        patterns: user.insights.patterns,
-        note: user.insights.note,
-        generatedAt: user.insightsAt,
-        conversationCount: coachConversations.length,
-        cached: true,
-      });
-    }
-
-    if (isOverDailyLimit(user, res)) return;
-
-    const { patterns, note } = await generateInsightsRaw(coachConversations);
-    const generatedAt = new Date().toISOString();
-
-    user.insights = { patterns, note };
-    user.insightsAt = generatedAt;
-    // Persist the insights fields first, then bump usage last: bumpFreeUsage
-    // is an atomic SQL increment against whatever's currently stored, so
-    // doing it last (nothing after it touches the user row in this request)
-    // means it's always correct even if saveUser's full-row write above
-    // raced with another request's own usage bump in between.
-    saveUser(user);
-    bumpUsage(user);
-
-    res.json({
-      patterns,
-      note,
-      generatedAt,
-      conversationCount: coachConversations.length,
-      cached: false,
-      usage: user.usage,
-    });
-  } catch (err) {
-    console.error("Insights error:", err.message);
-    res.status(500).json({ error: "Couldn't generate insights right now. Please try again." });
-  }
-});
-
-// Bare OpenAI call for the insights feature, with no caching or usage-limit
-// logic of its own — both the /api/insights route (user-triggered, gated by
-// isOverDailyLimit) and the weekly digest cron job (background, its own
-// staleness check) call this and layer their own caching on top.
-async function generateInsightsRaw(coachConversations) {
-  const digest = buildInsightsDigest(coachConversations);
-  const completion = await openai.chat.completions.create({
-    model: STANDARD_MODEL,
-    messages: [
-      { role: "system", content: INSIGHTS_SYSTEM_PROMPT },
-      { role: "user", content: `Conversations (newest first):\n"""\n${digest}\n"""` },
-    ],
-    temperature: 0.4,
-    response_format: { type: "json_object" },
-  });
-
-  let parsed = {};
-  try {
-    parsed = JSON.parse(completion.choices[0]?.message?.content || "{}");
-  } catch (err) {
-    parsed = {};
-  }
-  return {
-    patterns: Array.isArray(parsed.patterns) ? parsed.patterns.slice(0, 4) : [],
-    note: String(parsed.note || "").trim(),
-  };
-}
-
-// Used by the weekly digest job only: reuses cached insights if they were
-// generated within the last 6 days, otherwise generates fresh ones. Doesn't
-// touch user.usage — a background digest shouldn't eat into someone's daily
-// AI-message limit the way an action they took themselves would.
-async function generateInsightsForDigest(user, coachConversations) {
-  if (user.insights && user.insightsAt) {
-    const ageMs = Date.now() - new Date(user.insightsAt).getTime();
-    if (ageMs < 6 * 24 * 60 * 60 * 1000) {
-      return { patterns: user.insights.patterns, note: user.insights.note };
-    }
-  }
-
-  const { patterns, note } = await generateInsightsRaw(coachConversations);
-  user.insights = { patterns, note };
-  user.insightsAt = new Date().toISOString();
-  saveUser(user);
-  return { patterns, note };
-}
-
 // Turns a partner profile into a plain descriptive block for the Coach Chat
 // prompt (as opposed to buildPartnerSystemPrompt, which turns one into
 // ROLEPLAY instructions for Partner Practice) — traits, attachment
@@ -6431,629 +4828,6 @@ function buildPartnerContextBlock(partner) {
   if (partner.learnedVoice) parts.push(`How they specifically tend to phrase things: ${partner.learnedVoice}`);
   return parts.length ? parts.join("\n") : "";
 }
-
-// ---------------------------------------------------------------------------
-// Daily check-in — always optional/skippable, never gates anything
-// ---------------------------------------------------------------------------
-
-// One daily check-in: today's question (the same one on the dashboard and on
-// the Daily question page), an optional 1-10 connection score and optional
-// text. Needs at least a score or a few words. Stored in both the checkins
-// table (scores, stats, streaks) and the soloAnswers stream (question history),
-// so the two pages always agree.
-function dailyCheckinPayload(db, userId, row) {
-  const entry = db.checkins.find((c) => c.userId === userId && c.date === row.date);
-  const answer = (entry && entry.answer) || row.answer || null;
-  const score = entry && typeof entry.score === "number" ? entry.score : null;
-  return {
-    date: row.date,
-    question: row.question,
-    answered: !!answer || score !== null,
-    skipped: !!(entry && entry.skipped) && !answer && score === null,
-    answer,
-    score,
-    streak: computeCheckinStreak(db.checkins, userId),
-  };
-}
-
-async function saveDailyCheckin(db, user, { answer, score, skip }) {
-  const today = todayKey();
-  const row = await ensureTodaysSoloQuestion(db, user.id, today);
-  let entry = db.checkins.find((c) => c.userId === user.id && c.date === today);
-  if (!entry) {
-    entry = {
-      id: generateId("checkin"),
-      userId: user.id,
-      date: today,
-      question: row.question,
-      answer: null,
-      score: null,
-      skipped: false,
-      createdAt: new Date().toISOString(),
-    };
-  }
-  if (skip) {
-    // Skipping never undoes a check-in that already has a score or text.
-    if (!entry.answer && typeof entry.score !== "number") entry.skipped = true;
-  } else {
-    const text = String(answer || "").trim();
-    const n = Number(score);
-    const validScore = score !== null && score !== undefined && score !== "" && Number.isInteger(n) && n >= 1 && n <= 10;
-    if (!text && !validScore) {
-      const err = new Error("Add a score or a few words, or skip for today.");
-      err.status = 400;
-      throw err;
-    }
-    if (text) {
-      entry.answer = text.slice(0, MAX_DAILY_ANSWER_LENGTH);
-      entry.answeredAt = new Date().toISOString();
-      row.answer = entry.answer;
-      row.answeredAt = entry.answeredAt;
-      saveSoloAnswer(row);
-    }
-    if (validScore) {
-      entry.score = n;
-      if (!entry.answeredAt) entry.answeredAt = new Date().toISOString();
-    }
-    entry.skipped = false;
-  }
-  saveCheckin(entry);
-  if (!db.checkins.some((c) => c.id === entry.id)) db.checkins.push(entry);
-  return row;
-}
-
-app.get("/api/checkin/today", authMiddleware, async (req, res) => {
-  try {
-    const row = await ensureTodaysSoloQuestion(req.db, req.user.id, todayKey());
-    res.json(dailyCheckinPayload(req.db, req.user.id, row));
-  } catch (err) {
-    console.error("Checkin today error:", err);
-    res.status(500).json({ error: "Couldn't load today's check-in." });
-  }
-});
-
-app.post("/api/checkin", authMiddleware, async (req, res) => {
-  try {
-    const { answer, skip, score } = req.body || {};
-    const row = await saveDailyCheckin(req.db, req.user, { answer, score, skip: !!skip });
-    res.json(dailyCheckinPayload(req.db, req.user.id, row));
-  } catch (err) {
-    if (err.status === 400) return res.status(400).json({ error: err.message });
-    console.error("Checkin error:", err);
-    res.status(500).json({ error: "Couldn't save your check-in. Please try again." });
-  }
-});
-
-// Powers the trend chart on the Insights page — the daily check-in's
-// optional 1-10 connection score, plotted over time. Deliberately NOT
-// AI-derived: a self-reported number the user typed is more honest and
-// far cheaper than trying to infer "mood" from chat text, and it's data
-// the app already collects for free as part of the existing check-in flow.
-const CHECKIN_HISTORY_MAX_DAYS = 90;
-
-app.get("/api/checkin/history", authMiddleware, (req, res) => {
-  const list = req.db.checkins
-    .filter((c) => c.userId === req.user.id && typeof c.score === "number")
-    .sort((a, b) => new Date(a.date) - new Date(b.date))
-    .slice(-CHECKIN_HISTORY_MAX_DAYS)
-    .map((c) => ({ date: c.date, score: c.score }));
-  res.json({ entries: list });
-});
-
-// ---------------------------------------------------------------------------
-// Partner sharing — a read-only link the user builds by hand, item by item.
-// The partner never needs an account. Nothing here is ever populated
-// automatically from a conversation or summary — every item is text the
-// user explicitly wrote or pasted in, because a Coach Chat conversation can
-// contain complaints about the partner that were never meant for them to
-// read. Keep it that way: this feature must never gain a "share this whole
-// conversation/summary" shortcut without a real reconsideration of privacy.
-// ---------------------------------------------------------------------------
-
-const MAX_SHARES_PER_USER = 10;
-const MAX_ITEMS_PER_SHARE = 30;
-const SHARE_ITEM_TYPES = new Set(["note", "message-rewrite", "debrief", "conversation"]);
-
-function publicShare(share) {
-  return {
-    id: share.id,
-    title: share.title,
-    token: share.token,
-    items: share.items,
-    revoked: !!share.revoked,
-    createdAt: share.createdAt,
-    updatedAt: share.updatedAt,
-  };
-}
-
-app.get("/api/shares", authMiddleware, (req, res) => {
-  const list = req.db.shares
-    .filter((s) => s.userId === req.user.id)
-    .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt))
-    .map(publicShare);
-  res.json(list);
-});
-
-app.post("/api/shares", authMiddleware, (req, res) => {
-  try {
-    const { title } = req.body || {};
-    const db = req.db;
-    const existingCount = db.shares.filter((s) => s.userId === req.user.id).length;
-    if (existingCount >= MAX_SHARES_PER_USER) {
-      return res.status(403).json({
-        error: `You can have up to ${MAX_SHARES_PER_USER} shares at once. Delete an old one to make room.`,
-      });
-    }
-
-    const now = new Date().toISOString();
-    const share = {
-      id: generateId("share"),
-      userId: req.user.id,
-      title: String(title || "").trim().slice(0, 80) || "Untitled share",
-      token: crypto.randomBytes(24).toString("hex"),
-      items: [],
-      revoked: false,
-      createdAt: now,
-      updatedAt: now,
-    };
-    saveShare(share);
-    res.json(publicShare(share));
-  } catch (err) {
-    console.error("Create share error:", err);
-    res.status(500).json({ error: "Couldn't create that share. Please try again." });
-  }
-});
-
-app.get("/api/shares/:id", authMiddleware, (req, res) => {
-  const share = req.db.shares.find((s) => s.id === req.params.id && s.userId === req.user.id);
-  if (!share) return res.status(404).json({ error: "Share not found." });
-  res.json(publicShare(share));
-});
-
-app.patch("/api/shares/:id", authMiddleware, (req, res) => {
-  try {
-    const db = req.db;
-    const share = db.shares.find((s) => s.id === req.params.id && s.userId === req.user.id);
-    if (!share) return res.status(404).json({ error: "Share not found." });
-
-    const { title, revoked } = req.body || {};
-    if (title !== undefined) {
-      if (!String(title).trim()) return res.status(400).json({ error: "Give this share a title." });
-      share.title = String(title).trim().slice(0, 80);
-    }
-    if (revoked !== undefined) share.revoked = !!revoked;
-    share.updatedAt = new Date().toISOString();
-    saveShare(share);
-    res.json(publicShare(share));
-  } catch (err) {
-    console.error("Update share error:", err);
-    res.status(500).json({ error: "Couldn't update that share. Please try again." });
-  }
-});
-
-app.delete("/api/shares/:id", authMiddleware, (req, res) => {
-  const share = req.db.shares.find((s) => s.id === req.params.id && s.userId === req.user.id);
-  if (!share) return res.status(404).json({ error: "Share not found." });
-  deleteShare(share.id);
-  res.json({ ok: true });
-});
-
-app.post("/api/shares/:id/items", authMiddleware, (req, res) => {
-  try {
-    const db = req.db;
-    const share = db.shares.find((s) => s.id === req.params.id && s.userId === req.user.id);
-    if (!share) return res.status(404).json({ error: "Share not found." });
-
-    const { text, type } = req.body || {};
-    if (!text || !String(text).trim()) {
-      return res.status(400).json({ error: "Write something to add first." });
-    }
-    if (share.items.length >= MAX_ITEMS_PER_SHARE) {
-      return res.status(403).json({ error: `A share can hold up to ${MAX_ITEMS_PER_SHARE} items.` });
-    }
-
-    const item = {
-      id: generateId("item"),
-      type: SHARE_ITEM_TYPES.has(type) ? type : "note",
-      text: String(text).trim().slice(0, 3000),
-      createdAt: new Date().toISOString(),
-    };
-    share.items.push(item);
-    share.updatedAt = new Date().toISOString();
-    saveShare(share);
-    res.json(publicShare(share));
-  } catch (err) {
-    console.error("Add share item error:", err);
-    res.status(500).json({ error: "Couldn't add that. Please try again." });
-  }
-});
-
-// Adds an entire conversation to a share, as a point-in-time snapshot — not
-// a live link to the conversation. This matters: if it were live, a message
-// the user writes into that same conversation *after* sharing the link
-// would silently become visible to the partner too, without the user ever
-// choosing to share it. The frontend also requires the user to preview the
-// full transcript before calling this, so nothing goes out unseen.
-app.post("/api/shares/:id/items/from-conversation", authMiddleware, (req, res) => {
-  try {
-    const db = req.db;
-    const share = db.shares.find((s) => s.id === req.params.id && s.userId === req.user.id);
-    if (!share) return res.status(404).json({ error: "Share not found." });
-
-    const { conversationId } = req.body || {};
-    const conv = db.conversations.find((c) => c.id === conversationId && c.userId === req.user.id);
-    if (!conv) return res.status(404).json({ error: "Conversation not found." });
-
-    if (share.items.length >= MAX_ITEMS_PER_SHARE) {
-      return res.status(403).json({ error: `A share can hold up to ${MAX_ITEMS_PER_SHARE} items.` });
-    }
-
-    const messages = (conv.messages || [])
-      .filter((m) => m && m.content && String(m.content).trim())
-      .map((m) => ({ role: m.role === "user" ? "user" : "assistant", content: String(m.content).trim() }));
-
-    if (!messages.length) {
-      return res.status(400).json({ error: "This conversation doesn't have any messages yet." });
-    }
-
-    const item = {
-      id: generateId("item"),
-      type: "conversation",
-      text: conv.title || "Conversation",
-      messages,
-      createdAt: new Date().toISOString(),
-    };
-    share.items.push(item);
-    share.updatedAt = new Date().toISOString();
-    saveShare(share);
-    res.json(publicShare(share));
-  } catch (err) {
-    console.error("Add conversation share item error:", err);
-    res.status(500).json({ error: "Couldn't add that conversation. Please try again." });
-  }
-});
-
-app.delete("/api/shares/:id/items/:itemId", authMiddleware, (req, res) => {
-  const share = req.db.shares.find((s) => s.id === req.params.id && s.userId === req.user.id);
-  if (!share) return res.status(404).json({ error: "Share not found." });
-  const idx = share.items.findIndex((i) => i.id === req.params.itemId);
-  if (idx === -1) return res.status(404).json({ error: "Item not found." });
-  share.items.splice(idx, 1);
-  share.updatedAt = new Date().toISOString();
-  saveShare(share);
-  res.json(publicShare(share));
-});
-
-// Public, unauthenticated — this is what the partner opens. Gated by the
-// share's token (a long random string, not sequential/guessable) rather
-// than its id, and only ever returns items the user explicitly added.
-app.get("/api/public/shares/:token", (req, res) => {
-  const share = getShareByToken(req.params.token);
-  if (!share || share.revoked) {
-    return res.status(404).json({ error: "This share link isn't available. It may have been removed or revoked." });
-  }
-  res.json({
-    title: share.title,
-    items: share.items.map((i) => ({
-      type: i.type,
-      text: i.text,
-      messages: i.type === "conversation" ? i.messages : undefined,
-      createdAt: i.createdAt,
-    })),
-    updatedAt: share.updatedAt,
-  });
-});
-
-// ---------------------------------------------------------------------------
-// Daily relationship question — one question per day that the user answers
-// privately, just for themselves. Each user has their own stream (soloAnswers
-// in store.js): a question is picked once per day, never repeated until the
-// static bank runs out, and after that a fresh one is generated every day
-// (see pickQuestionForStream). Nothing here is shared with anyone else.
-// ---------------------------------------------------------------------------
-
-// Open-ended, comparison-worthy relationship questions — deliberately never
-// yes/no (per Jonas's spec: "Otazka bude komplexnejsia, aby odpoved nebola
-// stylu: ano alebo nie"). Each is something two people could answer
-// completely differently, which is the whole point of comparing answers.
-const DAILY_QUESTIONS = [
-  "What's a moment this year when you felt most loved by your partner? What exactly made it land?",
-  "If you could change one recurring pattern in how the two of you handle stress, what would it be?",
-  "What's something you need from your partner that you haven't actually told them, and what's stopped you?",
-  "Describe a time your partner surprised you, in a good way or a hard way.",
-  "What does feeling truly safe with your partner actually look like, moment to moment?",
-  "What's one thing about your relationship you think about more than your partner probably realizes?",
-  "If you had to describe the current season of your relationship in a short phrase, what would it be and why?",
-  "What's a small habit of your partner's that quietly means more to you than you've said out loud?",
-  "Where do you want the two of you to be, as a couple, in five years, and how close do you think that is to what your partner actually wants?",
-  "What's something your partner does that helps you feel understood, even without words?",
-  "When was the last time you felt genuinely proud of how the two of you handled something hard together?",
-  "What's a fear you have about this relationship that you rarely say out loud?",
-  "What's one way your partner has changed you for the better?",
-  "If your partner could read your mind for one day, what's something you'd want them to finally understand?",
-  "What's a memory from early in your relationship that you still think about?",
-  "What does 'quality time' actually mean to you right now, in this season of life?",
-  "What's something you appreciate about how your partner handles conflict, even when the conflict itself is hard?",
-  "What's a way you show love that you're not sure your partner fully recognizes as love?",
-  "What's one thing you'd want to do together in the next month that you haven't gotten around to?",
-  "What's something your partner said recently that stuck with you, for better or worse?",
-  "How has your definition of a good relationship changed since you've been with your partner?",
-  "What's a compliment you've been meaning to give your partner but haven't said out loud?",
-  "What part of yourself do you feel most free to show around your partner, and what part still feels guarded?",
-  "If you had to guess, what would your partner say is the hardest thing about being with you right now, and how do you feel about that guess?",
-
-  // Hypotheticals — "what would you do if…" (Jonas asked for more of this
-  // angle specifically, task #98 follow-up: "kludne aj typu: co by si
-  // urobil/a keby...").
-  "If you suddenly had a free, unplanned week together with no responsibilities, what would you actually want to do with it?",
-  "If you won a modest amount of money (enough to change one thing about your life together but not retire), what would you spend it on?",
-  "If you had to move to a completely new city together tomorrow, what's the one thing about your current life you'd miss most?",
-  "If your partner had to describe your relationship to a stranger in one sentence, what do you think they'd say, and how does that compare to what you'd want them to say?",
-  "If you could redo one conversation you've had with your partner, which one would it be and what would you say differently?",
-  "If your partner pulled away emotionally for a week with no explanation, what would be your first instinct, and what do you think the better move would actually be?",
-  "If you had to give up one habit that bothers your partner, which one would you choose, and what's stopping you from dropping it already?",
-  "If you could ask your partner one question you've always wanted a real answer to, what would it be?",
-  "If your future self could send a message back to the two of you right now, what do you think it would say?",
-  "If your partner made a big decision about your shared life without asking you first, how would you actually want them to handle it?",
-  "If you had to choose between more time together or more time apart doing your own things right now, which would you pick, and why?",
-  "If you found out your partner had been struggling with something and hiding it from you, how would you want them to have told you instead?",
-  "If your partner had to leave for six months for something important, what would worry you most about the distance?",
-  "If you could give your partner one piece of advice about how to love you better, what would it be?",
-  "If you had one evening to do anything with your partner and money were no object, what would you choose?",
-  "If your partner asked you right now what they could do to make you feel more loved this week, what would you actually say?",
-
-  // Opinions and values — where the two of you might genuinely differ.
-  "What's your honest opinion on how the two of you split responsibilities at home, and what makes you feel that way?",
-  "How do you feel about the role money plays in how the two of you make decisions?",
-  "What's something about how your family handled relationships growing up that you're consciously trying to do differently?",
-  "Where do you land on how much of your individual life should stay separate versus shared?",
-  "What's your honest take on how well the two of you actually resolve conflict, versus just letting it fade?",
-  "How important is it to you that your partner's friends and family genuinely like you, and what makes you think they feel the way they do about you?",
-  "What's your view on how the two of you handle each other's bad days, and what pattern would you most want to change, if any?",
-  "Where do you stand on how much you two talk about the future versus just living day to day?",
-  "What's something about the way you argue that you think is actually healthy, even if it doesn't feel that way in the moment?",
-  "How do you feel about the balance of who initiates (plans, affection, hard conversations) between the two of you?",
-  "What's your honest opinion on how well the two of you actually know each other's love language, versus just guessing?",
-  "What's a way the two of you handle jealousy or insecurity that you think is actually healthy?",
-
-  // Daily life and small appreciation — the stuff that's easy to overlook.
-  "What's something mundane your partner does regularly that you'd genuinely miss if it stopped?",
-  "What does an ordinary Tuesday with your partner look like when things are going well?",
-  "What's one small thing you wish your partner asked you about more often?",
-  "What's a routine or ritual the two of you have that means more to you than you've let on?",
-  "What's something your partner does when you're sick or having a hard day that actually helps?",
-  "What's the most 'us' inside joke or routine you have, and how did it start?",
-
-  // Fears and vulnerability.
-  "What's something about getting older together that quietly worries you?",
-  "What's a way you've changed since being with your partner that surprises even you?",
-  "What's something you're afraid to ask your partner for, even though you probably should?",
-  "What's an insecurity you have that your partner probably doesn't know the full depth of?",
-  "What's something from your past relationships you're still, even a little, protecting yourself against in this one?",
-  "What's a version of yourself you're afraid your partner hasn't fully seen yet, good or bad?",
-  "What's a fear about the future (health, money, family) that you carry more quietly than your partner knows?",
-
-  // Family, friends, and the life you're building around the relationship.
-  "How do you really feel about how involved your families are in your relationship?",
-  "What's something about raising kids (or choosing not to) that the two of you see even slightly differently?",
-  "What's a tradition (from your family, your partner's, or one you've made up) that you want to keep for good?",
-  "How do you feel about the amount of time the two of you spend with friends versus just each other?",
-  "What's something about how your partner treats people who can't do anything for them that says a lot about who they are?",
-
-  // Growth and change.
-  "What's a way you've had to compromise in this relationship that you're actually proud of, not just resigned to?",
-  "What's something you used to think you needed in a relationship that you've realized you don't, because of your partner?",
-  "What's a hard truth about yourself that being with your partner has forced you to face?",
-  "What's something your partner has taught you without ever meaning to?",
-  "Where do you think the two of you have grown the most as a couple, not just as individuals?",
-
-  // Communication.
-  "What's something you wish you were better at telling your partner in the moment, instead of realizing it later?",
-  "What's a topic the two of you tend to avoid, and what do you think would happen if you actually brought it up?",
-  "What's something your partner says or does during an argument that actually helps de-escalate it?",
-  "What's a time your partner really surprised you with how they listened, even if they couldn't fix anything?",
-  "What's something you say you're 'fine' about that you're actually not fully fine about?",
-  "What's something about apologizing that you find harder than your partner might think?",
-
-  // Lighter, but still genuinely open-ended.
-  "If you had to plan the perfect low-key day for the two of you on a small budget, what would it look like?",
-  "What's a version of your future together, ten years from now, that genuinely excites you?",
-  "What's something your partner is better at than they give themselves credit for?",
-  "What's a habit or quirk of your partner's that annoyed you at first but you've come to actually love?",
-  "What's something you two used to do together that you miss and should probably bring back?",
-  "If your relationship had a theme song, what would it be and why does it fit?",
-  "What's the most 'us' way the two of you have ever handled a crisis, big or small?",
-
-  // Meaning, commitment, and depth.
-  "What does commitment actually mean to you, beyond just staying together?",
-  "What's something about loyalty that matters more to you than most people realize?",
-  "What's a moment your partner stood up for you (or you wish they had) that still sits with you?",
-  "What's something you need to hear more often than your partner probably thinks?",
-  "What's a way you show trust in your partner that isn't obvious from the outside?",
-  "What's something about forgiveness in this relationship that you're still working through?",
-  "What's a boundary in this relationship that took real effort to set, and how do you feel about it now, looking back?",
-  "What does it mean to you to feel 'chosen' by your partner, day to day, not just in the big moments?",
-
-  // Identity within the relationship.
-  "What part of your identity do you feel your partner understands best?",
-  "What's something about your career or ambitions that you wish your partner understood more deeply?",
-  "What's a dream you've quietly set aside, and how much do you think your partner actually knows about it?",
-  "What's something about independence that you need from this relationship to still feel like yourself?",
-  "What's a value you hold that you'd never compromise on, even for your partner?",
-  "What's something about your partner's ambition or work ethic that you genuinely admire, even when it's inconvenient?",
-
-  // Specific moments, looking back.
-  "What's a fight you had that, looking back, actually made the relationship stronger?",
-  "What's a moment you felt like you and your partner were truly on the same team against the world?",
-  "What's something your partner did in the hardest year of your relationship that you'll never forget?",
-  "What's a small gesture from your partner that meant more than they probably realized at the time?",
-
-  // Health, aging, and the long view.
-  "What's something about how you want to grow old together that you haven't actually said out loud?",
-  "How do you feel about the way the two of you take care of each other's physical and mental health?",
-  "What's something about how you handle stress that you wish didn't affect your partner as much as it does?",
-];
-
-// Same date, same salt key, same candidate list → same question,
-// deterministically, with no need to look anything up first (mirrors
-// checkinQuestionForDate above). `saltKey` is the user's id —
-// salting with it (not just the date) means different users aren't all
-// handed the literal same question on the same calendar day. `candidates` defaults to
-// the full static bank, but pickQuestionForStream below passes in only the
-// ones THIS user hasn't used yet, which is what actually guarantees
-// no repeat until all of them have appeared.
-function pickDailyQuestion(saltKey, dateKey, candidates = DAILY_QUESTIONS) {
-  let hash = 0;
-  const seed = `${saltKey}|${dateKey}`;
-  for (const ch of seed) hash = (hash * 31 + ch.charCodeAt(0)) >>> 0;
-  return candidates[hash % candidates.length];
-}
-
-// Builds the system prompt for generateFreshDailyQuestion below — a
-// function, not a constant, because the "don't repeat these" list is
-// specific to each person and changes over time.
-function buildDailyQuestionSystemPrompt(usedQuestions) {
-  const recentlyUsed = usedQuestions.slice(-40);
-  const scopeNoun = "this person";
-  const intro =
-    "You write a single daily reflection question for one person to privately answer about their own romantic relationship, in a relationship-coaching app called RelationshipAI. It is just for their own reflection.";
-  const comparisonRule =
-    "Open-ended and genuinely worth sitting with, something one person could reflect on honestly, not a checklist item.";
-
-  return `${intro}
-
-Respond with ONLY a JSON object, no other text before or after it: {"question": "<the question>"}
-
-Rules:
-- ${comparisonRule} NEVER write something a person could truthfully answer with just "yes" or "no", not even a compound question with a yes/no clause tacked onto an otherwise open one (bad: "...and is that fair?", "...and are you glad you did?", "...does your partner know?").
-- Draw from the real range of relationship life: memories, values, hypothetical "what would you do if…" scenarios, opinions, everyday life, fears, growth, communication, or lighter/fun topics, vary which angle you use, don't default to the same one every time.
-- One or two sentences, natural conversational English. No surrounding quotation marks.
-- Must be genuinely new, not a reworded restatement of any question already used with ${scopeNoun}, listed below. Different topic or a clearly different angle, not just different phrasing of the same idea.
-
-Questions already used with ${scopeNoun} (write something that doesn't overlap with these):
-${recentlyUsed.map((q) => `- ${q}`).join("\n")}`;
-}
-
-// Called only once a person has worked through every question in the
-// static DAILY_QUESTIONS bank (see pickQuestionForStream) — from that point
-// on, every day's question is freshly generated rather than ever repeating.
-// Fails open: any error here is caught by the caller and falls back to
-// reusing an old question rather than breaking the feature.
-async function generateFreshDailyQuestion(usedQuestions) {
-  const completion = await openai.chat.completions.create({
-    model: STANDARD_MODEL,
-    messages: [{ role: "system", content: buildDailyQuestionSystemPrompt(usedQuestions) }],
-    temperature: 0.9,
-    response_format: { type: "json_object" },
-  });
-  const parsed = JSON.parse(completion.choices[0]?.message?.content || "{}");
-  return String(parsed.question || "").trim();
-}
-
-// Question-selection logic (Jonas wanted no repeats until the whole bank is used, AND for it to never
-// actually run out):
-//   1. While this person still has unused questions in the static
-//      DAILY_QUESTIONS bank, deterministically pick one of THOSE (never
-//      one already used) — scoped to the unused subset instead of the full
-//      bank.
-//   2. Once they've used all of them, every day from then on gets a fresh,
-//      newly-generated question instead — see generateFreshDailyQuestion.
-//      That also naturally can't repeat: it's explicitly told what's
-//      already been asked.
-async function pickQuestionForStream(usedQuestions, saltKey, dateKey) {
-  const usedSet = new Set(usedQuestions.map((q) => q.toLowerCase()));
-  const unusedStatic = DAILY_QUESTIONS.filter((q) => !usedSet.has(q.toLowerCase()));
-
-  let question;
-  if (unusedStatic.length > 0) {
-    question = pickDailyQuestion(saltKey, dateKey, unusedStatic);
-  } else {
-    question = await generateFreshDailyQuestion(usedQuestions).catch((err) => {
-      console.error("Daily question generation error:", err.message);
-      return "";
-    });
-    question = String(question || "").trim();
-    // Guards against an empty/failed generation, or the rare case the
-    // model echoes something too close to an existing one — falls back to
-    // the very first question ever asked (a real repeat) rather than ever
-    // leaving "today" without one.
-    if (!question || usedSet.has(question.toLowerCase())) {
-      question = usedQuestions[0] || DAILY_QUESTIONS[0];
-    }
-  }
-  return question;
-}
-
-// Gets today's question row for one user, creating it — with its question
-// already picked — the first time they open it that day. Created once, never
-// regenerated, so a later edit to DAILY_QUESTIONS can't retroactively change a
-// question someone already answered. Persistence goes through
-// saveSoloAnswerIfAbsent (store.js), which is race-safe.
-async function ensureTodaysSoloQuestion(db, userId, dateKey) {
-  let row = db.soloAnswers.find((a) => a.userId === userId && a.date === dateKey);
-  if (row) return row;
-
-  const usedQuestions = db.soloAnswers.filter((a) => a.userId === userId && a.question).map((a) => a.question);
-  const question = await pickQuestionForStream(usedQuestions, userId, dateKey);
-
-  row = saveSoloAnswerIfAbsent(userId, dateKey, question);
-  if (!db.soloAnswers.some((a) => a.id === row.id)) db.soloAnswers.push(row);
-  return row;
-}
-
-// Shapes a soloAnswers row for the response: the question and whatever the
-// user has (or hasn't) written for it.
-function publicSoloAnswer(row) {
-  return {
-    date: row.date,
-    question: row.question,
-    myAnswer: row.answer || null,
-    myAnsweredAt: row.answeredAt || null,
-  };
-}
-
-const MAX_DAILY_ANSWER_LENGTH = 2000;
-
-// Same data as the dashboard check-in: the question plus the score and text.
-function dailyQuestionPayload(db, userId, row) {
-  const c = dailyCheckinPayload(db, userId, row);
-  return { ...publicSoloAnswer(row), myAnswer: c.answer, myScore: c.score, answered: c.answered, streak: c.streak };
-}
-
-app.get("/api/daily-question/today", authMiddleware, async (req, res) => {
-  try {
-    const row = await ensureTodaysSoloQuestion(req.db, req.user.id, todayKey());
-    res.json(dailyQuestionPayload(req.db, req.user.id, row));
-  } catch (err) {
-    console.error("Get today's daily question error:", err);
-    res.status(500).json({ error: "Couldn't load today's question. Please try again." });
-  }
-});
-
-app.post("/api/daily-question/today/answer", authMiddleware, async (req, res) => {
-  try {
-    const { answer, score } = req.body || {};
-    const row = await saveDailyCheckin(req.db, req.user, { answer, score, skip: false });
-    res.json(dailyQuestionPayload(req.db, req.user.id, row));
-  } catch (err) {
-    if (err.status === 400) return res.status(400).json({ error: err.message });
-    console.error("Answer daily question error:", err);
-    res.status(500).json({ error: "Couldn't save your answer. Please try again." });
-  }
-});
-
-// Past days only (today is always fetched fresh via the route above), and
-// only days the user actually answered.
-app.get("/api/daily-question/history", authMiddleware, (req, res) => {
-  const today = todayKey();
-  const list = req.db.soloAnswers
-    .filter((a) => a.userId === req.user.id && a.date !== today)
-    .map((a) => publicSoloAnswer(a))
-    .filter((a) => a.myAnswer)
-    .sort((a, b) => (a.date < b.date ? 1 : -1))
-    .slice(0, 30);
-  res.json(list);
-});
 
 // ---------------------------------------------------------------------------
 // Email unsubscribe — reached straight from an inbox, so no login required.
@@ -7092,10 +4866,6 @@ app.get("/api/email/unsubscribe", (req, res) => {
 // within the same day.
 // ---------------------------------------------------------------------------
 
-const DAILY_REMINDER_HOUR_UTC = 17;
-const WEEKLY_DIGEST_DAY_UTC = 1; // Monday (0 = Sunday)
-const WEEKLY_DIGEST_HOUR_UTC = 9;
-
 // Sends a browser push to every subscription this user has (usually one,
 // but a person can subscribe from more than one browser/device). A 404/410
 // from the push service means that browser has permanently invalidated the
@@ -7107,7 +4877,7 @@ async function sendPushToUser(userId, { title, body, url }) {
   const subs = getPushSubscriptionsForUser(userId);
   if (!subs.length) return;
 
-  const payload = JSON.stringify({ title, body, url: url || "/dashboard.html" });
+  const payload = JSON.stringify({ title, body, url: url || "/chat.html" });
 
   for (const sub of subs) {
     try {
@@ -7118,245 +4888,6 @@ async function sendPushToUser(userId, { title, body, url }) {
       } else {
         console.error("Push send error:", err.message);
       }
-    }
-  }
-}
-
-// Personal version of the daily reminder: instead of a generic question it picks up something
-// the coach already knows is in motion (an open thread from memory, or the chat from the last week).
-// Never used when memory mentions safety concerns, and the same line is not repeated within 4 days.
-// The subject and the push stay neutral, the details only appear inside the email to the person themself.
-const PERSONAL_REMINDER_KIND = "reminder";
-const PERSONAL_REMINDER_KEY = "personal";
-function personalReminderFor(user, db) {
-  try {
-    const { mem } = loadMemoryDoc(user.id);
-    if (/safety concern/i.test(JSON.stringify(mem || {}))) return null;
-    const DAY = 24 * 60 * 60 * 1000;
-    const memFresh = mem && mem.updatedAt && Date.now() - new Date(mem.updatedAt).getTime() < 14 * DAY;
-    let pick = null;
-    const open = memFresh && mem.openThreads && mem.openThreads[0] && mem.openThreads[0].text;
-    if (open) pick = { kind: "thread", text: String(open) };
-    if (!pick) {
-      const recent = db.conversations
-        .filter(
-          (c) =>
-            c.userId === user.id &&
-            (c.mode || "coach") === "coach" &&
-            c.title &&
-            c.title !== "New conversation" &&
-            Date.now() - new Date(c.updatedAt || c.createdAt || 0).getTime() < 7 * DAY
-        )
-        .sort((a, b) => new Date(b.updatedAt || b.createdAt || 0) - new Date(a.updatedAt || a.createdAt || 0))[0];
-      if (recent) pick = { kind: "chat", text: String(recent.title) };
-    }
-    if (!pick) return null;
-    const last = getDocByKey(user.id, PERSONAL_REMINDER_KIND, PERSONAL_REMINDER_KEY);
-    const lastData = last && last.data;
-    if (lastData && lastData.text === pick.text && Date.now() - new Date(lastData.at || 0).getTime() < 4 * DAY) return null;
-    return pick;
-  } catch (err) {
-    console.error("Personal reminder lookup failed:", err.message);
-    return null;
-  }
-}
-function markPersonalReminderSent(user, pick) {
-  try {
-    const last = getDocByKey(user.id, PERSONAL_REMINDER_KIND, PERSONAL_REMINDER_KEY);
-    saveDoc({
-      id: (last && last.id) || generateId("doc"),
-      userId: user.id,
-      kind: PERSONAL_REMINDER_KIND,
-      key: PERSONAL_REMINDER_KEY,
-      title: "Personal reminder",
-      data: { text: pick.text, at: new Date().toISOString() },
-      createdAt: last && last.createdAt,
-      notifiedAt: null,
-    });
-  } catch (err) {
-    console.error("Could not record personal reminder:", err.message);
-  }
-}
-
-async function runDailyCheckinReminders() {
-  const db = loadDb();
-  const today = todayKey();
-  const fallbackQuestion = checkinQuestionForDate(today);
-
-  // Anyone who hasn't checked in today is a candidate — email and push are
-  // independent channels, each only sent if that user is actually opted
-  // into (or, for push, subscribed to) it.
-  const notYetCheckedIn = db.users.filter(
-    (u) =>
-      !db.checkins.some((c) => c.userId === u.id && c.date === today) &&
-      !db.soloAnswers.some((a) => a.userId === u.id && a.date === today && a.answer)
-  );
-
-  for (const user of notYetCheckedIn) {
-    // The reminder must show the same question the person will see in the app,
-    // which is their own personal one for today. If that lookup fails for any
-    // reason, fall back to the shared daily question rather than skipping them.
-    let question = fallbackQuestion;
-    try {
-      const row = await ensureTodaysSoloQuestion(db, user.id, today);
-      if (row && row.question) question = row.question;
-    } catch (err) {
-      console.error("Reminder question lookup failed:", err.message);
-    }
-
-    const personal = personalReminderFor(user, db);
-    const btn = (href, label) =>
-      `<p><a href="${href}" style="display:inline-block; margin-top:8px; background:linear-gradient(135deg,#d1a05a,#a8455c); color:#1a1410; text-decoration:none; padding:10px 20px; border-radius:100px; font-weight:600;">${label}</a></p>`;
-
-    if (user.email && user.emailCheckinReminders !== false) {
-      let subject = "Today's RelationshipAI check-in";
-      let bodyHtml = `
-          <p>Hey ${escapeForEmail(user.name)},</p>
-          <p>Today's check-in question:</p>
-          <p style="font-style:italic; color:#d1a05a;">"${escapeForEmail(question)}"</p>
-          ${btn(`${APP_URL}/dashboard.html`, "Answer it →")}
-        `;
-      if (personal) {
-        const quoted = `<p style="font-style:italic; color:#d1a05a;">&ldquo;${escapeForEmail(personal.text)}&rdquo;</p>`;
-        if (personal.kind === "thread") {
-          subject = "How did it go?";
-          bodyHtml = `
-          <p>Hey ${escapeForEmail(user.name)},</p>
-          <p>Last time, something was still in motion:</p>
-          ${quoted}
-          <p>How did it go? A few lines are enough, and your coach picks up from there.</p>
-          ${btn(`${APP_URL}/chat.html?new=1`, "Tell your coach →")}
-          <p style="color:#b6a795; font-size:13px;">Or just do today's <a href="${APP_URL}/dashboard.html" style="color:#d1a05a;">check-in</a>.</p>
-        `;
-        } else {
-          subject = "Anything new since we last talked?";
-          bodyHtml = `
-          <p>Hey ${escapeForEmail(user.name)},</p>
-          <p>You were last working through:</p>
-          ${quoted}
-          <p>Has anything changed since? Even a short update helps your coach give you something that fits.</p>
-          ${btn(`${APP_URL}/chat.html?new=1`, "Update your coach →")}
-          <p style="color:#b6a795; font-size:13px;">Or just do today's <a href="${APP_URL}/dashboard.html" style="color:#d1a05a;">check-in</a>.</p>
-        `;
-        }
-      }
-      const html = emailShell({ unsubscribeUrl: unsubscribeLink(user, "checkin"), bodyHtml });
-      const sent = await sendEmail({ to: user.email, subject, html });
-      if (personal && sent && !sent.skipped) markPersonalReminderSent(user, personal);
-    }
-
-    // Push shows on a lock screen: keep it free of personal details.
-    await sendPushToUser(user.id, personal
-      ? { title: "How are things going?", body: "Your coach is ready when you are.", url: "/chat.html?new=1" }
-      : { title: "Today's RelationshipAI check-in", body: question, url: "/dashboard.html" });
-  }
-}
-
-async function runWeeklyInsightsDigest() {
-  const db = loadDb();
-  // The automated weekly digest (email and/or push) is a Pro+ perk — Free
-  // users can still generate Insights manually in-app once they have
-  // enough conversations, but RelationshipAI coming to them proactively every
-  // week is part of what upgrading buys. A user is a candidate if they're
-  // on a paid plan AND either delivery channel is live for them — email
-  // opt-in or an active push subscription — since the two are independent
-  // below.
-  const candidates = db.users.filter(
-    (u) =>
-      u.plan !== "free" &&
-      ((u.email && u.emailWeeklyDigest !== false) || db.pushSubscriptions.some((s) => s.userId === u.id))
-  );
-
-  for (const user of candidates) {
-    const coachConversations = db.conversations
-      .filter(
-        (c) => c.userId === user.id && c.mode !== "practice" && (c.messages || []).some((m) => m.role === "user")
-      )
-      .sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt));
-
-    if (coachConversations.length < INSIGHTS_MIN_CONVERSATIONS) continue;
-
-    try {
-      const { patterns } = await generateInsightsForDigest(user, coachConversations);
-      if (!patterns.length) continue;
-
-      if (user.email && user.emailWeeklyDigest !== false) {
-        const itemsHtml = patterns
-          .map(
-            (p) =>
-              `<p style="margin:0 0 12px;"><strong style="color:#f6efe4;">${escapeForEmail(p.title)}</strong><br/><span style="color:#b6a795;">${escapeForEmail(p.description)}</span></p>`
-          )
-          .join("");
-
-        let focusHtml = "";
-        try {
-          const fdoc = await ensureWeeklyFocus(db, user);
-          focusHtml = `<p style="margin:0 0 16px; padding:12px 14px; border-left:3px solid #d1a05a; color:#f6efe4;"><span style="color:#b6a795;">Your focus this week</span><br/><strong>${escapeForEmail(fdoc.data.headline)}</strong></p>`;
-        } catch (e) {
-          /* the digest goes out without it */
-        }
-        const html = emailShell({
-          unsubscribeUrl: unsubscribeLink(user, "digest"),
-          bodyHtml: `
-            <p>Hey ${escapeForEmail(user.name)},</p>
-            ${focusHtml}
-            <p>Here's what RelationshipAI noticed across your conversations this week:</p>
-            ${itemsHtml}
-            <p><a href="${APP_URL}/insights.html" style="display:inline-block; margin-top:8px; background:linear-gradient(135deg,#d1a05a,#a8455c); color:#1a1410; text-decoration:none; padding:10px 20px; border-radius:100px; font-weight:600;">See full insights →</a></p>
-          `,
-        });
-        await sendEmail({ to: user.email, subject: "Your weekly RelationshipAI insights", html });
-      }
-
-      await sendPushToUser(user.id, {
-        title: "Your weekly RelationshipAI insights",
-        body: patterns[0]?.title || "New patterns spotted across your conversations this week.",
-        url: "/insights.html",
-      });
-    } catch (err) {
-      console.error(`Weekly digest failed for user ${user.id}:`, err.message);
-    }
-  }
-}
-
-// Playbook follow-up: two days after someone starts an experiment, ask how
-// it went (email unless they opted out of reminders, plus push). Idempotent
-// per experiment via remindedAt, so the 15-minute tick can't double-send.
-// Only between 08:00 and 20:00 UTC so nobody gets pinged at 3am.
-async function runExperimentReminders() {
-  const hour = new Date().getUTCHours();
-  if (hour < 8 || hour >= 20) return;
-  const due = getDueExperimentReminders(new Date().toISOString());
-  if (!due.length) return;
-  const byUser = new Map();
-  for (const r of due) {
-    if (!byUser.has(r.userId)) byUser.set(r.userId, []);
-    byUser.get(r.userId).push(r);
-  }
-  for (const [userId, rows] of byUser) {
-    const now = new Date().toISOString();
-    rows.forEach((r) => markExperimentReminded(r.id, now));
-    const user = getUserById(userId);
-    if (!user) continue;
-    const first = rows[0].text;
-    const more = rows.length > 1 ? ` (+${rows.length - 1} more)` : "";
-    try {
-      if (user.email && user.emailCheckinReminders !== false) {
-        const html = emailShell({
-          unsubscribeUrl: unsubscribeLink(user, "checkin"),
-          bodyHtml: `
-            <p>Hey ${escapeForEmail(user.name)},</p>
-            <p>A couple of days ago you decided to try this:</p>
-            <p style="font-style:italic; color:#d1a05a;">"${escapeForEmail(first)}"${escapeForEmail(more)}</p>
-            <p>How did it go? It takes ten seconds to tell me.</p>
-            <p><a href="${APP_URL}/playbook.html" style="display:inline-block; margin-top:8px; background:linear-gradient(135deg,#d1a05a,#a8455c); color:#1a1410; text-decoration:none; padding:10px 20px; border-radius:100px; font-weight:600;">Tell me how it went →</a></p>
-          `,
-        });
-        await sendEmail({ to: user.email, subject: "How did it go?", html });
-      }
-      await sendPushToUser(user.id, { title: "How did it go?", body: first, url: "/playbook.html" });
-    } catch (err) {
-      console.error("Experiment reminder failed:", err.message);
     }
   }
 }

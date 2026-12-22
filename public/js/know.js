@@ -42,18 +42,18 @@ function renderMemory() {
   }
   let inner = "";
   if (mem.empty) {
-    inner = `<p class="hub-empty">${mem.updating ? "Building your notes, check back in a minute." : "Nothing remembered yet. After a few conversations, notes will appear here."}</p>`;
+    inner = `<section class="pg-card"><p class="ac-sub" style="margin:0">${mem.updating ? "Building your notes, check back in a minute." : "Nothing remembered yet. After a few conversations, notes will appear here."}</p></section>`;
   } else {
     MEMORY_SECTIONS.forEach(([key, label]) => {
       const items = (mem.sections && mem.sections[key]) || [];
       if (!items.length) return;
-      inner += `<p class="hub-sub" style="margin-top:10px">${escapeHtml(label)}</p><ul class="hub-list">${items
-        .map((i) => `<li class="hub-row"><p data-no-i18n>${escapeHtml(i.text)}</p><button type="button" class="hub-forget" data-section="${key}" data-id="${escapeHtml(i.id)}">Forget</button></li>`)
+      inner += `<h2 class="pg-h">${escapeHtml(label)}</h2><ul class="kn-list">${items
+        .map((i) => `<li class="kn-row"><p data-no-i18n>${escapeHtml(i.text)}</p><button type="button" class="hub-forget" data-section="${key}" data-id="${escapeHtml(i.id)}">Forget</button></li>`)
         .join("")}</ul>`;
     });
-    inner += `<div class="hub-foot"><span class="text-muted" style="font-size:13.5px">Deleting a conversation does not delete its notes. Remove them here.</span><button type="button" class="btn btn-ghost btn-sm" data-forget-all="1">Forget everything</button></div>`;
+    inner += `<div class="kn-foot"><span class="ac-sub">Deleting a conversation does not delete its notes. Remove them here.</span><button type="button" class="btn btn-ghost btn-sm" data-forget-all="1">Forget everything</button></div>`;
   }
-  box.innerHTML = `<section class="dashboard-card prep-card hub-card-tight"><h2 class="prep-label">Notes your coach keeps</h2>${inner}</section>`;
+  box.innerHTML = inner;
 }
 
 async function onMemClick(e) {

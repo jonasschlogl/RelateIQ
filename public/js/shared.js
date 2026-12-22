@@ -437,111 +437,6 @@ function escapeHtml(str) {
   return div.innerHTML;
 }
 
-// Renders a read-only transcript of conversation messages. Used by the
-// "share a whole conversation" feature: the owner's preview-before-sharing
-// modal, the collapsed item in their share editor, and the partner's
-// read-only view all render a conversation the same way from this one
-// function, so what the owner previews is exactly what the partner sees.
-function renderTranscriptHtml(messages) {
-  const list = Array.isArray(messages) ? messages : [];
-  const visible = list.filter((m) => m && m.content && String(m.content).trim());
-  if (!visible.length) {
-    return '<p class="transcript-empty">No messages in this conversation.</p>';
-  }
-  return (
-    '<div class="transcript">' +
-    visible
-      .map((m) => {
-        const role = m.role === "user" ? "role-user" : "role-assistant";
-        return `<div class="transcript-msg ${role}">${escapeHtml(m.content)}</div>`;
-      })
-      .join("") +
-    "</div>"
-  );
-}
-
-// Wires a mic button to dictate into a text input/textarea using the Web
-// Speech API. This is a progressive enhancement only — Firefox and some
-// browsers don't support it at all, so the button hides itself rather than
-// sitting there broken. Dictated text is appended after whatever's already
-// in the field (so it plays nicely with someone who typed part of a message
-// and wants to finish it by voice), and interim (not-yet-final) results are
-// shown live so it doesn't feel like it's stalled.
-function wireVoiceInput(buttonEl, fieldEl) {
-  if (!buttonEl || !fieldEl) return;
-  const SpeechRecognitionCtor = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if (!SpeechRecognitionCtor) {
-    buttonEl.style.display = "none";
-    return;
-  }
-
-  let recognition = null;
-  let listening = false;
-  let baseText = "";
-
-  function stop() {
-    try {
-      recognition?.stop();
-    } catch (e) {
-      /* ignore */
-    }
-  }
-
-  buttonEl.addEventListener("click", () => {
-    if (listening) {
-      stop();
-      return;
-    }
-
-    recognition = new SpeechRecognitionCtor();
-    recognition.lang = document.documentElement.lang || navigator.language || "en-US";
-    recognition.continuous = true;
-    recognition.interimResults = true;
-
-    baseText = fieldEl.value;
-    if (baseText && !/\s$/.test(baseText)) baseText += " ";
-
-    recognition.addEventListener("start", () => {
-      listening = true;
-      buttonEl.classList.add("listening");
-      buttonEl.setAttribute("title", "Stop dictating");
-    });
-
-    recognition.addEventListener("result", (event) => {
-      let interim = "";
-      let final = "";
-      for (let i = event.resultIndex; i < event.results.length; i++) {
-        const transcript = event.results[i][0].transcript;
-        if (event.results[i].isFinal) {
-          final += transcript;
-        } else {
-          interim += transcript;
-        }
-      }
-      if (final) {
-        baseText += final;
-        if (!/\s$/.test(baseText)) baseText += " ";
-      }
-      fieldEl.value = baseText + interim;
-      fieldEl.dispatchEvent(new Event("input", { bubbles: true }));
-    });
-
-    const reset = () => {
-      listening = false;
-      buttonEl.classList.remove("listening");
-      buttonEl.setAttribute("title", "Dictate a message");
-    };
-    recognition.addEventListener("end", reset);
-    recognition.addEventListener("error", reset);
-
-    try {
-      recognition.start();
-    } catch (e) {
-      reset();
-    }
-  });
-}
-
 // Registers the service worker on every page (needed before any push
 // subscription can happen) — this alone never prompts for permission or
 // subscribes to anything, so it's safe to run unconditionally on load.
@@ -694,7 +589,7 @@ async function changePlanInPlace(plan) {
       await showAppAlert(data.error || "Couldn't change your plan.");
       return;
     }
-    window.location.href = "dashboard.html?upgraded=1";
+    window.location.href = "account.html?upgraded=1";
   } catch (err) {
     console.error(err);
     await showAppAlert("Couldn't connect to the server.");

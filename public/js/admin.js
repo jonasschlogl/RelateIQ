@@ -73,7 +73,6 @@ function renderAdmin(data) {
     </div>
     <div class="stat-grid" style="margin-top:20px;">
       ${statTile("Conversations", data.conversationsTotal, `${data.coachConvos} coach &middot; ${data.practiceConvos} practice`)}
-      ${statTile("Shares created", data.sharesTotal, `${data.shareItemsTotal} items total`)}
       ${statTile("Referred signups", data.referredTotal, `${data.referredRewarded} rewarded`)}
       ${statTile("Push subscribers", data.pushSubCount)}
     </div>

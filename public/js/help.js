@@ -64,6 +64,6 @@
   });
   document.getElementById("help-back").addEventListener("click", function (e) {
     e.preventDefault();
-    if (history.length > 1 && document.referrer) history.back(); else location.href = "dashboard.html";
+    if (history.length > 1 && document.referrer) history.back(); else location.href = "chat.html";
   });
 })();

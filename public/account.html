@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Account · RelationshipAI</title>
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/v2.css?v=2" />
+  <link rel="stylesheet" href="css/dialog.css?v=1" />
+  <link rel="stylesheet" href="css/ui.css?v=1" />
+  <script src="js/i18n.js?v=1"></script>
+</head>
+<body class="v2">
+  <script src="js/app-nav.js?v=11"></script>
+  <main class="v2-main pg">
+    <a class="pg-back" href="me.html"><svg class="v2-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>Me</a>
+    <p class="v2-kicker">Account</p>
+    <h1 class="v2-h1">Settings</h1>
+
+    <section class="pg-card profile-card" id="plans">
+      <div class="ac-who">
+        <span class="ac-av" id="profile-initial">?</span>
+        <div><h2 id="profile-name">…</h2><p class="ac-mail" id="profile-email"></p></div>
+        <span class="v2-chip ac-plan" id="profile-plan">…</span>
+      </div>
+      <span id="profile-since" hidden></span>
+      <div class="ac-rows">
+        <div class="usage-box" id="usage-box" style="display:none;"><span id="usage-label">Today's AI messages (Free plan)</span><b id="usage-count">0 / 8</b></div>
+        <div class="usage-box" id="strong-usage-box" style="display:none;"><span id="strong-usage-label">Advanced-model messages this month</span><b id="strong-usage-count">0 / 0</b></div>
+      </div>
+      <div class="billing-actions" id="billing-actions"></div>
+    </section>
+
+    <section class="pg-card" id="push-prefs">
+      <div class="ac-line">
+        <div><h3>Browser notifications</h3><p class="ac-sub">A nudge when your partner joins a talk or a rehearsal is ready for feedback.</p></div>
+        <div class="ac-act"><button class="btn btn-ghost btn-sm" id="push-toggle-btn" type="button">Enable notifications</button><span class="ac-sub" id="push-status"></span></div>
+      </div>
+    </section>
+
+    <section class="pg-card" id="privacy-card">
+      <div class="ac-line">
+        <div><h3>Your data</h3><p class="ac-sub">Download everything we store about your account (profile, partner profiles, conversations) as a file. <a href="privacy.html">Privacy policy</a></p></div>
+        <div class="ac-act"><button class="btn btn-ghost btn-sm" id="export-data-btn" type="button">Download my data</button></div>
+      </div>
+    </section>
+
+    <section class="pg-card danger-zone" id="delete-card">
+      <div class="ac-line">
+        <div><h3>Delete account</h3><p class="ac-sub">Permanently deletes your account, every conversation and Together talk. This can't be undone.</p></div>
+        <div class="ac-act"><button class="btn btn-danger btn-sm" id="delete-account-open-btn" type="button">Delete my account</button></div>
+      </div>
+      <div class="danger-zone-confirm" id="delete-account-confirm" style="display:none;">
+        <div class="form-error" id="delete-account-error" style="display:none;"></div>
+        <label for="delete-account-password">Enter your password to confirm (if you log in with an email code, type your email address)</label>
+        <input type="password" id="delete-account-password" autocomplete="off" />
+        <div class="danger-zone-actions">
+          <button class="btn btn-ghost btn-sm" id="delete-account-cancel-btn" type="button">Cancel</button>
+          <button class="btn btn-danger btn-sm" id="delete-account-confirm-btn" type="button">Yes, permanently delete my account</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="ac-logout"><button class="btn btn-ghost" id="logout-btn" type="button">Log out</button></div>
+  </main>
+  <script src="js/shared.js?v=28"></script>
+  <script src="js/account.js?v=1"></script>
+</body>
+</html>

@@ -15,41 +15,27 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css?v=67" />
   <link rel="stylesheet" href="css/app-theme.css?v=27" />
-  <link rel="stylesheet" href="css/app-nav.css?v=2" />
   <link rel="stylesheet" href="css/v2.css?v=2" />
-  <link rel="stylesheet" href="css/coach.css?v=7" />
-  <link rel="stylesheet" href="css/readit-embed.css?v=1" />
+  <link rel="stylesheet" href="css/ui.css?v=1" />
   <script src="js/i18n.js?v=1"></script>
   <script>if(/[?&]embed=1/.test(location.search)){document.documentElement.classList.add("is-embed");window.V2_EMBED=true;}</script>
 </head>
-<body class="v2 v2-coach">
+<body class="v2 v2-coach ui">
   <script src="js/app-nav.js?v=10"></script>
 
   <div class="app-shell">
     <div class="sidebar-backdrop" id="sidebar-backdrop"></div>
 
-    <aside class="sidebar" id="sidebar">
+    <aside class="sidebar" id="sidebar" aria-label="Conversations">
       <div class="sidebar-top">
         <div class="sidebar-top-row">
-          <a href="chat.html" class="brand"><img class="brand-mark" src="logo-mark.svg" alt="" width="28" height="28" style="display:inline-block;vertical-align:middle;margin:-4px 8px 0 0" />Relationship<span>AI</span></a>
-          <button class="sidebar-close-btn" id="sidebar-close-btn" type="button" aria-label="Close menu">✕</button>
+          <a href="chat.html" class="brand">Relationship<span>AI</span></a>
+          <button class="sidebar-close-btn" id="sidebar-close-btn" type="button" aria-label="Close menu">&#10005;</button>
         </div>
-        <div class="new-row" id="new-row"><button class="btn btn-primary btn-block" id="new-chat-btn">+ New chat</button><button class="new-ico" type="button" data-readit="1" title="Upload a chat" aria-label="Upload a chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3"/></svg></button><button class="new-ico" type="button" data-rehearse="1" title="Rehearse a hard talk" aria-label="Rehearse a hard talk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></button></div>
+        <div class="new-row" id="new-row"><button class="btn" id="new-chat-btn" type="button"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>New chat</button></div>
       </div>
-
-      <nav class="sidebar-tools" id="sidebar-tools">
-        <a href="dashboard.html" class="sidebar-link"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg> Home</a>
-        <button class="mode-tab active" data-mode="coach" type="button"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg> Coach Chat</button>
-        <button class="mode-tab" data-mode="practice" type="button"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg> Practice a talk</button>
-        <a href="together.html" class="sidebar-link"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg> Together (live with your partner)</a>
-        <a href="me.html" class="sidebar-link"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></svg> Me &amp; tools</a>
-        <a href="chat.html?upset=1" class="sidebar-link"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg> I'm upset right now</a>
-      </nav>
-
-      <input type="search" class="history-search" id="history-search" placeholder="Search conversations…" aria-label="Search conversations" autocomplete="off" />
-
+      <input type="search" class="history-search" id="history-search" placeholder="Search conversations" aria-label="Search conversations" autocomplete="off" />
       <div class="sidebar-history" id="history"></div>
-
       <div class="sidebar-bottom">
         <a href="help.html" class="sidebar-link">Need help now?</a>
       </div>
@@ -58,13 +44,11 @@
     <main class="chat-wrapper">
       <header class="chat-topbar">
         <button class="sidebar-toggle" id="sidebar-toggle" type="button" aria-label="Open conversations"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>Chats</button>
-        <div class="coach-title"><p class="v2-kicker">Coach</p><h1>Talk it <em>through</em>.</h1></div>
+        <div class="coach-title"><p class="v2-kicker">Coach</p><h1 id="chat-title">Coach</h1></div>
         <div class="topbar-account">
-          <a href="together.html?new=1" class="btn btn-primary btn-sm" id="chat-to-together">Talk with your partner</a>
-          <button class="btn btn-ghost btn-sm" id="share-conversation-btn" type="button" title="Share this conversation" style="display:none;"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 007.54.54l3-3a5 5 0 00-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 00-7.54-.54l-3 3a5 5 0 007.07 7.07l1.71-1.71"/></svg> Share</button>
-          <button class="btn btn-ghost btn-sm" id="export-summary-btn" type="button" title="Generate a summary to share with a therapist" style="display:none;"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8"/></svg> Therapist summary</button>
-          <a href="dashboard.html" class="plan-badge" id="plan-badge" title="Manage your plan"></a>
-          <a href="dashboard.html" class="usage-badge" id="usage-badge" style="display:none;" title="Daily AI messages used today (Free plan), resets tomorrow"></a>
+          <button class="btn btn-ghost btn-sm" id="export-summary-btn" type="button" title="Generate a summary to share with a therapist" style="display:none;">Therapist summary</button>
+          <a href="account.html" class="plan-badge" id="plan-badge" title="Manage your plan"></a>
+          <a href="account.html" class="usage-badge" id="usage-badge" style="display:none;" title="Daily AI messages used today (Free plan), resets tomorrow"></a>
           <span id="user-label" class="user-label"></span>
         </div>
       </header>
@@ -77,13 +61,12 @@
         </div>
         <button class="btn btn-ghost btn-sm" id="debrief-btn" type="button"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg> Get feedback</button>
       </div>
-
       <div class="coach-tag-bar" id="coach-tag-bar" style="display:none;">
         <span class="coach-tag-label">This conversation is about:</span>
         <div class="coach-tag-chips" id="coach-tag-chips"></div>
       </div>
 
-      <div id="chat" class="chat-messages"></div>
+      <div id="chat" class="chat-messages" aria-live="polite"></div>
 
       <div class="input-area" id="input-area">
         <div class="edit-mode-banner" id="edit-mode-banner" style="display:none;">
@@ -91,62 +74,59 @@
           <button type="button" id="cancel-edit-btn">Cancel</button>
         </div>
         <div class="attachment-preview" id="attachment-preview" style="display:none;"></div>
-        <div class="quality-row" id="quality-row">
-          <span class="quality-label">Answer quality</span>
-          <div class="quality-toggle" role="group" aria-label="Answer quality for this chat">
-            <button type="button" class="quality-btn" data-quality="fast" aria-pressed="false" title="Quick, efficient replies">Fast</button>
-            <button type="button" class="quality-btn" data-quality="advanced" aria-pressed="false" title="Deeper, more nuanced replies">Advanced <svg class="quality-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="11" height="11"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></button>
+        <div class="tool-panel" id="tool-panel">
+          <div class="tool-head">
+            <span class="tool-chip"><span id="tool-chip-label"></span><button type="button" id="tool-chip-x" aria-label="Close this tool">&#10005;</button></span>
+            <span class="tool-hint" id="tool-hint"></span>
           </div>
-          <span class="quality-note" id="quality-note"></span>
+          <div class="tool-theirs" id="tool-theirs">
+            <button type="button" class="tool-theirs-toggle" id="tool-theirs-toggle">+ Add what they wrote first (optional)</button>
+            <textarea id="tool-theirs-text" rows="2" maxlength="1500" placeholder="Paste their message here"></textarea>
+          </div>
         </div>
         <div class="composer-row" id="composer">
           <input type="file" id="file-input" multiple style="display:none;" />
           <input type="file" id="chat-file-input" accept=".txt,.json,.zip,image/png,image/jpeg,image/webp" multiple style="display:none;" />
-          <button class="attach-btn" id="attach-btn" type="button" title="Attach a photo, screen recording, or file" aria-label="Attach a photo, screen recording, or file">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.44 11.05l-9.19 9.19a5 5 0 01-7.07-7.07l9.19-9.19a3.5 3.5 0 014.95 4.95L9.64 17.62a2 2 0 01-2.83-2.83l8.49-8.49"/></svg>
-          </button>
-          <button class="attach-btn" id="readit-btn" type="button" title="Upload your whole chat and see what is really going on" aria-label="Upload your whole chat and see what is really going on">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/><path d="M12 13V7M9.5 9.5L12 7l2.5 2.5"/></svg>
-          </button>
-          <button class="mic-btn" id="mic-btn" type="button" title="Dictate a message" aria-label="Dictate a message">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
-          </button>
           <textarea id="input" placeholder="What's going on?" rows="1"></textarea>
-          <button class="btn btn-primary" id="send-btn">Send</button>
+          <div class="composer-bar">
+            <button class="tools-btn" id="tools-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="Add a photo, upload a chat or open a tool" title="Add or open a tool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <div class="tools-menu" id="tools-menu" role="menu" hidden>
+              <button type="button" role="menuitem" id="readit-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3"/></svg>Upload a chat</button>
+              <button type="button" role="menuitem" data-tool="tone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h3l3-8 4 16 3-8h5"/></svg>Check a message</button>
+              <button type="button" role="menuitem" data-tool="apology"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>Review an apology</button>
+              <hr />
+              <button type="button" role="menuitem" id="attach-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.44 11.05l-9.19 9.19a5 5 0 01-7.07-7.07l9.19-9.19a3.5 3.5 0 014.95 4.95L9.64 17.62a2 2 0 01-2.83-2.83l8.49-8.49"/></svg>Attach a photo or file</button>
+            </div>
+            <span class="grow"></span>
+            <div class="quality-row" id="quality-row">
+              <span class="quality-label">Answer quality</span>
+              <div class="quality-toggle" role="group" aria-label="Answer quality for this chat">
+                <button type="button" class="quality-btn" data-quality="fast" aria-pressed="false" title="Quick, efficient replies">Fast</button>
+                <button type="button" class="quality-btn" data-quality="advanced" aria-pressed="false" title="Deeper, more nuanced replies">Advanced <svg class="quality-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="11" height="11"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg></button>
+              </div>
+              <span class="quality-note" id="quality-note"></span>
+            </div>
+            <button class="btn btn-primary" id="send-btn" type="button" aria-label="Send">Send</button>
+          </div>
         </div>
       </div>
 
       <p class="chat-disclaimer" id="chat-disclaimer">Not a replacement for therapy.</p>
     </main>
-
-    <aside class="side-pane" id="side-pane" hidden data-kind="">
-      <div class="sp-head">
-        <div class="sp-titles"><span class="sp-kick" id="side-pane-kick"></span><strong class="sp-title" id="side-pane-title"></strong></div>
-        <button type="button" class="sp-x" id="side-pane-close" aria-label="Close">&#10005;</button>
-      </div>
-      <iframe id="side-frame" title="Side panel" src="about:blank"></iframe>
-    </aside>
-  </div>
-
-  <div class="modal-overlay" id="share-conversation-modal" style="display:none;">
-    <div class="modal-card" id="share-conversation-modal-body"></div>
   </div>
 
   <script>
-  // Desktop: the conversation list lives in the cocoa menu (under the functions), not in a second column.
-  // On phones it goes back into the slide-in drawer. The elements are moved, so chat.js keeps working.
+  // Desktop: the conversation list lives in the menu, under the four places. On phones it goes back into the slide-in drawer.
+  // The elements are moved, so chat.js keeps working.
   (function () {
-    var side = document.getElementById("v2-side"), nav = side && side.querySelector(".v2-side-nav");
+    var slot = document.getElementById("v2-hist-slot");
     var drawer = document.getElementById("sidebar");
     var btn = document.getElementById("new-row"), search = document.getElementById("history-search"), hist = document.getElementById("history");
-    if (!side || !nav || !drawer || !btn || !search || !hist) return;
+    if (!slot || !drawer || !btn || !search || !hist) return;
     var top = drawer.querySelector(".sidebar-top"), bottom = drawer.querySelector(".sidebar-bottom");
-    var brand = side.querySelector(".v2-brand");
-    var box = document.createElement("div"); box.className = "v2-hist"; box.id = "v2-hist";
-    nav.insertAdjacentElement("afterend", box);
     var mq = window.matchMedia("(min-width: 901px)");
     function place() {
-      if (mq.matches) { brand ? brand.insertAdjacentElement("afterend", btn) : box.appendChild(btn); box.appendChild(search); box.appendChild(hist); }
+      if (mq.matches) { slot.appendChild(btn); slot.appendChild(search); slot.appendChild(hist); }
       else { top.appendChild(btn); drawer.insertBefore(search, bottom); drawer.insertBefore(hist, bottom); }
     }
     place();
@@ -157,6 +137,7 @@
   <script src="js/chatfile.js?v=2"></script>
   <script src="js/memory-picker.js?v=1"></script>
   <script src="js/shared.js?v=28"></script>
-  <script src="js/chat.js?v=81"></script>
+  <script src="js/coachtools.js?v=1"></script>
+  <script src="js/chat.js?v=82"></script>
 </body>
 </html>

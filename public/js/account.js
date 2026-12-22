@@ -98,7 +98,7 @@ function setupDeleteAccount() {
         return;
       }
       clearSession();
-      window.location.href = "index.html";
+      window.location.href = "login.html";
     } catch (err) {
       console.error(err);
       showError("Couldn't connect to the server.");
@@ -108,139 +108,16 @@ function setupDeleteAccount() {
   });
 }
 
-// ---- What the coach remembers (view and remove) ----------------------------
-const MEMORY_SECTIONS = [
-  ["facts", "About your situation"],
-  ["themes", "What keeps coming up"],
-  ["patterns", "How you tend to react"],
-  ["preferences", "How you like to be coached"],
-  ["openThreads", "In progress"],
-];
-let memoryPolls = 0;
-
-function renderMemory(data) {
-  const card = document.getElementById("memory-card");
-  const body = document.getElementById("memory-body");
-  if (!card || !body) return;
-  card.style.display = "";
-  body.textContent = "";
-
-  if (data.empty) {
-    const p = document.createElement("p");
-    p.className = "text-muted memory-empty";
-    p.textContent = data.updating ? "Building your notes, check back in a minute." : "Nothing remembered yet. After a few conversations, notes will appear here.";
-    body.appendChild(p);
-    if (data.updating && memoryPolls < 3) {
-      memoryPolls += 1;
-      setTimeout(loadMemory, 8000);
-    }
-    return;
-  }
-
-  MEMORY_SECTIONS.forEach(([key, label]) => {
-    const items = (data.sections && data.sections[key]) || [];
-    if (!items.length) return;
-    const wrap = document.createElement("div");
-    wrap.className = "memory-section";
-    const h = document.createElement("h3");
-    h.className = "memory-heading";
-    h.textContent = label;
-    wrap.appendChild(h);
-    items.forEach((item) => {
-      const row = document.createElement("div");
-      row.className = "memory-item";
-      const text = document.createElement("span");
-      text.className = "memory-text";
-      text.setAttribute("data-no-i18n", "");
-      text.textContent = item.text;
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "btn btn-ghost btn-sm memory-forget";
-      btn.textContent = "Forget";
-      btn.addEventListener("click", () => forgetMemoryItem(key, item.id, btn));
-      row.appendChild(text);
-      row.appendChild(btn);
-      wrap.appendChild(row);
-    });
-    body.appendChild(wrap);
-  });
-
-  const foot = document.createElement("div");
-  foot.className = "memory-foot";
-  const note = document.createElement("p");
-  note.className = "text-muted memory-note";
-  note.textContent = "Deleting a conversation doesn't delete its notes. Remove them here.";
-  const all = document.createElement("button");
-  all.type = "button";
-  all.className = "btn btn-ghost btn-sm";
-  all.textContent = "Forget everything";
-  all.addEventListener("click", forgetAllMemory);
-  foot.appendChild(note);
-  foot.appendChild(all);
-  body.appendChild(foot);
-}
-
-async function loadMemory() {
-  const card = document.getElementById("memory-card");
-  try {
-    const res = await authFetch("/api/memory");
-    if (!res.ok) return;
-    renderMemory(await safeJson(res));
-  } catch (err) {
-    console.error(err);
-    if (card) card.style.display = "none";
-  }
-}
-
-async function forgetMemoryItem(section, id, btn) {
-  btn.disabled = true;
-  try {
-    const res = await authFetch("/api/memory/forget", { method: "POST", body: JSON.stringify({ section, id }) });
-    const data = await safeJson(res);
-    if (!res.ok) {
-      await showAppAlert(data.error || "Couldn't update your notes. Please try again.");
-      btn.disabled = false;
-      return;
-    }
-    renderMemory(data);
-  } catch (err) {
-    console.error(err);
-    await showAppAlert("Couldn't update your notes. Please try again.");
-    btn.disabled = false;
-  }
-}
-
-async function forgetAllMemory() {
-  const go = await showAppConfirm(
-    "Forget everything RelationshipAI remembers about you? Your conversations stay, but the coach starts fresh. This can't be undone.",
-    { confirmLabel: "Forget everything", danger: true }
-  );
-  if (!go) return;
-  try {
-    const res = await authFetch("/api/memory/clear", { method: "POST" });
-    const data = await safeJson(res);
-    if (!res.ok) {
-      await showAppAlert(data.error || "Couldn't update your notes. Please try again.");
-      return;
-    }
-    renderMemory(data);
-  } catch (err) {
-    console.error(err);
-    await showAppAlert("Couldn't update your notes. Please try again.");
-  }
-}
-
 document.addEventListener("DOMContentLoaded", async () => {
   requireAuth();
 
   document.getElementById("logout-btn")?.addEventListener("click", logout);
   document.getElementById("export-data-btn")?.addEventListener("click", downloadMyData);
   setupDeleteAccount();
-  loadMemory();
 
   if (new URLSearchParams(window.location.search).get("upgraded") === "1") {
     showUpgradeBanner();
-    window.history.replaceState({}, "", "dashboard.html");
+    window.history.replaceState({}, "", "account.html");
   }
 
   try {
@@ -249,22 +126,9 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     document.getElementById("profile-name").textContent = me.name || me.email;
     document.getElementById("profile-email").textContent = me.email;
+    const ini = document.getElementById("profile-initial"); if (ini) ini.textContent = String(me.name || me.email || "?").trim().charAt(0).toUpperCase();
     document.getElementById("profile-plan").textContent = planLabel(me.plan);
-    document.getElementById("profile-since").textContent = formatDate(me.createdAt);
-    // simple greeting at the top of the home screen
-    const heroName = document.getElementById("hero-name");
-    if (heroName) heroName.textContent = (me.name || "").trim().split(/\s+/)[0] || "there";
-    const heroMeta = document.getElementById("hero-meta");
-    if (heroMeta) {
-      if (me.plan === "free") {
-        const left = Math.max(0, (me.usageLimit || 0) - (me.usage?.count || 0));
-        heroMeta.innerHTML = `${planLabel(me.plan)} plan · ${left} of ${me.usageLimit} messages left today · <a href="#dash-settings" id="hero-upgrade">Upgrade</a>`;
-        heroMeta.querySelector("#hero-upgrade")?.addEventListener("click", () => { const d = document.getElementById("dash-settings"); if (d) d.open = true; });
-      } else {
-        heroMeta.textContent = `${planLabel(me.plan)} plan`;
-      }
-    }
-
+    const since = document.getElementById("profile-since"); if (since) since.textContent = formatDate(me.createdAt);
     if (me.plan === "free") {
       const usageBox = document.getElementById("usage-box");
       usageBox.style.display = "flex";
@@ -293,7 +157,6 @@ document.addEventListener("DOMContentLoaded", async () => {
     renderVerifyBanner(me);
 
     renderBillingActions(me);
-    wireEmailPreferences(me);
 
     if (me.isAdmin) {
       const adminLink = document.getElementById("nav-admin");
@@ -303,91 +166,9 @@ document.addEventListener("DOMContentLoaded", async () => {
     console.error(err);
   }
 
-  loadCheckin();
-  loadReferrals();
   wirePushNotifications();
 
-  try {
-    const convRes = await authFetch("/api/conversations");
-    const conversations = await safeJson(convRes);
-    const list = document.getElementById("conversation-list");
-    list.innerHTML = "";
-
-    const real = Array.isArray(conversations) ? conversations.filter((c) => !((c.mode || "coach") === "coach" && (!c.title || c.title === "New conversation"))) : conversations;
-    if (!Array.isArray(real) || real.length === 0) {
-      list.innerHTML = '<div class="convo-empty"><p>No conversations yet. Your first one takes a minute.</p><a href="chat.html?new=1" class="btn btn-primary btn-sm">Start your first chat</a></div>';
-    } else {
-      real.forEach((c) => {
-        const row = document.createElement("div");
-        row.className = "conversation-row";
-
-        const a = document.createElement("a");
-        a.href = "chat.html?c=" + encodeURIComponent(c.id);
-        a.className = "conversation-row-link";
-        const prefix = c.mode === "practice" ? "Practice: " : "";
-        a.innerHTML = `<span>${prefix}${escapeHtml(c.title || "New conversation")}</span><span class="text-muted">${formatDate(c.updatedAt)}</span>`;
-        row.appendChild(a);
-
-        const delBtn = document.createElement("button");
-        delBtn.type = "button";
-        delBtn.className = "conversation-row-delete";
-        delBtn.setAttribute("aria-label", "Delete conversation");
-        delBtn.innerHTML =
-          '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 01-2 2H8a2 2 0 01-2-2L5 6m5 0V4a2 2 0 012-2h0a2 2 0 012 2v2"/><line x1="10" y1="11" x2="10" y2="17"/><line x1="14" y1="11" x2="14" y2="17"/></svg>';
-        delBtn.addEventListener("click", async (e) => {
-          e.preventDefault();
-          e.stopPropagation();
-          const ok = await showAppConfirm(`Delete "${c.title || "this conversation"}"? This can't be undone.`, {
-            confirmLabel: "Delete",
-            danger: true,
-          });
-          if (!ok) return;
-
-          try {
-            const res = await authFetch("/api/conversations/" + encodeURIComponent(c.id), { method: "DELETE" });
-            if (!res.ok) {
-              const data = await safeJson(res);
-              await showAppAlert(data.error || "Couldn't delete that conversation.");
-              return;
-            }
-            row.remove();
-            if (!list.querySelector(".conversation-row")) {
-              list.innerHTML = '<div class="convo-empty"><p>No conversations yet. Your first one takes a minute.</p><a href="chat.html?new=1" class="btn btn-primary btn-sm">Start your first chat</a></div>';
-            }
-          } catch (err) {
-            console.error(err);
-            await showAppAlert("Couldn't connect to the server.");
-          }
-        });
-        row.appendChild(delBtn);
-
-        list.appendChild(row);
-      });
-    }
-  } catch (err) {
-    console.error(err);
-  }
 });
-
-// ---------------------------------------------------------------------------
-// Daily check-in: optional, never blocks anything else on this page. The form
-// itself is shared with the Daily page (js/checkin.js) so both look the same.
-// ---------------------------------------------------------------------------
-
-async function loadCheckin() {
-  const card = document.getElementById("checkin-card");
-  if (!card) return;
-  try {
-    const ok = await mountCheckin({
-      body: document.getElementById("checkin-body"),
-      streak: document.getElementById("streak-badge"),
-    });
-    card.style.display = ok ? "block" : "none";
-  } catch (err) {
-    console.error(err);
-    card.style.display = "none";
-  }
-}
 
 // ---------------------------------------------------------------------------
 // Billing — upgrade CTA for Free users, self-serve "Manage subscription"
@@ -434,55 +215,6 @@ function renderBillingActions(me) {
       });
     });
   }
-}
-
-// ---------------------------------------------------------------------------
-// Email preferences
-// ---------------------------------------------------------------------------
-
-function wireEmailPreferences(me) {
-  const checkinBox = document.getElementById("pref-checkin");
-  const digestBox = document.getElementById("pref-digest");
-  if (!checkinBox || !digestBox) return;
-
-  checkinBox.checked = me.emailCheckinReminders !== false;
-
-  // The automated weekly digest is a Pro+ perk (see server.js's
-  // runWeeklyInsightsDigest) — a Free account never gets one sent
-  // regardless of this checkbox, so show it locked with an upgrade hint
-  // rather than letting someone opt into something that silently never
-  // arrives.
-  const isFree = me.plan === "free";
-  digestBox.checked = !isFree && me.emailWeeklyDigest !== false;
-  digestBox.disabled = isFree;
-
-  if (isFree) {
-    const digestLabel = digestBox.closest(".email-pref-toggle");
-    if (digestLabel && !digestLabel.querySelector(".pref-upgrade-hint")) {
-      const hint = document.createElement("a");
-      hint.href = "https://relationshipaiadvice.com/pricing/";
-      hint.className = "pref-upgrade-hint";
-      hint.textContent = "Pro feature: upgrade";
-      digestLabel.appendChild(hint);
-    }
-  }
-
-  async function save() {
-    try {
-      await authFetch("/api/me/email-preferences", {
-        method: "POST",
-        body: JSON.stringify({
-          checkinReminders: checkinBox.checked,
-          weeklyDigest: digestBox.checked,
-        }),
-      });
-    } catch (err) {
-      console.error(err);
-    }
-  }
-
-  checkinBox.addEventListener("change", save);
-  digestBox.addEventListener("change", save);
 }
 
 // ---------------------------------------------------------------------------
@@ -584,42 +316,6 @@ async function disablePush(subscription) {
     console.error(err);
   } finally {
     btn.disabled = false;
-  }
-}
-
-// ---------------------------------------------------------------------------
-// Referrals — invite a friend, both get a free month when they subscribe
-// ---------------------------------------------------------------------------
-
-async function loadReferrals() {
-  const linkText = document.getElementById("referral-link-text");
-  const statsText = document.getElementById("referral-stats");
-  const copyBtn = document.getElementById("copy-referral-btn");
-  if (!linkText) return;
-
-  try {
-    const res = await authFetch("/api/referrals");
-    const data = await safeJson(res);
-    if (!res.ok) {
-      linkText.textContent = data.error || "Couldn't load your invite link.";
-      return;
-    }
-
-    linkText.textContent = data.link;
-
-    if (data.referredCount > 0) {
-      statsText.style.display = "block";
-      statsText.textContent = `${data.referredCount} friend${data.referredCount === 1 ? "" : "s"} joined through your link · ${data.rewardedCount} free month${data.rewardedCount === 1 ? "" : "s"} earned`;
-    }
-
-    copyBtn?.addEventListener("click", () => {
-      navigator.clipboard?.writeText(data.link).then(() => {
-        copyBtn.textContent = "Copied!";
-        setTimeout(() => (copyBtn.textContent = "Copy link"), 1500);
-      });
-    });
-  } catch (err) {
-    linkText.textContent = "Couldn't connect to the server.";
   }
 }
 

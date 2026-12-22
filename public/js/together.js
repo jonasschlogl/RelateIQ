@@ -62,7 +62,7 @@
     if (!msg) { el.classList.add("v2-hidden"); el.textContent = ""; return; }
     el.textContent = msg;
     if (upgrade) {
-      var a = document.createElement("a"); a.href = "dashboard.html#plans"; a.textContent = " See plans"; a.style.fontWeight = "800"; a.style.color = "inherit";
+      var a = document.createElement("a"); a.href = "account.html#plans"; a.textContent = " See plans"; a.style.fontWeight = "800"; a.style.color = "inherit";
       el.appendChild(a);
     }
     el.classList.remove("v2-hidden");

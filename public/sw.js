@@ -27,7 +27,7 @@ self.addEventListener("push", (event) => {
     body: data.body || "",
     icon: "/favicon-32.png",
     badge: "/favicon-32.png",
-    data: { url: data.url || "/dashboard.html" },
+    data: { url: data.url || "/chat.html" },
   };
 
   event.waitUntil(self.registration.showNotification(title, options));
@@ -35,7 +35,7 @@ self.addEventListener("push", (event) => {
 
 self.addEventListener("notificationclick", (event) => {
   event.notification.close();
-  const url = (event.notification.data && event.notification.data.url) || "/dashboard.html";
+  const url = (event.notification.data && event.notification.data.url) || "/chat.html";
 
   event.waitUntil(
     self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((clientList) => {

@@ -179,7 +179,6 @@ document.addEventListener("DOMContentLoaded", async () => {
     exportedConversationIds.add(convId);
     window.open("summary.html?id=" + encodeURIComponent(convId), "_blank");
   });
-  document.getElementById("share-conversation-btn")?.addEventListener("click", openShareModal);
   document.getElementById("attach-btn")?.addEventListener("click", () => document.getElementById("file-input")?.click());
   document.getElementById("file-input")?.addEventListener("change", handleFilesSelected);
   // Read it lives inside Coach: the upload opens in a sheet, and its result continues as a normal Coach message.
@@ -198,7 +197,6 @@ document.addEventListener("DOMContentLoaded", async () => {
     // Old "upload a chat" links land here: a browser only opens the file picker from a tap, so just tidy the address.
     if (new URLSearchParams(location.search).get("read") === "1") history.replaceState(null, "", location.pathname);
   } catch (e) { /* ignore */ }
-  wireVoiceInput(document.getElementById("mic-btn"), document.getElementById("input"));
 
   // Only the real mode tabs (Coach/Practice) switch mode in-page — the
   // Insights tab is a plain link to its own page (no data-mode), so it's
@@ -257,10 +255,10 @@ async function renderFromUrl() {
   let openRehearsal = false;
   let rehearsalScenario = "";
   if (!IS_EMBED && params.get("mode") === "practice") {
-    openRehearsal = true;
-    rehearsalScenario = (params.get("s") || "").slice(0, 300);
-    try { history.replaceState(null, "", location.pathname); } catch (_) {}
-    params = new URLSearchParams("");
+    // Practice has its own page now.
+    const sc = (params.get("s") || "").slice(0, 300);
+    location.replace("practice.html" + (sc ? "?s=" + encodeURIComponent(sc) : ""));
+    return;
   }
   const requested = params.get("c");
   if (params.get("mode") === "practice") {
@@ -335,8 +333,6 @@ function setActiveTab(mode) {
   document.querySelectorAll(".mode-tab").forEach((tab) => {
     tab.classList.toggle("active", tab.dataset.mode === mode);
   });
-  const newBtn = document.getElementById("new-chat-btn");
-  if (newBtn) newBtn.textContent = mode === "practice" ? "+ New practice" : "+ New chat";
   const input = document.getElementById("input");
   if (input) {
     input.placeholder = composerPlaceholder(mode);
@@ -443,14 +439,6 @@ function updateExportButtonVisibility() {
   const btn = document.getElementById("export-summary-btn");
   if (btn) {
     btn.style.display = currentMode === "coach" && currentConversationId && currentConvHasUserMessage ? "inline-flex" : "none";
-  }
-  // Share button: same "there's actually something to share" condition as
-  // the therapist export above, but not restricted to Coach — a Partner
-  // Practice rehearsal is just as shareable (e.g. showing a therapist or a
-  // friend how a rehearsal went), so this one shows in both modes.
-  const shareBtn = document.getElementById("share-conversation-btn");
-  if (shareBtn) {
-    shareBtn.style.display = currentConversationId && currentConvHasUserMessage ? "inline-flex" : "none";
   }
 }
 
@@ -1266,16 +1254,36 @@ function wireEmptyMemory() {
 
 function renderEmptyState() {
   const chatDiv = document.getElementById("chat");
-  // Coach Chat with no conversation yet: no welcome screen at all, just the message box.
+  // Coach Chat with no conversation yet: a greeting, the three small tools, and the message box below.
   if (currentConvCtx.mode !== "practice") {
-    chatDiv.innerHTML = '<div id="empty-state" class="empty-chat empty-blank"><div class="eb-actions">' +
-      '<a class="eb-pill" href="chat.html?mode=practice" data-rehearse="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>Rehearse a hard talk</a>' +
-      '<a class="eb-pill" href="chat.html?read=1" data-readit="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg>Upload a whole chat</a>' +
-      '</div>' +
+    let firstName = "";
+    try { firstName = String((getUser() || {}).name || "").trim().split(/\s+/)[0] || ""; } catch (e) { /* ignore */ }
+    const I = (d) => '<svg viewBox="0 0 24 24" aria-hidden="true">' + d + "</svg>";
+    const tools = [
+      { cls: "t1", attr: 'data-readit="1"', ico: I('<path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3"/>'), title: "Upload a chat", sub: "See what is really going on, and what to send." },
+      { cls: "t2", attr: 'data-opentool="tone"', ico: I('<path d="M3 12h3l3-8 4 16 3-8h5"/>'), title: "Check a message", sub: "How will it land? Get a calmer version." },
+      { cls: "t3", attr: 'data-opentool="apology"', ico: I('<path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>'), title: "Review an apology", sub: "Does it say sorry in a way that works?" },
+    ];
+    const STARTERS0 = ["We keep having the same argument", "My partner has gone quiet", "I'm overthinking something they said"];
+    chatDiv.innerHTML = '<div id="empty-state" class="empty-chat empty-blank">' +
+      '<h2 class="co-hello">' + (firstName ? "Hi " + escapeHtml(firstName) + ", what" : "What") + " do you want to <em>work out</em> today?</h2>" +
+      '<p class="co-sub">Private to you. Tell me what happened, or start with one of these.</p>' +
+      '<div class="co-tools">' + tools.map((t) => '<button type="button" class="co-tool ' + t.cls + '" ' + t.attr + '><span class="ic">' + t.ico + '</span><span class="tx"><b>' + t.title + '</b><span class="d">' + t.sub + "</span></span></button>").join("") + "</div>" +
+      '<div class="co-starters">' + STARTERS0.map((t) => '<button type="button" class="co-starter" data-text="' + escapeHtml(t) + '">' + escapeHtml(t) + "</button>").join("") + "</div>" +
       '<div class="eb-mem"><button type="button" class="eb-mem-btn" id="eb-mem-btn" aria-expanded="false">Memory: <b id="eb-mem-label"></b></button><div class="eb-mem-panel" id="eb-mem-panel" hidden></div></div></div>';
+    chatDiv.querySelectorAll(".co-starter").forEach((b) =>
+      b.addEventListener("click", () => {
+        const inp = document.getElementById("input");
+        if (!inp) return;
+        inp.value = b.dataset.text + ". ";
+        inp.dispatchEvent(new Event("input", { bubbles: true }));
+        inp.focus();
+        inp.setSelectionRange(inp.value.length, inp.value.length);
+      })
+    );
     wireEmptyMemory();
     const inp0 = document.getElementById("input");
-    if (inp0 && window.matchMedia("(min-width: 761px)").matches) inp0.focus();
+    if (inp0 && window.matchMedia("(min-width: 901px)").matches) inp0.focus();
     return;
   }
   const showTip = currentConvCtx.mode !== "practice" && !isDetailTipDismissed();
@@ -2151,6 +2159,7 @@ async function selectPartnerAndStart(partnerId) {
 
 async function startNewChat(mode) {
   resetEditState();
+  if (window.CoachTools) CoachTools.close();
   if (mode === "practice") {
     setActiveTab("practice");
     currentConversationId = null;
@@ -2292,6 +2301,7 @@ async function openConversation(id, preloadedConv) {
     if (known && known.mode === "practice") { openSidePane("practice", id); return; }
   }
   resetEditState();
+  if (window.CoachTools) CoachTools.close();
   try {
     let conv = preloadedConv;
     if (!conv) {
@@ -2505,6 +2515,7 @@ function appendMessage(role, text, animate, ctx, attachments, messageId, feedbac
   }
   // Initial for the partner avatar in a rehearsal.
   if (isPractice && !isUser) label.dataset.initial = String((ctx && ctx.partnerName) || "P").trim().charAt(0).toUpperCase() || "P";
+  if (isPractice && !isUser) row.dataset.initial = label.dataset.initial;
   row.appendChild(label);
 
   const bubble = document.createElement("div");
@@ -2721,108 +2732,6 @@ async function requestPracticeDebrief() {
 // picking an existing one — simpler to reason about than guessing which of
 // the user's other shares (if any) this conversation "belongs" in.
 // ---------------------------------------------------------------------------
-
-function closeShareModal() {
-  const modal = document.getElementById("share-conversation-modal");
-  if (modal) modal.style.display = "none";
-}
-
-async function openShareModal() {
-  if (!currentConversationId) return;
-  const modal = document.getElementById("share-conversation-modal");
-  const body = document.getElementById("share-conversation-modal-body");
-  if (!modal || !body) return;
-  modal.style.display = "flex";
-  body.innerHTML = '<p class="text-muted">Loading conversation…</p>';
-
-  try {
-    const res = await authFetch(`/api/conversations/${encodeURIComponent(currentConversationId)}`);
-    const data = await safeJson(res);
-    if (!res.ok) {
-      body.innerHTML = `<p class="text-muted">${escapeHtml(data.error || "Couldn't load this conversation.")}</p><div class="modal-close-row"><button class="btn btn-ghost btn-sm" id="share-modal-close-btn" type="button">Close</button></div>`;
-      document.getElementById("share-modal-close-btn")?.addEventListener("click", closeShareModal);
-      return;
-    }
-    renderShareModalPreview(data);
-  } catch (err) {
-    body.innerHTML = '<p class="text-muted">Couldn\'t connect to the server.</p>';
-  }
-}
-
-function renderShareModalPreview(conv) {
-  const body = document.getElementById("share-conversation-modal-body");
-  body.innerHTML = `
-    <h2>Share "${escapeHtml(conv.title || "this conversation")}"</h2>
-    <div class="share-conversation-warning">Everything below will be visible to anyone with the link. Check it over before sharing. Nothing goes out until you confirm.</div>
-    ${renderTranscriptHtml(conv.messages)}
-    <div class="modal-close-row">
-      <button class="btn btn-ghost btn-sm" id="share-modal-cancel-btn" type="button">Cancel</button>
-      <button class="btn btn-gradient btn-sm" id="share-modal-confirm-btn" type="button">Get shareable link</button>
-    </div>
-  `;
-  document.getElementById("share-modal-cancel-btn")?.addEventListener("click", closeShareModal);
-  document.getElementById("share-modal-confirm-btn")?.addEventListener("click", () => confirmQuickShare(conv));
-}
-
-async function confirmQuickShare(conv) {
-  const btn = document.getElementById("share-modal-confirm-btn");
-  if (btn) {
-    btn.disabled = true;
-    btn.textContent = "Sharing…";
-  }
-  try {
-    const createRes = await authFetch("/api/shares", {
-      method: "POST",
-      body: JSON.stringify({ title: conv.title || "Shared conversation" }),
-    });
-    const share = await safeJson(createRes);
-    if (!createRes.ok) throw new Error(share.error || "Couldn't create a share link.");
-
-    const addRes = await authFetch(`/api/shares/${encodeURIComponent(share.id)}/items/from-conversation`, {
-      method: "POST",
-      body: JSON.stringify({ conversationId: conv.id }),
-    });
-    const updatedShare = await safeJson(addRes);
-    if (!addRes.ok) throw new Error(updatedShare.error || "Couldn't add this conversation to the share.");
-
-    renderShareModalLink(updatedShare);
-  } catch (err) {
-    await showAppAlert(err.message || "Couldn't connect to the server.");
-    if (btn) {
-      btn.disabled = false;
-      btn.textContent = "Get shareable link";
-    }
-  }
-}
-
-function renderShareModalLink(share) {
-  const body = document.getElementById("share-conversation-modal-body");
-  if (!body) return;
-  const url = `${window.location.origin}/partner-view.html?token=${share.token}`;
-  body.innerHTML = `
-    <h2>Link ready</h2>
-    <p class="text-muted">Anyone with this link can view this conversation. No account needed. Switch it off anytime under <a href="share.html">Me, Shared links</a>.</p>
-    <div class="share-link-box">
-      <span id="share-modal-link-text">${escapeHtml(url)}</span>
-      <button class="btn btn-gradient btn-sm" id="share-modal-copy-btn" type="button">Copy link</button>
-    </div>
-    <div class="modal-close-row">
-      <button class="btn btn-ghost btn-sm" id="share-modal-done-btn" type="button">Done</button>
-    </div>
-  `;
-  document.getElementById("share-modal-done-btn")?.addEventListener("click", closeShareModal);
-  document.getElementById("share-modal-copy-btn")?.addEventListener("click", () => {
-    navigator.clipboard.writeText(url).then(() => {
-      const copyBtn = document.getElementById("share-modal-copy-btn");
-      if (copyBtn) {
-        copyBtn.textContent = "Copied!";
-        setTimeout(() => {
-          if (copyBtn) copyBtn.textContent = "Copy link";
-        }, 1500);
-      }
-    });
-  });
-}
 
 // Thumbs up/down on the debrief itself (task #93) — same up/down/clear-on-
 // reclick shape as buildFeedbackButtons (Coach Chat replies), but PATCHes
@@ -3072,9 +2981,15 @@ async function onChatFilesSelected(e) {
 // The right-hand panel: the rehearsal (a second chat) or the chat analysis, both next to the Coach chat.
 const SIDE_PANE_INFO = { practice: ["Rehearsal", "Practice the hard talk"] };
 function openSidePane(kind, convId, scenario) {
+  if (IS_EMBED) return;
+  if (kind === "practice") {
+    // Practice lives on its own page: the rehearsal opens there.
+    location.href = "practice.html" + (convId ? "?c=" + encodeURIComponent(convId) : scenario ? "?s=" + encodeURIComponent(scenario) : "");
+    return;
+  }
   const pane = document.getElementById("side-pane");
   const fr = document.getElementById("side-frame");
-  if (!pane || !fr || IS_EMBED) return;
+  if (!pane || !fr) return;
   let url = "";
   if (kind === "practice") url = convId ? "chat.html?embed=1&c=" + encodeURIComponent(convId) : "chat.html?embed=1&mode=practice" + (scenario ? "&s=" + encodeURIComponent(scenario) : "");
   fr.setAttribute("src", url);
@@ -3113,6 +3028,7 @@ async function onReadItMessage(e) {
 async function sendMessage(opts) {
   // opts.chatUpload: the person just uploaded a chat (see onChatFilesSelected), Coach asks what they want from it.
   const up = opts && opts.chatUpload ? opts : null;
+  if (!up && window.CoachTools && CoachTools.active()) return CoachTools.send();
   if (isSending) return;
   // Once the rehearsal starts, fold the plan away so the conversation is not hidden behind it
   // (especially on phones). It stays one tap away under the partner banner.

@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const loginLink = document.getElementById("nav-login");
     if (loginLink) {
       loginLink.textContent = "My account";
-      loginLink.setAttribute("href", "dashboard.html");
+      loginLink.setAttribute("href", "chat.html");
     }
   }
 
