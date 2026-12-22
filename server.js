@@ -925,6 +925,21 @@ function sanitizeLifeProfile(body, current) {
   return next;
 }
 
+// How the person asked Coach to talk to them (two optional choices, set on first use or in Me). Quietly shapes the reply, never overrides safety.
+const COACH_STYLE_TONES = ["gentle", "direct"];
+const COACH_STYLE_LENGTHS = ["short", "deep"];
+function coachStyleBlock(user) {
+  const c = user && user.coachStyle;
+  if (!c || typeof c !== "object") return "";
+  const L = [];
+  if (c.tone === "direct") L.push("They asked you to be direct: say plainly what you see, including the uncomfortable part that is theirs, without wrapping every sentence in cushioning. Still kind and respectful, never harsh, sarcastic or contemptuous, and never blaming them for what the other person does.");
+  if (c.tone === "gentle") L.push("They asked you to be gentle: warm, patient and soft in how you put things. Name what is hard honestly, but let the feeling be heard before you point at anything they could do differently.");
+  if (c.length === "short") L.push("They want short answers: usually two to five sentences, one idea at a time, no lists or headings. If more would help, offer it in one sentence instead of writing it out.");
+  if (c.length === "deep") L.push("They like depth: you may explain the pattern underneath in a little more detail, in plain paragraphs, still without lists or headings and without padding.");
+  if (!L.length) return "";
+  return "\n\nHOW THIS PERSON WANTS TO BE COACHED (their own choice, follow it unless it conflicts with WHAT NEVER BENDS):\n- " + L.join("\n- ");
+}
+
 function lifeProfileBlock(user) {
   const p = user && user.lifeProfile;
   if (!p || typeof p !== "object") return "";
@@ -991,6 +1006,8 @@ function buildCoachSystemPrompt(user, partner, pastChatsContext, memoryOpts = {}
   if (quizBlock) prompt += quizBlock;
   const lifeBlock = lifeProfileBlock(user);
   if (lifeBlock) prompt += lifeBlock;
+  const styleBlock = coachStyleBlock(user);
+  if (styleBlock) prompt += styleBlock;
   if (memory) {
     prompt += `\n\nWhat RelationshipAI has noticed across this user's past Coach Chat conversations, as recurring themes/patterns (not a transcript (a standing summary, refreshed periodically):\n${memory}\nUse this quietly to keep continuity) so they don't have to re-explain context they've already given, and so you can gently notice if the same pattern is resurfacing, but never quote it back verbatim, recite it as a diagnosis, or make them feel monitored. The same limits as for earlier conversations apply: it is background, never today's fact, and one old mention is not a pattern or an ongoing emergency. It counts toward knowing enough: whatever it already tells you about their relationship, their history, their patterns, what they tried and how they like to be helped, you do not ask again. Ask only about what is missing, and use it to judge whether you are in the understanding stage or ready to give real guidance. If today's conversation doesn't match it, trust what they're telling you now over this summary.\n\nIf the note above includes a line starting "Open thread:" or "Most recent suggestion:", that's something in motion (often a concrete thing you told this user to try) and they haven't confirmed how it went. A real coach remembers that and checks in, but only once and only when it fits: if this is a new conversation or very early in one, and what the user brings up now touches the same thing, ask about it briefly, like picking up a thread ("did you end up bringing that up with her?"), after you have answered what they just wrote. If their message is about something else, or they have already addressed it, leave it alone. Never make the check-in the whole reply, and never ask about it twice in the same conversation.`;
   }
@@ -1998,6 +2015,7 @@ function publicUser(user) {
     usageLimit: FREE_DAILY_LIMIT,
     attachmentStyle: user.attachmentStyle || null,
     profile: user.lifeProfile || null,
+    coachStyle: user.coachStyle || null,
     // The onboarding quiz opens by itself only for a new account that has not been offered it yet
     // (and never for people who registered before it existed).
     quizEligible: !user.lifeProfile && !user.quizOfferedAt && !!user.createdAt && Date.now() - new Date(user.createdAt).getTime() < 3 * 86400000,
@@ -3181,6 +3199,24 @@ app.post("/api/me/profile", authMiddleware, (req, res) => {
     res.json({ ok: true, profile: user.lifeProfile });
   } catch (err) {
     console.error("Life profile error:", err);
+    res.status(500).json({ error: "Something went wrong." });
+  }
+});
+
+// How Coach talks to this person: tone (gentle or direct) and length (short or deeper). Partial updates; null clears one choice.
+app.post("/api/me/coach-style", authMiddleware, (req, res) => {
+  try {
+    const b = req.body || {};
+    const user = req.user;
+    const cur = user.coachStyle && typeof user.coachStyle === "object" ? { ...user.coachStyle } : {};
+    if ("tone" in b) { if (COACH_STYLE_TONES.includes(b.tone)) cur.tone = b.tone; else if (b.tone === null) delete cur.tone; }
+    if ("length" in b) { if (COACH_STYLE_LENGTHS.includes(b.length)) cur.length = b.length; else if (b.length === null) delete cur.length; }
+    if (Object.keys(cur).length) user.coachStyle = cur; else delete user.coachStyle;
+    saveUser(user);
+    track("coach_style_saved", user.id, { tone: cur.tone || "", length: cur.length || "" });
+    res.json({ ok: true, coachStyle: user.coachStyle || null });
+  } catch (err) {
+    console.error("Coach style error:", err);
     res.status(500).json({ error: "Something went wrong." });
   }
 });

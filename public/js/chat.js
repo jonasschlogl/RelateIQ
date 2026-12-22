@@ -1263,6 +1263,7 @@ async function loadMemoryCard() {
     ["facts", "themes", "patterns", "openThreads"].forEach((k) => (mem.sections[k] || []).forEach((i) => { if (i && i.text && pick.length < 2 && !pick.includes(i.text)) pick.push(i.text); }));
     const host = document.querySelector("#empty-state");
     if (!pick.length || !host || host.querySelector(".co-mem")) return;
+    window.__coachHasMemory = true;
     const short = (t) => { t = String(t).replace(/\s+/g, " ").trim(); return t.length > 64 ? t.slice(0, 61).trimEnd() + "\u2026" : t; };
     const card = document.createElement("a");
     card.className = "co-mem";
@@ -1272,6 +1273,32 @@ async function loadMemoryCard() {
     const anchor = host.querySelector(".eb-mem");
     host.insertBefore(card, anchor || null);
   } catch (e) { /* the empty screen works fine without it */ }
+}
+
+// One-time, optional: how should Coach talk to you? Two taps, saved, then the card folds away. Changeable later in Me.
+function renderCoachStyleCard() {
+  try {
+    if (!window.CoachStyle) return;
+    var st = CoachStyle.current();
+    var dismissed = false;
+    try { dismissed = localStorage.getItem("coachStyleCardDone") === "1"; } catch (e) { /* ignore */ }
+    var host = document.querySelector("#empty-state");
+    if (!host || host.querySelector(".co-style") || st.tone || st.length || dismissed) return;
+    var card = document.createElement("div");
+    card.className = "co-style";
+    card.innerHTML = '<div class="cst-h"><b>How should I talk to you?</b><span>Optional. Change it anytime in Me.</span></div><div class="cst-rows"></div><button type="button" class="cst-x" aria-label="Hide">\u2715</button>';
+    var done = function () { try { localStorage.setItem("coachStyleCardDone", "1"); } catch (e) { /* ignore */ } };
+    CoachStyle.mount(card.querySelector(".cst-rows"), function (s) {
+      if (s.tone || s.length) {
+        done();
+        card.classList.add("is-saved");
+        card.querySelector(".cst-h span").textContent = "Saved. I will talk to you like that from now on.";
+      }
+    });
+    card.querySelector(".cst-x").addEventListener("click", function () { done(); card.remove(); });
+    var anchor = host.querySelector(".co-starters");
+    if (anchor && anchor.nextSibling) host.insertBefore(card, anchor.nextSibling); else host.appendChild(card);
+  } catch (e) { /* optional */ }
 }
 
 function renderEmptyState() {
@@ -1305,6 +1332,7 @@ function renderEmptyState() {
     );
     wireEmptyMemory();
     loadMemoryCard();
+    renderCoachStyleCard();
     const inp0 = document.getElementById("input");
     if (inp0 && window.matchMedia("(min-width: 901px)").matches) inp0.focus();
     return;
@@ -3190,6 +3218,10 @@ async function sendMessage(opts) {
   const thinkingBubble = appendMessage("assistant", thinkingText, false, currentConvCtx);
   thinkingBubble.classList.add("is-thinking");
   thinkingBubble.setAttribute("aria-label", thinkingText);
+  if (currentConvCtx.mode !== "practice") {
+    const tm = thinkingBubble.querySelector(".msg-text");
+    if (tm) tm.dataset.hint = window.__coachHasMemory ? "Thinking, with what I know about you" : "Thinking it through";
+  }
 
   // If the send fails for any reason (plan limit, server error, dropped
   // connection), put the person back exactly where they started instead of

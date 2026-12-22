@@ -11,6 +11,8 @@ document.addEventListener("DOMContentLoaded", function () {
     set("me-initial", name.trim().charAt(0).toUpperCase() || "?");
     set("me-plan", { free: "Free", pro: "Pro", premium: "Pro" }[u.plan] || "Free");
   }
+  var st = document.getElementById("me-style");
+  if (st && window.CoachStyle) CoachStyle.mount(st);
   var out = document.getElementById("me-logout");
   if (out) out.addEventListener("click", function () { logout(); });
 });
