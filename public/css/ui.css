@@ -764,3 +764,47 @@ html.is-embed body.v2-practice, html.is-embed body.app-side { padding: 0 !import
 html.is-embed .v2-side, html.is-embed .v2-tabs { display: none !important; }
 html.is-embed .ui .co-style, html.is-embed .ui .co-mem { display: none; }
 html.is-embed .lang-switch, html.is-embed .v2-lang-slot { display: none !important; }
+
+/* ------------------------------------------------------------------ Practice setup: "More options" panel, tidy */
+.ui .practice-more > summary { padding: 14px 0; }
+.ui .practice-more[open] > summary { padding-bottom: 12px; }
+.ui .practice-more > .practice-setup-field { margin: 0; padding: 18px 0; border-top: 1px solid var(--ui-line); }
+.ui .practice-more > summary + .practice-setup-field { border-top: 0; padding-top: 4px; }
+.ui .practice-more .practice-setup-field-label { display: block; margin: 0 0 12px; font: 700 12px "DM Sans", sans-serif; letter-spacing: .09em; text-transform: uppercase; color: var(--ui-muted); }
+.ui .intensity-toggle { grid-template-columns: repeat(auto-fit, minmax(148px, 1fr)); gap: 10px; }
+.ui .intensity-option { display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; border-radius: 16px; transition: border-color .15s, background .15s; }
+.ui .intensity-option:hover { border-color: var(--ui-pink-d); }
+.ui .intensity-option.is-active { border-color: var(--ui-pink-d); box-shadow: none; background: var(--ui-soft); }
+.ui .intensity-option .intensity-option-title, .ui .intensity-option.is-active .intensity-option-title { color: var(--ui-ink); }
+.ui .intensity-option .intensity-option-desc, .ui .intensity-option.is-active .intensity-option-desc { color: var(--ui-muted); margin-top: 0; }
+.ui .practice-more .role-swap-row { margin: 0; padding: 18px 0; gap: 20px; border-top: 1px solid var(--ui-line); }
+.ui .practice-more .role-swap-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.ui .practice-more .role-swap-title { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font: 600 15px "DM Sans", sans-serif; }
+.ui .practice-more .role-swap-desc { font: 400 13px/1.4 "DM Sans", sans-serif; }
+.ui .practice-setup-card .switch { width: 46px; height: 28px; flex: none; }
+.ui .practice-setup-card .switch-track { background: var(--ui-line2); border: 0; border-radius: 99px; transition: background .2s; }
+.ui .practice-setup-card .switch-thumb { top: 3px; left: 3px; width: 22px; height: 22px; background: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, .3); transition: transform .2s; }
+.ui .practice-setup-card .switch input:checked ~ .switch-track { background: var(--ui-pink-d); border: 0; }
+.ui .practice-setup-card .switch input:checked ~ .switch-track .switch-thumb { transform: translateX(18px); background: #fff; }
+.ui .practice-setup-card .switch input:focus-visible ~ .switch-track { outline: 2px solid var(--ui-pink-d); outline-offset: 2px; }
+/* memory choice (also used in the memory panel of Coach and in partner profiles) */
+.ui .mp { display: flex; flex-direction: column; gap: 8px; text-align: left; }
+.ui .mp-opt { display: flex; align-items: flex-start; gap: 12px; margin: 0; padding: 12px 14px; border-radius: 14px; border: 1px solid var(--ui-line2); background: var(--ui-card); cursor: pointer; transition: border-color .15s, background .15s; }
+.ui .mp-opt:hover { border-color: var(--ui-pink-d); }
+.ui .mp-opt:has(input:checked) { border-color: var(--ui-pink-d); background: var(--ui-soft); }
+.ui .mp-opt input[type="radio"] { appearance: none; -webkit-appearance: none; flex: none; width: 18px; height: 18px; margin: 2px 0 0; border-radius: 50%; border: 1.5px solid var(--ui-line2); background: transparent; display: grid; place-content: center; cursor: pointer; }
+.ui .mp-opt input[type="radio"]::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--ui-pink-d); transform: scale(0); transition: transform .15s; }
+.ui .mp-opt input[type="radio"]:checked { border-color: var(--ui-pink-d); }
+.ui .mp-opt input[type="radio"]:checked::before { transform: scale(1); }
+.ui .mp-txt { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.ui .mp-txt b { display: block; font: 600 14.5px "DM Sans", sans-serif; color: var(--ui-ink); }
+.ui .mp-txt small { display: block; font: 400 13px/1.4 "DM Sans", sans-serif; color: var(--ui-muted); }
+.ui .mp-chats { max-height: 220px; overflow-y: auto; border-radius: 14px; border: 1px solid var(--ui-line2); background: var(--ui-card); padding: 4px; }
+.ui .mp-chats[hidden] { display: none; }
+.ui .mp-chat { display: flex; align-items: center; gap: 10px; padding: 9px 10px; border-radius: 10px; cursor: pointer; }
+.ui .mp-chat:hover { background: var(--ui-soft); }
+.ui .mp-chat input { accent-color: var(--ui-pink-d); flex: none; margin: 0; }
+.ui .mp-ct { flex: 1; min-width: 0; font: 500 13.5px "DM Sans", sans-serif; color: var(--ui-ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ui .mp-cd { flex: none; font: 400 12px "DM Sans", sans-serif; color: var(--ui-muted); }
+.ui .mp-empty { margin: 8px 10px; font: 400 13px "DM Sans", sans-serif; color: var(--ui-muted); }
+.ui .co-mem .cm-all, .ui .dc-label { color: var(--ui-accent); }
