@@ -714,3 +714,53 @@ html.is-embed .ui .tool-shortcuts { display: none !important; }
 .ui .btn-primary, .ui .btn-gradient, .ui .v2-btn.bt { color: var(--ui-on-accent); }
 .ui .intensity-lock { color: var(--ui-on-accent); }
 :root[data-theme="dark"] .ui .partner-banner, :root[data-theme="dark"] .ui .partner-banner strong { color: var(--ui-ink); }
+
+/* ------------------------------------------------------------------ split view (a second chat side by side) */
+.ui .split-btn { display: none; width: 36px; height: 36px; border-radius: 12px; border: 1px solid var(--ui-line2); background: var(--ui-card); color: var(--ui-ink2); align-items: center; justify-content: center; cursor: pointer; padding: 0; transition: background .15s, border-color .15s, color .15s; }
+.ui .split-btn svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ui .split-btn:hover { border-color: var(--ui-pink-d); color: var(--ui-ink); }
+.ui .split-btn[aria-pressed="true"] { background: var(--ui-soft); border-color: var(--ui-pink-d); color: var(--ui-accent); }
+.split-pane[hidden] { display: none; }
+.split-pane { display: none; }
+@media (min-width: 1000px) {
+  .ui .split-btn { display: inline-flex; }
+  .split-pane:not([hidden]) { position: fixed; top: 0; right: 0; bottom: 0; width: calc((100vw - var(--ui-side-w)) / 2); z-index: 40; display: flex; flex-direction: column; background: var(--ui-bg); border-left: 1px solid var(--ui-line2); animation: uiRise .3s ease both; }
+  body.split-on.ui.v2-coach .chat-wrapper { right: calc((100vw - var(--ui-side-w)) / 2); }
+  body.split-on .co-tools { grid-template-columns: 1fr; gap: 8px; margin-top: 22px; }
+  body.split-on .co-tool { flex-direction: row; align-items: center; gap: 14px; padding: 12px 14px; }
+  body.split-on .co-tool .tx { display: flex; flex-direction: column; gap: 2px; }
+  body.split-on .co-starters { margin-top: 16px; }
+  body.split-on .co-hello { font-size: clamp(26px, 2.6vw, 34px); }
+  body.split-on .plan-badge, body.split-on .usage-badge, body.split-on #user-label, body.split-on #export-summary-btn { display: none !important; }
+  body.split-on .chat-topbar .topbar-account { gap: 8px; }
+}
+.ui .sp-head { flex: none; display: flex; align-items: center; gap: 10px; height: 56px; padding: 0 14px 0 18px; border-bottom: 1px solid var(--ui-line); background: var(--ui-bg); }
+.ui .sp-ico svg { width: 18px; height: 18px; fill: none; stroke: var(--ui-pink-d); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; display: block; }
+.ui .sp-title { font: 700 14.5px "DM Sans", sans-serif; color: var(--ui-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.ui .sp-gap { flex: 1; }
+.ui .sp-btn { height: 32px; padding: 0 14px; border-radius: 99px; border: 1px solid var(--ui-line2); background: var(--ui-card); color: var(--ui-ink2); font: 600 13px "DM Sans", sans-serif; cursor: pointer; }
+.ui .sp-btn:hover { border-color: var(--ui-ink); color: var(--ui-ink); }
+.ui .sp-x { width: 32px; height: 32px; border-radius: 50%; border: 0; background: none; color: var(--ui-muted); font-size: 14px; cursor: pointer; }
+.ui .sp-x:hover { background: var(--ui-soft); color: var(--ui-ink); }
+.ui .sp-frame { flex: 1 1 auto; min-height: 0; width: 100%; border: 0; background: var(--ui-bg); display: block; }
+.ui .sp-frame[hidden], .ui .sp-pick[hidden] { display: none; }
+.ui .sp-pick { flex: 1 1 auto; overflow-y: auto; padding: 36px 28px; display: flex; flex-direction: column; gap: 14px; max-width: 520px; width: 100%; margin: 0 auto; }
+.ui .sp-lead { margin: 0; font: 500 24px/1.2 "Fraunces", Georgia, serif; color: var(--ui-ink); letter-spacing: -.01em; }
+.ui .sp-lead.sm { margin-top: 14px; font: 700 12px "DM Sans", sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--ui-muted); }
+.ui .sp-cards { display: flex; flex-direction: column; gap: 10px; }
+.ui .sp-card { display: flex; align-items: center; gap: 14px; text-align: left; padding: 14px 16px; border-radius: 18px; border: 1px solid var(--ui-line); background: var(--ui-card); color: var(--ui-ink); cursor: pointer; font: inherit; transition: border-color .15s, transform .15s; }
+.ui .sp-card:hover { border-color: var(--ui-pink-d); transform: translateY(-1px); }
+.ui .sp-card b { display: block; font: 700 15px "DM Sans", sans-serif; }
+.ui .sp-card small { display: block; margin-top: 2px; font: 500 13px "DM Sans", sans-serif; color: var(--ui-muted); }
+.ui .sp-ci { width: 40px; height: 40px; border-radius: 13px; background: var(--ui-soft); display: grid; place-items: center; flex: none; }
+.ui .sp-ci svg { width: 20px; height: 20px; fill: none; stroke: var(--ui-accent); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.ui .sp-recent { display: flex; flex-direction: column; gap: 4px; }
+.ui .sp-row { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; padding: 10px 12px; border-radius: 12px; border: 0; background: none; color: var(--ui-ink2); font: 500 14px "DM Sans", sans-serif; cursor: pointer; }
+.ui .sp-row:hover { background: var(--ui-card); color: var(--ui-ink); }
+.ui .sp-row > span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ui .sp-ri svg { width: 16px; height: 16px; fill: none; stroke: var(--ui-muted); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; display: block; }
+/* pages shown inside the second chat run without menus */
+html.is-embed body.v2-practice, html.is-embed body.app-side { padding: 0 !important; }
+html.is-embed .v2-side, html.is-embed .v2-tabs { display: none !important; }
+html.is-embed .ui .co-style, html.is-embed .ui .co-mem { display: none; }
+html.is-embed .lang-switch, html.is-embed .v2-lang-slot { display: none !important; }
