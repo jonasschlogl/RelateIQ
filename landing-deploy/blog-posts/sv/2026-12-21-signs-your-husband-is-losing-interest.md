@@ -89,7 +89,7 @@ Välj en lugn stund, inte direkt efter ett gräl eller i slutet av en utmattande
 
 Om du vill sortera tankarna innan ni pratar kan Coach Chat i RelationshipAI hjälpa dig att se vilket mönster som passar. I Partner Practice kan du öva på samtalet först, även på vad du gör om han blir tyst eller går i försvar.
 
-:::tool practice
+:::tool coach
 :::
 
 ## En kommentar om säkerhet

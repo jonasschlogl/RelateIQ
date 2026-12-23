@@ -89,7 +89,7 @@ Pick a calm moment, not right after a fight or at the end of an exhausting day. 
 
 If you want to sort out your thoughts before you talk, RelationshipAI's Coach Chat can help you figure out which pattern fits. Partner Practice lets you rehearse the conversation first, including what to do if he goes quiet or gets defensive.
 
-:::tool practice
+:::tool coach
 :::
 
 ## A note on safety

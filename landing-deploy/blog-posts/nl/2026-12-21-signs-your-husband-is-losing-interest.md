@@ -89,7 +89,7 @@ Kies een rustig moment, niet direct na een ruzie of aan het eind van een uitputt
 
 Wil je je gedachten ordenen voordat jullie praten, dan kan Coach Chat van RelationshipAI je helpen zien welk patroon past. Met Partner Practice kun je het gesprek eerst oefenen, ook wat je doet als hij stilvalt of in de verdediging schiet.
 
-:::tool practice
+:::tool coach
 :::
 
 ## Een opmerking over veiligheid

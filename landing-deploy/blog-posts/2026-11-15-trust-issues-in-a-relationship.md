@@ -81,7 +81,7 @@ Put together, it looks like this:
 | 5. Discount it | "They only said that because I asked" |
 | 6. Doubt returns, often stronger | Back to step 1 |
 
-Nobody in this loop is doing anything wrong. Your partner is being kind. You're trying to feel safe. The loop is the problem, not either of you.
+Nobody in this loop is doing anything wrong. Your partner is being kind. You're trying to feel safe. The loop is the problem, not either of you. Our guide on [how to explain relationship anxiety to your partner](/blog/how-to-explain-relationship-anxiety-to-your-partner/) shows how to bring your partner in on breaking it, with words for both of you.
 
 ## A quick self-check: past or present?
 

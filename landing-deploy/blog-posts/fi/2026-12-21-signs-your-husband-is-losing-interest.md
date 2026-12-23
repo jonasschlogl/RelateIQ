@@ -89,7 +89,7 @@ Valitse rauhallinen hetki, älä heti riidan jälkeen tai uuvuttavan päivän p�
 
 Jos haluat järjestellä ajatuksiasi ennen keskustelua, RelationshipAI:n Coach Chat voi auttaa sinua näkemään, mikä kuvio sopii. Partner Practicessa voit harjoitella keskustelua etukäteen, myös sitä, mitä teet, jos hän hiljenee tai menee puolustuskannalle.
 
-:::tool practice
+:::tool coach
 :::
 
 ## Muutama sana turvallisuudesta

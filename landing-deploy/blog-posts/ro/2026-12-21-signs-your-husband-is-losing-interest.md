@@ -89,7 +89,7 @@ Alege un moment liniștit, nu imediat după o ceartă sau la finalul unei zile e
 
 Dacă vrei să-ți pui gândurile în ordine înainte de discuție, Coach Chat din RelationshipAI te poate ajuta să vezi ce tipar se potrivește. Partner Practice te lasă să repeți discuția înainte, inclusiv ce faci dacă el tace sau devine defensiv.
 
-:::tool practice
+:::tool coach
 :::
 
 ## O notă despre siguranță

@@ -107,7 +107,7 @@ The toolkit works best on a predictable trigger, like a night your partner is ou
 
 Try saying: "I get anxious when you're out late. A single text when you get there would really help."
 
-Asking for reassurance isn't the problem, asking for it in a way your partner can actually give is. "Can you text me when you land?" works. "Promise you'll never leave" doesn't, because no answer will ever be enough.
+Asking for reassurance isn't the problem, asking for it in a way your partner can actually give is. "Can you text me when you land?" works. "Promise you'll never leave" doesn't, because no answer will ever be enough. If you're not sure how to start that conversation, our guide on [how to explain relationship anxiety to your partner](/blog/how-to-explain-relationship-anxiety-to-your-partner/) has the words.
 
 ## Is it anxiety, or is something really wrong?
 

@@ -89,7 +89,7 @@ Elige un momento tranquilo, no justo después de una pelea ni al final de un dí
 
 Si quieres ordenar tus ideas antes de hablar, el Coach Chat de RelationshipAI puede ayudarte a ver qué patrón encaja. Partner Practice te deja ensayar antes la conversación, incluido qué hacer si él se queda callado o se pone a la defensiva.
 
-:::tool practice
+:::tool coach
 :::
 
 ## Una nota sobre seguridad
