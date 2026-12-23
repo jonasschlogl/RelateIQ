@@ -27,7 +27,7 @@
       '<div class="sp-head"><span class="sp-ico"></span><b class="sp-title">Second chat</b><span class="sp-gap"></span>' +
       '<button type="button" class="sp-btn" id="sp-change">Change</button>' +
       '<button type="button" class="sp-x" id="sp-close" aria-label="Close second chat">\u2715</button></div>' +
-      '<div class="sp-pick" id="sp-pick"></div><iframe class="sp-frame" id="sp-frame" title="Second chat" hidden></iframe>';
+      '<div class="sp-pick" id="sp-pick"></div><iframe class="sp-frame" id="sp-frame" title="Second chat" allow="microphone" hidden></iframe>';
     document.body.appendChild(pane);
     frame = pane.querySelector("#sp-frame");
     pane.querySelector("#sp-close").addEventListener("click", close);

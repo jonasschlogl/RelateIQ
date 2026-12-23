@@ -1,0 +1,50 @@
+/* Sign-in pages in the app's own look: warm paper in light mode, the dark app tokens in dark mode.
+   Loaded after app-theme.css on every page with .auth-page. Colors come from the --ui-* tokens in ui.css (which also holds the dark set). */
+html:has(.auth-page), body:has(.auth-page) { background: var(--ui-bg); }
+.auth-page {
+  background: radial-gradient(ellipse 60% 45% at 88% 0%, rgba(245, 143, 171, .16), transparent 70%), radial-gradient(ellipse 50% 40% at 0% 100%, rgba(249, 217, 138, .22), transparent 70%), var(--ui-bg);
+  color: var(--ui-ink);
+}
+:root[data-theme="dark"] .auth-page {
+  background: radial-gradient(ellipse 60% 45% at 88% 0%, rgba(245, 143, 171, .1), transparent 70%), radial-gradient(ellipse 50% 40% at 0% 100%, rgba(249, 217, 138, .05), transparent 70%), var(--ui-bg);
+}
+.auth-brand, .auth-brand .brand-text { color: var(--ui-ink); }
+.auth-brand .brand-mark { border-radius: 0; box-shadow: none; background: none; }
+.auth-card {
+  background: var(--ui-card); border: 1px solid var(--ui-line); border-radius: 28px; box-shadow: var(--ui-shadow);
+  --text: var(--ui-ink); --text-muted: var(--ui-muted); --text-faint: var(--ui-muted); --border: var(--ui-line); --border-strong: var(--ui-line2); color: var(--ui-ink);
+}
+.auth-card h1 { color: var(--ui-ink); font-size: 32px; }
+.auth-card .text-muted, .auth-card .auth-fine, .auth-card .auth-code-links { color: var(--ui-muted); }
+.auth-card .auth-sent, .auth-card label { color: var(--ui-ink); }
+.auth-card input[type="email"], .auth-card input[type="password"], .auth-card input[type="text"] {
+  background: var(--ui-bg); color: var(--ui-ink); border-radius: 14px; box-shadow: inset 0 0 0 1px var(--ui-line2);
+}
+.auth-card input::placeholder { color: var(--ui-muted); opacity: .8; }
+.auth-card input:focus { box-shadow: inset 0 0 0 2px var(--ui-pink-d) !important; }
+.auth-card .btn-gradient { background: var(--ui-ink); color: var(--ui-on-ink); border-radius: 99px; }
+.auth-card .btn-gradient:hover:not(:disabled) { background: var(--ui-pink-d); color: #fff; }
+:root[data-theme="dark"] .auth-card .btn-gradient:hover:not(:disabled) { color: var(--ui-bg); }
+.auth-card a, .auth-card .auth-link { color: var(--ui-accent); }
+.auth-card .auth-link:disabled { color: var(--ui-muted); opacity: .6; }
+.auth-card .auth-google { background: var(--ui-card); color: var(--ui-ink); border-radius: 99px; box-shadow: inset 0 0 0 1px var(--ui-line2); }
+.auth-card .auth-google:hover { box-shadow: inset 0 0 0 1.5px var(--ui-ink); }
+.auth-card .auth-or { color: var(--ui-muted); }
+.auth-card .auth-or::before, .auth-card .auth-or::after { background: var(--ui-line); }
+.auth-card .form-error { background: var(--ui-bad-s); color: var(--ui-bad); border-radius: 14px; }
+:root[data-theme="dark"] .auth-card .form-error { background: rgba(179, 65, 46, .18); color: #f4a898; }
+.auth-card .consent-row, .auth-card .consent-row a { color: var(--ui-ink2); }
+.auth-card .consent-row a { color: var(--ui-accent); }
+.auth-card .auth-peek { display: none; }
+.auth-card .btn:not(.btn-gradient) { color: var(--ui-ink); }
+.auth-card .btn-secondary, .auth-card .btn-ghost { background: transparent; border: 1px solid var(--ui-line2); color: var(--ui-ink); }
+.auth-card .message, .auth-card p { color: inherit; }
+@media (min-width: 960px) {
+  .auth-art { border-radius: 32px; }
+  .auth-page:has(.auth-art) .auth-brand { color: var(--ui-ink); }
+}
+body:has(.auth-page) .lang-switch > summary { color: var(--ui-ink2); border-color: var(--ui-line2); background: var(--ui-card); }
+body:has(.auth-page) .lang-list { background: var(--ui-card); border: 1px solid var(--ui-line2); box-shadow: var(--ui-shadow); }
+body:has(.auth-page) .lang-list a { color: var(--ui-ink2); }
+body:has(.auth-page) .lang-list a:hover { background: var(--ui-me-bg); color: var(--ui-ink); }
+body:has(.auth-page) .lang-list a[aria-current="true"] { background: var(--ui-me-bg); color: var(--ui-ink); }

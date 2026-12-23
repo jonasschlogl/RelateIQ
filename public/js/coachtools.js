@@ -21,6 +21,23 @@
   };
   var mode = null;
   var busy = false;
+  var usage = null;
+
+  // "5 of 8 checks left today" next to the tool chip, so the limit never comes as a surprise.
+  function showLeft(u) {
+    var el = $("tool-left");
+    if (u) usage = u;
+    if (!el || !usage) return;
+    var left = Math.max(0, usage.limit - usage.used);
+    el.hidden = false;
+    el.classList.toggle("none", left === 0);
+    var when = usage.period === "total" ? "in total" : "today";
+    el.textContent = left === 0 ? "No checks left " + when : left + " of " + usage.limit + " checks left " + when;
+  }
+  function loadLeft() {
+    if (typeof authFetch !== "function") return;
+    authFetch("/api/message-check").then(function (r) { return r.ok ? r.json() : null; }).then(function (d) { if (d && d.usage) showLeft(d.usage); }).catch(function () {});
+  }
 
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -43,6 +60,8 @@
     var inp = $("input");
     if (inp) { inp.placeholder = t.placeholder; inp.focus(); }
     closeMenu();
+    showLeft();
+    loadLeft();
     // a tool works without a conversation; the page may need the composer shown
     if (typeof showComposer === "function") showComposer(true);
   }
@@ -147,11 +166,13 @@
       var res = await authFetch("/api/message-check", { method: "POST", body: JSON.stringify({ draft: draft, theirMessage: theirs.trim() || undefined, mode: mode, conversationId: convId || undefined }) });
       var data = await safeJson(res);
       if (!res.ok) {
+        if (data.usage) showLeft(data.usage);
         card.innerHTML = '<div class="tr-head"><span class="tr-kick">' + esc(t.kick) + '</span></div><p class="tr-read">' + esc(data.error || "Couldn't check that right now. Please try again.") + "</p>" +
           (data.upgradeRequired ? '<div class="tr-foot"><button type="button" data-act="pro">Try Pro free</button></div>' : "");
         var pro = card.querySelector('[data-act="pro"]');
         if (pro) pro.addEventListener("click", function () { if (typeof startCheckout === "function") startCheckout("pro"); });
       } else {
+        if (data.usage) showLeft(data.usage);
         renderResult(card, data, t, draft, !!data.message);
         if (data.message) {
           card.dataset.messageId = data.message.id;
