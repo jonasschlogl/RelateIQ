@@ -838,6 +838,49 @@ function normalizeMemoryChoice(raw, db, userId) {
   return null;
 }
 
+// In-app tools used inside a Coach chat (Message check, Apology review) are stored in the conversation as their own kind of
+// message, role "tool", so the AI can tell a tool result from ordinary conversation. `content` holds the text the AI reads;
+// `toolData` holds what the card needs to be drawn again after a reload.
+const TOOL_LABELS = { tone: "Message check", apology: "Apology review" };
+const TOOL_MARKERS = '"[TOOL: ...]"';
+const TOOL_CONTEXT_NOTE =
+  `\n\nIN-APP TOOLS. This app has small tools the person can run inside this chat: Message check (they paste a message they are thinking of sending and get how it may land, plus rewrites), Apology review, and Chat upload. A tool use appears in the conversation history as an entry that starts with ${TOOL_MARKERS}. ` +
+  `That entry is NOT something the person said to you, and NOT something you wrote: it is the tool's output about a draft they pasted. Treat it as context. It shows what they are thinking of sending or how they are trying to repair something, and how the tool judged it. ` +
+  `A checked draft is not proof it was sent. Do not answer a tool entry as if they had just spoken, do not repeat the tool's analysis back to them, and do not present its wording as your own. Build on it when it helps ("Looking at the apology you checked earlier..."). ` +
+  `The person's own words are the entries without that marker. The same markers appear in the past chats section below, where "Tool (...)" lines are tool uses, not conversation.`;
+
+function toolAiText(tool, d, draft, theirs) {
+  const label = TOOL_LABELS[tool] || "Tool";
+  const clipT = (t, n) => String(t || "").replace(/\s+/g, " ").trim().slice(0, n);
+  const lines = [
+    `[TOOL: ${label}] The person pasted ${tool === "apology" ? "an apology they are thinking of sending" : "a message they are thinking of sending"} and ran it through the app's ${label} tool. This is tool output, not part of the conversation with you.`,
+    theirs ? `What the other person wrote first: "${clipT(theirs, 400)}"` : "",
+    `Their draft: "${clipT(draft, 700)}"`,
+    `Tool's read (risk ${d.risk}): ${clipT(d.read, 300)}`,
+    d.subtext ? `What the other person may hear: "${clipT(d.subtext, 200)}"` : "",
+    d.flags && d.flags.length ? `Flags: ${d.flags.map((f) => clipT(f, 160)).join(" | ")}` : "",
+    Array.isArray(d.checks) && d.checks.length ? `Checks: ${d.checks.map((c) => `${c.ok ? "ok" : "missing"} ${clipT(c.label, 60)}`).join("; ")}` : "",
+    (d.versions || []).length ? `Rewrites the tool offered: ${d.versions.map((v) => `${v.label}: "${clipT(v.text, 300)}"`).join(" / ")}` : "",
+  ];
+  return lines.filter(Boolean).join("\n");
+}
+
+// One compact line for a message, for places that read many chats at once (past-chats memory, summaries).
+// Tool uses and uploaded chats are labelled as such so they are never mistaken for the person's own words.
+function msgLine(m, who, n) {
+  const clip = (t, k) => {
+    const x = String(t || "").replace(/\s+/g, " ").trim();
+    return x.length > k ? x.slice(0, k - 1) + "…" : x;
+  };
+  if (m.role === "tool") {
+    const d = (m.toolData && m.toolData.result) || {};
+    const draft = m.toolData && m.toolData.draft;
+    return `Tool (${TOOL_LABELS[m.tool] || "tool"}, not conversation): they checked the draft "${clip(draft, Math.min(n, 160))}" - tool read: ${clip(d.read, Math.min(n, 160))}`;
+  }
+  const tag = m.chatUpload ? "(uploaded a chat) " : "";
+  return `${m.role === "user" ? "User" : who}: ${tag}${clip(m.content, n)}`;
+}
+
 function buildPastChatsContext(db, userId, currentConvId, onlyIds) {
   const clip = (t, n) => {
     const x = String(t || "").replace(/\s+/g, " ").trim();
@@ -856,7 +899,7 @@ function buildPastChatsContext(db, userId, currentConvId, onlyIds) {
     const head = `(${date}${c.title ? ", " + clip(c.title, 70) : ""}, ${c.messages.length} messages)`;
     let lines;
     if (i < (onlyIds ? 8 : 3)) {
-      lines = c.messages.slice(-8).map((m) => `${m.role === "user" ? "User" : "Coach"}: ${clip(m.content, 300)}`);
+      lines = c.messages.slice(-8).map((m) => msgLine(m, "Coach", 300));
     } else {
       const users = c.messages.filter((m) => m.role === "user");
       const picks = [users[0], ...users.slice(-2)].filter((m, k, a) => m && a.indexOf(m) === k);
@@ -994,7 +1037,7 @@ function buildCoachSystemPrompt(user, partner, pastChatsContext, memoryOpts = {}
   const style = styleKey ? ATTACHMENT_STYLES[styleKey] : null;
   const memory = (user?.relationshipMemory || "").trim();
 
-  let prompt = COACH_SYSTEM_PROMPT;
+  let prompt = COACH_SYSTEM_PROMPT + TOOL_CONTEXT_NOTE;
 
   if (style) {
     prompt += `\n\nWhat we know about this user's own attachment style (${style.name}): ${style.desc}\nLet this quietly inform how you coach them, for example, an anxious-leaning person may need reassurance that a pause in their partner's reply isn't a crisis, while an avoidant-leaning person may need encouragement to actually voice something rather than manage it alone. Don't mention their attachment style, diagnose them with it, or bring it up unprompted, only use it to calibrate your tone and advice.`;
@@ -1175,6 +1218,7 @@ Possible discussion points for a session
 2-4 short bullet points phrased as open options ("Might be worth exploring...", "Could be worth naming...") rather than directives or conclusions.
 
 Rules:
+- Lines starting with "Tool (" are results of small in-app tools (message check, apology review) the person ran on a draft. They are not conversation and not the user's own words; at most mention that they checked a draft, never quote the tool's analysis as something the user said.
 - Never diagnose a mental health or relationship condition, and never use clinical labels or jargon beyond terms the user themselves used.
 - Never invent details, quotes, or patterns that aren't actually in the transcript.
 - Plain text only, no markdown symbols like ** or #, just the section labels and dash-prefixed bullets exactly as shown above.
@@ -1188,6 +1232,7 @@ function buildConversationTranscript(conv) {
   const turns = (conv.messages || []).slice(-120);
   return turns
     .map((m) => {
+      if (m.role === "tool") return msgLine(m, "Coach", 400);
       const speaker = m.role === "user" ? "User" : "Coach";
       const text = String(m.content || "").slice(0, 1500);
       return `${speaker}: ${text || "(no text, attachment only)"}`;
@@ -1380,9 +1425,10 @@ function buildRelationshipMemoryDigest(conversations) {
       const lines = (conv.messages || [])
         .slice(-20) // most recent turns of the conversation — where a wrap-up suggestion would be
         .map((m) => {
+          if (m.role === "tool") return msgLine(m, "Coach", 300);
           const text = String(m.content || "").slice(0, 400).trim();
           if (!text) return null;
-          return `${m.role === "user" ? "User" : "Coach"}: ${text}`;
+          return `${m.role === "user" ? "User" : "Coach"}: ${m.chatUpload ? "(uploaded a chat) " : ""}${text}`;
         })
         .filter(Boolean);
       if (lines.length === 0) return null;
@@ -2997,6 +3043,7 @@ app.get("/api/me/export", authMiddleware, (req, res) => {
       updatedAt: c.updatedAt,
       messages: (c.messages || []).map((m) => ({
         role: m.role,
+        ...(m.tool ? { tool: m.tool } : {}),
         content: m.content,
         at: m.at,
         attachments: (m.attachments || []).map((a) => ({ name: a.name, mimeType: a.mimeType, size: a.size })),
@@ -3660,7 +3707,7 @@ app.post("/api/message-check", authMiddleware, async (req, res) => {
     track("message_check", user.id);
     bumpUsage(user, mcModel);
 
-    res.json({
+    const result = {
       read: asStr(raw.read, 400),
       risk,
       flags: asList(raw.flags, 3, 200),
@@ -3670,8 +3717,34 @@ app.post("/api/message-check", authMiddleware, async (req, res) => {
       tip: asStr(raw.tip, 260),
       checks: modeChecks(raw, mcMode),
       tailored: !!(premium && (partner || user.relationshipMemory)),
-      usage: messageCheckUsage(user),
-    });
+    };
+
+    // Used from inside a Coach chat: keep the result in that conversation as a "tool" message, so the card is still there
+    // after the person leaves and comes back, and Coach can tell it apart from ordinary conversation.
+    let toolMessage = null;
+    const convId = b.conversationId ? String(b.conversationId) : "";
+    if (convId) {
+      const conv = req.db.conversations.find((c) => c.id === convId && c.userId === user.id);
+      if (conv && conv.mode !== "practice") {
+        const toolName = mcMode === TRY_MODES.apology ? "apology" : "tone";
+        toolMessage = {
+          id: generateId("msg"),
+          role: "tool",
+          tool: toolName,
+          content: toolAiText(toolName, result, draft, theirs),
+          toolData: { draft, theirMessage: theirs, result },
+          at: new Date().toISOString(),
+        };
+        const blank = !conv.title || conv.title === "New conversation";
+        const hasNonTool = (conv.messages || []).some((m) => m.role !== "tool");
+        appendConversationMessages(conv.id, [toolMessage], {
+          updatedAt: toolMessage.at,
+          title: blank && !hasNonTool ? TOOL_LABELS[toolName] : undefined,
+        });
+      }
+    }
+
+    res.json({ ...result, usage: messageCheckUsage(user), message: toolMessage || undefined });
   } catch (err) {
     console.error("Message check error:", err.message);
     res.status(500).json({ error: "Couldn't check that right now. Please try again." });
@@ -4293,7 +4366,8 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
       const len = String(m.content || "").length + 20;
       if (used + len > HISTORY_CHAR_BUDGET && priorHistory.length > 0) break;
       used += len;
-      priorHistory.push({ role: m.role, content: m.content });
+      // A tool result goes to the model as a clearly marked tool entry, never as something the person said or Coach wrote.
+      priorHistory.push({ role: m.role === "tool" ? "user" : m.role, content: m.content });
     }
     priorHistory.reverse();
   }
@@ -4391,7 +4465,7 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
   // request (see priorHistory above), i.e. before the userMessage appended
   // earlier in this handler, so an empty array means this really is message
   // #1. Every later message in the same conversation keeps its title as-is.
-  const isFirstExchange = conv.messages.length === 0;
+  const isFirstExchange = !conv.messages.some((m) => m.role !== "tool");
   // Practice conversations that already got a real topic at creation time
   // (the user filled in "what do you want to practice today?" — see
   // practiceTitle in POST /api/conversations) don't need anything generated

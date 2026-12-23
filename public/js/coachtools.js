@@ -9,12 +9,14 @@
       hint: "Paste the message you are about to send. I tell you how it may land.",
       placeholder: "Paste the message you want to send…",
       kick: "Message check",
+      key: "tone",
     },
     apology: {
       label: "Review an apology",
       hint: "Paste your apology. I check it against what makes apologies work.",
       placeholder: "Paste your apology…",
       kick: "Apology review",
+      key: "apology",
     },
   };
   var mode = null;
@@ -70,7 +72,7 @@
     return '<span class="tr-meter" aria-hidden="true">' + h + "</span>";
   }
 
-  function renderResult(card, d, t, draft) {
+  function renderResult(card, d, t, draft, saved) {
     var r = riskInfo(d.risk);
     var h = '<div class="tr-head"><span class="tr-kick">' + esc(t.kick) + '</span><span class="tr-tag ' + esc(d.risk) + '">' + meter(r.n) + esc(r.text) + "</span></div>";
     h += '<p class="tr-draft">' + esc(draft) + "</p>";
@@ -90,6 +92,7 @@
     if (d.tip) extra += "<div><b>Tip</b>" + esc(d.tip) + "</div>";
     if (extra) h += '<div class="tr-extra">' + extra + "</div>";
     h += '<div class="tr-foot"><button type="button" data-act="again">Check another</button><button type="button" data-act="coach">Talk about this with Coach</button></div>';
+    if (saved) h += '<p class="tr-saved">Saved in this chat. Coach knows you checked this.</p>';
     card.innerHTML = h;
     card.querySelectorAll("[data-copy]").forEach(function (b) {
       b.addEventListener("click", function () {
@@ -99,7 +102,7 @@
       });
     });
     card.querySelector('[data-act="again"]').addEventListener("click", function () {
-      var m = mode || "tone";
+      var m = (t && t.key) || mode || "tone";
       open(m);
       var inp = $("input"); if (inp) { inp.value = ""; inp.dispatchEvent(new Event("input", { bubbles: true })); inp.focus(); }
     });
@@ -121,6 +124,14 @@
     if (draft.length < 3) { if (typeof showComposerError === "function") showComposerError(mode === "apology" ? "Paste the apology you want to review." : "Paste the message you are thinking of sending."); return; }
     if (typeof freeDailyLimitReached === "function" && freeDailyLimitReached()) { if (typeof showDailyLimitUpgradeModal === "function") await showDailyLimitUpgradeModal(); return; }
     var theirs = ($("tool-theirs-text") || {}).value || "";
+    var keepMode = mode;
+    // The result is kept inside a Coach conversation, so there has to be one. Starting it closes the tool, so open it again after.
+    if (typeof currentConversationId !== "undefined" && !currentConversationId && typeof startNewChat === "function") {
+      busy = true;
+      try { await startNewChat("coach"); } catch (e) {}
+      busy = false;
+      open(keepMode);
+    }
     var chat = $("chat");
     if (!chat) return;
     var empty = $("empty-state"); if (empty) empty.remove();
@@ -131,9 +142,9 @@
     chat.scrollTop = chat.scrollHeight;
     busy = true;
     var sendBtn = $("send-btn"); if (sendBtn) sendBtn.disabled = true;
-    var keepMode = mode;
+    var convId = typeof currentConversationId !== "undefined" && currentConvCtx && currentConvCtx.mode !== "practice" ? currentConversationId : null;
     try {
-      var res = await authFetch("/api/message-check", { method: "POST", body: JSON.stringify({ draft: draft, theirMessage: theirs.trim() || undefined, mode: mode }) });
+      var res = await authFetch("/api/message-check", { method: "POST", body: JSON.stringify({ draft: draft, theirMessage: theirs.trim() || undefined, mode: mode, conversationId: convId || undefined }) });
       var data = await safeJson(res);
       if (!res.ok) {
         card.innerHTML = '<div class="tr-head"><span class="tr-kick">' + esc(t.kick) + '</span></div><p class="tr-read">' + esc(data.error || "Couldn't check that right now. Please try again.") + "</p>" +
@@ -141,7 +152,12 @@
         var pro = card.querySelector('[data-act="pro"]');
         if (pro) pro.addEventListener("click", function () { if (typeof startCheckout === "function") startCheckout("pro"); });
       } else {
-        renderResult(card, data, t, draft);
+        renderResult(card, data, t, draft, !!data.message);
+        if (data.message) {
+          card.dataset.messageId = data.message.id;
+          card.classList.add("tool-row");
+          if (typeof onToolSaved === "function") onToolSaved(convId, data.message);
+        }
         if (inp) { inp.value = ""; inp.dispatchEvent(new Event("input", { bubbles: true })); }
         if (typeof refreshPlanBadge === "function") refreshPlanBadge();
       }
@@ -152,6 +168,20 @@
     mode = keepMode;
     if (sendBtn) sendBtn.disabled = false;
     try { card.scrollIntoView({ block: "start", behavior: "smooth" }); } catch (e) { chat.scrollTop = chat.scrollHeight; }
+  }
+
+  // A tool result that was saved in the conversation, drawn again when the chat is opened.
+  function renderStored(msg) {
+    var chat = $("chat");
+    var t = TOOLS[msg.tool] || TOOLS.tone;
+    var d = (msg.toolData && msg.toolData.result) || null;
+    if (!chat || !d) return null;
+    var card = document.createElement("div");
+    card.className = "tr tool-row";
+    card.dataset.messageId = msg.id;
+    renderResult(card, d, t, (msg.toolData && msg.toolData.draft) || "", true);
+    chat.appendChild(card);
+    return card;
   }
 
   document.addEventListener("DOMContentLoaded", function () {
@@ -186,5 +216,5 @@
     });
   });
 
-  window.CoachTools = { open: open, close: close, send: send, active: function () { return !!mode; } };
+  window.CoachTools = { renderStored: renderStored, open: open, close: close, send: send, active: function () { return !!mode; } };
 })();

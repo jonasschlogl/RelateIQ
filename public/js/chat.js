@@ -2398,7 +2398,14 @@ async function openConversation(id, preloadedConv) {
       return;
     }
 
-    conv.messages.forEach((msg) => appendMessage(msg.role, msg.content, false, currentConvCtx, msg.attachments, msg.id, msg.feedback, msg.suggestion));
+    conv.messages.forEach((msg) => {
+      // A tool result (message check, apology review) saved in this chat: drawn as its card, not as a chat bubble.
+      if (msg.role === "tool") {
+        if (window.CoachTools) CoachTools.renderStored(msg);
+        return;
+      }
+      appendMessage(msg.role, msg.content, false, currentConvCtx, msg.attachments, msg.id, msg.feedback, msg.suggestion);
+    });
     chatDiv.scrollTop = chatDiv.scrollHeight;
     refreshEditAffordance();
   } catch (err) {
@@ -2657,6 +2664,17 @@ function resetEditState() {
 // won't), and no attachments (keeps the resend simple — re-attaching files
 // on an edit isn't supported). Called after anything that can change what
 // the last message is: opening a conversation, and after a send settles.
+// Called by coachtools.js once a tool result is saved in the open conversation: the chat list shows the new title, and the edit button goes away.
+function onToolSaved(convId, message) {
+  const c = conversations.find((x) => x.id === convId);
+  if (c) {
+    if (!c.title || c.title === "New conversation") c.title = message.tool === "apology" ? "Apology review" : "Message check";
+    c.updatedAt = message.at;
+  }
+  renderHistory();
+  refreshEditAffordance();
+}
+
 function refreshEditAffordance() {
   document.querySelectorAll(".edit-msg-row").forEach((el) => el.remove());
   if (currentConvCtx.mode !== "coach" || isSending || editingMessageId) return;
@@ -2664,6 +2682,8 @@ function refreshEditAffordance() {
   const userRows = document.querySelectorAll("#chat .message-row.user");
   const lastRow = userRows[userRows.length - 1];
   if (!lastRow || !lastRow.dataset.messageId || lastRow.dataset.hasAttachments === "1") return;
+  // a saved tool card after the last message means that exchange is no longer the end of the chat, so it can't be edited
+  for (let n = lastRow.nextElementSibling; n; n = n.nextElementSibling) if (n.classList.contains("tool-row")) return;
 
   const actionRow = document.createElement("div");
   actionRow.className = "edit-msg-row";

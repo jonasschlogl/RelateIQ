@@ -319,6 +319,7 @@ body.plan-free .quality-row { display: none; }
 .ui .tr-extra { margin-top: 14px; display: grid; gap: 8px; }
 .ui .tr-extra div { border-radius: 14px; background: var(--ui-butter-s); padding: 11px 14px; font: 400 14px/1.5 "DM Sans", sans-serif; }
 .ui .tr-extra b { display: block; font: 700 11px "DM Sans", sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--ui-ink2); margin-bottom: 2px; }
+.ui .tr-saved { margin: 12px 0 0; font: 400 12px/1.4 "DM Sans", sans-serif; color: var(--ui-ink3, var(--ui-ink2)); }
 .ui .tr-foot { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .ui .tr-busy { display: flex; align-items: center; gap: 10px; color: var(--ui-muted); font: 400 14.5px "DM Sans", sans-serif; }
 .ui .tr-spin { width: 16px; height: 16px; border-radius: 50%; border: 2px solid rgba(59, 34, 24, .18); border-top-color: var(--ui-ink); animation: uispin .8s linear infinite; }
