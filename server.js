@@ -3644,6 +3644,67 @@ Rules:
 - If the draft is already good, say so in "read" and keep the rewrites light.
 - If the draft contains threats, abuse, or hints of self-harm, say in "read" that it's worth pausing, and keep rewrites gentle and de-escalating. Never mention helplines or phone numbers.`;
 
+
+// ---------------------------------------------------------------------------
+// Voice dictation: the browser records a short clip and sends it here, we turn it into text and throw the audio away.
+// The model works out the spoken language by itself, so any language (and mixed ones) works without a setting.
+// The text goes back into the message box for the person to read and edit before sending; nothing is stored.
+// ---------------------------------------------------------------------------
+// one paid plan (sold as Pro, stored as "premium"; old "pro" accounts count the same)
+const VOICE_LIMITS = { free: 15, paid: 100 };
+const VOICE_MAX_BYTES = 12 * 1024 * 1024;
+const TRANSCRIBE_MODEL = process.env.TRANSCRIBE_MODEL || "gpt-4o-transcribe";
+const AUDIO_EXT = { webm: "webm", ogg: "ogg", mp4: "mp4", m4a: "m4a", mpeg: "mp3", mp3: "mp3", wav: "wav", "x-wav": "wav", aac: "m4a", "x-m4a": "m4a", flac: "flac" };
+
+function voiceUsage(user) {
+  const limit = user.plan === "pro" || user.plan === "premium" ? VOICE_LIMITS.paid : VOICE_LIMITS.free;
+  const today = new Date().toISOString().slice(0, 10);
+  const used = listDocs(user.id, "voice").filter((d) => String(d.createdAt || "").slice(0, 10) === today).length;
+  return { used, limit };
+}
+
+app.post("/api/transcribe", authMiddleware, express.raw({ type: () => true, limit: VOICE_MAX_BYTES }), async (req, res) => {
+  try {
+    const user = req.user;
+    const buf = Buffer.isBuffer(req.body) ? req.body : null;
+    if (!buf || buf.length < 1200) return res.status(400).json({ error: "That recording was too short. Try again." });
+    const ct = String(req.headers["content-type"] || "").toLowerCase();
+    const m = ct.match(/^audio\/([a-z0-9.+-]+)/) || ct.match(/^video\/(webm|mp4)/);
+    const ext = m && AUDIO_EXT[m[1].replace(/;.*$/, "")];
+    if (!ext) return res.status(415).json({ error: "That audio format isn't supported on this device." });
+
+    const usage = voiceUsage(user);
+    if (usage.used >= usage.limit) {
+      return res.status(403).json({
+        error: user.plan === "free" ? `You've used today's ${usage.limit} voice messages. They reset tomorrow, and Pro gives you more.` : `You've used today's ${usage.limit} voice messages. They reset tomorrow.`,
+        upgradeRequired: user.plan === "free",
+        usage,
+      });
+    }
+
+    const file = await toFile(buf, `voice.${ext}`, { type: ct.split(";")[0] });
+    let text = "";
+    try {
+      const out = await openai.audio.transcriptions.create({ file, model: TRANSCRIBE_MODEL });
+      text = String(out && out.text ? out.text : "");
+    } catch (err) {
+      if (TRANSCRIBE_MODEL === "whisper-1") throw err;
+      console.warn("Transcribe fallback to whisper-1:", err.message);
+      const file2 = await toFile(buf, `voice.${ext}`, { type: ct.split(";")[0] });
+      const out = await openai.audio.transcriptions.create({ file: file2, model: "whisper-1" });
+      text = String(out && out.text ? out.text : "");
+    }
+    text = text.replace(/\s+\n/g, "\n").trim().slice(0, 6000);
+
+    saveDoc({ id: generateId("voice"), userId: user.id, kind: "voice", key: generateId("vk"), title: "", data: { bytes: buf.length } });
+    track("voice_dictation", user.id, { bytes: buf.length, empty: text ? 0 : 1 });
+    res.json({ text, usage: voiceUsage(user) });
+  } catch (err) {
+    console.error("Transcribe error:", err.message);
+    res.status(500).json({ error: "Couldn't turn that into text right now. You can still type." });
+  }
+});
+
 app.get("/api/message-check", authMiddleware, (req, res) => {
   const partners =
     req.user.plan === "premium"

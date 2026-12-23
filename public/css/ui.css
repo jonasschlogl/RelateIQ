@@ -842,3 +842,23 @@ html.is-embed .lang-switch, html.is-embed .v2-lang-slot { display: none !importa
 .ui .practice-debrief-footer .btn-gradient:hover { background: var(--ui-ink-h); }
 .ui .practice-debrief-footer .btn-ghost { background: transparent; border: 1px solid var(--ui-line2); color: var(--ui-ink); }
 .ui .practice-debrief-footer .btn-ghost:hover { border-color: var(--ui-ink); }
+
+/* voice recording bar in the composer */
+.ui .voice-bar { display: flex; align-items: center; gap: 10px; margin: 2px 0 4px; padding: 8px 8px 8px 8px; border-radius: 16px; background: var(--ui-me-bg); border: 1px solid var(--ui-me-line); color: var(--ui-ink); font: 500 14px "DM Sans", sans-serif; }
+.ui .voice-bar[hidden] { display: none; }
+.ui .voice-bar button { width: 32px; height: 32px; border-radius: 50%; border: 0; flex: none; cursor: pointer; display: grid; place-items: center; font-size: 14px; line-height: 1; padding: 0; }
+.ui .voice-bar .vb-x { background: transparent; color: var(--ui-ink2); }
+.ui .voice-bar .vb-x:hover { background: rgba(59, 34, 24, .08); }
+.ui .voice-bar .vb-ok { background: var(--ui-ink); color: var(--ui-on-ink); }
+.ui .voice-bar .vb-ok:hover { background: var(--ui-pink-d); }
+.ui .voice-bar .vb-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--ui-pink-d); flex: none; animation: vbdot 1.2s ease-in-out infinite; }
+.ui .voice-bar .vb-time { font-variant-numeric: tabular-nums; min-width: 34px; color: var(--ui-ink2); }
+.ui .voice-bar .vb-wave { flex: 1; min-width: 0; height: 28px; display: flex; align-items: center; justify-content: flex-end; gap: 3px; overflow: hidden; }
+.ui .voice-bar .vb-wave i { display: block; width: 3px; height: 4px; border-radius: 3px; background: var(--ui-pink-d); flex: none; opacity: .85; }
+.ui .voice-bar .vb-msg { color: var(--ui-muted); font-size: 13px; white-space: nowrap; }
+.ui .voice-bar[data-mode="busy"] .vb-wave, .ui .voice-bar[data-mode="busy"] .vb-x, .ui .voice-bar[data-mode="busy"] .vb-ok, .ui .voice-bar[data-mode="busy"] .vb-time { display: none; }
+.ui .voice-bar[data-mode="busy"] .vb-msg { flex: 1; color: var(--ui-ink2); }
+.ui .voice-bar[data-mode="busy"] .vb-dot { animation: vbdot .7s ease-in-out infinite; }
+@keyframes vbdot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .35; transform: scale(.7); } }
+@media (max-width: 520px) { .ui .voice-bar .vb-msg { display: none; } }
+@media (prefers-reduced-motion: reduce) { .ui .voice-bar .vb-dot { animation: none; } }
