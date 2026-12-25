@@ -52,7 +52,7 @@ source: Weeks & Ruppanner, Journal of Marriage and Family, 2024 (see sources bel
 
 Fathers did take on more of the occasional jobs like finances and home repairs, 65% by their own report. But daily jobs never stop, and occasional ones do.
 
-Two honest limits. These are self-reports, and many tasks are partly shared, so the numbers add up to more than 100. And the study looked at parents, so it says less about couples without kids. The averages also hide a lot of variety: in some homes it's the man who carries most of it, and same-sex couples have to work out who carries it too. Who it is matters less than whether one person has quietly become the manager.
+Two honest limits. These are self-reports, and many tasks are partly shared, so the numbers add up to more than 100. And the study looked at parents, so it says less about couples without kids. The averages also hide a lot of variety: in some homes it's the man who carries most of it, and same-sex couples have to work out who carries it too. Who it is matters less than whether one person has quietly become the manager. If you want measured time instead of self-reports, our look at [what to do when your husband doesn't help with anything](/blog/my-husband-doesnt-help-with-anything/) runs the US time-use numbers.
 
 ## Why it matters more than it looks
 

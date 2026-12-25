@@ -66,7 +66,7 @@ That translates into unglamorous habits:
 
 **Say the appreciation out loud.** Thinking "they're doing a great job" doesn't reach your partner. "Thank you for handling last night, I know it was rough" does.
 
-**Split whole jobs, not tasks.** "You own the night bottles" works better than "can you help with the bottles?", because nobody has to remember to ask.
+**Split whole jobs, not tasks.** "You own the night bottles" works better than "can you help with the bottles?", because nobody has to remember to ask. If it feels like your partner [doesn't help with anything](/blog/my-husband-doesnt-help-with-anything/), it's worth checking how the free time is split too, not only the chores.
 
 **Repair quickly after snapping.** You will snap at each other. What matters is coming back to it: "I was short with you earlier. That was the tiredness, not you."
 
