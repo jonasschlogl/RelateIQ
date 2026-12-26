@@ -22,6 +22,7 @@ Pick the next task from the top of this list unless something better shows up in
 - [x] (2026-12-25 + 5 translations) my husband doesn't help with anything (links to mental load)
 
 ## Done
+- [x] how-long-does-the-honeymoon-phase-last (2026-12-26): new area (love science), own synthesis of 5 study lines; links from signs-your-partner-is-losing-interest + how-to-keep-the-spark-alive
 - [x] my-husband-doesnt-help-with-anything (2026-12-25): own ATUS time-use analysis; links from mental-load + relationship-after-baby
 - [x] how-to-explain-relationship-anxiety-to-your-partner (2026-12-23): partner-accommodation research; links from relationship-anxiety + trust-issues
 - [x] signs-your-husband-is-losing-interest (2026-12-21): own review of top 5 results; links from signs-your-partner + my-wife-angry
