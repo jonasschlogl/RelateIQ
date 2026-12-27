@@ -120,6 +120,7 @@ If I had to pick one question from the ten, it would be number 7. Not "is it bad
 /blog/how-to-fix-a-relationship/ | Is my relationship worth saving? | How to tell, and where to start
 /blog/signs-your-partner-is-losing-interest/ | Signs your partner is losing interest | What each signal can really mean
 /blog/how-to-get-over-a-breakup/ | How to get over a breakup | If you decide to leave
+/blog/should-i-get-back-with-my-ex/ | Should I get back with my ex? | If you already broke up and miss them
 :::
 
 ## Three situations, three different answers

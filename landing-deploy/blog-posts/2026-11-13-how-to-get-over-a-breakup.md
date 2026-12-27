@@ -130,7 +130,7 @@ Reduce the triggers (mute, archive, hide), fill your time with people and things
 
 ### Should I get back together with my ex?
 
-Only if the reasons it ended have really changed, not just because you miss them. Missing someone is normal. It isn't, by itself, a reason to go back.
+Only if the reasons it ended have really changed, not just because you miss them. Missing someone is normal. It isn't, by itself, a reason to go back. Our guide on [whether to get back with your ex](/blog/should-i-get-back-with-my-ex/) has a short check to help you decide.
 
 ### Why is it so hard to get over someone?
 
