@@ -283,3 +283,26 @@ function renderFunnel(container, f) {
   const pct = d2.cohort ? Math.round((d2.returned / d2.cohort) * 100) + "%" : "n/a";
   container.innerHTML = `${rows}<p class="text-muted" style="font-size:13px;margin-top:12px;">Came back on a later day (signed up 2+ days ago): <b>${d2.returned}</b> of ${d2.cohort} (${pct}).</p>`;
 }
+
+// Give or take back Pro without a payment (see POST /api/admin/plan).
+(function () {
+  const form = document.getElementById("give-pro-form");
+  if (!form) return;
+  const email = document.getElementById("give-pro-email");
+  const note = document.getElementById("give-pro-note");
+  const me = getUser();
+  if (me && me.email) email.value = me.email;
+  if (me && me.isAdmin) document.getElementById("give-pro-card").style.display = "";
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const pro = !(e.submitter && e.submitter.dataset.pro === "0");
+    note.textContent = "Saving…";
+    try {
+      const res = await authFetch("/api/admin/plan", { method: "POST", body: JSON.stringify({ email: email.value, pro }) });
+      const data = await safeJson(res);
+      note.textContent = res.ok ? `${data.email} is now on ${data.pro ? "Pro" : "Free"}. Reload the app to see it.` : data.error || "That didn't work.";
+    } catch (err) {
+      note.textContent = "Couldn't reach the server.";
+    }
+  });
+})();

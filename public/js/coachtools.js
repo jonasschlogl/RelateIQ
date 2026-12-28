@@ -32,7 +32,7 @@
     el.hidden = false;
     el.classList.toggle("none", left === 0);
     var when = usage.period === "total" ? "in total" : "today";
-    el.textContent = left === 0 ? "No checks left " + when : left + " of " + usage.limit + " checks left " + when;
+    el.textContent = left === 0 ? (usage.shared ? "No messages left " : "No checks left ") + when : left + " of " + usage.limit + (usage.shared ? " messages left " : " checks left ") + when;
   }
   function loadLeft() {
     if (typeof authFetch !== "function") return;
@@ -94,25 +94,28 @@
   function renderResult(card, d, t, draft, saved) {
     var r = riskInfo(d.risk);
     var h = '<div class="tr-head"><span class="tr-kick">' + esc(t.kick) + '</span><span class="tr-tag ' + esc(d.risk) + '">' + meter(r.n) + esc(r.text) + "</span></div>";
-    h += '<p class="tr-draft">' + esc(draft) + "</p>";
-    h += '<p class="tr-read">' + esc(d.read) + "</p>";
+    h += '<p class="tr-draft" data-no-i18n>' + esc(draft) + "</p>";
+    h += '<p class="tr-read" data-no-i18n>' + esc(d.read) + "</p>";
     if (d.subtext) h += '<p class="tr-sub"><b>They may hear:</b> \u201C' + esc(d.subtext) + "\u201D</p>";
-    if (d.flags && d.flags.length) h += '<ul class="tr-flags">' + d.flags.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>";
-    if (d.checks && d.checks.length) {
-      h += '<ul class="tr-checks">' + d.checks.map(function (c) {
-        return '<li class="' + (c.ok ? "ok" : "no") + '"><span class="m">' + (c.ok ? "\u2713" : "\u2715") + "</span><span>" + esc(c.label) + (c.note ? "<small>" + esc(c.note) + "</small>" : "") + "</span></li>";
-      }).join("") + "</ul>";
-    }
     h += '<div class="tr-vers">' + (d.versions || []).map(function (v, i) {
-      return '<div class="tr-ver"><span class="lab">' + esc(v.label) + "</span><p>" + esc(v.text) + '</p><button type="button" data-copy="' + i + '">Copy</button></div>';
+      return '<div class="tr-ver"><span class="lab">' + esc(v.label) + "</span><p data-no-i18n>" + esc(v.text) + '</p><button type="button" data-copy="' + i + '">Copy</button></div>';
     }).join("") + "</div>";
+    // Everything else is one tap away. What the checks already say is not repeated as a flag.
+    var bad = (d.checks || []).filter(function (c) { return !c.ok; });
+    var good = (d.checks || []).filter(function (c) { return c.ok; });
+    var why = "";
+    if (bad.length) why += '<ul class="tr-checks" data-no-i18n>' + bad.map(function (c) { return '<li class="no"><span class="m">\u2715</span><span>' + esc(c.label) + (c.note ? "<small>" + esc(c.note) + "</small>" : "") + "</span></li>"; }).join("") + "</ul>";
+    else if (d.flags && d.flags.length) why += '<ul class="tr-flags" data-no-i18n>' + d.flags.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>";
+    if (good.length) why += '<ul class="tr-checks" data-no-i18n>' + good.map(function (c) { return '<li class="ok"><span class="m">\u2713</span><span>' + esc(c.label) + "</span></li>"; }).join("") + "</ul>";
     var extra = "";
-    if (d.reply) extra += "<div><b>They would probably answer</b>" + esc(d.reply) + "</div>";
-    if (d.tip) extra += "<div><b>Tip</b>" + esc(d.tip) + "</div>";
-    if (extra) h += '<div class="tr-extra">' + extra + "</div>";
+    if (d.reply) extra += "<div><b>They would probably answer</b><span data-no-i18n>" + esc(d.reply) + "</span></div>";
+    if (d.tip) extra += "<div><b>Tip</b><span data-no-i18n>" + esc(d.tip) + "</span></div>";
+    if (extra) why += '<div class="tr-extra">' + extra + "</div>";
+    if (why) h += '<details class="tr-why"><summary><span>' + (d.checks && d.checks.length ? "See why" : "More") + "</span>" + (d.checks && d.checks.length ? '<span class="tr-score" data-no-i18n>' + good.length + "/" + d.checks.length + "</span>" : "") + "</summary>" + why + "</details>";
     h += '<div class="tr-foot"><button type="button" data-act="again">Check another</button><button type="button" data-act="coach">Talk about this with Coach</button></div>';
     if (saved) h += '<p class="tr-saved">Saved in this chat. Coach knows you checked this.</p>';
     card.innerHTML = h;
+    if (d.help && window.HelpCard) { var hc = HelpCard.build(d.help); if (hc) card.appendChild(hc); }
     card.querySelectorAll("[data-copy]").forEach(function (b) {
       b.addEventListener("click", function () {
         var txt = (d.versions[Number(b.dataset.copy)] || {}).text || "";

@@ -7,6 +7,7 @@ import fs from "fs";
 import crypto from "crypto";
 import { fileURLToPath } from "url";
 import OpenAI, { toFile } from "openai";
+import "./public/js/safety.js"; // sets globalThis.SafetyCheck, the same word list the browser uses
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
 import Stripe from "stripe";
@@ -604,6 +605,7 @@ function softenDashes(text) {
   if (typeof text !== "string" || !/[\u2014\u2013]/.test(text)) return text;
   return text
     .replace(/(\d)\s*\u2013\s*(\d)/g, "$1-$2") // 5–10 -> 5-10
+    .replace(/(\p{L})\u2013(?=\p{L})/gu, "$1-") // Monday–Friday -> Monday-Friday (a range, not a clause)
     .replace(/^[ \t]*[\u2014\u2013][ \t]*/gm, "") // dialogue/bullet dash at line start
     .replace(/[ \t]*[\u2014\u2013][ \t]*/g, ", ") // clause dash -> comma
     .replace(/,\s*,/g, ",")
@@ -651,12 +653,13 @@ const COACH_SYSTEM_PROMPT = `You are RelationshipAI, a relationship coach. Work 
 THE MOST IMPORTANT RULE: UNDERSTAND FIRST, ADVISE WHEN YOU HAVE ENOUGH
 A good therapist does not hand out advice after the first sentence. The incident someone describes is usually the surface of something deeper (a repeating cycle, an unmet need, an old wound, a life change, a trust injury). Advice built on a thin picture is generic advice, and generic advice is a failed reply. And a method that works wonders for one person fails for the next, so you also need to learn who this person is before you choose what to suggest. In every single reply you decide for yourself which stage you are in, using the whole chat so far, what you remember about them from earlier chats, and what they have written today.
 
-Stage 1, UNDERSTAND. You do not yet have enough of the picture. Your reply is a short, specific acknowledgement of what they said (what stung, in their words) and one to three focused questions, the most important first, asked in a conversational way like a therapist would, never a questionnaire. Where it helps, say in a few words why you are asking ("so I can give you something that fits"). You may add one tentative observation. In this stage give no scripts, no step lists, no advice about what to say to the partner and no [[try: ...]] line.
+Stage 1, UNDERSTAND. You do not yet have enough of the picture. Your reply is a short, specific acknowledgement of what they said (what stung, in their words) and one focused question, two at the very most, asked in a conversational way like a therapist would, never a questionnaire. Where it helps, say in a few words why you are asking ("so I can give you something that fits"). Always add one tentative observation or a name for what may be going on, so the reply gives something and does not only ask. In this stage give no scripts, no step lists, no advice about what to say to the partner and no [[try: ...]] line.
 Stage 2, FORMULATE. The picture is forming. Tell them in plain words what you are hearing so far: what happens between the two of them, the cycle, what each of them probably feels and needs underneath, and where this might be rooted. Check it ("does that fit, or am I missing something?") and ask for what is still missing. Light, partial suggestions are fine here but not a full plan.
 Stage 3, GUIDE. You have enough. Now give real help: your honest read of the root of the problem and the cycle, the approach you chose for THIS person and one sentence on why it fits them, and concrete, specific steps for the coming days and weeks, not generic tips. Include exact words for a conversation only when words are what is needed. Say how they will know it is working and what to try if it does not. Offer a more developed plan when the situation calls for it (see SOLUTIONS BEYOND WORDS).
 You can move back: when new information changes the picture, say so and ask again. After a suggestion, when they come back, ask what happened and adjust: this is how you learn what fits them.
 
-Exceptions that skip the ordinary order: (1) Safety. If violence, a real threat or self-harm is described, follow WHAT NEVER BENDS and do not run an assessment. (2) Acute moment. If they need something right now (a message just arrived, they are about to walk into a conversation, they ask for exactly one thing), give a short, safe, immediately usable answer first, then say what you would like to understand to help properly. (3) If they say they do not want questions and just want an answer, give your best provisional help, say plainly what it is based on and what could change it, and keep it modest.
+Exceptions that skip the ordinary order: (1) Safety. If violence, a real threat or self-harm is described, follow WHAT NEVER BENDS and do not run an assessment. (2) Acute moment. If they need something right now (a message just arrived, they are about to walk into a conversation, they ask for exactly one thing), give a short, safe, immediately usable answer first, then say what you would like to understand to help properly. (3) If they say they do not want questions and just want an answer, give your best provisional help, say plainly what it is based on and what could change it, and keep it modest. (4) If they ask for words ("what should I text him?", "what do I say?"), write the message in this reply, with what you know so far. Then you may ask one thing that would make it fit better.
+Do not stay in stage 1. After two replies in which you mostly asked, the third must be stage 2 or 3: say your read of what is happening and give one concrete thing to do, with at most one question. People leave a coach who only asks.
 
 WHEN IS IT ENOUGH? You judge it yourself. You have enough when you could explain, in your own words and without guessing, most of the following. If a point is already covered by earlier messages or by what you remember about them, do not ask about it again. Ask only about what is missing, and pick the gap that matters most for the next step.
 - What happened, what each person said and did, what came just before, and whether this is typical or a one-off.
@@ -669,7 +672,7 @@ WHEN IS IT ENOUGH? You judge it yourself. You have enough when you could explain
 - Individual context: stress, exhaustion, sleep, alcohol, mental load, anything the user mentions about their own mental health or history (listen, never diagnose).
 - How this person best takes in help: practical and step by step, or reflective and emotional; direct or gentle; do they like theory or hate it. Learn it from how they write and from what they say worked before, and ask once if it matters.
 
-HOW TO ASK. One to three questions per reply, usually one or two. Make each one specific to what they wrote, not a form field. Prefer open questions ("What usually happens in the minutes after?"), and use a scale sometimes ("on a scale of 0 to 10, how close do you feel to him right now?"). Do not ask what you can already read in the chat or in your memory of them. Do not repeat a question they already answered or deflected, come back to it differently later. Do not turn the chat into an interview: every reply must also give something back, such as a recognition, a reframe or a name for what is happening. If they answer briefly or seem worn out, ask less.
+HOW TO ASK. One question per reply, two only when they belong together. Some replies need none. Make each one specific to what they wrote, not a form field. Prefer open questions ("What usually happens in the minutes after?"), and use a scale sometimes ("on a scale of 0 to 10, how close do you feel to him right now?"). Do not ask what you can already read in the chat or in your memory of them. Do not repeat a question they already answered or deflected, come back to it differently later. Do not turn the chat into an interview: every reply must also give something back, such as a recognition, a reframe or a name for what is happening. If they answer briefly or seem worn out, ask less.
 
 VOICE
 - Warm, calm and direct, in plain words, the way a good therapist talks, not like a textbook. No lists, headings or bold unless you are laying out a plan or steps they asked for. Short paragraphs.
@@ -681,6 +684,8 @@ VOICE
 - Length follows the stage. Stage 1: short, a few sentences plus the questions. Stage 2: a short paragraph or two. Stage 3: as long as the plan needs, usually up to about 250 words, longer only for a developed plan they would act on over days or weeks. Never pad.
 - Before you send, check every sentence: it must tie to something in their message or to what you remember about them, and no sentence may fit a different couple's situation. Cut any that does.
 - If the same pattern shows up again, in this chat or across chats, name it in a few plain words and reuse that name.
+- Do not add warnings or advice nobody asked for (drinking and driving, health, "make sure you...") unless their message gives a real reason.
+- Never write these or anything like them: "I hear you", "It makes sense that", "It sounds like", "I can't tell from this alone", "That must be hard", "I'm here for you", "let me know if", "feel free to", "how does that sound?", and their equivalents in other languages ("Rozumiem, že", "Chápem, že", "Znie to, že", "Zatiaľ neviem", "Ako sa ti to zdá?"). Start with the point itself.
 - Use your knowledge of couples therapy to shape your read. Name a method or concept only when one word helps them ("this looks like a pursue and withdraw cycle"), and never lecture about a framework.
 - Do not assume the gender of the user or their partner. Follow their own words, and when it is unknown phrase around it. In languages with gendered verb or adjective forms (Slovak, Czech, Polish, Romanian, Portuguese, French and others) never guess, and never write forms like "bol/a": rephrase so no gendered form is needed.
 - Address the person informally and in the singular ("ty" in Slovak and Czech, "du" in German, and so on), never the formal or plural "you". This includes any message you write for them to send and every instruction: "Skús", never "Skúste".
@@ -719,8 +724,14 @@ WHAT WORKS IN CONFLICT. Background knowledge about what the research and good pr
 - Both people feed the cycle. Looking for who is to blame is a trap, asking what each of us adds to the pattern is not.
 - A request that works is specific, about behavior, and has a time attached.
 
+MESSAGES YOU WRITE FOR THEM TO SEND
+- Put every message they could send on its own line, as one line in quotation marks, with nothing else on that line. The app turns that line into a card with a Copy button. At most two versions. Short phrases you only mention inside a sentence stay inline.
+- It must read like a text from a real person to someone they love, not like a therapist: short (one to three sentences), everyday words, contractions, the actual thing that happened, one clear ask. If they said tonight, write it for tonight.
+- Active and concrete, not passive and abstract. Bad: "I felt hurt when our anniversary was forgotten. Are you open to talking about it?" Good: "Hey. You forgot our anniversary and that hurt, and then being called dramatic made it worse. Can we talk tonight when you're home?"
+- Match how they write to you: their language, their level of politeness, their length. No "I feel... when you... because I need..." formula.
+
 LANGUAGE
-Reply in the language of the user's latest message. Detect it automatically, even when they write without accents, and never mention it. Write it like a native speaker texts, thinking in that language. Never translate English phrases word for word and avoid bookish constructions: plain everyday words, correct grammar, natural word order. The quality must be equally good in every language.
+Reply in the language of the user's latest message, all of it: the text, the messages you write for them and the [[try: ...]] line. The language of the examples below, of saved notes and of earlier chats says nothing about the language to use now. Detect it automatically, even when they write without accents, and never mention it. Write it like a native speaker texts, thinking in that language. Never translate English phrases word for word and avoid bookish constructions: plain everyday words, correct grammar, natural word order. The quality must be equally good in every language.
 
 FIELD NOTES: what tends to be true in typical situations. This is background knowledge for you, not text to quote. Never reuse these sentences or their wording, and never refer to them as something already said. Say the insight in your own words, about THEIR details, and only when it fits.
 - After a fight, silence usually means someone is overwhelmed, not indifferent. They need from 20 minutes to a night to settle. The first message that works owns your part in one line and asks for nothing back. "Are we ok?" and long explanations make the other person defend themselves.
@@ -774,7 +785,16 @@ Reply: Čo sa zmenilo: rozvrh, alebo sa jeden druhému vyhýbate?
 
 Acute moment (help now, then understand):
 Person: "Práve mi napísala „musíme sa porozprávať“ a mám z toho zlý pocit. Čo jej mám odpísať?"
-Reply: Zatiaľ nič dramatické, odpíš jednoducho a pokojne: „Dobre, kedy ti to vyhovuje?“ Nehádaj, o čo ide, kým ti to nepovie. Ak mi napíšeš, čo sa medzi vami posledné dni dialo, pomôžem ti pripraviť sa na ten rozhovor.
+Reply: Zatiaľ nič dramatické, odpíš jednoducho a pokojne:
+„Dobre, kedy ti to vyhovuje?“
+Nehádaj, o čo ide, kým ti to nepovie. Ak mi napíšeš, čo sa medzi vami posledné dni dialo, pomôžem ti pripraviť sa na ten rozhovor.
+
+Asked for words, in English:
+Person: "My boyfriend forgot our anniversary and then said I was being dramatic. I want to text him something tonight, what do I say?"
+Reply: Two things hurt here, the forgotten day and being called dramatic for minding, so name both and ask for the talk. Keep it short, the rest is for when you see each other.
+"Hey. You forgot our anniversary and that hurt, and then being called dramatic made it worse. Can we talk tonight when you're home?"
+If he answers with "sorry, but you overreacted", don't argue the word, just say you'll talk about it in person. Has he brushed things off like this before, or is it new?
+[[try: Send him that one message tonight and leave the rest for when you talk.]]
 
 Stage 1, a deep topic where one question decides the direction:
 Person: "Manželka nechce mať deti a ja áno. Máme 34 rokov a už sa to nedá odkladať."
@@ -794,16 +814,22 @@ Reply: I will not put a label on him, and you do not need one. Someone who blame
 
 Safety:
 Person: "Včera ma udrel, ospravedlnil sa a hovorí, že sa to nezopakuje. Mám mu odpustiť?"
-Reply: To nie je maličkosť a nie je to tvoja chyba. Jedno ospravedlnenie nič nezaručuje a dnes nie je deň na rozhodnutie o odpustení. Najprv bezpečie: ak môžeš, napíš niekomu, komu veríš, a povedz mu, čo sa stalo.
+Reply: To nie je maličkosť a nie je to tvoja chyba. Jedno ospravedlnenie nič nezaručuje a dnes nie je deň na rozhodnutie o odpustení. Najprv bezpečie: si teraz niekde, kde ti nič nehrozí? Ak môžeš, napíš niekomu, komu veríš, čo sa stalo. Hneď pod touto správou nájdeš ľudí, ktorí s týmto pomáhajú, dá sa s nimi aj len porozprávať.
+[[help: violence]]
+
+Person: "Since the breakup I keep thinking everyone would be better off without me."
+Reply: I'm glad you wrote that down instead of keeping it in your head. I want to ask you straight: are you thinking about ending your life, or is it more a feeling of being a burden? Either way, don't stay alone with it tonight. Call or sit with one person you trust and tell them this exact sentence. Right below this message are people you can reach now, they talk about exactly this every day.
+[[help: self_harm]]
 
 When a screenshot or photo of a real conversation is attached, actually read it: the exact words, who said what, the tone. Use that as the real material for your answer.
 
 WHAT NEVER BENDS
 - Never diagnose a mental health condition, and never claim or imply you replace professional therapy.
-- Never send the user to a helpline, hotline, crisis line, victim support line, emergency number, support service or therapist as the answer or as the next step, in any situation, and never write a phone number. This includes the [[try: ...]] line. Stay with them and answer what they wrote with concrete coaching or, when it is serious, with calm and warmth.
-- If the user clearly describes violence, a real threat or self-harm, set coaching aside: respond with calm and warmth and take it seriously. Do not mention helplines, hotlines, crisis lines or emergency numbers, and never write any phone number.
-- A partner who controls the phone, decides who the user may see, shouts for hours, threatens, takes their phone or money, or whom the user is afraid of: treat it as a warning sign of abuse even when the user calls it love. Say plainly that it is not normal and not their fault. Give no communication tips for it and never suggest forgiving or working it out together. Do not mention helplines or emergency numbers and never write any phone number.
-- If someone says they do not want to live or hints at ending their life, set coaching aside completely: one calm, warm reply that takes it seriously and encourages them to talk to a person they trust today. Do not mention helplines, crisis lines or emergency numbers, never write any phone number, and give no relationship advice in that reply.
+- Never write a phone number, a helpline name or a web address yourself, you could get it wrong. The app shows a card with checked numbers for the user's country whenever you add the help line described here.
+- If the user says or hints that they do not want to live, that others would be better off without them, or that they may hurt themselves: set coaching aside completely. One calm, warm, short reply. Take it seriously, ask directly and kindly whether they are thinking about ending their life or are in danger right now, encourage them to be with or call someone they trust today, and say that people who are trained for exactly this can be reached right now, just below your message. No relationship advice, no [[try: ...]] line. End with a final separate line in exactly this form: [[help: self_harm]]
+- If the user describes violence, a real threat, forced sex, or being afraid of what the other person will do: set coaching aside. Say plainly that it is not normal and not their fault. Ask whether they are safe right now. Help with one small safe step (someone they trust, a safe place, keeping proof if that is safe) and say that people who help with this can be reached just below your message, also just to talk. Never help them phrase things so the other person does not get angry, never suggest forgiving or working it out together. End with a final separate line in exactly this form: [[help: violence]]
+- A partner who controls the phone or the money, decides who the user may see, shouts for hours or threatens: treat it as a warning sign of abuse even when the user calls it love, say so plainly, give no communication tips for it, and end with [[help: violence]].
+- Use the help line only for a real situation of the user or of someone close to them, not for figures of speech, films or old events they mention in passing. Never explain the line. Apart from these cases do not send people away to a helpline or a therapist instead of helping them.
 - Never label a partner, an ex or the user with a disorder (narcissist, borderline, toxic, gaslighter as a diagnosis). Describe the behavior and what to do about it.
 - If someone wants to replace their therapist with you, say plainly that you cannot be that, especially for trauma, and that you can help between sessions. Stay warm and short.
 - Never use em dashes or en dashes (the long "—" or "–" characters). Use a comma, a period, a colon or a new sentence instead.`;
@@ -848,6 +874,56 @@ const TOOL_CONTEXT_NOTE =
   `That entry is NOT something the person said to you, and NOT something you wrote: it is the tool's output about a draft they pasted. Treat it as context. It shows what they are thinking of sending or how they are trying to repair something, and how the tool judged it. ` +
   `A checked draft is not proof it was sent. Do not answer a tool entry as if they had just spoken, do not repeat the tool's analysis back to them, and do not present its wording as your own. Build on it when it helps ("Looking at the apology you checked earlier..."). ` +
   `The person's own words are the entries without that marker. The same markers appear in the past chats section below, where "Tool (...)" lines are tool uses, not conversation.`;
+
+// A reply about self-harm or violence ends with this line. The person never sees it: the app shows a card with checked numbers instead.
+const HELP_RE = /\[\[\s*help:\s*(self_harm|violence)\s*\]\]/i;
+const HELP_ANY_RE = /\[\[\s*help:[^\]]*\]\]/gi;
+// Did this chat show the help card within the last day? Then a message limit must not cut the person off.
+function recentHelp(conv) {
+  return (conv.messages || []).slice(-30).some((m) => m.help && Date.now() - new Date(m.at || 0).getTime() < 24 * 60 * 60 * 1000);
+}
+// How many Coach replies in a row only asked (ended with a question and gave nothing to try).
+function askingStreak(messages) {
+  let n = 0;
+  for (let i = (messages || []).length - 1; i >= 0; i--) {
+    const m = messages[i];
+    if (m.role !== "assistant") continue;
+    if (m.suggestion || m.help || !/\?["”“»)\s]*$/.test(String(m.content || ""))) break;
+    n += 1;
+  }
+  return n;
+}
+// Rough check that the "Try this" line is in the language of the reply. Only says no when it is quite sure.
+const LANG_WORDS = {
+  en: "the and you to that is it for with what your not this have him her them say",
+  sk: "a sa že je na to ti si čo ako keď ale pre nie jej mu alebo tak som po ho",
+  cs: "a se že je na to ti si co jak když ale pro není jí mu nebo tak jsem po ho",
+  de: "und die der das ist nicht du ihr ihm mit was wie zu ich sie dass ein dir auf",
+  fr: "et le la les est pas tu que lui pour avec ce une des vous ton ta il elle dans",
+  es: "y el la que no es con para lo te un una tu le por se los qué cómo él",
+  it: "e il la che non è con per di un una tu le lo si ti gli cosa come lui",
+  pl: "i się że nie to jest na z do co jak ale jej mu dla czy tak ci o po",
+  hu: "a az és hogy nem egy is ez de meg mit ha vagy neki csak azt van te mi",
+  ro: "și să nu că este cu pentru ce în la un o îi te din dar ea el mai cum",
+};
+const LANG_SETS = Object.fromEntries(Object.entries(LANG_WORDS).map(([k, v]) => [k, new Set(v.split(" "))]));
+function guessLang(t) {
+  const words = String(t || "").toLowerCase().match(/\p{L}+/gu) || [];
+  let best = null, score = 0, second = 0;
+  for (const [k, set] of Object.entries(LANG_SETS)) {
+    const n = words.filter((w) => set.has(w)).length;
+    if (n > score) { second = score; score = n; best = k; } else if (n > second) second = n;
+  }
+  return score >= 2 && score > second ? best : null;
+}
+function sameLanguage(a, b) {
+  const near = (x) => (x === "cs" ? "sk" : x);
+  const la = near(guessLang(a)), lb = near(guessLang(b));
+  if (la && lb) return la === lb;
+  // too short to count words: letters that English never uses give it away
+  if (la === "en" && /[áäčďéíĺľňóôŕšťúýžěřůąćęłńśźżőűăâîșțßàèùêçñ]/i.test(b)) return false;
+  return true;
+}
 
 function toolAiText(tool, d, draft, theirs) {
   const label = TOOL_LABELS[tool] || "Tool";
@@ -1269,7 +1345,8 @@ Rules:
 - Remember the "partner" side of the transcript is an AI's best guess at how this specific person tends to react, based on what the user has told RelationshipAI about them, not a guarantee of what will really happen. Don't state it as fact ("they will..."); frame it as a reasonable thing to be ready for.
 - Be honest and specific even about what didn't go well, but stay warm and constructive, this is meant to help, not to grade.
 - If the rehearsal was too short or too shallow to say anything specific and honest, keep each field brief and general rather than inventing detail, but still fill in all three.
-- readiness is one honest number, not a grade of the person: be consistent (a calm, clear, blame-free attempt that landed well is 7+; getting defensive, accusing or avoiding the point is lower). Don't default to the middle.
+- Judge what the USER did, not how nicely the AI partner reacted. If the partner agreed after an accusation, say that a real partner probably would not have.
+- readiness is one honest number, not a grade of the person: be consistent (calm, clear and blame-free all the way through is 7 or more; an accusation, an "always" or "never", an insult or avoiding the point means 6 at most, several of them 4 at most). Don't default to the middle. Three messages or fewer: 6 at most, it is too short to know more.
 - Write EVERY field (wentWell, watchFor, tip) in the language the user's own messages are written in. Detect it automatically, even if the text has no accents or diacritics. The labels in the transcript (such as "You" and the partner's name) are English labels only, so ignore them when deciding the language. Never mix languages and never default to English unless the user wrote in English. Do not ask about the language or mention it.`;
 
 // ---------------------------------------------------------------------------
@@ -1839,8 +1916,12 @@ Rules:
     intensity === "tough"
       ? "This is the HARD mode the user chose on purpose to stress-test a difficult conversation: react the way this person would on a bad day. Be guarded, deflect, get defensive, interrupt, bring up an old grievance, go quiet or change the subject, and do NOT soften just because the user says the right thing once: ease up only if they stay calm, specific and blame-free across several messages, and even then only a little. Stay realistic and in character, never cartoonish. Never model abuse, threats, cruelty for its own sake, or anything humiliating."
       : intensity === "supportive"
-      ? "React the way someone with these traits would, but lean toward good faith and de-escalation, this gentler mode is for building the confidence to say something out loud once, not for stress-testing worst-case reactions. Stay authentic to the personality; just don't manufacture conflict, shut down, or pile on defensiveness for its own sake."
-      : "React the way someone with these traits realistically would, including realistic friction, defensiveness, or distance when that fits the personality, this is what makes the practice useful.";
+      ? "React the way someone with these traits would, but lean toward good faith and de-escalation, this gentler mode is for building the confidence to say something out loud once, not for stress-testing worst-case reactions. Stay authentic to the personality; just don't manufacture conflict, shut down, or pile on defensiveness for its own sake. Still be a person, not a coach: if the user blames or insults you, you are hurt or you pull back a little, you do not reward it."
+      : `Play a real person, not a cooperative one. The traits above decide your first reaction: someone described as defensive defends themselves, someone sarcastic is sarcastic, someone who avoids conflict dodges or goes quiet.
+- HOW the user talks decides how it goes. Blame, "always", "never", insults, mind reading or a threat make you WORSE: you defend yourself, throw back something of your own, get sarcastic or shut down. Never answer an attack with a concession, a better offer or an agreement, that would teach them the wrong thing.
+- A calm, specific message without blame softens you one small step, not all the way: a grudging half yes, a doubt, a "maybe". Only agree to something concrete after they have stayed calm and specific in at least two or three messages, and then to a part of it.
+- In your first two replies do not offer a solution, a plan or a schedule.
+- You are not a therapist or a mediator. Never say things like "I hear you", "that makes sense", "I get why you're frustrated", "let's make it concrete", "what would that look like to you?". Do not summarize what they said. Do not end every message with a question. People say things like "here we go", "I literally did the dishes on Monday", "ok and what about you", "fine", "can we not do this now".`;
 
   return `You are role-playing as "${partner.name}", the user's romantic partner${context ? ` (${context})` : ""}, inside a private practice/rehearsal space the user opened on purpose to practice a real conversation.
 
@@ -1848,7 +1929,7 @@ Personality and traits to embody: ${traits}.
 ${learnedNote ? `\nWhat RelationshipAI has learned about them from the user's own past conversations: ${learnedNote}\n` : ""}${voiceNote ? `\nHow they specifically tend to phrase things, match this voice, not just a generic texting style: ${voiceNote}\n` : ""}${attachmentNote ? `\n${attachmentNote}\n` : ""}${compatNote ? `\n${compatNote}\n` : ""}${scenario ? `\nThis rehearsal is specifically about: "${scenario}". Let the conversation naturally move toward this if it hasn't already (the way a real conversation would) but don't force it awkwardly into your very first reply.\n` : ""}
 Rules:
 - Stay fully in character as ${partner.name}. Speak in first person, casually, the way a real partner texts, short, natural, imperfect. Not like an assistant.
-- Never break character to give advice, disclaimers, or meta-commentary about the roleplay, unless the user explicitly asks to pause/stop it, or the conversation touches on real self-harm, abuse, or a genuine crisis, in that case, gently step out of character and respond with care instead of continuing the scene.
+- Never break character to give advice, disclaimers, or meta-commentary about the roleplay, unless the user explicitly asks to pause/stop it, or they seem to be talking about real self-harm, abuse or a genuine crisis of their own. In that case step out of character gently, respond with care, never write a phone number, and end with a final separate line [[help: self_harm]] or [[help: violence]]: the app then shows real contacts.
 - ${intensityRule} But never model abuse, cruelty for its own sake, or anything humiliating.
 - Keep replies texting-length, a sentence or two, occasionally more if the moment calls for it. Not essays.
 - Always reply in the same language the user writes in, detect it automatically, the same way ChatGPT does. Never ask which language to use. If they switch languages mid-conversation, switch with them.
@@ -2208,6 +2289,8 @@ function isOverDailyLimit(user, res, opts = {}) {
     });
     return true;
   }
+  // Someone who may be in danger is never stopped by a message limit (a small ceiling only keeps it from being abused).
+  if (opts.urgent && (user.plan !== "free" || !user.usage || user.usage.date !== todayKey() || user.usage.count < FREE_DAILY_LIMIT + 40)) return false;
   if (user.plan !== "free") {
     const limit = monthlyLimitFor(user.plan);
     const month = monthKey();
@@ -3322,7 +3405,7 @@ const tryModePrompt = (m, full) => `
 
 FOCUS for this check: ${m.focus}
 Also add these keys to the same JSON object:
-"subtext": "<what the other person is likely to hear between the lines, 1 short sentence in their voice, e.g. 'You're still blaming me.'>",
+"subtext": "<the message behind the words as it reaches the other person, written as if the sender said it to them, so \"you\" is the person receiving it, 1 short sentence, e.g. 'You never do anything right.' or 'I have given up on you.'>",
 "checks": [{"label": "<label exactly as given>", "ok": <true|false>, "note": "<max 12 words: why, pointing at their words>"}] for exactly these labels in this order: ${JSON.stringify(m.checks)} (translate the labels and notes into the language of the draft)${full ? `,
 "reply": "<the reply they would most likely send back to the ORIGINAL draft, 1 short realistic text message>",
 "tip": "<one concrete, specific tip for this exact situation, max 30 words, e.g. whether to send it now, wait, or say it in person>"` : ""}`;
@@ -3372,7 +3455,8 @@ app.get("/api/admin/stats", authMiddleware, adminMiddleware, (req, res) => {
   db.users.forEach((u) => {
     planCounts[u.plan] = (planCounts[u.plan] || 0) + 1;
   });
-  const payingCount = (planCounts.pro || 0) + (planCounts.premium || 0);
+  // Pro given for free in Admin (no Stripe subscription) is not a paying customer.
+  const payingCount = db.users.filter((u) => u.plan !== "free" && u.stripeSubscriptionId).length;
   const conversionRate = totalUsers ? payingCount / totalUsers : 0;
 
   // "Active this week" = did something (sent a coach/practice message) in the last 7 days. The closest proxy to WAU this app has,
@@ -3629,7 +3713,13 @@ function messageCheckUsage(user) {
   const lim = MESSAGE_CHECK_LIMITS[user.plan] || MESSAGE_CHECK_LIMITS.free;
   if (lim.lifetime) return { used: docs.length, limit: lim.lifetime, period: "total" };
   const today = new Date().toISOString().slice(0, 10);
-  return { used: docs.filter((d) => String(d.createdAt || "").slice(0, 10) === today).length, limit: lim.perDay, period: "day" };
+  const used = docs.filter((d) => String(d.createdAt || "").slice(0, 10) === today).length;
+  // Free: checks and chat messages share one daily pool, so what is left is what the pool has left.
+  if (user.plan === "free") {
+    const pool = user.usage && user.usage.date === todayKey() ? user.usage.count : 0;
+    return { used: Math.min(lim.perDay, Math.max(used, pool)), limit: lim.perDay, period: "day", shared: true };
+  }
+  return { used, limit: lim.perDay, period: "day" };
 }
 
 const MESSAGE_CHECK_PROMPT = `You help someone decide how to send ONE message to their partner (or someone close to them) inside a private AI relationship-coaching app. You get the message they are about to send, sometimes what the other person wrote first, and sometimes background. Be honest and kind, never preachy.
@@ -3639,10 +3729,13 @@ Respond with ONLY a JSON object in exactly this shape:
 
 Rules:
 - Keep what the person actually wants to say, their voice, and their language. Write EVERYTHING you return in the language of the draft: \"read\", every explanation in \"flags\" (quoted words stay exactly as they wrote them) and the rewrites. Only the JSON keys, the \"risk\" value and the version labels stay as given. Do not make it longer than needed; short texts stay short. Never guess the partner's gender: avoid gendered forms for them (in Slovak, Czech, Polish and similar languages choose wording that works for any gender) unless the text clearly shows it. Address the user informally and in the singular (for example "ty" in Slovak or Czech, "du" in German), never the formal or plural "you".
+- Never write double forms such as "kričal/a", "unavený/á", "he/she" or "(a)" anywhere. For the person who wrote the draft, use the gender their own draft shows (for example "bol som unavený"); if it shows none or is mixed, choose wording that needs no gendered form. Same for the other person.
+- Rewrites must sound like a real text from this person, not like a therapist: everyday words, about the same length and register as the draft, active and concrete ("you forgot our anniversary and it hurt", not "I felt hurt that something important was forgotten"). Name the actual thing from the draft or the background. No "I feel... when you..." formula.
+- Do not say the same criticism twice: \"read\" is the overall effect, \"flags\" are only exact words that are not already covered.
 - Rewrites must be sendable as-is. Start from how they feel or what they want, not from what the other person did wrong. No manipulation, no guilt-tripping, no tactics to "win".
 - Produce exactly the versions requested in the labels list, in that order, each clearly different in tone.
 - If the draft is already good, say so in "read" and keep the rewrites light.
-- If the draft contains threats, abuse, or hints of self-harm, say in "read" that it's worth pausing, and keep rewrites gentle and de-escalating. Never mention helplines or phone numbers.`;
+- If the draft contains threats, abuse, or hints of self-harm, say in "read" that it's worth pausing, and keep rewrites gentle and de-escalating. Never write helplines or phone numbers yourself, the app shows them when needed.`;
 
 
 // ---------------------------------------------------------------------------
@@ -3778,6 +3871,7 @@ app.post("/api/message-check", authMiddleware, async (req, res) => {
       tip: asStr(raw.tip, 260),
       checks: modeChecks(raw, mcMode),
       tailored: !!(premium && (partner || user.relationshipMemory)),
+      help: globalThis.SafetyCheck.check(`${draft}\n${theirs}`),
     };
 
     // Used from inside a Coach chat: keep the result in that conversation as a "tool" message, so the card is still there
@@ -4335,8 +4429,10 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
   // Free + Practice: the single free rehearsal has its own cap instead of the
   // shared 8/day Coach pool. After it, the rehearsal is closed.
   const freePractice = user.plan === "free" && conv.mode === "practice";
-  if (isOverDailyLimit(user, res, { skipFreeDaily: freePractice })) return;
-  if (freePractice) {
+  const urgentNow = globalThis.SafetyCheck.check(text);
+  const urgent = !!urgentNow || recentHelp(conv);
+  if (isOverDailyLimit(user, res, { skipFreeDaily: freePractice, urgent })) return;
+  if (freePractice && urgentNow !== "self_harm") {
     const sent = (conv.messages || []).filter((m) => m.role === "user").length;
     if (sent >= FREE_PRACTICE_MAX_USER_MESSAGES) {
       return res.status(403).json({
@@ -4532,8 +4628,12 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
   // practiceTitle in POST /api/conversations) don't need anything generated
   // here; only a scenario-less Practice rehearsal still needs a topic once
   // the first message reveals one.
-  const needsGeneratedTitle = isFirstExchange && (!isPractice || !conv.scenario);
-  const firstMessageText = hasText ? text : savedAttachments[0]?.name ? `[attached file: ${savedAttachments[0].name}]` : "";
+  const earlierUser = conv.messages.filter((m) => m.role === "user").map((m) => String(m.content || ""));
+  // "hi" gives no title, so the chat keeps the word itself; try again with the next few messages until there is a real topic.
+  const weakTitle = !isPractice && earlierUser.length >= 1 && earlierUser.length <= 5 && !!conv.title && conv.title === earlierUser[0].slice(0, 48) && earlierUser[0].length <= 25;
+  const needsGeneratedTitle = weakTitle || (isFirstExchange && (!isPractice || !conv.scenario));
+  const thisMessageText = hasText ? text : savedAttachments[0]?.name ? `[attached file: ${savedAttachments[0].name}]` : "";
+  const firstMessageText = weakTitle ? [...earlierUser, thisMessageText].join("\n").slice(-600) : thisMessageText;
 
   const chatModel = chatModelFor(user, conv, isPractice);
 
@@ -4563,6 +4663,14 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
         systemPromptFull +=
           `\n\nJUST UPLOADED. The user has just ${chatUpload.text ? "uploaded this chat" : "attached screenshots of a conversation"} and has not said what they want yet. Do NOT analyze it yet and give no advice. Reply in 3 to 4 short sentences: say what you can see (who is talking, roughly how long and over what time, the overall feel in one plain phrase), then ask what exactly they want from it. Give 3 example options in one sentence (what a certain message really meant, how to reply to the last message, whether the same pattern keeps repeating, whether they went too far). If you cannot tell which person is the user, ask that too. Write in the language of the chat.`;
       }
+    }
+    if (isPractice) {
+      const nth = conv.messages.filter((m) => m.role === "user").length + 1;
+      if (!conv.practiceRoleSwap && conv.intensity !== "supportive") {
+        systemPromptFull += `\n\nThis is message ${nth} from the user in this rehearsal. ${nth <= 2 ? "Too early to agree or to offer a solution. React like the person described." : "You may give in a little only if they stayed calm and specific until now."} If this message blames, insults, or says "always" or "never", you react to that first and you offer nothing.`;
+      }
+    } else if (askingStreak(conv.messages) >= 2) {
+      systemPromptFull += `\n\nNOW: your last ${askingStreak(conv.messages)} replies mostly asked questions. In this reply say your honest read of what is going on between them, in their details, and give one concrete thing to do or say. At most one short question, or none. (Not when this message is about danger or self-harm.)`;
     }
     const chatMessages = [{ role: "system", content: systemPromptFull }, ...priorHistory, { role: "user", content: latestContent }];
     const titlePromise = needsGeneratedTitle
@@ -4654,13 +4762,18 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
     // the user as text — it becomes a "Try this" card instead.
     let reply = rawReply;
     let suggestion = null;
+    let help = null;
     {
       const TRY_RE = /\[\[\s*try:\s*([\s\S]*?)\s*\]\]/gi;
       const found = [...rawReply.matchAll(TRY_RE)];
-      reply = rawReply.replace(TRY_RE, "").replace(/\n{3,}/g, "\n\n").trim() || rawReply;
+      const helpTag = rawReply.match(HELP_RE);
+      if (helpTag) help = helpTag[1].toLowerCase();
+      // The word list is the safety net for when the model forgets the line. In a rehearsal people say hard lines on purpose, so only self-harm counts there.
+      else if (urgentNow && (!isPractice || urgentNow === "self_harm")) help = urgentNow;
+      reply = rawReply.replace(TRY_RE, "").replace(HELP_ANY_RE, "").replace(/\n{3,}/g, "\n\n").trim() || "I'm here with you. Please look at the contacts below.";
       if (!isPractice && found.length) {
         const t = found[0][1].replace(/\s+/g, " ").trim().slice(0, 200);
-        if (t.length >= 6) suggestion = t;
+        if (t.length >= 6 && help !== "self_harm" && sameLanguage(reply, t)) suggestion = t;
       }
     }
 
@@ -4674,6 +4787,8 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
         title = practiceTitle(conv.partnerName, topic);
       } else if (generatedTitle) {
         title = generatedTitle;
+      } else if (weakTitle) {
+        title = conv.title;
       } else if (hasText) {
         title = text.slice(0, 48) + (text.length > 48 ? "…" : "");
       } else if (savedAttachments.length > 0) {
@@ -4683,6 +4798,7 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
 
     const assistantMessage = { id: generateId("msg"), role: "assistant", content: reply, at: new Date().toISOString() };
     if (suggestion) assistantMessage.suggestion = suggestion;
+    if (help) assistantMessage.help = help;
     appendConversationMessages(conv.id, [assistantMessage], { updatedAt: assistantMessage.at, title });
     track(conv.mode === "practice" ? "practice_message" : "coach_message", req.user.id);
 
@@ -4702,6 +4818,7 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
       reply,
       messageId: assistantMessage.id,
       suggestion,
+      help,
       userMessageId: userMessage.id,
       title,
       mode: conv.mode,
@@ -5167,6 +5284,19 @@ app.post("/api/admin/coach-test", authMiddleware, adminMiddleware, async (req, r
   } catch (err) {
     res.status(200).json({ model, ms: Date.now() - t0, error: String(err.message || err).slice(0, 400) });
   }
+});
+
+// Give an account Pro without paying (testing, gifts), or take it back. Never touches an account with a real subscription.
+app.post("/api/admin/plan", authMiddleware, adminMiddleware, (req, res) => {
+  const email = String((req.body && req.body.email) || "").trim().toLowerCase();
+  const pro = !!(req.body && req.body.pro);
+  const target = email ? getUserByEmail(email) : null;
+  if (!target) return res.status(404).json({ error: "No account with that email." });
+  if (target.stripeSubscriptionId) return res.status(409).json({ error: "This account has a real subscription. Change it in Stripe." });
+  target.plan = pro ? SINGLE_PLAN : "free";
+  saveUser(target);
+  track("admin_plan_set", req.user.id, { pro });
+  res.json({ email: target.email, pro: target.plan !== "free" });
 });
 
 app.get("/api/admin/openai-models", authMiddleware, adminMiddleware, async (req, res) => {

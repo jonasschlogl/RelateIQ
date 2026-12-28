@@ -38,6 +38,17 @@
       <p class="text-muted">Loading…</p>
     </div>
 
+    <div class="dashboard-card" id="give-pro-card" style="margin-top:20px; display:none;">
+      <div class="dashboard-card-header"><h2 style="font-size:16px;">Give Pro</h2></div>
+      <p class="text-muted" style="font-size:13.5px;">Turns Pro on for an account without paying, for testing or as a gift. Accounts with a real subscription are not touched.</p>
+      <form id="give-pro-form" style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
+        <input type="email" id="give-pro-email" required placeholder="email of the account" autocomplete="off" style="flex:1;min-width:220px;" />
+        <button class="btn btn-primary btn-sm" type="submit" data-pro="1">Give Pro</button>
+        <button class="btn btn-ghost btn-sm" type="submit" data-pro="0">Back to Free</button>
+      </form>
+      <p id="give-pro-note" role="status" style="font-size:13.5px;margin-top:10px;"></p>
+    </div>
+
     <div class="dashboard-card" id="backups-card" style="margin-top:20px; display:none;">
       <div class="dashboard-card-header"><h2 style="font-size:16px;">Database backups</h2></div>
       <p class="text-muted" id="backups-intro" style="font-size:13.5px;"></p>
@@ -47,6 +58,6 @@
   </main>
 
   <script src="js/shared.js?v=29"></script>
-  <script src="js/admin.js?v=5"></script>
+  <script src="js/admin.js?v=6"></script>
 </body>
 </html>

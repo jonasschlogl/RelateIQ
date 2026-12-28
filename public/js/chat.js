@@ -1270,8 +1270,7 @@ async function loadMemoryCard() {
     card.href = "know.html";
     card.innerHTML = '<span class="cm-h"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 00-3.6 10.8c.4.4.6.9.6 1.4V16h6v-.8c0-.5.2-1 .6-1.4A6 6 0 0012 3zM9.5 19.5h5M10.5 22h3"/></svg>Coach remembers</span><span class="cm-list">' +
       pick.map((t) => '<span data-no-i18n>' + escapeHtml(short(t)) + "</span>").join("") + '</span><span class="cm-all">See all</span>';
-    const anchor = host.querySelector(".eb-mem");
-    host.insertBefore(card, anchor || null);
+    host.insertBefore(card, host.querySelector(".co-style") || host.querySelector(".eb-mem") || null);
   } catch (e) { /* the empty screen works fine without it */ }
 }
 
@@ -1333,6 +1332,7 @@ function renderEmptyState() {
     wireEmptyMemory();
     loadMemoryCard();
     renderCoachStyleCard();
+    chatDiv.scrollTop = 0;
     const inp0 = document.getElementById("input");
     if (inp0 && window.matchMedia("(min-width: 901px)").matches) inp0.focus();
     return;
@@ -2287,6 +2287,11 @@ function freeDailyLimitReached() {
   return count >= (u.usageLimit || 8);
 }
 
+// Is the help card on the screen in this chat?
+function chatHasHelp() {
+  return !!document.querySelector("#chat .help-inline");
+}
+
 async function showDailyLimitUpgradeModal() {
   await new Promise((r) => setTimeout(r, 150));
   const go = await showAppConfirm(
@@ -2404,7 +2409,7 @@ async function openConversation(id, preloadedConv) {
         if (window.CoachTools) CoachTools.renderStored(msg);
         return;
       }
-      appendMessage(msg.role, msg.content, false, currentConvCtx, msg.attachments, msg.id, msg.feedback, msg.suggestion);
+      appendMessage(msg.role, msg.content, false, currentConvCtx, msg.attachments, msg.id, msg.feedback, msg.suggestion, msg.help);
     });
     chatDiv.scrollTop = chatDiv.scrollHeight;
     refreshEditAffordance();
@@ -2477,6 +2482,14 @@ function buildFeedbackButtons(conversationId, messageId, initialFeedback) {
 // elsewhere in a reply doesn't false-positive into a button of its own.
 const QUOTE_LINE_RE = /^[ \t]*["“”„«»‚']([^\n]{7,}?)["“”„«»‚'][ \t]*$/gm;
 
+// Coach is asked to put a message to send on its own line, but sometimes writes it inside a sentence: "You could text: “...”".
+// A long quote right after a colon is moved to its own line, so it still becomes a card with a Copy button.
+function draftsOnOwnLine(text) {
+  if (typeof text !== "string") return text;
+  const out = text.replace(/:[ \t]*(["“”„«»][^\n"“”„«»]{28,}["“”«»])[ \t]*[.,]?[ \t]*(\n*)/g, ":\n$1\n$2");
+  return out === text ? text : out.replace(/\n{3,}/g, "\n\n").replace(/\n+$/, "");
+}
+
 function extractDraftedMessages(text) {
   const found = [];
   QUOTE_LINE_RE.lastIndex = 0;
@@ -2541,16 +2554,18 @@ function softenDashes(text) {
   if (typeof text !== "string" || !/[\u2014\u2013]/.test(text)) return text;
   return text
     .replace(/(\d)\s*\u2013\s*(\d)/g, "$1-$2")
+    .replace(/(\p{L})\u2013(?=\p{L})/gu, "$1-")
     .replace(/^[ \t]*[\u2014\u2013][ \t]*/gm, "")
     .replace(/[ \t]*[\u2014\u2013][ \t]*/g, ", ")
     .replace(/,\s*,/g, ",")
     .replace(/,\s*([.!?])/g, "$1");
 }
 
-function appendMessage(role, text, animate, ctx, attachments, messageId, feedback, suggestion) {
+function appendMessage(role, text, animate, ctx, attachments, messageId, feedback, suggestion, help) {
   const chatDiv = document.getElementById("chat");
   const isUserRole = role === "user";
   if (!isUserRole) text = softenDashes(text);
+  if (!isUserRole && !(ctx && ctx.mode === "practice")) text = draftsOnOwnLine(text);
   document.getElementById("empty-state")?.remove();
 
   const isUser = role === "user";
@@ -2595,6 +2610,13 @@ function appendMessage(role, text, animate, ctx, attachments, messageId, feedbac
   // it as a card the user can save with one tap (see buildTryCard).
   if (!isUser && !isPractice && messageId && suggestion) {
     bubble.appendChild(buildTryCard(suggestion, messageId));
+  }
+
+  // A serious message (self-harm, violence): real contacts right under the reply, and no upgrade offers in this chat.
+  if (!isUser && help) {
+    const hc = window.HelpCard && HelpCard.build(help);
+    if (hc) bubble.appendChild(hc);
+    document.getElementById("limit-note")?.remove();
   }
 
   if (!isUser && !isPractice && messageId) {
@@ -2957,7 +2979,8 @@ function appendPracticeDebrief(debrief, ctx) {
   card.appendChild(footer);
 
   chatDiv.appendChild(card);
-  chatDiv.scrollTop = chatDiv.scrollHeight;
+  // start at the score, not at the buttons
+  chatDiv.scrollTop += card.getBoundingClientRect().top - chatDiv.getBoundingClientRect().top - 72;
 }
 
 // "Try again" on the practice debrief card (task #91). Free-plan users
@@ -3195,7 +3218,9 @@ async function sendMessage(opts) {
   // Coach Chat (and anything else on the shared daily pool): out of messages
   // for today -> upgrade dialog instead of sending. Free Practice has its own
   // cap and isn't on this pool.
-  if (currentConvCtx.mode !== "practice" && freeDailyLimitReached()) {
+  // Someone who may be in danger is never stopped by the limit or shown an offer (the server lets these through too).
+  const urgent = chatHasHelp() || !!(window.SafetyCheck && SafetyCheck.check(message));
+  if (currentConvCtx.mode !== "practice" && freeDailyLimitReached() && !urgent) {
     await showDailyLimitUpgradeModal();
     return;
   }
@@ -3325,6 +3350,7 @@ async function sendMessage(opts) {
 
     if (!res.ok || !data.reply) {
       rollBackFailedSend();
+      if (urgent) showHelpAfterFailure(message);
       if (data.practiceClosed) {
         updatePracticeCap({ used: 8, limit: 8, closed: true });
         await showPracticeUpgradeModal();
@@ -3360,7 +3386,14 @@ async function sendMessage(opts) {
 
     thinkingBubble.closest(".message-row")?.remove();
     // Already shown word by word when streamed, so no second typing effect.
-    appendMessage("assistant", data.reply, !streamed, currentConvCtx, undefined, data.messageId, null, data.suggestion);
+    appendMessage("assistant", data.reply, !streamed, currentConvCtx, undefined, data.messageId, null, data.suggestion, data.help);
+    if (data.help) {
+      // show the reply from its first words, with the contacts under it
+      const rows = document.querySelectorAll("#chat .message-row");
+      const lastRow = rows[rows.length - 1];
+      const box = document.getElementById("chat");
+      if (lastRow && box) box.scrollTop += lastRow.getBoundingClientRect().top - box.getBoundingClientRect().top - 12;
+    }
     refreshEditAffordance();
 
     if (data.usage) {
@@ -3387,6 +3420,7 @@ async function sendMessage(opts) {
     renderHistory();
   } catch (err) {
     rollBackFailedSend();
+    if (urgent) showHelpAfterFailure(message);
     showComposerError("Couldn't connect to the server.");
   } finally {
     isSending = false;
@@ -3426,7 +3460,7 @@ function renderUsageBadge(user) {
   const count = user.usage && user.usage.date === today ? user.usage.count : 0;
   const limit = user.usageLimit || 8;
   const remaining = Math.max(0, limit - count);
-  badge.textContent = `${count}/${limit} today`;
+  badge.textContent = `${remaining} of ${limit} left today`;
   badge.title =
     remaining > 0
       ? `${remaining} AI message${remaining === 1 ? "" : "s"} left today (Free plan), resets tomorrow`
@@ -3441,7 +3475,7 @@ function renderLimitNote(remaining) {
   let n = document.getElementById("limit-note");
   let dismissed = false;
   try { dismissed = sessionStorage.getItem("rai_limit_note_x") === new Date().toISOString().slice(0, 10) + ":" + remaining; } catch (e) {}
-  if (!(remaining > 0 && remaining <= 2) || dismissed) { if (n) n.remove(); return; }
+  if (!(remaining > 0 && remaining <= 2) || dismissed || chatHasHelp()) { if (n) n.remove(); return; }
   const text = '<span><b>' + remaining + (remaining === 1 ? " free message" : " free messages") + ' left today.</b> Pro removes the daily limit.</span>';
   if (!n) {
     n = document.createElement("div");
@@ -3457,6 +3491,16 @@ function renderLimitNote(remaining) {
     try { sessionStorage.setItem("rai_limit_note_x", new Date().toISOString().slice(0, 10) + ":" + remaining); } catch (e) {}
     n.remove();
   });
+}
+
+// The AI could not answer a message that sounds serious: the contacts must not depend on it.
+function showHelpAfterFailure(message) {
+  const kind = window.SafetyCheck && SafetyCheck.check(message);
+  const card = kind && window.HelpCard && HelpCard.build(kind);
+  if (!card) return;
+  const chatDiv = document.getElementById("chat");
+  chatDiv.appendChild(card);
+  chatDiv.scrollTop = chatDiv.scrollHeight;
 }
 
 async function refreshPlanBadge() {

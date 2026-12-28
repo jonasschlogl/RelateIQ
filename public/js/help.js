@@ -4,13 +4,7 @@
   var sel = document.getElementById("help-country"), box = document.getElementById("help-cards");
   var PHONE = '<svg class="v2-ico" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8.1 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></svg>';
 
-  function guess() {
-    try { var s = localStorage.getItem(KEY); if (s && D.countries[s]) return s; } catch (e) {}
-    var lang = (navigator.language || "").split("-")[1];
-    lang = (lang || "").toUpperCase();
-    if (lang === "UK") lang = "GB";
-    return D.countries[lang] ? lang : "OTHER";
-  }
+  var guess = window.HelpCard.guess;
 
   Object.keys(D.countries).filter(function (k) { return k !== "OTHER"; })
     .sort(function (a, b) { return D.countries[a].name.localeCompare(D.countries[b].name); })
