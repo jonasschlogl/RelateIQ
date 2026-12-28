@@ -30,8 +30,8 @@
   "voice": "af_heart"
  },
  "deep-questions-to-ask-your-partner": {
-  "dur": 443,
-  "hash": "c6bb88c9ff07",
+  "dur": 451,
+  "hash": "c33ce5771aa6",
   "voice": "af_heart"
  },
  "divorce-month": {
@@ -230,8 +230,8 @@
   "voice": "af_heart"
  },
  "relationship-advice-communication-habits": {
-  "dur": 744,
-  "hash": "b5e48d88dfcc",
+  "dur": 757,
+  "hash": "1d088a3500eb",
   "voice": "af_heart"
  },
  "relationship-after-baby": {
@@ -242,6 +242,11 @@
  "relationship-anxiety": {
   "dur": 483,
   "hash": "36ed6568cf02",
+  "voice": "af_heart"
+ },
+ "relationship-check-in-questions": {
+  "dur": 541,
+  "hash": "8f7584fafb60",
   "voice": "af_heart"
  },
  "relationship-problems-that-keep-coming-back": {
