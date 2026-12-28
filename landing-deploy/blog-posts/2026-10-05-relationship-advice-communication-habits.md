@@ -150,6 +150,8 @@ The way you handle conflict depends a lot on what happens between conflicts.
 
 Say it simply: "Wait, you got it? That's huge. How did they tell you?"
 
+Both habits get easier when you also talk about the relationship itself on purpose, not only when something goes wrong. A short weekly or yearly check-in is one way to do it. See our [relationship check-in questions](/blog/relationship-check-in-questions/).
+
 ## Where to start
 
 Don't try all seven at once. Pick one, maybe the soft start, and use it for a week. If you want to practice before a real conversation, writing down what you plan to say, or saying it out loud first, can make a bigger difference than you'd expect.
