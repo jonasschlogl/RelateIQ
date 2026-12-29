@@ -25,6 +25,7 @@ Pick the next task from the top of this list unless something better shows up in
 - [x] how-long-does-the-honeymoon-phase-last (2026-12-26): new area (love science), own synthesis of 5 study lines; links from signs-your-partner-is-losing-interest + how-to-keep-the-spark-alive
 - [x] should-i-get-back-with-my-ex (2026-12-27): new area (exes/reunions), research on on-again off-again couples; links from how-to-get-over-a-breakup + should-i-break-up-with-my-partner
 - [x] relationship-check-in-questions (2026-12-28): seasonal (New Year), new area rituals/check-ins; own SERP gap review + Marriage Checkup RCT + resolution study; links from deep-questions-to-ask-your-partner + relationship-advice-communication-habits
+- [x] my-girlfriend-gets-mad-over-small-things (2026-12-29): partner-POV pattern from GSC (pos ~6 pages), sleep + stress spillover research, 3-kinds framework; links from relationship-problems-that-keep-coming-back + my-girlfriend-says-shes-fine
 - [x] my-husband-doesnt-help-with-anything (2026-12-25): own ATUS time-use analysis; links from mental-load + relationship-after-baby
 - [x] how-to-explain-relationship-anxiety-to-your-partner (2026-12-23): partner-accommodation research; links from relationship-anxiety + trust-issues
 - [x] signs-your-husband-is-losing-interest (2026-12-21): own review of top 5 results; links from signs-your-partner + my-wife-angry

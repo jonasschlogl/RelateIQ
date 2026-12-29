@@ -81,6 +81,7 @@ You could say: "I miss talking to you in the evenings. Could we keep phones away
 /blog/what-to-say-when-you-hurt-your-partners-feelings/ | What to say when your partner says you hurt their feelings | The first five minutes, step by step
 /blog/how-to-keep-the-spark-alive/ | How to keep the spark alive | When the fights have pushed the fun out
 /blog/how-to-fight-fair-in-a-relationship/ | How to fight fair | Seven rules for heated moments
+/blog/my-girlfriend-gets-mad-over-small-things/ | My girlfriend gets mad over small things | Tired day, stress or a pattern?
 /blog/my-wife-is-always-angry-at-me/ | My wife is always angry at me | What often sits under the anger
 :::
 

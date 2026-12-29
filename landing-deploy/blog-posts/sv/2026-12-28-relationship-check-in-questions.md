@@ -158,8 +158,6 @@ Det kan kännas formellt först, men de flesta par tycker att det blir lättare 
 
 Då betyder avstämningen ännu mer, men gå varsamt fram. Lägg extra tid på del 1, även om de fina stunderna var små, och välj bara ett svårt ämne för del 2. Om året innehöll något stort, som en otrohet, en förlust eller en psykisk kris, kan en parterapeut hjälpa er att ha samtalet på ett tryggt sätt.
 
-*Den här artikeln är allmän information, inte terapi eller medicinsk rådgivning.*
-
 ## Källor
 
 - Córdova, J. V., Fleming, C. J. E., Morrill, M. I., Hawrilenko, M., Sollenberger, J. W., Harp, A. G., et al. (2014). [The Marriage Checkup: a randomized controlled trial of annual relationship health checkups](https://pubmed.ncbi.nlm.nih.gov/24932565/). *Journal of Consulting and Clinical Psychology*, 82(4), 592–604. Fulltext: [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4115001).

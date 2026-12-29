@@ -158,8 +158,6 @@ Se voi tuntua aluksi muodolliselta, mutta useimmille pareille se helpottuu kerra
 
 Silloin katsaus on vielä tärkeämpi, mutta edetkää lempeästi. Käyttäkää enemmän aikaa osaan 1, vaikka hyvät hetket olisivat olleet pieniä, ja valitkaa osaan 2 vain yksi vaikea aihe. Jos vuoteen mahtui jotain isoa, kuten uskottomuus, menetys tai mielenterveyskriisi, pariterapeutti voi auttaa käymään keskustelun turvallisesti.
 
-*Tämä artikkeli on yleistä tietoa, ei terapiaa eikä lääketieteellistä neuvontaa.*
-
 ## Lähteet
 
 - Córdova, J. V., Fleming, C. J. E., Morrill, M. I., Hawrilenko, M., Sollenberger, J. W., Harp, A. G., et al. (2014). [The Marriage Checkup: a randomized controlled trial of annual relationship health checkups](https://pubmed.ncbi.nlm.nih.gov/24932565/). *Journal of Consulting and Clinical Psychology*, 82(4), 592–604. Koko teksti: [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4115001).

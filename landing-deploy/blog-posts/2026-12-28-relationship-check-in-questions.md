@@ -162,8 +162,6 @@ It can feel formal at first, but most couples find it gets easier after one or t
 
 Then the check-in matters even more, but go gently. Spend extra time on Part 1, even if the good moments were small, and pick only one hard topic for Part 2. If the year included something big like an affair, a loss or a mental health crisis, a couples therapist can help you have the conversation safely.
 
-*This article is general information, not therapy or medical advice.*
-
 ## Sources
 
 - Córdova, J. V., Fleming, C. J. E., Morrill, M. I., Hawrilenko, M., Sollenberger, J. W., Harp, A. G., et al. (2014). [The Marriage Checkup: a randomized controlled trial of annual relationship health checkups](https://pubmed.ncbi.nlm.nih.gov/24932565/). *Journal of Consulting and Clinical Psychology*, 82(4), 592–604. Full text: [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4115001).

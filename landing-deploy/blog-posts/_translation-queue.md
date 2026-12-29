@@ -46,3 +46,4 @@ but KEEP the existing `slug:` of each language (those URLs are already indexed b
 - [x] 2026-12-26-how-long-does-the-honeymoon-phase-last (all 5 done 2026-12-26)
 - [x] 2026-12-27-should-i-get-back-with-my-ex (all 5 done 2026-12-27)
 - [x] 2026-12-28-relationship-check-in-questions (all 5 done 2026-12-28)
+- [x] 2026-12-29-my-girlfriend-gets-mad-over-small-things (all 5 done 2026-12-29)

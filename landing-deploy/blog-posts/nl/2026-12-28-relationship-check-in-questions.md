@@ -158,8 +158,6 @@ In het begin kan het formeel voelen, maar de meeste stellen merken dat het na ee
 
 Dan is de check nog belangrijker, maar doe het voorzichtig. Neem extra tijd voor deel 1, ook als de mooie momenten klein waren, en kies maar één moeilijk onderwerp voor deel 2. Ging het jaar over iets groots, zoals vreemdgaan, een verlies of een psychische crisis, dan kan een relatietherapeut jullie helpen het gesprek veilig te voeren.
 
-*Dit artikel is algemene informatie, geen therapie of medisch advies.*
-
 ## Bronnen
 
 - Córdova, J. V., Fleming, C. J. E., Morrill, M. I., Hawrilenko, M., Sollenberger, J. W., Harp, A. G., et al. (2014). [The Marriage Checkup: a randomized controlled trial of annual relationship health checkups](https://pubmed.ncbi.nlm.nih.gov/24932565/). *Journal of Consulting and Clinical Psychology*, 82(4), 592–604. Volledige tekst: [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4115001).

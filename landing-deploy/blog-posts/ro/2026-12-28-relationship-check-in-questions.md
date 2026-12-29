@@ -158,8 +158,6 @@ La început poate părea formal, dar majoritatea cuplurilor spun că devine mai 
 
 Atunci bilanțul contează și mai mult, dar mergeți cu blândețe. Petreceți mai mult timp în Partea 1, chiar dacă momentele bune au fost mici, și alegeți un singur subiect greu pentru Partea 2. Dacă anul a adus ceva mare, cum ar fi o infidelitate, o pierdere sau o criză de sănătate mintală, un terapeut de cuplu vă poate ajuta să aveți discuția în siguranță.
 
-*Acest articol oferă informații generale, nu terapie sau sfaturi medicale.*
-
 ## Surse
 
 - Córdova, J. V., Fleming, C. J. E., Morrill, M. I., Hawrilenko, M., Sollenberger, J. W., Harp, A. G., et al. (2014). [The Marriage Checkup: a randomized controlled trial of annual relationship health checkups](https://pubmed.ncbi.nlm.nih.gov/24932565/). *Journal of Consulting and Clinical Psychology*, 82(4), 592–604. Text integral: [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4115001).

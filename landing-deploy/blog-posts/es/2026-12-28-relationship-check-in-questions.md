@@ -158,8 +158,6 @@ Al principio puede parecer formal, pero a la mayoría de las parejas les resulta
 
 Entonces la revisión importa todavía más, pero id con cuidado. Dedicad más tiempo a la Parte 1, aunque los buenos momentos fueran pequeños, y elegid un solo tema difícil para la Parte 2. Si el año incluyó algo grande, como una infidelidad, una pérdida o una crisis de salud mental, un terapeuta de pareja puede ayudaros a tener la conversación de forma segura.
 
-*Este artículo es información general, no terapia ni consejo médico.*
-
 ## Fuentes
 
 - Córdova, J. V., Fleming, C. J. E., Morrill, M. I., Hawrilenko, M., Sollenberger, J. W., Harp, A. G., et al. (2014). [The Marriage Checkup: a randomized controlled trial of annual relationship health checkups](https://pubmed.ncbi.nlm.nih.gov/24932565/). *Journal of Consulting and Clinical Psychology*, 82(4), 592–604. Texto completo: [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC4115001).
