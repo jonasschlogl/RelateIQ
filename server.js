@@ -350,9 +350,32 @@ function isEmailVerificationEnforced() {
 // tighten these once there's real signal on where people drop off vs.
 // convert.
 const FREE_LIFETIME_ATTACHMENT_LIMIT = 3; // files/photos a Free account can ever attach, combined across all conversations
-const FREE_PRACTICE_MAX_USER_MESSAGES = 8; // user messages in a Free account's one rehearsal; then it closes
+const FREE_PRACTICE_MAX_USER_MESSAGES = 8; // user messages in each Free try at a rehearsal; then it closes
 const FREE_LIFETIME_EXPORT_LIMIT = 1; // therapist-summary exports a Free account can generate in total
-const FREE_MONTHLY_PRACTICE_CONVERSATIONS = 1; // Partner Practice rehearsals a Free account can start per calendar month
+const FREE_MONTHLY_PRACTICE_CONVERSATIONS = 1; // situations a Free account can rehearse per calendar month
+// Each of those situations can be tried twice: the second try is where people hear themselves get better.
+
+// Practice on paid plans has no message limit and does not count toward the monthly messages (its prompt is
+// short, so even the strong model costs well under a cent per message). Only a program is stopped:
+const PAID_PRACTICE_PER_MINUTE = 20;
+const PAID_PRACTICE_PER_DAY = 300;
+const practicePace = new Map(); // userId -> { day, count, recent: [ms] }
+function practicePaceProblem(user) {
+  const day = new Date().toISOString().slice(0, 10);
+  const nowMs = Date.now();
+  let p = practicePace.get(user.id);
+  if (!p || p.day !== day) {
+    p = { day, count: 0, recent: [] };
+    practicePace.set(user.id, p);
+    if (practicePace.size > 5000) for (const [k, v] of practicePace) if (v.day !== day) practicePace.delete(k);
+  }
+  p.recent = p.recent.filter((t) => nowMs - t < 60000);
+  if (p.recent.length >= PAID_PRACTICE_PER_MINUTE) return "That was a lot of messages in one minute. Wait a moment and send it again.";
+  if (p.count >= PAID_PRACTICE_PER_DAY) return "This account sent an unusually high number of messages today, so we paused it until tomorrow. If this is really you, get in touch and we'll sort it out.";
+  p.recent.push(nowMs);
+  p.count += 1;
+  return null;
+}
 
 // Partner profiles (Practice mode) allowed per plan — omit a plan here (e.g.
 // "premium") to leave it unlimited.
@@ -405,31 +428,22 @@ function modelForPlan(plan) {
   return plan === "premium" ? PREMIUM_MODEL : STANDARD_MODEL;
 }
 
-// Partner Practice is the one surface where this splits differently: it's
-// the app's flagship, most-differentiated feature (realistic, personalized
-// roleplay), so the model quality bar for it is higher across the board —
-// Pro gets the strong model here too, not just Premium. Free stays on the
-// fast model, which is a small, deliberate exception rather than an
-// oversight: Free gets exactly one lifetime rehearsal (see
-// FREE_MONTHLY_PRACTICE_CONVERSATIONS below) to try the feature, so the
-// cost of upgrading that single try is negligible either way, and it's
-// still a meaningful reason to upgrade off Free. Premium's edge over Pro
-// stays in Coach Chat and unlimited partner profiles (see
-// PARTNER_PROFILE_LIMITS) — Practice itself is just "good" starting at Pro.
-function modelForPractice(plan) {
-  return plan === "free" ? STANDARD_MODEL : PREMIUM_MODEL;
-}
-
-// Cost guard for the strong model (gpt-6.1-sol costs roughly 10-20x the fast one
-// per message). Every paid plan gets a monthly BUDGET of messages on the strong
-// model; once it's used up, the same features keep working on the fast model
-// until the month resets — nobody is ever cut off, but a heavy user can no
-// longer cost more than their subscription brings in. Sized from measured
-// prompt sizes (see README "Pricing & costs"); tunable from Railway env vars.
+// Cost guard for the strong model (gpt-6.1-sol costs about 20x the fast one per message, and the Coach
+// prompt is long). Coach gets a monthly BUDGET of messages on it; once it's used up, replies keep coming
+// on the fast model until the month resets. Practice is not part of this budget (see PAID_PRACTICE_PER_DAY).
 const PREMIUM_MODEL_BUDGET = {
-  pro: Number(process.env.PRO_STRONG_MODEL_BUDGET) || 200, // Partner Practice only
-  premium: Number(process.env.PREMIUM_STRONG_MODEL_BUDGET) || 300,
+  pro: 200,
+  premium: 200, // keep in step with the pricing page
 };
+// It was 300 when these people subscribed, so they keep 300. The longest period anyone could have paid for
+// before the change is a year, which ends before OLD_BUDGET_UNTIL.
+const OLD_BUDGET = 300;
+const BUDGET_CHANGED_AT = "2027-01-02T00:00:00.000Z";
+const OLD_BUDGET_UNTIL = "2028-01-10T00:00:00.000Z";
+function hasOldBudget(user) {
+  if (!user.stripeSubscriptionId || new Date().toISOString() >= OLD_BUDGET_UNTIL) return false;
+  return String(user.trialUsedAt || user.createdAt || "9999") < BUDGET_CHANGED_AT;
+}
 // Pro only: a small separate allowance of strong-model Coach Chat messages
 // (a taste of Premium; Practice has its own, bigger budget above).
 const PRO_COACH_STRONG_BUDGET = Number(process.env.PRO_COACH_STRONG_BUDGET) || 80;
@@ -439,12 +453,13 @@ function coachStrongUsed(user) {
 function strongModelUsed(user) {
   return user.usagePremium && user.usagePremium.month === monthKey() ? user.usagePremium.count : 0;
 }
-function strongModelBudgetFor(plan) {
-  return PREMIUM_MODEL_BUDGET[plan] || 0;
+function strongModelBudgetFor(user) {
+  const base = PREMIUM_MODEL_BUDGET[user.plan] || 0;
+  return base && hasOldBudget(user) ? Math.max(base, OLD_BUDGET) : base;
 }
 // The strong model while the user still has budget this month, else the fast one.
 function strongModelFor(user) {
-  return strongModelUsed(user) < strongModelBudgetFor(user.plan) ? PREMIUM_MODEL : STANDARD_MODEL;
+  return strongModelUsed(user) < strongModelBudgetFor(user) ? PREMIUM_MODEL : STANDARD_MODEL;
 }
 // Coach / Message check / After a fight / ideas: strong model is a Premium perk.
 function budgetedModelForPlan(user) {
@@ -452,8 +467,9 @@ function budgetedModelForPlan(user) {
   if (user.plan === "pro") return coachStrongUsed(user) < PRO_COACH_STRONG_BUDGET ? PREMIUM_MODEL : STANDARD_MODEL;
   return STANDARD_MODEL;
 }
-function budgetedModelForPractice(user) {
-  return user.plan === "free" ? STANDARD_MODEL : strongModelFor(user);
+// Practice: every paid plan plays the partner on the strong model, without a budget.
+function modelForPractice(user) {
+  return user.plan === "free" ? STANDARD_MODEL : PREMIUM_MODEL;
 }
 // Who may pick "Advanced" for a chat: every paid plan (each with its own
 // monthly budget; Free is always Fast).
@@ -464,7 +480,7 @@ function canChooseAdvanced(user) {
 // wins; "advanced"/unset = the strong model while there's budget left).
 function chatModelFor(user, conv, isPractice) {
   if (conv.quality === "fast") return STANDARD_MODEL;
-  return isPractice ? budgetedModelForPractice(user) : budgetedModelForPlan(user);
+  return isPractice ? modelForPractice(user) : budgetedModelForPlan(user);
 }
 // Defaults to public/uploads for local dev. On a host with a persistent
 // volume (so uploaded files survive a redeploy), set UPLOADS_DIR to a path
@@ -2250,7 +2266,9 @@ function publicUser(user) {
     // before these fields existed.
     attachments: user.plan === "free" ? { used: user.lifetimeAttachmentCount || 0, limit: FREE_LIFETIME_ATTACHMENT_LIMIT } : null,
     practiceConversations:
-      user.plan === "free" ? { used: freePracticeUsedThisMonth(user.id), limit: FREE_MONTHLY_PRACTICE_CONVERSATIONS, period: "month" } : null,
+      user.plan === "free"
+        ? { used: freePracticeUsedThisMonth(user.id), limit: FREE_MONTHLY_PRACTICE_CONVERSATIONS, period: "month", secondTryUsed: !!freeTries(user.id).second, firstConvId: (freeTries(user.id).first?.data || {}).convId || null }
+        : null,
     exportSummaries:
       user.plan === "free" ? { used: listDocs(user.id, "export").length, limit: FREE_LIFETIME_EXPORT_LIMIT } : null,
     emailVerified: !!user.emailVerifiedAt,
@@ -2268,7 +2286,7 @@ function publicUser(user) {
           },
     // Monthly budget of messages on the strong model (null on Free).
     strongModelUsage:
-      user.plan === "free" ? null : { used: strongModelUsed(user), limit: strongModelBudgetFor(user.plan) },
+      user.plan === "free" ? null : { used: strongModelUsed(user), limit: strongModelBudgetFor(user) },
     coachStrongUsage: user.plan === "pro" ? { used: coachStrongUsed(user), limit: PRO_COACH_STRONG_BUDGET } : null,
     isAdmin: (process.env.ADMIN_EMAILS || "")
       .split(",")
@@ -2357,6 +2375,40 @@ function freePracticeUsedThisMonth(userId) {
   return listDocs(userId, "practicestart").filter((d) => d.key === mk).length;
 }
 
+// Free plan: the two tries at this month's situation. The first start leaves a marker with key "YYYY-MM",
+// the second one "YYYY-MM:2" (docs are unique per user, kind and key, so there can never be a third).
+function freeTries(userId) {
+  const docs = listDocs(userId, "practicestart");
+  const mk = monthKey();
+  return { first: docs.find((d) => d.key === mk) || null, second: docs.find((d) => d.key === `${mk}:2`) || null };
+}
+// The rehearsal that can still be tried once more for free, or null.
+function freeRetryConv(db, userId) {
+  const { first, second } = freeTries(userId);
+  if (!first || second) return null;
+  const mine = db.conversations.filter((c) => c.userId === userId && c.mode === "practice");
+  // Markers from before second tries existed do not name their rehearsal: it is the newest one of the same month.
+  const conv = first.data && first.data.convId
+    ? mine.find((c) => c.id === first.data.convId)
+    : mine.filter((c) => String(c.createdAt).slice(0, 7) === first.key).sort((a, b) => new Date(b.createdAt) - new Date(a.createdAt))[0];
+  return conv && (conv.messages || []).some((m) => m.role === "user") ? conv : null;
+}
+// What the screen needs to know about a Free rehearsal: which try it is, and whether another one is left.
+function freeTryInfo(db, user, conv) {
+  if (user.plan !== "free" || conv.mode !== "practice") return null;
+  const isSecond = listDocs(user.id, "practicestart").find((d) => /:2$/.test(d.key || "") && d.data && d.data.convId === conv.id);
+  const retry = freeRetryConv(db, user.id);
+  let firstScore = null;
+  if (isSecond) {
+    const first = db.conversations.find((c) => c.id === isSecond.data.retryOf && c.userId === user.id);
+    try {
+      const r = JSON.parse(first.practiceDebrief).readiness;
+      if (Number.isFinite(r)) firstScore = r;
+    } catch {}
+  }
+  return { attempt: isSecond ? 2 : 1, retryAvailable: !!retry && retry.id === conv.id, firstScore };
+}
+
 function freeExportsUsed(db, userId) {
   const markers = listDocs(userId, "export").length;
   const legacy = (db.conversations || []).filter((c) => c.userId === userId && c.therapistSummary).length;
@@ -2382,6 +2434,11 @@ function isOverDailyLimit(user, res, opts = {}) {
   }
   // Someone who may be in danger is never stopped by a message limit (a small ceiling only keeps it from being abused).
   if (opts.urgent && (user.plan !== "free" || !user.usage || user.usage.date !== todayKey() || user.usage.count < FREE_DAILY_LIMIT + 40)) return false;
+  if (user.plan !== "free" && opts.practice) {
+    const problem = practicePaceProblem(user);
+    if (problem) res.status(429).json({ error: problem });
+    return !!problem;
+  }
   if (user.plan !== "free") {
     const limit = monthlyLimitFor(user.plan);
     const month = monthKey();
@@ -3525,6 +3582,7 @@ function buildFunnel(db) {
       { key: "signup", label: "Signed up", people: n("signup") },
       { key: "first_action", label: "Did something real (chat, check, practice)", people: new Set([...userIdsWithEvent("coach_message", since), ...userIdsWithEvent("message_check", since), ...userIdsWithEvent("practice_start", since), ...userIdsWithEvent("sos_message", since)]).size },
       { key: "practice_start", label: "Started a rehearsal", people: n("practice_start") },
+      { key: "practice_retry", label: "Tried the same talk again", people: n("practice_retry") },
       { key: "paywall_view", label: "Saw a Pro prompt", people: n("paywall_view") },
       { key: "upgrade_sheet_go", label: "Pressed start on the Pro offer", people: n("upgrade_sheet_go") },
       { key: "checkout_started", label: "Opened Stripe", people: n("checkout_started") },
@@ -4168,8 +4226,17 @@ app.get("/api/conversations", authMiddleware, (req, res) => {
 
 app.post("/api/conversations", authMiddleware, async (req, res) => {
   const db = req.db;
-  const { mode, partnerProfileId, scenario, intensity, roleSwap, memory: rawMemory } = req.body || {};
+  const { mode, retryOf } = req.body || {};
+  let { partnerProfileId, scenario, intensity, roleSwap, memory: rawMemory } = req.body || {};
   const isPractice = mode === "practice";
+  // "Try again": the same talk once more, with exactly the same settings.
+  const original = isPractice && retryOf ? db.conversations.find((c) => c.id === String(retryOf) && c.userId === req.user.id && c.mode === "practice") : null;
+  if (original) {
+    ({ partnerProfileId, scenario, intensity } = original);
+    roleSwap = original.practiceRoleSwap;
+    rawMemory = original.memory || null;
+  }
+  let secondFreeTry = false;
   if (isPractice && intensity === "tough" && req.user.plan !== "premium") {
     return res.status(403).json({ error: "Hard mode is part of Pro.", upgradeRequired: true });
   }
@@ -4183,9 +4250,13 @@ app.post("/api/conversations", authMiddleware, async (req, res) => {
       return res.status(400).json({ error: "Select or create a partner profile to start a practice conversation." });
     }
 
-    if (req.user.plan === "free" && freePracticeUsedThisMonth(req.user.id) >= FREE_MONTHLY_PRACTICE_CONVERSATIONS) {
+    if (req.user.plan === "free" && original) {
+      const retry = freeRetryConv(db, req.user.id);
+      secondFreeTry = !!retry && retry.id === original.id;
+    }
+    if (req.user.plan === "free" && !secondFreeTry && freePracticeUsedThisMonth(req.user.id) >= FREE_MONTHLY_PRACTICE_CONVERSATIONS) {
       return res.status(403).json({
-        error: `The Free plan includes ${FREE_MONTHLY_PRACTICE_CONVERSATIONS} Partner Practice rehearsal${FREE_MONTHLY_PRACTICE_CONVERSATIONS === 1 ? "" : "s"} a month. It comes back on the 1st, or upgrade to Pro for unlimited Partner Practice.`,
+        error: "The Free plan includes one rehearsal a month, with two tries. It comes back on the 1st, or upgrade to Pro for unlimited rehearsals.",
         upgradeRequired: true,
       });
     }
@@ -4271,13 +4342,26 @@ app.post("/api/conversations", authMiddleware, async (req, res) => {
   saveConversation(conv);
   if (isPractice) track("practice_start", req.user.id);
   if (isPractice) createRehearsalNote(req.user.id, conv, partner);
+  if (original) {
+    track("practice_retry", req.user.id);
+    // One talk, one "how did it go?": the newer try asks, the older one stays quiet.
+    const older = listDocs(req.user.id, "rehearsal").find((d) => d.key === original.id && ["rehearsed", "not_yet"].includes(d.data.status));
+    if (older) saveDoc({ ...older, data: { ...older.data, status: "skipped" }, notifiedAt: older.notifiedAt || new Date().toISOString() });
+  }
   if (isPractice && req.user.plan === "free") {
     incrementUserColumn(req.user.id, "lifetimePracticeConversations", 1);
-    saveDoc({ id: generateId("doc"), userId: req.user.id, kind: "practicestart", key: monthKey(), title: conv.title || "", data: {} });
+    saveDoc({
+      id: generateId("doc"),
+      userId: req.user.id,
+      kind: "practicestart",
+      key: secondFreeTry ? `${monthKey()}:2` : monthKey(),
+      title: conv.title || "",
+      data: { convId: conv.id, ...(secondFreeTry ? { retryOf: original.id } : {}) },
+    });
   }
   res.json(
     isPractice && req.user.plan === "free"
-      ? { ...conv, practiceCap: { used: 0, limit: FREE_PRACTICE_MAX_USER_MESSAGES, closed: false } }
+      ? { ...conv, practiceCap: { used: 0, limit: FREE_PRACTICE_MAX_USER_MESSAGES, closed: false, attempt: secondFreeTry ? 2 : 1, retryAvailable: false } }
       : conv
   );
 });
@@ -4509,7 +4593,7 @@ app.get("/api/conversations/:id", authMiddleware, (req, res) => {
   let practiceCap = null;
   if (conv.mode === "practice" && req.user.plan === "free") {
     const used = (conv.messages || []).filter((m) => m.role === "user").length;
-    practiceCap = { used, limit: FREE_PRACTICE_MAX_USER_MESSAGES, closed: used >= FREE_PRACTICE_MAX_USER_MESSAGES };
+    practiceCap = { used, limit: FREE_PRACTICE_MAX_USER_MESSAGES, closed: used >= FREE_PRACTICE_MAX_USER_MESSAGES, ...freeTryInfo(req.db, req.user, conv) };
   }
   // Premium: the short plan someone asked for when starting this rehearsal.
   let plan = null;
@@ -4566,13 +4650,14 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
   const freePractice = user.plan === "free" && conv.mode === "practice";
   const urgentNow = globalThis.SafetyCheck.check(text);
   const urgent = !!urgentNow || recentHelp(conv);
-  if (isOverDailyLimit(user, res, { skipFreeDaily: freePractice, urgent })) return;
+  if (isOverDailyLimit(user, res, { skipFreeDaily: freePractice, urgent, practice: conv.mode === "practice" })) return;
   if (freePractice && urgentNow !== "self_harm") {
     const sent = (conv.messages || []).filter((m) => m.role === "user").length;
     if (sent >= FREE_PRACTICE_MAX_USER_MESSAGES) {
       return res.status(403).json({
-        error: `Your free rehearsal is finished (${FREE_PRACTICE_MAX_USER_MESSAGES} messages). Get your debrief below, or upgrade to Pro for unlimited rehearsals.`,
+        error: `This try is finished (${FREE_PRACTICE_MAX_USER_MESSAGES} messages). Tap "Get feedback" to see how it went.`,
         practiceClosed: true,
+        practice: { used: sent, limit: FREE_PRACTICE_MAX_USER_MESSAGES, closed: true, ...freeTryInfo(db, user, conv) },
         upgradeRequired: true,
       });
     }
@@ -4917,7 +5002,7 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
     appendConversationMessages(conv.id, [assistantMessage], { updatedAt: assistantMessage.at, title });
     track(conv.mode === "practice" ? "practice_message" : "coach_message", req.user.id);
 
-    if (!freePractice) bumpUsage(user, chatModel, { coachPool: user.plan === "pro" && !isPractice });
+    if (!isPractice) bumpUsage(user, chatModel, { coachPool: user.plan === "pro" });
     if (!isPractice) scheduleMemoryUpdate(req.user.id);
 
     const practiceUserCount = freePractice ? (conv.messages || []).filter((m) => m.role === "user").length + 1 : null;
@@ -4925,10 +5010,10 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
       // Which model actually answered ("advanced" can fall back to "fast"
       // once the monthly strong-model budget is used up) + the fresh meter.
       quality: chatModel === PREMIUM_MODEL ? "advanced" : "fast",
-      strongModelUsage: user.plan === "free" ? null : { used: strongModelUsed(user), limit: strongModelBudgetFor(user.plan) },
+      strongModelUsage: user.plan === "free" ? null : { used: strongModelUsed(user), limit: strongModelBudgetFor(user) },
       coachStrongUsage: user.plan === "pro" ? { used: coachStrongUsed(user), limit: PRO_COACH_STRONG_BUDGET } : null,
       practice: freePractice
-        ? { used: practiceUserCount, limit: FREE_PRACTICE_MAX_USER_MESSAGES, closed: practiceUserCount >= FREE_PRACTICE_MAX_USER_MESSAGES }
+        ? { used: practiceUserCount, limit: FREE_PRACTICE_MAX_USER_MESSAGES, closed: practiceUserCount >= FREE_PRACTICE_MAX_USER_MESSAGES, ...freeTryInfo(db, user, conv) }
         : null,
       reply,
       messageId: assistantMessage.id,
@@ -5099,6 +5184,7 @@ function practiceProgressFor(db, user, conv) {
     } catch {}
   }
   scored.sort((a, b) => new Date(a.at) - new Date(b.at));
+  if (user.plan === "free") return { freeTry: freeTryInfo(db, user, conv) };
   if (user.plan !== "premium") return { progressLocked: scored.length >= 2 };
   return { progress: scored.slice(-6).map((x) => x.readiness), progressWith: conv.partnerName || null };
 }
@@ -5133,7 +5219,7 @@ app.post("/api/conversations/:id/debrief", authMiddleware, async (req, res) => {
 
     const user = db.users.find((u) => u.id === req.user.id);
     // The debrief belongs to the Free rehearsal itself, not the Coach pool.
-    if (isOverDailyLimit(user, res, { skipFreeDaily: user.plan === "free" })) return;
+    if (isOverDailyLimit(user, res, { skipFreeDaily: user.plan === "free", practice: true })) return;
 
     const transcript = buildPracticeTranscript(conv);
     const completion = await openai.chat.completions.create({
@@ -5174,7 +5260,6 @@ app.post("/api/conversations/:id/debrief", authMiddleware, async (req, res) => {
     // and look like it applies to this new readout.
     conv.practiceDebriefFeedback = null;
     saveConversation(conv);
-    if (user.plan !== "free") bumpUsage(user);
     scheduleMemoryUpdate(req.user.id);
 
     res.json({ ...debrief, generatedAt, feedback: null, cached: false, usage: user.usage, ...practiceProgressFor(db, user, conv) });

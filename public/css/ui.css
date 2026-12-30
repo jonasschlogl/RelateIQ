@@ -836,6 +836,7 @@ html.is-embed .lang-switch, html.is-embed .v2-lang-slot { display: none !importa
 .ui .practice-debrief-feedback { margin: 16px 0 0; }
 .ui .practice-debrief-feedback-label { font: 500 12.5px "DM Sans", sans-serif; color: var(--ui-muted); }
 .ui .practice-debrief-next { margin: 14px 0 0; padding: 10px 14px; border-radius: 14px; background: var(--ui-butter-s); font: 500 13.5px/1.5 "DM Sans", sans-serif; color: var(--ui-ink2); }
+.ui .practice-debrief-try { margin: 12px 0 0; font: 600 14px/1.5 "DM Sans", sans-serif; color: var(--ui-ink); }
 .ui .practice-debrief-footer { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--ui-line); gap: 10px; }
 .ui .practice-debrief-footer .btn { border-radius: 99px; padding: 9px 18px; font: 600 14px "DM Sans", sans-serif; box-shadow: none; }
 .ui .practice-debrief-footer .btn-gradient { background: var(--ui-ink); color: var(--ui-on-ink); border: 1px solid var(--ui-ink); }

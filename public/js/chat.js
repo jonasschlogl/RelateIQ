@@ -375,7 +375,8 @@ function canChooseAdvancedHere() {
 // allowance for Coach Chat; everything else uses the main strong-model budget.
 function activeStrongUsage(u) {
   if (!u) return null;
-  if (u.plan === "pro" && currentConvCtx.mode !== "practice") return u.coachStrongUsage || null;
+  if (currentConvCtx.mode === "practice") return null; // Practice has no limit on paid plans
+  if (u.plan === "pro") return u.coachStrongUsage || null;
   return u.strongModelUsage || null;
 }
 
@@ -1804,18 +1805,29 @@ function renderPracticeLimitBanner(user) {
     return;
   }
 
+  // The second free try starts from the feedback card of the first one, so here it is only mentioned.
   const remaining = Math.max(0, pc.limit - pc.used);
+  const secondLeft = remaining <= 0 && !pc.secondTryUsed && !!pc.firstConvId && conversations.some((c) => c.id === pc.firstConvId);
   banner.innerHTML = "";
-  banner.classList.toggle("practice-limit-banner-exhausted", remaining <= 0);
+  banner.classList.toggle("practice-limit-banner-exhausted", remaining <= 0 && !secondLeft);
 
   const textSpan = document.createElement("span");
   textSpan.textContent =
     remaining > 0
-      ? `Free plan: ${remaining} of ${pc.limit} practice rehearsal${pc.limit === 1 ? "" : "s"} left this month.`
-      : `You've used this month's free Partner Practice rehearsal${pc.limit === 1 ? "" : "s"}. It comes back on the 1st, or upgrade to Pro for unlimited practice.`;
+      ? "Free: one talk a month, with two tries."
+      : secondLeft
+        ? "You still have a second free try at this month's talk."
+        : "You've used both free tries this month. They come back on the 1st, or get Pro for unlimited practice.";
   banner.appendChild(textSpan);
 
-  if (remaining <= 0) {
+  if (secondLeft) {
+    const open = document.createElement("button");
+    open.type = "button";
+    open.className = "btn btn-gradient btn-sm";
+    open.textContent = "Open it";
+    open.addEventListener("click", () => openConversation(pc.firstConvId));
+    banner.appendChild(open);
+  } else if (remaining <= 0) {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "btn btn-gradient btn-sm";
@@ -2143,10 +2155,10 @@ function buildImportMessagesRow(p) {
 // and retryPracticeConversation (the debrief card's "Try again" — task
 // #91) — both just POST the same conversation shape and land on the result
 // the same way, so the actual creation + navigation only lives once.
-async function startPracticeConversation({ partnerProfileId, scenario, intensity, roleSwap, planFirst, memory }) {
+async function startPracticeConversation({ partnerProfileId, scenario, intensity, roleSwap, planFirst, memory, retryOf }) {
   const res = await authFetch("/api/conversations", {
     method: "POST",
-    body: JSON.stringify({ mode: "practice", partnerProfileId, scenario, intensity, roleSwap, memory }),
+    body: JSON.stringify({ mode: "practice", partnerProfileId, scenario, intensity, roleSwap, memory, retryOf }),
   });
   const conv = await safeJson(res);
   if (!res.ok) return { ok: false, error: conv.error, upgradeRequired: !!conv.upgradeRequired };
@@ -2263,6 +2275,7 @@ async function startNewChat(mode) {
 // reached the composer is locked and the person is pointed at the debrief
 // ("Get feedback") and Pro. `cap` is { used, limit, closed } or null.
 let practiceCapClosed = false;
+let practiceCapNow = null;
 
 // Shown when someone tries to write in a finished free rehearsal: the chat
 // stays open to read, but writing needs Pro.
@@ -2270,8 +2283,14 @@ async function showPracticeUpgradeModal() {
   // Wait a tick: this is usually opened by pressing Enter in the composer, and
   // that same Enter must not also confirm the dialog.
   await new Promise((r) => setTimeout(r, 150));
+  // First try: nothing to sell yet. The feedback comes next, and then the second free try.
+  if (practiceCapNow && practiceCapNow.retryAvailable) {
+    const ok = await showAppConfirm("This try is finished. See how it went, then try the same talk once more for free.", { confirmLabel: "Get feedback", cancelLabel: "Not now" });
+    if (ok) requestPracticeDebrief();
+    return;
+  }
   const go = await showAppConfirm(
-    "Your free rehearsal is finished. You can still read it and get your debrief. To keep practicing, Pro gives you unlimited rehearsals on a stronger AI, with a debrief after each one.",
+    "You've used both free tries. You can still read this and get your feedback. Pro gives you unlimited rehearsals on our strongest AI, with feedback after each one.",
     { confirmLabel: "Try Pro free", cancelLabel: "Not now" }
   );
   if (go) startCheckout("pro");
@@ -2303,6 +2322,7 @@ async function showDailyLimitUpgradeModal() {
 
 function updatePracticeCap(cap) {
   practiceCapClosed = !!(cap && cap.closed);
+  practiceCapNow = cap || null;
   let el = document.getElementById("practice-cap-note");
   const input = document.getElementById("input");
   const sendBtn = document.getElementById("send-btn");
@@ -2322,13 +2342,25 @@ function updatePracticeCap(cap) {
   }
   el.innerHTML = "";
   el.style.display = "flex";
-  el.classList.toggle("practice-limit-banner-exhausted", !!cap.closed);
+  el.classList.toggle("practice-limit-banner-exhausted", !!cap.closed && !cap.retryAvailable);
   const span = document.createElement("span");
-  span.textContent = cap.closed
-    ? `Your free rehearsal is finished (${cap.limit} messages). You can still read it and tap "Get feedback" for your debrief. Writing needs Pro.`
-    : `Free rehearsal: ${cap.used} of ${cap.limit} messages used. After that it closes and you get your debrief.`;
+  const canRetry = !!(cap.closed && cap.retryAvailable);
+  span.textContent = canRetry
+    ? "This try is finished. See how it went, then try the same talk once more for free."
+    : cap.closed
+      ? "You've used both free tries. You can still read this and get your feedback."
+      : cap.attempt === 2
+        ? `Second free try: ${cap.used} of ${cap.limit} messages used.`
+        : `First free try: ${cap.used} of ${cap.limit} messages used. You get feedback, then one more try.`;
   el.appendChild(span);
-  if (cap.closed) {
+  if (canRetry) {
+    const fb = document.createElement("button");
+    fb.type = "button";
+    fb.className = "btn btn-gradient btn-sm";
+    fb.textContent = "Get feedback";
+    fb.addEventListener("click", () => requestPracticeDebrief());
+    el.appendChild(fb);
+  } else if (cap.closed) {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "btn btn-gradient btn-sm";
@@ -2345,7 +2377,7 @@ function updatePracticeCap(cap) {
   }
   if (input) {
     input.disabled = false;
-    input.placeholder = cap.closed ? "This rehearsal is finished. Upgrade to Pro to keep practicing." : originalPlaceholder;
+    input.placeholder = canRetry ? "This try is finished. Get your feedback above." : cap.closed ? "This rehearsal is finished. Upgrade to Pro to keep practicing." : originalPlaceholder;
   }
   if (sendBtn) sendBtn.disabled = false;
 }
@@ -2384,7 +2416,8 @@ async function openConversation(id, preloadedConv) {
     currentConvHasUserMessage = (conv.messages || []).some((m) => m.role === "user");
     updateExportButtonVisibility();
     setActiveTab(currentConvCtx.mode);
-    currentQuality = conv.quality === "advanced" ? "advanced" : "fast";
+    // Practice plays the partner on the strongest AI unless the person picked Fast for this rehearsal.
+    currentQuality = conv.quality === "advanced" || (conv.mode === "practice" && conv.quality !== "fast") ? "advanced" : "fast";
     showComposer(true);
     updatePracticeCap(conv.practiceCap || null);
     showPartnerBanner(currentConvCtx.mode === "practice", currentConvCtx.partnerName, currentConvCtx.scenario, {
@@ -2769,7 +2802,7 @@ async function requestPracticeDebrief() {
   if (isFetchingDebrief || !currentConversationId) return;
   isFetchingDebrief = true;
   const btn = document.getElementById("debrief-btn");
-  const originalLabel = btn ? btn.textContent : "";
+  const originalLabel = btn ? btn.innerHTML : "";
   if (btn) {
     btn.disabled = true;
     btn.textContent = "Getting feedback…";
@@ -2786,7 +2819,7 @@ async function requestPracticeDebrief() {
       // "Getting feedback…" behind the message.
       if (btn) {
         btn.disabled = false;
-        btn.textContent = originalLabel;
+        btn.innerHTML = originalLabel;
       }
       await showAppAlert(data.error || "Couldn't generate a debrief right now.");
       return;
@@ -2805,7 +2838,7 @@ async function requestPracticeDebrief() {
     isFetchingDebrief = false;
     if (btn) {
       btn.disabled = false;
-      btn.textContent = originalLabel;
+      btn.innerHTML = originalLabel;
     }
   }
 }
@@ -2873,6 +2906,9 @@ function buildDebriefFeedbackButtons(conversationId, initialFeedback) {
 function appendPracticeDebrief(debrief, ctx) {
   const chatDiv = document.getElementById("chat");
   if (!chatDiv) return;
+  const convId = currentConversationId;
+  const freeTry = debrief.freeTry || null; // Free plan: { attempt, retryAvailable, firstScore }
+  chatDiv.querySelectorAll(".practice-debrief-card").forEach((c) => c.remove()); // tapping twice must not stack two cards
 
   const card = document.createElement("div");
   card.className = "practice-debrief-card";
@@ -2893,6 +2929,11 @@ function appendPracticeDebrief(debrief, ctx) {
       const line = document.createElement("div");
       line.className = "readiness-progress";
       line.textContent = `Your rehearsals${debrief.progressWith ? " with " + debrief.progressWith : ""}: ${debrief.progress.join(" → ")}`;
+      r.appendChild(line);
+    } else if (freeTry && typeof freeTry.firstScore === "number") {
+      const line = document.createElement("div");
+      line.className = "readiness-progress";
+      line.textContent = `First try: ${freeTry.firstScore}/10. This try: ${debrief.readiness}/10.`;
       r.appendChild(line);
     } else if (debrief.progressLocked) {
       const line = document.createElement("div");
@@ -2931,7 +2972,7 @@ function appendPracticeDebrief(debrief, ctx) {
     card.appendChild(buildDebriefFeedbackButtons(currentConversationId, debrief.feedback || null));
   }
 
-  if (ctx && ctx.mode === "practice") {
+  if (ctx && ctx.mode === "practice" && !(freeTry && freeTry.retryAvailable)) {
     const nextNote = document.createElement("p");
     nextNote.className = "practice-debrief-next";
     nextNote.textContent = "After the real talk, tell me how it went. I will ask you in two days.";
@@ -2948,13 +2989,30 @@ function appendPracticeDebrief(debrief, ctx) {
   // Only offered when we actually have a partner to restart with — should
   // always be true for a real practice debrief, but the debrief endpoint
   // itself is defensive elsewhere, so this is too.
-  if (ctx && ctx.mode === "practice" && ctx.partnerProfileId) {
+  const retryLeft = !freeTry || freeTry.retryAvailable;
+  if (freeTry && !chatHasHelp()) {
+    const p = document.createElement("p");
+    p.className = "practice-debrief-try";
+    p.textContent = freeTry.retryAvailable
+      ? "You have one more free try at this talk. Start with the tip above and see what changes."
+      : "That was your second free try. With Pro you can rehearse as often as you need, on our strongest AI.";
+    card.appendChild(p);
+  }
+  if (!retryLeft && !chatHasHelp()) {
+    const proBtn = document.createElement("button");
+    proBtn.type = "button";
+    proBtn.className = "btn btn-gradient btn-sm";
+    proBtn.textContent = "Try Pro free";
+    proBtn.addEventListener("click", () => startCheckout("pro"));
+    footer.appendChild(proBtn);
+  }
+  if (retryLeft && ctx && ctx.mode === "practice" && ctx.partnerProfileId) {
     const retryBtn = document.createElement("button");
     retryBtn.type = "button";
     retryBtn.className = "btn btn-gradient btn-sm";
     retryBtn.id = "practice-debrief-retry-btn";
     retryBtn.textContent = "Try again";
-    retryBtn.addEventListener("click", () => retryPracticeConversation(ctx, retryBtn));
+    retryBtn.addEventListener("click", () => retryPracticeConversation({ ...ctx, retryOf: convId }, retryBtn));
     footer.appendChild(retryBtn);
   }
 
@@ -2978,14 +3036,15 @@ function appendPracticeDebrief(debrief, ctx) {
   footer.appendChild(coachLink);
   card.appendChild(footer);
 
+  // The card now says what comes next and has the button, so the note above the message box would only cover it.
+  if (practiceCapClosed) { const note = document.getElementById("practice-cap-note"); if (note) note.style.display = "none"; }
   chatDiv.appendChild(card);
   // start at the score, not at the buttons
   chatDiv.scrollTop += card.getBoundingClientRect().top - chatDiv.getBoundingClientRect().top - 72;
 }
 
-// "Try again" on the practice debrief card (task #91). Free-plan users
-// only get FREE_MONTHLY_PRACTICE_CONVERSATIONS rehearsal(s) a month, so this
-// can legitimately fail with the same upgrade-required shape sendMessage
+// "Try again" on the practice debrief card (task #91). The Free plan has one
+// talk a month with two tries, so this can legitimately fail with the same upgrade-required shape sendMessage
 // already handles — reuses showComposerError (with its "Try Pro free"
 // button) rather than a bare alert() for that specific case, since the
 // composer is always visible during Practice mode, debrief card or not.
@@ -3002,6 +3061,7 @@ async function retryPracticeConversation(ctx, btn) {
       intensity: ctx.intensity,
       roleSwap: ctx.roleSwap,
       memory: ctx.memory || null,
+      retryOf: ctx.retryOf,
     });
     if (!result.ok) {
       showComposerError(result.error || "Couldn't start a new rehearsal.", { upgradeRequired: result.upgradeRequired });
@@ -3352,7 +3412,7 @@ async function sendMessage(opts) {
       rollBackFailedSend();
       if (urgent) showHelpAfterFailure(message);
       if (data.practiceClosed) {
-        updatePracticeCap({ used: 8, limit: 8, closed: true });
+        updatePracticeCap(data.practice || { used: 8, limit: 8, closed: true });
         await showPracticeUpgradeModal();
         return;
       }

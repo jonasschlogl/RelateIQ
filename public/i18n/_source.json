@@ -1269,5 +1269,21 @@
  "Rate how connected you feel and answer one question about your relationship. It takes a minute, it stays private to you, and the questions never repeat.",
  "One rating and one question, to help you notice how the relationship is actually going. Completely optional, skip it anytime. Nothing depends on it.",
  "N/A",
- "You've used today's 2 free message checks. They reset tomorrow. Pro gives you 40 a day, three rewrites each, tailored to the person. Try it free for 7 days."
+ "You've used today's 2 free message checks. They reset tomorrow. Pro gives you 40 a day, three rewrites each, tailored to the person. Try it free for 7 days.",
+ "Free: one talk a month, with two tries.",
+ "You still have a second free try at this month's talk.",
+ "You've used both free tries this month. They come back on the 1st, or get Pro for unlimited practice.",
+ "This try is finished. See how it went, then try the same talk once more for free.",
+ "You've used both free tries. You can still read this and get your feedback. Pro gives you unlimited rehearsals on our strongest AI, with feedback after each one.",
+ "You've used both free tries. You can still read this and get your feedback.",
+ "Second free try: {0} of {1} messages used.",
+ "First free try: {0} of {1} messages used. You get feedback, then one more try.",
+ "This try is finished. Get your feedback above.",
+ "First try: {0}/10. This try: {1}/10.",
+ "You have one more free try at this talk. Start with the tip above and see what changes.",
+ "That was your second free try. With Pro you can rehearse as often as you need, on our strongest AI.",
+ "The Free plan includes one rehearsal a month, with two tries. It comes back on the 1st, or upgrade to Pro for unlimited rehearsals.",
+ "Open it",
+ "That was a lot of messages in one minute. Wait a moment and send it again.",
+ "This account sent an unusually high number of messages today, so we paused it until tomorrow. If this is really you, get in touch and we'll sort it out."
 ]
