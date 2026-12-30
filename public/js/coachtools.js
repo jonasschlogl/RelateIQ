@@ -31,6 +31,7 @@
     // what the other person said last, so the check knows what the message answers
     lastTheirs: function () { var all = document.querySelectorAll("#chat .partner-msg .msg-text"); var el = all[all.length - 1]; return el ? el.textContent : ""; },
     onClose: null,
+    source: null, // () => options for sourceCard(): what "Upload a chat" does on this page
   };
   var PRIV_PLACEHOLDER = { tone: "Write what you want to say…", apology: "Write your apology…" };
   var LOCK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>';
@@ -124,8 +125,8 @@
     inp.focus();
     try { inp.setSelectionRange(txt.length, txt.length); } catch (e) {}
   }
-  // The help was for one message: once it is used or sent, its card goes away. A reading of an uploaded chat stays.
-  function sent() { document.querySelectorAll(".tr.priv:not(.upload)").forEach(function (c) { c.remove(); }); }
+  // The help was for one message: once it is used or sent, its card goes away. The card for an uploaded chat stays.
+  function sent() { document.querySelectorAll(".tr.priv:not(.src)").forEach(function (c) { c.remove(); }); }
   function verHtml(v, i, priv) {
     return '<div class="tr-ver"><span class="lab">' + esc(v.label) + "</span><p data-no-i18n>" + esc(v.text) + "</p>" +
       (priv ? '<button type="button" class="use" data-use="' + i + '">Use this</button>' : "") + '<button type="button" data-copy="' + i + '">Copy</button></div>';
@@ -250,48 +251,97 @@
     if (pro) pro.addEventListener("click", function () { if (typeof startCheckout === "function") startCheckout("pro"); });
   }
 
-  // "Upload a chat" in Practice and Together: a private reading of a real conversation, with words the person can use.
-  // It goes to /api/read-it, which keeps neither the chat nor the pictures.
-  async function readPrivate(files) {
-    if (busy || !files || !files.length || !window.ChatFile) return;
-    var complain = function (m) { if (typeof showComposerError === "function") showComposerError(m); };
-    if (typeof freeDailyLimitReached === "function" && freeDailyLimitReached()) { if (typeof showDailyLimitUpgradeModal === "function") await showDailyLimitUpgradeModal(); return; }
-    var r;
-    try { r = await ChatFile.read(files, ((typeof getUser === "function" && getUser()) || {}).name); } catch (e) { complain("I couldn't open that file."); return; }
-    if (r.error) { complain(r.error); return; }
-    var body = { ask: "reply" };
-    if (r.kind === "images") {
-      var shots = await ChatFile.shrinkAll(r.files);
-      if (!shots.length) { complain("Those pictures couldn't be opened."); return; }
-      body.images = shots.map(function (s) { return { dataUrl: s.dataUrl }; });
-    } else body.text = r.text;
-    var chat = $(host.chatId);
-    if (!chat) return;
+  // "Upload a chat" in Practice and Together. There it does not write a reading, it gives the AI something to know:
+  // in Practice how the partner really writes, in Together what the talk is about. One card for both: what it is for, the upload,
+  // and afterwards the text the AI got, which the person can read, change or take back. Only they see it.
+  //   o = { kick, intro, fields: [{key, label, max, rows}], values: {key: text} | null, savedNote, saveLabel, draftNote,
+  //         upload(files) -> {values, saved} | {error, upgradeRequired}, save(values) -> {values} | {error}, remove() -> {} | {error},
+  //         onHide }
+  function sourceCard(o) {
     var card = document.createElement("div");
-    card.className = "tr priv upload";
-    var head = '<div class="tr-head"><span class="tr-kick">Your uploaded chat</span></div>';
-    card.innerHTML = PRIV_LINE + head + '<div class="tr-busy" style="margin-top:14px"><span class="tr-spin"></span>Reading it carefully\u2026</div>';
-    chat.appendChild(card);
-    chat.scrollTop = chat.scrollHeight;
-    busy = true;
-    try {
-      var res = await authFetch("/api/read-it", { method: "POST", body: JSON.stringify(body) });
-      var d = await safeJson(res);
-      if (!res.ok) failCard(card, "Your uploaded chat", d);
+    card.className = "tr priv src";
+    card.addEventListener("click", function (e) { e.stopPropagation(); });
+    var file = document.createElement("input");
+    file.type = "file"; file.multiple = true; file.hidden = true;
+    file.accept = ".txt,.json,.zip,image/png,image/jpeg,image/webp";
+    var state = { values: o.values || null, saved: !!o.values, note: "", error: null, busy: "" };
+    var has = function () { return !!state.values && o.fields.some(function (f) { return String(state.values[f.key] || "").trim(); }); };
+    function read() { var v = {}; o.fields.forEach(function (f) { var el = card.querySelector('[data-f="' + f.key + '"]'); v[f.key] = el ? el.value.trim() : ""; }); return v; }
+    function draw() {
+      var full = has();
+      var h = PRIV_LINE + '<div class="tr-head"><span class="tr-kick">' + esc(o.kick) + "</span></div>";
+      if (state.busy) h += '<div class="tr-busy" style="margin-top:14px"><span class="tr-spin"></span>' + esc(state.busy) + "</div>";
       else {
-        var row = function (k, v, w) { return v ? "<div><b>" + k + "</b><span data-no-i18n>" + esc(v) + (w ? " \u00B7 " + esc(w) : "") + "</span></div>" : ""; };
-        var h = PRIV_LINE + head + '<p class="tr-read" data-no-i18n>' + esc(d.headline) + "</p>";
-        h += '<div class="tr-extra">' + row("What they likely need", d.theyNeed, d.theyNeedWhy) + row("What you can do", d.yourPart, d.yourPartWhy) + "</div>";
-        h += '<div class="tr-vers">' + (d.replies || []).map(function (v, i) { return verHtml(v, i, true); }).join("") + "</div>";
-        if (d.patternWhy) h += '<details class="tr-why"><summary><span>See why</span></summary><div class="tr-extra"><div><b data-no-i18n>' + esc(d.pattern || "") + "</b><span data-no-i18n>" + esc(d.patternWhy) + "</span></div></div></details>";
-        card.innerHTML = h + HIDE;
-        if (d.safety && window.HelpCard) { var hc = HelpCard.build("violence"); if (hc) card.appendChild(hc); }
-        wireVersions(card, d.replies || []);
-        if (typeof refreshPlanBadge === "function") refreshPlanBadge();
+        h += '<p class="tr-read">' + esc(full ? (state.saved ? o.savedNote : o.draftNote || o.savedNote) : o.intro) + "</p>";
+        if (full) h += o.fields.map(function (f) { return '<label class="src-l"><span>' + esc(f.label) + '</span><textarea data-f="' + f.key + '" data-no-i18n rows="' + (f.rows || 3) + '" maxlength="' + f.max + '">' + esc(state.values[f.key] || "") + "</textarea></label>"; }).join("");
+        if (state.error) h += '<p class="src-err" role="alert">' + esc(state.error.error) + "</p>";
+        h += '<div class="tr-foot">';
+        if (full) h += '<button type="button" class="use" data-a="save"' + (state.saved ? " hidden" : "") + ">" + esc(state.saved ? "Save changes" : o.saveLabel || "Save changes") + "</button>";
+        h += '<button type="button" class="' + (full ? "" : "use") + '" data-a="up">' + (full ? "Upload another chat" : "Upload a chat") + "</button>";
+        if (full) h += '<button type="button" data-a="rm">' + (state.saved ? "Remove" : "Don't use it") + "</button>";
+        if (state.error && state.error.upgradeRequired) h += '<button type="button" data-a="pro">Try Pro free</button>';
+        if (o.onHide) h += '<button type="button" data-a="hide">Hide</button>';
+        h += "</div>";
+        if (!full) h += '<p class="src-small">A WhatsApp, Telegram, Instagram or Messenger export, or screenshots.</p>';
+        if (state.note) h += '<p class="tr-saved">' + esc(state.note) + "</p>";
       }
-    } catch (e) { failCard(card, "Your uploaded chat", {}); }
-    busy = false;
-    try { card.scrollIntoView({ block: "start", behavior: "smooth" }); } catch (e) { chat.scrollTop = chat.scrollHeight; }
+      card.innerHTML = h;
+      card.appendChild(file);
+      if (state.help && window.HelpCard) { var hc = HelpCard.build("violence"); if (hc) card.appendChild(hc); }
+      card.querySelectorAll("textarea").forEach(function (t) {
+        var fit = function () { t.style.height = "auto"; t.style.height = Math.min(t.scrollHeight + 2, 260) + "px"; };
+        t.addEventListener("input", function () { fit(); var b = card.querySelector('[data-a="save"]'); if (b) b.hidden = false; });
+        requestAnimationFrame(fit);
+      });
+      card.querySelectorAll("[data-a]").forEach(function (b) { b.addEventListener("click", function () { act(b.dataset.a); }); });
+    }
+    async function run(label, fn, done) {
+      state.busy = label; state.error = null; state.note = ""; draw();
+      var r;
+      try { r = await fn(); } catch (e) { r = { error: "Couldn't connect to the server." }; }
+      state.busy = "";
+      if (!r || r.error) state.error = r && r.error ? r : { error: "Couldn't read that right now. Please try again." };
+      else done(r);
+      draw();
+      if (typeof refreshPlanBadge === "function") refreshPlanBadge();
+    }
+    function act(a) {
+      if (a === "up") file.click();
+      else if (a === "hide") { card.remove(); o.onHide(); }
+      else if (a === "pro") { if (typeof startCheckout === "function") startCheckout("pro"); }
+      else if (a === "save") { var v = read(); state.values = v; run("Saving\u2026", function () { return o.save(v); }, function (r) { state.values = r.values; state.saved = true; state.note = "Saved."; }); }
+      else if (a === "rm") {
+        if (!state.saved) { state.values = null; state.help = false; draw(); return; }
+        run("Saving\u2026", function () { return o.remove(); }, function () { state.values = null; state.saved = false; });
+      }
+    }
+    file.addEventListener("change", function () {
+      var files = Array.from(file.files || []); file.value = "";
+      if (!files.length) return;
+      if (typeof freeDailyLimitReached === "function" && freeDailyLimitReached()) { if (typeof showDailyLimitUpgradeModal === "function") showDailyLimitUpgradeModal(); return; }
+      run("Reading it carefully\u2026", function () { return o.upload(files); }, function (r) { state.values = r.values; state.saved = !!r.saved; state.help = !!r.help; });
+    });
+    draw();
+    return card;
+  }
+
+  // Files to { messages, images }: exports and text become plain lines, pictures are shrunk. For learning how someone writes.
+  async function filesForLearning(files) {
+    var pics = files.filter(function (f) { return /^image\//.test(f.type); }).slice(0, 8), texts = files.filter(function (f) { return !/^image\//.test(f.type); });
+    var out = { messages: "", images: [] };
+    if (texts.length) out.messages = (await ChatFile.readForPartner(texts, 12000)).text;
+    if (pics.length) out.images = (await ChatFile.shrinkAll(pics)).map(function (s) { return { dataUrl: s.dataUrl }; });
+    if (!out.messages && !out.images.length) return { error: "I couldn't read that. Use a chat export (.txt, .zip, .json) or screenshots." };
+    return out;
+  }
+
+  // Shows the page's own card for "Upload a chat" at the end of the chat (or brings the open one into view).
+  function showSource() {
+    var chat = $(host.chatId);
+    if (!chat || !host.source) return;
+    var card = chat.querySelector(".tr.src");
+    if (!card) { card = sourceCard(host.source()); chat.appendChild(card); }
+    try { card.scrollIntoView({ block: "center", behavior: "smooth" }); } catch (e) { chat.scrollTop = chat.scrollHeight; }
   }
 
   // A tool result that was saved in the conversation, drawn again when the chat is opened.
@@ -340,5 +390,5 @@
     });
   });
 
-  window.CoachTools = { setup: function (o) { Object.assign(host, o); }, isPrivate: function () { return host.isPrivate(); }, readPrivate: readPrivate, sent: sent, renderStored: renderStored, open: open, close: close, send: send, active: function () { return !!mode; } };
+  window.CoachTools = { setup: function (o) { Object.assign(host, o); }, isPrivate: function () { return host.isPrivate(); }, sourceCard: sourceCard, filesForLearning: filesForLearning, showSource: showSource, sent: sent, renderStored: renderStored, open: open, close: close, send: send, active: function () { return !!mode; } };
 })();

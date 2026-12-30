@@ -975,3 +975,35 @@ html.is-embed body.ui.v2.tg-in-room #tg-room:not(.closed) { height: 100dvh; }
 body.tool-on .tg-hint, body.tool-on .tg-chips, body.tool-on .tg-done { display: none !important; }
 @media (max-width: 900px) { .ui .tool-head { flex-wrap: wrap; justify-content: flex-start; gap: 8px 10px; } .ui .tool-left { margin-left: 0; } }
 .ui .tg-msg.sys { font: 500 13px/1.5 "DM Sans", sans-serif; color: var(--ui-muted); }
+
+/* the card for an uploaded chat (Practice: how the partner writes, Together: background for the mediator) */
+.ui .tr.src .tr-head { margin: 0; }
+.ui .tr.src .tr-read { font-size: 15px; line-height: 1.55; margin-top: 10px; }
+.ui .src-l { display: block; margin-top: 14px; }
+.ui .src-l span { display: block; margin-bottom: 6px; font: 600 13px "DM Sans", sans-serif; color: var(--ui-ink2); }
+.ui .src-l textarea { display: block; width: 100%; box-sizing: border-box; padding: 11px 14px; border: 1px solid var(--ui-line2); border-radius: 14px; background: var(--ui-bg); color: var(--ui-ink); font: 400 15px/1.55 "DM Sans", sans-serif; resize: none; }
+.ui .src-l textarea:focus { outline: none; border-color: var(--ui-ink); }
+.ui .src-err { margin: 12px 0 0; color: var(--ui-bad); font: 500 14px/1.5 "DM Sans", sans-serif; }
+.ui .src-small { margin: 10px 0 0; color: var(--ui-muted); font: 400 12.5px/1.45 "DM Sans", sans-serif; }
+.ui .tr-foot button[hidden] { display: none; }
+.ui .tr-foot button.use { background: var(--ui-ink); color: var(--ui-on-ink); border-color: var(--ui-ink); }
+.ui .partner-real { display: flex; align-items: center; gap: 14px; margin: 8px 0 0; padding: 14px 16px; border-radius: 16px; background: var(--ui-soft); }
+.ui .partner-form .partner-real { margin: 14px 0; }
+.ui .partner-real.open { display: block; padding: 0; background: none; }
+.ui .partner-real.open .tr { margin: 0; animation: none; }
+.ui .partner-real-tx { flex: 1; min-width: 0; }
+.ui .partner-real-tx b { display: block; font: 600 14.5px/1.35 "DM Sans", sans-serif; color: var(--ui-ink); }
+.ui .partner-real-tx span { display: block; margin-top: 2px; font: 400 13.5px/1.45 "DM Sans", sans-serif; color: var(--ui-ink2); }
+.ui .partner-real-btn { flex: none; height: 36px; padding: 0 14px; border-radius: 99px; border: 1px solid var(--ui-ink); background: var(--ui-ink); color: var(--ui-on-ink); font: 600 13px "DM Sans", sans-serif; cursor: pointer; }
+.ui .partner-real-btn:hover { background: var(--ui-ink-h, var(--ui-ink)); }
+@media (max-width: 520px) { .ui .partner-real:not(.open) { flex-direction: column; align-items: stretch; gap: 10px; } .ui .partner-real-btn { align-self: flex-start; } }
+.ui .partner-form details.partner-more > summary { cursor: pointer; font: 600 14px "DM Sans", sans-serif; }
+
+/* Together: delete for me */
+.ui .tg-item-row { position: relative; display: flex; align-items: center; }
+.ui .tg-item-row .tg-item { flex: 1; min-width: 0; padding-right: 60px; }
+.ui .tg-item-x { position: absolute; right: 12px; width: 38px; height: 38px; border: 0; border-radius: 50%; background: none; color: var(--ui-muted); display: grid; place-items: center; cursor: pointer; }
+.ui .tg-item-x:hover { background: rgba(59, 34, 24, .07); color: var(--ui-ink); }
+.ui .tg-item-x svg { width: 19px; height: 19px; }
+.ui .tg-wait-ctx { margin-top: 14px; }
+.ui .tg-wait-ctx .tr { margin: 0; animation: none; }

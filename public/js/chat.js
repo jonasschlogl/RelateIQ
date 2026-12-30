@@ -98,6 +98,30 @@ function composerPlaceholder(mode) {
   return isNarrow ? "What's going on?" : "What's going on?";
 }
 
+if (window.CoachTools) {
+  CoachTools.setup({
+    source: () => {
+      const convId = currentConversationId;
+      const post = async (body) => {
+        const res = await authFetch(`/api/conversations/${encodeURIComponent(convId)}/partner-style`, { method: "POST", body: JSON.stringify(body) });
+        const d = await safeJson(res);
+        if (!res.ok) return { error: d.error || "Couldn't learn from those messages right now.", upgradeRequired: !!d.upgradeRequired };
+        currentConvCtx.learnedProfile = d.profile;
+        currentConvCtx.learnedVoice = d.voice;
+        return d;
+      };
+      return realStyleCard({
+        name: currentConvCtx.partnerName || "them",
+        profile: currentConvCtx.learnedProfile,
+        voice: currentConvCtx.learnedVoice,
+        post,
+        remove: () => post({ profile: "", voice: "" }),
+        onHide: () => {},
+      });
+    },
+  });
+}
+
 document.addEventListener("DOMContentLoaded", async () => {
   requireAuth();
 
@@ -1461,7 +1485,11 @@ function openPartnerForm(partner) {
   document.getElementById("partner-context").value = partner?.context || "";
   document.getElementById("partner-attachment").value = partner?.attachmentStyle || "";
   document.getElementById("partner-real-text").value = "";
-  document.getElementById("partner-files-note").textContent = "";
+  partnerFormFiles = null;
+  document.getElementById("partner-files-note").textContent = PARTNER_FILES_INTRO;
+  document.getElementById("partner-files-btn").textContent = "Upload a chat";
+  // an existing partner has the same upload in the list, right under the name
+  document.getElementById("partner-real-new").style.display = partner ? "none" : "";
   partnerFormMemory = partner?.memory || null;
   const mslot = document.getElementById("partner-memory-slot");
   if (mslot && window.MemoryPicker) {
@@ -1488,25 +1516,24 @@ function closePartnerForm() {
   document.getElementById("show-partner-form-btn").style.display = "block";
 }
 
-// The "Upload chat or files" button in the partner form fills the box below it with what it reads from the files.
+// The upload in the form for a new partner: the files are read now and learned from once the profile is saved.
+let partnerFormFiles = null;
+const PARTNER_FILES_INTRO = "Upload your chat and the AI writes and reacts like them. Optional, only you see it.";
 function wirePartnerFiles() {
   const btn = document.getElementById("partner-files-btn");
   const input = document.getElementById("partner-files-input");
   const note = document.getElementById("partner-files-note");
-  const box = document.getElementById("partner-real-text");
-  if (!btn || !input || !box || !window.ChatFile) return;
+  if (!btn || !input || !note || !window.CoachTools) return;
   btn.addEventListener("click", () => input.click());
   input.addEventListener("change", async () => {
     const files = Array.from(input.files || []);
     input.value = "";
     if (!files.length) return;
-    note.textContent = "Reading…";
-    const r = await ChatFile.readForPartner(files, 12000);
-    if (!r.text) { note.textContent = "I couldn't read those files. Chat exports and text files work."; return; }
-    box.value = (box.value ? box.value.trim() + "\n\n" : "") + r.text;
-    box.value = box.value.slice(-12000);
-    box.dispatchEvent(new Event("input", { bubbles: true }));
-    note.textContent = files.length === 1 ? files[0].name : files.length + " files";
+    note.textContent = "Reading it carefully…";
+    const r = await CoachTools.filesForLearning(files);
+    partnerFormFiles = r.error ? null : r;
+    note.textContent = r.error || "Added. The AI learns it when you start.";
+    btn.textContent = r.error ? "Upload a chat" : "Change";
   });
 }
 
@@ -1590,6 +1617,11 @@ async function renderPracticeSetup() {
         <div class="form-error" id="partner-form-error" style="display:none;"></div>
         <label for="partner-name">Who is it with?</label>
         <input type="text" id="partner-name" required maxlength="60" placeholder="e.g. Alex" autocomplete="off" />
+        <div class="partner-real" id="partner-real-new">
+          <div class="partner-real-tx"><b>Make them sound real</b><span id="partner-files-note">Upload your chat and the AI writes and reacts like them. Optional, only you see it.</span></div>
+          <button type="button" class="partner-real-btn" id="partner-files-btn">Upload a chat</button>
+          <input type="file" id="partner-files-input" multiple accept=".txt,.json,.zip,image/png,image/jpeg,image/webp" hidden />
+        </div>
         <details class="partner-more" id="partner-more">
         <summary>Tell me more about them <small>optional, makes it feel more real</small></summary>
         <label for="partner-traits">Personality: how they usually are</label>
@@ -1604,14 +1636,8 @@ async function renderPracticeSetup() {
           <option value="avoidant">Avoidant</option>
           <option value="disorganized">Disorganized (Fearful-Avoidant)</option>
         </select>
-        <label>Real messages from them <span class="text-muted">(optional)</span></label>
-        <p class="text-muted" style="font-size:12px; margin:2px 0 8px;">Upload a chat export or a text file, or paste messages. The AI learns how they write.</p>
-        <div class="partner-files-row">
-          <button type="button" class="btn btn-ghost btn-sm" id="partner-files-btn">Upload chat or files</button>
-          <span class="text-muted partner-files-note" id="partner-files-note"></span>
-          <input type="file" id="partner-files-input" multiple accept=".txt,.json,.zip,.md,.csv,text/plain" hidden />
-        </div>
-        <textarea id="partner-real-text" rows="3" maxlength="12000" placeholder="Or paste messages here…"></textarea>
+        <label for="partner-real-text">Or paste a few of their messages <span class="text-muted">(optional)</span></label>
+        <textarea id="partner-real-text" rows="3" maxlength="12000" placeholder="Paste messages here…"></textarea>
         <label>Memory</label>
         <div id="partner-memory-slot"></div>
         <p class="text-muted" style="font-size:12px; margin-top:8px;">When set, RelationshipAI plays them with realistic patterns for that style (like pulling back under pressure, or needing more reassurance) so the practice feels closer to the real thing.</p>
@@ -1710,7 +1736,9 @@ async function renderPracticeSetup() {
     const traits = document.getElementById("partner-traits").value.trim();
     const context = document.getElementById("partner-context").value.trim();
     const attachmentStyle = document.getElementById("partner-attachment").value;
-    const realText = (document.getElementById("partner-real-text")?.value || "").trim();
+    const pasted = (document.getElementById("partner-real-text")?.value || "").trim();
+    const realText = [partnerFormFiles?.messages, pasted].filter(Boolean).join("\n\n").slice(-12000);
+    const realImages = partnerFormFiles?.images || [];
     const errorBox = document.getElementById("partner-form-error");
     errorBox.style.display = "none";
 
@@ -1728,8 +1756,8 @@ async function renderPracticeSetup() {
           errorBox.style.display = "block";
           return;
         }
-        if (realText.length >= 40) {
-          const lr = await authFetch(`/api/partners/${encodeURIComponent(updated.id)}/learn-from-messages`, { method: "POST", body: JSON.stringify({ messages: realText }) });
+        if (realText.length >= 40 || realImages.length) {
+          const lr = await authFetch(`/api/partners/${encodeURIComponent(updated.id)}/learn-from-messages`, { method: "POST", body: JSON.stringify({ messages: realText, images: realImages }) });
           const learned = await safeJson(lr);
           if (!lr.ok) { errorBox.textContent = learned.error || "Couldn't learn from those messages."; errorBox.style.display = "block"; return; }
           updated = learned;
@@ -1749,9 +1777,9 @@ async function renderPracticeSetup() {
           errorBox.style.display = "block";
           return;
         }
-        if (realText.length >= 40) {
+        if (realText.length >= 40 || realImages.length) {
           try {
-            const lr = await authFetch(`/api/partners/${encodeURIComponent(partner.id)}/learn-from-messages`, { method: "POST", body: JSON.stringify({ messages: realText }) });
+            const lr = await authFetch(`/api/partners/${encodeURIComponent(partner.id)}/learn-from-messages`, { method: "POST", body: JSON.stringify({ messages: realText, images: realImages }) });
             const learned = await safeJson(lr);
             if (lr.ok) partner = learned;
           } catch (_) { /* the profile is saved; the messages can be added again later */ }
@@ -1980,176 +2008,46 @@ function buildPartnerCard(p) {
   return card;
 }
 
-// Purely informational — RelationshipAI learns this partner's behavioral profile
-// from the user's own past Coach Chat messages fully automatically, in the
-// background, right before a practice session starts (see
-// learnPartnerProfileIfStale in server.js). There's nothing to click to make
-// it happen; this row just shows what it has already noticed, if anything,
-// with a quiet "view" toggle — never a button that triggers the learning
-// itself. Renders nothing at all for a partner it hasn't learned about yet
-// (e.g. brand new, or not enough Coach Chat history), so the list stays
-// clean instead of nagging.
+// "Make Alex sound real", right under each partner: a line with the reason and one button. It opens into the card with the
+// upload and, once the AI knows something (from a chat, or by itself from Coach), the text it uses, which can be corrected.
 function buildPartnerLearnRow(p) {
   const row = document.createElement("div");
-  row.className = "partner-learn-row";
-
-  // Purely informational half — what RelationshipAI already knows, if anything.
-  // Renders nothing here for a partner it hasn't learned about yet (e.g.
-  // brand new, or not enough material), so the list stays clean instead of
-  // nagging. The wording distinguishes a profile built from real, pasted-in
-  // messages (higher fidelity) from one inferred from Coach Chat mentions.
-  if (p.learnedProfile) {
-    const sourceLabel = p.learnedProfileSource === "real_messages" ? "from the real messages you added" : "from your chats";
-    const info = document.createElement("span");
-    info.className = "partner-learn-meta";
-    info.innerHTML = `RelationshipAI has picked up on a few things about ${escapeHtml(p.name)} ${escapeHtml(sourceLabel)} (updated ${escapeHtml(formatShortDate(p.learnedProfileUpdatedAt))}), <button class="partner-learn-toggle" type="button">view</button> · <button class="partner-learn-toggle partner-learn-reset" type="button">forget this</button>`;
-    const box = document.createElement("div");
-    box.className = "partner-learned-box";
-    box.style.display = "none";
-    row.appendChild(info);
-    row.appendChild(box);
-
-    const toggleBtn = info.querySelector(".partner-learn-toggle");
-    toggleBtn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      const showing = box.style.display !== "none";
-      box.style.display = showing ? "none" : "block";
-      if (!showing) {
-        box.textContent = [p.learnedProfile, p.learnedVoice ? `Voice: ${p.learnedVoice}` : ""].filter(Boolean).join("\n\n");
-      }
-      toggleBtn.textContent = showing ? "view" : "hide";
-    });
-
-    // Clears what RelationshipAI has learned so far (see resetLearned in PATCH
-    // /api/partners/:id, server.js) — useful if it's picked up on something
-    // stale or wrong. A fresh Coach Chat conversation, or pasting in real
-    // messages again (see buildImportMessagesRow below), will rebuild it.
-    const resetBtn = info.querySelector(".partner-learn-reset");
-    resetBtn.addEventListener("click", async (e) => {
-      e.stopPropagation();
-      const ok = await showAppConfirm(
-        `Forget what RelationshipAI has learned about ${p.name}? Their name, traits, and context stay. Only the learned behavior/voice profile is cleared.`,
-        { confirmLabel: "Forget it", danger: true }
-      );
-      if (!ok) return;
-      try {
-        const res = await authFetch(`/api/partners/${encodeURIComponent(p.id)}`, {
-          method: "PATCH",
-          body: JSON.stringify({ resetLearned: true }),
-        });
-        const updated = await safeJson(res);
-        if (!res.ok) {
-          await showAppAlert(updated.error || "Couldn't reset that right now.");
-          return;
-        }
-        const idx = partners.findIndex((x) => x.id === updated.id);
-        if (idx !== -1) partners[idx] = updated;
-        renderPartnerList();
-      } catch (err) {
-        await showAppAlert("Couldn't connect to the server.");
-      }
-    });
-  }
-
-  row.appendChild(buildImportMessagesRow(p));
-
+  row.className = "partner-real";
+  const known = !!(p.learnedProfile || p.learnedVoice);
+  const real = known && p.learnedProfileSource === "real_messages";
+  const close = () => row.replaceWith(buildPartnerLearnRow(partners.find((x) => x.id === p.id) || p));
+  const keep = (updated) => { const idx = partners.findIndex((x) => x.id === p.id); if (idx !== -1) partners[idx] = updated; return { profile: updated.learnedProfile, voice: updated.learnedVoice }; };
+  const call = async (path, method, body) => {
+    const res = await authFetch(`/api/partners/${encodeURIComponent(p.id)}${path}`, { method, body: JSON.stringify(body) });
+    const d = await safeJson(res);
+    return res.ok ? keep(d) : { error: d.error || "Couldn't learn from those messages right now.", upgradeRequired: !!d.upgradeRequired };
+  };
+  const tx = document.createElement("div");
+  tx.className = "partner-real-tx";
+  const b = document.createElement("b");
+  b.textContent = real ? `${p.name} sounds like your real chat` : `Make ${p.name} sound real`;
+  const sp = document.createElement("span");
+  sp.textContent = real ? `Updated ${formatShortDate(p.learnedProfileUpdatedAt)}. You can change it, also during the rehearsal.` : `Upload your chat and the AI writes and reacts like ${p.name}. Only you see it.`;
+  tx.append(b, sp);
+  const btn = document.createElement("button");
+  btn.type = "button";
+  btn.className = "partner-real-btn";
+  btn.textContent = real ? "Change" : "Upload a chat";
+  btn.addEventListener("click", () => {
+    const card = CoachTools.sourceCard(realStyleCard({
+      name: p.name,
+      profile: p.learnedProfile,
+      voice: p.learnedVoice,
+      fromChats: known && !real,
+      post: (body) => (body.messages !== undefined ? call("/learn-from-messages", "POST", body) : call("", "PATCH", { learnedProfile: body.profile, learnedVoice: body.voice })),
+      remove: () => call("", "PATCH", { resetLearned: true }),
+      onHide: close,
+    }));
+    row.replaceChildren(card);
+    row.classList.add("open");
+  });
+  row.append(tx, btn);
   return row;
-}
-
-// Explicit, user-triggered counterpart to the automatic learning above: lets
-// the user paste in real messages their partner actually sent (a chat
-// export, transcribed screenshots, whatever they have) for a more accurate
-// profile than anything inferred secondhand from Coach Chat. See POST
-// /api/partners/:id/learn-from-messages in server.js.
-function buildImportMessagesRow(p) {
-  const wrap = document.createElement("div");
-  wrap.className = "partner-import-row";
-
-  const toggleBtn = document.createElement("button");
-  toggleBtn.type = "button";
-  toggleBtn.className = "partner-learn-toggle partner-import-toggle";
-  toggleBtn.textContent = p.learnedProfileSource === "real_messages" ? "+ Update with more real messages" : "+ Add real messages for a more accurate profile";
-  wrap.appendChild(toggleBtn);
-
-  const form = document.createElement("div");
-  form.className = "partner-import-form";
-  form.style.display = "none";
-  form.innerHTML = `
-    <p class="text-muted" style="font-size:12px; margin:6px 0;">Paste in real messages ${escapeHtml(p.name)} actually sent you (a chat export, or just copy-pasted texts). RelationshipAI will pick up on how they actually write, not just how you've described them.</p>
-    <div class="partner-files-row"><button type="button" class="btn btn-ghost btn-sm partner-import-files">Upload chat or files</button><span class="text-muted partner-files-note"></span><input type="file" multiple accept=".txt,.json,.zip,.md,.csv,text/plain" hidden /></div>
-    <textarea class="partner-import-textarea" rows="5" maxlength="12000" placeholder="Paste messages here…"></textarea>
-    <div class="form-error partner-import-error" style="display:none;"></div>
-    <button type="button" class="btn btn-gradient btn-sm partner-import-submit">Learn from these messages</button>
-  `;
-  wrap.appendChild(form);
-
-  const textarea = form.querySelector(".partner-import-textarea");
-  const errorBox = form.querySelector(".partner-import-error");
-  const submitBtn = form.querySelector(".partner-import-submit");
-  // Generous cap — this field is explicitly for pasting in a whole chat
-  // export (up to 12,000 characters), unlike the shorter free-text fields
-  // elsewhere that use the 240px default.
-  autoGrowTextarea(textarea, 320);
-
-  const fBtn = form.querySelector(".partner-import-files");
-  const fInput = form.querySelector('input[type="file"]');
-  const fNote = form.querySelector(".partner-files-note");
-  fBtn.addEventListener("click", (e) => { e.stopPropagation(); fInput.click(); });
-  fInput.addEventListener("click", (e) => e.stopPropagation());
-  fInput.addEventListener("change", async () => {
-    const files = Array.from(fInput.files || []);
-    fInput.value = "";
-    if (!files.length || !window.ChatFile) return;
-    fNote.textContent = "Reading…";
-    const r = await ChatFile.readForPartner(files, 12000);
-    if (!r.text) { fNote.textContent = "I couldn't read those files."; return; }
-    textarea.value = ((textarea.value ? textarea.value.trim() + "\n\n" : "") + r.text).slice(-12000);
-    textarea.dispatchEvent(new Event("input", { bubbles: true }));
-    fNote.textContent = files.length === 1 ? files[0].name : files.length + " files";
-  });
-
-  toggleBtn.addEventListener("click", (e) => {
-    e.stopPropagation();
-    const showing = form.style.display !== "none";
-    form.style.display = showing ? "none" : "block";
-  });
-  textarea.addEventListener("click", (e) => e.stopPropagation());
-
-  submitBtn.addEventListener("click", async (e) => {
-    e.stopPropagation();
-    const messages = textarea.value.trim();
-    errorBox.style.display = "none";
-    if (!messages) {
-      errorBox.textContent = "Paste a few messages first.";
-      errorBox.style.display = "block";
-      return;
-    }
-    submitBtn.disabled = true;
-    submitBtn.textContent = "Learning…";
-    try {
-      const res = await authFetch(`/api/partners/${encodeURIComponent(p.id)}/learn-from-messages`, {
-        method: "POST",
-        body: JSON.stringify({ messages }),
-      });
-      const updated = await safeJson(res);
-      if (!res.ok) {
-        errorBox.textContent = updated.error || "Couldn't learn from those messages right now.";
-        errorBox.style.display = "block";
-        return;
-      }
-      const idx = partners.findIndex((x) => x.id === p.id);
-      if (idx !== -1) partners[idx] = updated;
-      renderPartnerList();
-    } catch (err) {
-      errorBox.textContent = "Couldn't connect to the server.";
-      errorBox.style.display = "block";
-    } finally {
-      submitBtn.disabled = false;
-      submitBtn.textContent = "Learn from these messages";
-    }
-  });
-
-  return wrap;
 }
 
 // Shared by selectPartnerAndStart (the setup screen's "Start practicing")
@@ -2412,6 +2310,8 @@ async function openConversation(id, preloadedConv) {
       memory: conv.memory || null,
       intensity: conv.intensity || null,
       roleSwap: !!conv.practiceRoleSwap,
+      learnedProfile: conv.partnerLearnedProfile || "",
+      learnedVoice: conv.partnerLearnedVoice || "",
     };
     currentConvHasUserMessage = (conv.messages || []).some((m) => m.role === "user");
     updateExportButtonVisibility();
@@ -3180,14 +3080,43 @@ function appendChatStatsCard(st) {
 
 // ---- Read it, inside Coach --------------------------------------------------
 // Uploading a chat happens inside the Coach chat itself: pick the file, it is sent to Coach, and Coach asks what the person wants from it.
-function openReadIt() { document.getElementById("chat-file-input")?.click(); }
+function openReadIt() {
+  // In a rehearsal the upload teaches the AI how the partner really writes, any time.
+  if (currentMode === "practice" && window.CoachTools) { CoachTools.showSource(); return; }
+  document.getElementById("chat-file-input")?.click();
+}
+
+// "Make Alex sound real": the same card before a rehearsal (in the partner list) and during it (behind +).
+// `profile`/`voice`: what the AI already knows. `post(body)` saves it and resolves to { profile, voice } or { error }.
+function realStyleCard({ name, profile, voice, fromChats, post, remove, onHide }) {
+  const values = profile || voice ? { profile: profile || "", voice: voice || "" } : null;
+  const done = (r) => (r.error ? r : { values: { profile: r.profile || "", voice: r.voice || "" }, saved: true });
+  return {
+    kick: `Make ${name} sound real`,
+    intro: `Upload your chat with ${name}. The AI learns how they really write and react, so the rehearsal feels like the real talk.`,
+    savedNote: fromChats
+      ? `This is what the AI picked up about ${name} from your chats with Coach. Upload a real chat to make it more exact, or correct it here.`
+      : `The AI plays ${name} like this. You can correct it any time.`,
+    fields: [
+      { key: "profile", label: "How they react", max: 800, rows: 3 },
+      { key: "voice", label: "How they write", max: 300, rows: 2 },
+    ],
+    values,
+    upload: async (files) => {
+      const f = await CoachTools.filesForLearning(files);
+      return f.error ? f : done(await post({ messages: f.messages, images: f.images }));
+    },
+    save: async (v) => done(await post({ profile: v.profile, voice: v.voice })),
+    remove: async () => done(await remove()),
+    onHide,
+  };
+}
 
 async function onChatFilesSelected(e) {
   const input = e.target;
   const files = Array.from(input.files || []);
   input.value = "";
   if (!files.length || isSending) return;
-  if (window.CoachTools && CoachTools.isPrivate()) { CoachTools.readPrivate(files); return; }
   if (freeDailyLimitReached()) { await showDailyLimitUpgradeModal(); return; }
   let r;
   try {

@@ -26,6 +26,7 @@ import {
   incrementUserPremiumUsage,
   incrementUserCoachStrongUsage,
   setConversationQuality,
+  setConversationPartnerStyle,
   backupDatabaseTo,
   getDatabaseFilePath,
   incrementUserColumn,
@@ -57,7 +58,7 @@ import {
 } from "./lib/store.js";
 import * as Mem from "./lib/memory.js";
 import { sendEmail, emailShell, escapeForEmail } from "./lib/email.js";
-import { registerV2Routes, clipText, condenseChat, MAX_READ_TEXT_FREE, MAX_READ_TEXT_PAID } from "./lib/v2.js";
+import { checkImages, registerV2Routes, clipText, condenseChat, MAX_READ_TEXT_FREE, MAX_READ_TEXT_PAID } from "./lib/v2.js";
 import { registerTogetherRoutes } from "./lib/together.js";
 import webpush from "web-push";
 
@@ -1532,25 +1533,26 @@ const PARTNER_REAL_MESSAGES_MIN_CHARS = 40;
 // and marks the result learnedProfileSource: "real_messages" so
 // learnPartnerProfileIfStale knows not to later overwrite it with a lower-
 // quality inferred version (see the guard at the top of that function).
-async function learnPartnerProfileFromRealMessages(partner, rawText) {
+// `images`: screenshots of a chat as data URLs, already checked. `save: false` for a rehearsal whose profile was deleted.
+async function learnPartnerProfileFromRealMessages(partner, rawText, { images = [], save = true } = {}) {
   const trimmed = String(rawText || "").trim();
-  if (trimmed.length < PARTNER_REAL_MESSAGES_MIN_CHARS) {
+  if (!images.length && trimmed.length < PARTNER_REAL_MESSAGES_MIN_CHARS) {
     throw Object.assign(new Error("Paste a bit more (at least a few real messages) for this to work."), { status: 400 });
   }
   const capped = trimmed.slice(0, PARTNER_REAL_MESSAGES_MAX_CHARS);
 
   const userContent = `Partner's name: ${partner.name}${partner.context ? ` (context: ${partner.context})` : ""}
 
-Pasted messages (may include both sides of the conversation):
+${capped ? `Pasted messages (may include both sides of the conversation):
 """
 ${capped}
-"""`;
+"""` : ""}${images.length ? "\nScreenshots of the chat are attached. The user's own bubbles are usually on the right, the partner's on the left." : ""}`;
 
   const completion = await openai.chat.completions.create({
     model: STANDARD_MODEL,
     messages: [
       { role: "system", content: PARTNER_LEARN_FROM_REAL_TEXT_SYSTEM_PROMPT },
-      { role: "user", content: userContent },
+      { role: "user", content: images.length ? [{ type: "text", text: userContent }, ...images.map((url) => ({ type: "image_url", image_url: { url, detail: "high" } }))] : userContent },
     ],
     temperature: 0.3,
     response_format: { type: "json_object" },
@@ -1570,7 +1572,7 @@ ${capped}
   partner.learnedProfileConfidence = confidence;
   partner.learnedProfileUpdatedAt = new Date().toISOString();
   partner.learnedProfileSource = "real_messages";
-  savePartnerProfile(partner);
+  if (save) savePartnerProfile(partner);
   return partner;
 }
 
@@ -4133,12 +4135,50 @@ app.post("/api/partners", authMiddleware, (req, res) => {
 // overwritten by the automatic Coach-Chat-based learning any more, so this
 // is the explicit way back to a blank slate if the learned info is stale or
 // wrong.
+// The person corrected what the AI knows about how the partner writes and reacts. Their word counts, so it is kept like real messages.
+function setLearnedByHand(partner, profile, voice) {
+  partner.learnedProfile = String(profile || "").trim().slice(0, 800) || null;
+  partner.learnedVoice = String(voice || "").trim().slice(0, 300) || null;
+  partner.learnedProfileConfidence = partner.learnedProfile ? "high" : null;
+  partner.learnedProfileUpdatedAt = new Date().toISOString();
+  partner.learnedProfileSource = partner.learnedProfile || partner.learnedVoice ? "real_messages" : null;
+}
+
+// Any time during a rehearsal: upload a chat (or correct the notes) and the AI partner writes like that from the next message on.
+// The partner profile is updated too, so the next rehearsal starts with it.
+app.post("/api/conversations/:id/partner-style", authMiddleware, async (req, res) => {
+  try {
+    const conv = req.db.conversations.find((c) => c.id === req.params.id && c.userId === req.user.id && c.mode === "practice");
+    if (!conv) return res.status(404).json({ error: "Conversation not found." });
+    const b = req.body || {};
+    const saved = req.db.partnerProfiles.find((p) => p.id === conv.partnerProfileId && p.userId === req.user.id) || null;
+    const partner = saved || { name: conv.partnerName || "your partner", context: conv.partnerContext || "" };
+    if (b.profile !== undefined || b.voice !== undefined) {
+      setLearnedByHand(partner, b.profile, b.voice);
+      if (saved) savePartnerProfile(saved);
+    } else {
+      const pics = checkImages(b.images);
+      if (pics.error) return res.status(400).json({ error: pics.error });
+      if (isOverDailyLimit(req.user, res)) return;
+      await learnPartnerProfileFromRealMessages(partner, b.messages, { images: pics.urls, save: !!saved });
+      track("partner_real_chat", req.user.id);
+      bumpUsage(req.user);
+    }
+    setConversationPartnerStyle(conv.id, partner.learnedProfile, partner.learnedVoice);
+    res.json({ profile: partner.learnedProfile || "", voice: partner.learnedVoice || "" });
+  } catch (err) {
+    if (err && err.status === 400) return res.status(400).json({ error: err.message });
+    console.error("Partner style error:", err.message);
+    res.status(500).json({ error: "Couldn't learn from those messages right now. Please try again." });
+  }
+});
+
 app.patch("/api/partners/:id", authMiddleware, (req, res) => {
   try {
     const partner = req.db.partnerProfiles.find((p) => p.id === req.params.id && p.userId === req.user.id);
     if (!partner) return res.status(404).json({ error: "Partner profile not found." });
 
-    const { name, traits, context, attachmentStyle, resetLearned, memory } = req.body || {};
+    const { name, traits, context, attachmentStyle, resetLearned, memory, learnedProfile, learnedVoice } = req.body || {};
 
     if (name !== undefined) {
       if (!String(name).trim()) {
@@ -4152,6 +4192,7 @@ app.patch("/api/partners/:id", authMiddleware, (req, res) => {
       partner.attachmentStyle = Object.prototype.hasOwnProperty.call(ATTACHMENT_STYLES, attachmentStyle) ? attachmentStyle : null;
     }
     if (memory !== undefined) partner.memory = normalizeMemoryChoice(memory, req.db, req.user.id);
+    if (learnedProfile !== undefined || learnedVoice !== undefined) setLearnedByHand(partner, learnedProfile, learnedVoice);
     if (resetLearned) {
       partner.learnedProfile = null;
       partner.learnedVoice = null;
@@ -4188,10 +4229,13 @@ app.post("/api/partners/:id/learn-from-messages", authMiddleware, async (req, re
   try {
     const partner = req.db.partnerProfiles.find((p) => p.id === req.params.id && p.userId === req.user.id);
     if (!partner) return res.status(404).json({ error: "Partner profile not found." });
+    const { messages, images } = req.body || {};
+    const pics = checkImages(images);
+    if (pics.error) return res.status(400).json({ error: pics.error });
     if (isOverDailyLimit(req.user, res)) return;
 
-    const { messages } = req.body || {};
-    await learnPartnerProfileFromRealMessages(partner, messages);
+    await learnPartnerProfileFromRealMessages(partner, messages, { images: pics.urls });
+    track("partner_real_chat", req.user.id);
     bumpUsage(req.user);
     res.json(publicPartner(partner));
   } catch (err) {

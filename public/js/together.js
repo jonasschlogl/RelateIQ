@@ -121,10 +121,10 @@
       chatId: "tg-thread",
       isPrivate: function () { return true; },
       lastTheirs: function () { return S.lastTheirs || ""; },
-      onClose: function () { if (S.view === "room") renderControls(); }
+      onClose: function () { if (S.view === "room") renderControls(); },
+      source: contextCard
     });
-    $("readit-btn").addEventListener("click", function () { $("chat-file-input").click(); });
-    $("chat-file-input").addEventListener("change", function () { var f = Array.from(this.files || []); this.value = ""; CoachTools.readPrivate(f); });
+    $("readit-btn").addEventListener("click", function () { CoachTools.showSource(); });
     $("tg-note-x").addEventListener("click", function () { $("tg-note-panel").classList.add("v2-hidden"); });
     $("input").addEventListener("keydown", function (e) {
       if (e.key === "Enter" && !e.shiftKey && !e.isComposing && !("ontouchstart" in window)) { e.preventDefault(); sendSay(); }
@@ -166,7 +166,54 @@
       showAppConfirm("End the talk and get a summary?", { confirmLabel: "End", cancelLabel: "Keep talking" }).then(function (ok) { if (ok) act("end"); });
     };
     $("tg-end").addEventListener("click", endTalk);
+    $("tg-delete").addEventListener("click", function () { if (S.talk) deleteForMe(S.talk, function () { stopPolling(); go("together.html"); }); });
     $("tg-finish").addEventListener("click", endTalk);
+  }
+
+  // ---- a chat as background for the mediator ----
+  // The uploaded chat becomes a short neutral text. The person reads it, can change it, and only then the mediator gets it.
+  function contextCard() {
+    var id = S.talk.id;
+    var send = function (text) {
+      return api("/" + encodeURIComponent(id) + "/context", "POST", { text: text }).then(function (x) {
+        if (!x.ok) return { error: x.d.error || "That didn't work." };
+        if (S.talk && S.talk.id === id) S.talk.myContext = x.d.text;
+        return { values: { text: x.d.text } };
+      });
+    };
+    return {
+      kick: "Background for the mediator",
+      intro: "Upload your chat so the mediator understands what this is about. You see a short summary first and decide if the mediator gets it.",
+      draftNote: "This is what the mediator would know. Change anything you like. It helps the mediator ask better questions and is never quoted.",
+      savedNote: "The mediator knows this. It never quotes it, and your partner cannot see it.",
+      saveLabel: "Give it to the mediator",
+      fields: [{ key: "text", label: "Summary", max: 1200, rows: 6 }],
+      values: S.talk.myContext ? { text: S.talk.myContext } : null,
+      upload: function (files) {
+        return ChatFile.read(files, (getUser() || {}).name).then(function (r) {
+          if (r.error) return r;
+          var body = { topic: S.talk ? S.talk.topic : "" };
+          var ready = r.kind === "images" ? ChatFile.shrinkAll(r.files).then(function (s) { body.images = s.map(function (i) { return { dataUrl: i.dataUrl }; }); }) : Promise.resolve(body.text = r.text);
+          return ready.then(function () { return authFetch("/api/chat-background", { method: "POST", body: JSON.stringify(body) }); })
+            .then(function (res) { return safeJson(res).then(function (d) { return res.ok ? { values: { text: d.summary }, help: d.safety } : { error: d.error, upgradeRequired: d.upgradeRequired }; }); });
+        });
+      },
+      save: function (v) { return send(v.text); },
+      remove: function () { return send(""); },
+      onHide: function () {}
+    };
+  }
+
+  // ---- delete, only for me ----
+  function deleteForMe(t, done) {
+    var running = t.status === "active" || t.status === "paused";
+    showAppConfirm(running ? "This ends the talk for both of you and deletes it for you. Your partner keeps their copy. If you both delete it, it is gone for good." : "This deletes the talk for you. Your partner keeps their copy. If you both delete it, it is gone for good.", { confirmLabel: "Delete for me", cancelLabel: "Keep", danger: true }).then(function (ok) {
+      if (!ok) return;
+      api("/" + encodeURIComponent(t.id), "DELETE").then(function (x) {
+        if (!x.ok) { showAppAlert(x.d.error || "That didn't work."); return; }
+        done();
+      });
+    });
   }
 
   // ---- home ----
@@ -185,7 +232,17 @@
         a.querySelector("b").textContent = t.topic;
         a.querySelector("small").textContent = (t.other ? "With " + t.other.name + " · " : "") + label;
         a.addEventListener("click", function (e) { e.preventDefault(); go(a.getAttribute("href")); });
-        list.appendChild(a);
+        var row = document.createElement("div"); row.className = "tg-item-row";
+        var del = document.createElement("button"); del.type = "button"; del.className = "tg-item-x";
+        del.setAttribute("aria-label", "Delete this talk"); del.title = "Delete this talk";
+        del.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M9 7V5a1 1 0 011-1h4a1 1 0 011 1v2M6.5 7l.8 12a1 1 0 001 1h7.4a1 1 0 001-1l.8-12M10 11v5M14 11v5"/></svg>';
+        del.addEventListener("click", function () {
+          if (t.status === "waiting") {
+            showAppConfirm("Delete this invitation?", { confirmLabel: "Delete", cancelLabel: "Keep" }).then(function (ok) { if (ok) api("/" + encodeURIComponent(t.id), "DELETE").then(loadHome); });
+          } else deleteForMe(t, loadHome);
+        });
+        row.appendChild(a); row.appendChild(del);
+        list.appendChild(row);
       });
     });
   }
@@ -313,7 +370,10 @@
       S.talk = x.d.talk;
       var t = S.talk;
       if (t.status === "waiting") {
-        if (S.view !== "wait") { S.view = "wait"; show("wait"); S.polling = true; showInvite(t); }
+        if (S.view !== "wait") {
+          S.view = "wait"; show("wait"); S.polling = true; showInvite(t);
+          $("tg-wait-ctx").replaceChildren(CoachTools.sourceCard(Object.assign(contextCard(), { onHide: null })));
+        }
         schedule(); return;
       }
       if (S.view !== "room") { S.view = "room"; show("room"); S.polling = true; }

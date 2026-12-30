@@ -25,7 +25,7 @@
     { code: "ro", htmlLang: "ro", name: "Română", short: "RO", locale: "ro-RO" },
     { code: "hu", htmlLang: "hu", name: "Magyar", short: "HU", locale: "hu-HU" },
   ];
-  var VERSION = "6";
+  var VERSION = "7";
   var KEY = "relateiq_lang";
 
   function find(code) {
