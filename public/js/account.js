@@ -196,7 +196,6 @@ function renderBillingActions(me) {
       const btn = e.currentTarget;
       const original = btn.textContent;
       btn.disabled = true;
-      btn.textContent = "Redirecting to checkout…";
       startCheckout("pro").finally(() => {
         btn.disabled = false;
         btn.textContent = original;

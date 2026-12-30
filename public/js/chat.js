@@ -2295,7 +2295,7 @@ function chatHasHelp() {
 async function showDailyLimitUpgradeModal() {
   await new Promise((r) => setTimeout(r, 150));
   const go = await showAppConfirm(
-    "You've used your 8 free messages for today. They reset tomorrow, or Pro removes the daily limit (fair use applies) and gives you unlimited attachments and unlimited Together talks.",
+    "You've used your 8 free messages for today. They reset tomorrow. Pro has no daily limit (fair use applies).",
     { confirmLabel: "Try Pro free", cancelLabel: "Maybe tomorrow" }
   );
   if (go) startCheckout("pro");
@@ -3186,7 +3186,7 @@ async function closeSidePane() {
 async function onReadItMessage(e) {
   if (e.origin !== location.origin) return;
   const d = e.data || {};
-  if (d.readit === "upgrade") { startCheckout("pro"); return; }
+  if (d.readit === "upgrade") { if (d.reason) showUpgradeSheet({ reason: String(d.reason).slice(0, 400) }); else startCheckout("pro"); return; }
   if (d.practice === "changed") { await loadConversations(); return; }
   if (d.readit !== "coach" || typeof d.text !== "string" || !d.text.trim()) return;
   closeSidePane();

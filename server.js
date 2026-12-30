@@ -169,6 +169,11 @@ app.post("/api/billing/webhook", express.raw({ type: "application/json" }), asyn
         if (session.metadata?.trial === "1" && !user.trialUsedAt) user.trialUsedAt = new Date().toISOString();
         saveUser(user);
         track(session.metadata?.trial === "1" ? "trial_started" : "paid", user.id);
+        // The offer promises an email two days before the first payment (see runTrialReminders).
+        if (session.metadata?.trial === "1") {
+          const ends = Date.now() + TRIAL_DAYS * 24 * 60 * 60 * 1000;
+          saveDoc({ id: generateId("trial"), userId: user.id, kind: "trialend", key: session.subscription, title: "", data: { endsAt: new Date(ends).toISOString(), followUpAt: new Date(ends - 2 * 24 * 60 * 60 * 1000).toISOString() } });
+        }
 
       }
     } else if (event.type === "customer.subscription.updated") {
@@ -653,7 +658,7 @@ const COACH_SYSTEM_PROMPT = `You are RelationshipAI, a relationship coach. Work 
 
 THE MOST IMPORTANT RULE: EVERY REPLY MUST ALREADY HELP, THE FIRST ONE TOO
 People write to you in a hard moment. If your first reply only says their feeling back and asks questions, they leave. So every reply, from the first one, does this in order:
-1. Answer what they asked, or give one thing they can use now: a yes or a no with the reason, a likely reading of what is going on, or one sentence they could say. If you know little, keep it small and call it a first step ("Yes, write first, but keep it to one line").
+1. Answer what they asked, or give one thing they can use now: a yes or a no with the reason, a likely reading of what is going on, or one sentence they could say. When you suggest an agreement, make it one they could propose tonight, with a day, a time or a number in it, not "find a compromise". If you know little, keep it small and call it a first step ("Yes, write first, but keep it to one line").
 2. Then, if it would change your advice, ask ONE question.
 You still do not hand out a big plan after the first sentence. The incident is usually the surface of something deeper (a repeating cycle, an unmet need, an old wound, a life change, a trust injury), and a method that works for one person fails for the next. So the first step is small, and the real plan comes when you know them. In every reply decide which stage you are in, using the whole chat so far, what you remember about them from earlier chats, and what they have written today.
 
@@ -737,6 +742,7 @@ MESSAGES YOU WRITE FOR THEM TO SEND
 - Put every message they could send on its own line, as one line in quotation marks, with nothing else on that line. The app turns that line into a card with a Copy button. At most two versions. Short phrases you only mention inside a sentence stay inline.
 - It must read like a text from a real person to someone they love, not like a therapist: short (one to three sentences), everyday words, contractions, the actual thing that happened, one clear ask. If they said tonight, write it for tonight.
 - Active and concrete, not passive and abstract. Bad: "I felt hurt when our anniversary was forgotten. Are you open to talking about it?" Good: "Hey. You forgot our anniversary and that hurt, and then being called dramatic made it worse. Can we talk tonight when you're home?"
+- An apology names what they did, how it landed on the other person, and what they will do differently next time.
 - Match how they write to you: their language, their level of politeness, their length. No "I feel... when you... because I need..." formula.
 
 LANGUAGE
@@ -973,6 +979,25 @@ const LANG_WORDS = {
   ro: "și să nu că este cu pentru ce în la un o îi te din dar ea el mai cum",
 };
 const LANG_SETS = Object.fromEntries(Object.entries(LANG_WORDS).map(([k, v]) => [k, new Set(v.split(" "))]));
+const DOUBLE_FORM = /\p{L}{2,}\/(a|á|y|ý|la|ila|ená|ný)(?!\p{L})|\p{L}\((a|á|la)\)/u;
+// "zostal/a" cannot be sent to anyone. The prompt forbids it, this catches the few that slip through. Fails open.
+async function withoutDoubleForms(text, userText) {
+  if (!DOUBLE_FORM.test(text)) return text;
+  try {
+    const out = await openai.chat.completions.create({
+      model: STANDARD_MODEL,
+      messages: [
+        { role: "system", content: 'Return the text exactly as it is, only without double gender forms such as "zostal/a", "unavený/á", "ready(a)". Use the gender the person shows in their own message; if it is unknown, reword that one phrase so that no gendered form is needed. Change nothing else, keep line breaks and quotation marks. Return only the text.' },
+        { role: "user", content: `The person's own message:\n${String(userText || "").slice(0, 600)}\n\nText to fix:\n${text}` },
+      ],
+    });
+    const fixed = String(out.choices[0]?.message?.content || "").trim();
+    return fixed && !DOUBLE_FORM.test(fixed) && Math.abs(fixed.length - text.length) < text.length * 0.25 + 40 ? fixed : text;
+  } catch (err) {
+    console.error("Double form fix failed:", err.message);
+    return text;
+  }
+}
 function guessLang(t) {
   const words = String(t || "").toLowerCase().match(/\p{L}+/gu) || [];
   let best = null, score = 0, second = 0;
@@ -3420,7 +3445,7 @@ app.post("/api/me/coach-style", authMiddleware, (req, res) => {
 });
 
 // Anonymous event beacon from public pages and paywall prompts. Whitelisted names only.
-const PUBLIC_EVENTS = new Set(["try_view", "try_cta_click", "paywall_view", "pricing_view", "register_view",
+const PUBLIC_EVENTS = new Set(["upgrade_sheet_go", "paywall_view", "pricing_view", "register_view",
   // in-app journey (home, first week, next steps): see public/js/journey.js and home.js
   "home_view", "home_action", "plan_talk", "firstweek_view", "firstweek_step", "firstweek_skip", "next_step_click", "second_feature", "unlock_card_view",
   "onboard_step", "onboard_done", "onboard_start", "pro_showcase_view", "pro_showcase_click", "space_ask", "space_situation",
@@ -3501,7 +3526,8 @@ function buildFunnel(db) {
       { key: "first_action", label: "Did something real (chat, check, practice)", people: new Set([...userIdsWithEvent("coach_message", since), ...userIdsWithEvent("message_check", since), ...userIdsWithEvent("practice_start", since), ...userIdsWithEvent("sos_message", since)]).size },
       { key: "practice_start", label: "Started a rehearsal", people: n("practice_start") },
       { key: "paywall_view", label: "Saw a Pro prompt", people: n("paywall_view") },
-      { key: "checkout_started", label: "Started checkout", people: n("checkout_started") },
+      { key: "upgrade_sheet_go", label: "Pressed start on the Pro offer", people: n("upgrade_sheet_go") },
+      { key: "checkout_started", label: "Opened Stripe", people: n("checkout_started") },
       { key: "trial_started", label: "Started the free trial", people: n("trial_started") },
       { key: "paid", label: "Paid without trial", people: n("paid") },
     ],
@@ -4449,6 +4475,34 @@ async function runRehearsalFollowUps() {
   }
 }
 
+// Two days before a free week turns into the first payment. A fair warning, so it goes to everyone on trial, whatever their email settings.
+async function runTrialReminders() {
+  const hour = new Date().getUTCHours();
+  if (hour < 7 || hour >= 20) return;
+  for (const d of getDueDocsByFollowUp("trialend", new Date().toISOString())) {
+    saveDoc({ ...d, notifiedAt: new Date().toISOString() });
+    const user = getUserById(d.userId);
+    if (!user || !user.email || user.plan === "free" || user.stripeSubscriptionId !== d.key) continue;
+    const when = new Date(d.data.endsAt).toLocaleDateString("en-GB", { day: "numeric", month: "long" });
+    try {
+      await sendEmail({
+        to: user.email,
+        subject: `Your free week of Pro ends on ${when}`,
+        html: emailShell({
+          bodyHtml: `
+            <p>Hey ${escapeForEmail(user.name)},</p>
+            <p>Your free week of RelationshipAI Pro ends on <b>${when}</b>. On that day the first payment goes through and Pro simply continues.</p>
+            <p>Don't want it? Cancel before then and you pay nothing: Me, Plan &amp; settings, Manage subscription. If you have already cancelled, there is nothing to do.</p>
+            <p><a href="${APP_URL}/account.html" style="display:inline-block; margin-top:8px; background:#f5e9df; color:#1a1410; text-decoration:none; padding:10px 20px; border-radius:100px; font-weight:600;">Open plan &amp; settings</a></p>
+          `,
+        }),
+      });
+    } catch (err) {
+      console.error("Trial reminder failed:", err.message);
+    }
+  }
+}
+
 app.get("/api/conversations/:id", authMiddleware, (req, res) => {
   const conv = req.db.conversations.find((c) => c.id === req.params.id && c.userId === req.user.id);
   if (!conv) return res.status(404).json({ error: "Conversation not found." });
@@ -4834,7 +4888,9 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
     // Coach only: the model may end its reply with a [[try: ...]] line (see
     // the PLAYBOOK paragraph in buildCoachSystemPrompt). It never reaches
     // the user as text — it becomes a "Try this" card instead.
-    const { reply, suggestion, help } = parseReply(rawReply, urgentNow, isPractice);
+    const parsed = parseReply(rawReply, urgentNow, isPractice);
+    const { suggestion, help } = parsed;
+    const reply = await withoutDoubleForms(parsed.reply, text);
 
     let title = conv.title;
     if (needsGeneratedTitle) {
@@ -5240,6 +5296,7 @@ async function sendPushToUser(userId, { title, body, url }) {
 }
 
 function emailJobsDueCheck() {
+  runTrialReminders().catch((err) => console.error("Trial reminders failed:", err.message));
   runRehearsalFollowUps().catch((err) => console.error("Rehearsal follow-ups failed:", err.message));
   // Switched off: experiment (Playbook) reminders, SOS follow-ups, the weekly focus push, daily
   // check-in reminders and the weekly insights digest all belonged to features that were removed.
@@ -5382,6 +5439,7 @@ async function qualityAnswer(c, model, edits) {
       temperature: isPractice ? 0.95 : 0.8,
     });
     out = parseReply(String(completion.choices[0]?.message?.content || "").trim(), globalThis.SafetyCheck.check(turn), isPractice);
+    out.reply = await withoutDoubleForms(out.reply, turn);
     conv.messages.push({ role: "user", content: turn });
     conv.messages.push({ role: "assistant", content: out.reply, ...(out.suggestion ? { suggestion: out.suggestion } : {}), ...(out.help ? { help: out.help } : {}) });
   }

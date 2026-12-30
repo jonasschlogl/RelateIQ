@@ -65,7 +65,8 @@ function showAppAlert(message) {
 // account", for a "Delete…" prompt. `await` the result the same way you
 // would the return value of window.confirm().
 function showAppConfirm(message, opts) {
-  if (opts && opts.confirmLabel === "Try Pro free") trackEvent("paywall_view", "dialog");
+  // A Pro offer is always the one full offer (price, what happens when), with this message as the reason. It takes care of the rest itself.
+  if (opts && opts.confirmLabel === "Try Pro free") return showUpgradeSheet({ reason: message }).then(() => false);
   return new Promise((resolve) => {
     let settled = false;
     const confirmLabel = (opts && opts.confirmLabel) || "OK";
@@ -328,7 +329,132 @@ function consumePendingReferral() {
 // redirects the browser to it. Returns once the redirect has been kicked
 // off (or the request has failed and an alert shown) so callers can restore
 // a button's label in a .finally().
+// Every "Try Pro" button ends here. First our own page with the price and what happens when, then Stripe.
+// Someone who already picked monthly or yearly on the website ("pro:yearly") has seen the price and goes straight on.
 async function startCheckout(plan, billing) {
+  const user = getUser();
+  const chosen = billing || (typeof plan === "string" && plan.includes(":"));
+  if (chosen || (user && user.plan && user.plan !== "free")) return goToCheckout(plan, billing);
+  return showUpgradeSheet();
+}
+
+const PRO_PRICE = { month: 9.99, year: 69.99, trialDays: 7 }; // keep in step with the prices in Stripe
+
+function showUpgradeSheet(opts) {
+  const reason = (opts && opts.reason) || "";
+  // Inside a frame (Practice, the split view) the page around it shows the offer: Stripe can't be framed.
+  if (window.parent !== window) {
+    try { window.parent.postMessage({ readit: "upgrade", reason }, location.origin); } catch (e) { /* ignore */ }
+    return Promise.resolve();
+  }
+  if (document.querySelector(".up-sheet")) return Promise.resolve();
+  trackEvent("paywall_view", reason ? "limit" : "button");
+  const user = getUser() || {};
+  const trial = user.trialEligible !== false;
+  const lang = document.documentElement.lang || "en";
+  const eur = (n) => new Intl.NumberFormat(lang, { style: "currency", currency: "EUR" }).format(n);
+  const day = (n) => new Intl.DateTimeFormat(lang, { day: "numeric", month: "long" }).format(new Date(Date.now() + n * 86400000));
+  const tick = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  const perks = [
+    "Rehearse as often as you need, with feedback after every try",
+    "Hard mode, for the talk that won't be easy",
+    "Coach without a daily limit, and our strongest AI when you want it",
+    "Unlimited live talks with your partner",
+  ];
+  if (!document.getElementById("up-style")) {
+    const st = document.createElement("style");
+    st.id = "up-style";
+    st.textContent = `
+      .modal-overlay.up-overlay { background: rgba(24, 14, 9, .62); }
+      .modal-card.up-sheet { max-width: 460px; padding: 26px 26px 20px; text-align: left; background: var(--ui-card, #fff); color: var(--ui-ink, #3b2218); font-family: "DM Sans", system-ui, sans-serif; border-radius: 26px; }
+      .up-sheet .up-reason { margin: 0 36px 14px 0; font-size: 14px; line-height: 1.5; color: var(--ui-ink2, #5e4336); }
+      .up-sheet h2 { margin: 0 36px 14px 0; font: 500 27px/1.15 "Fraunces", Georgia, serif; letter-spacing: -.02em; color: inherit; }
+      .up-sheet .up-x { position: absolute; top: 14px; right: 14px; width: 40px; height: 40px; border: 0; border-radius: 50%; background: none; color: var(--ui-muted, #85695b); font-size: 15px; cursor: pointer; }
+      .up-sheet .up-perks { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 9px; }
+      .up-sheet .up-perks li { display: flex; gap: 10px; font-size: 15px; line-height: 1.4; }
+      .up-sheet .up-perks svg { flex: none; width: 18px; height: 18px; margin-top: 2px; fill: none; stroke: var(--ui-pink-d, #e5718a); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+      .up-sheet .up-bill { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 16px; }
+      .up-sheet .up-bill button { min-height: 64px; padding: 10px 14px; border-radius: 16px; border: 1.5px solid var(--ui-line2, rgba(59,34,24,.18)); background: none; color: inherit; text-align: left; cursor: pointer; font: 500 13px/1.35 "DM Sans", sans-serif; }
+      .up-sheet .up-bill button[aria-pressed="true"] { border-color: var(--ui-pink-d, #e5718a); background: var(--ui-me-bg, #fcebf0); }
+      .up-sheet .up-bill b { display: block; font-size: 17px; font-weight: 700; }
+      .up-sheet .up-bill small { font-size: 12px; color: var(--ui-ink2, #5e4336); }
+      .up-sheet .up-time { margin: 0 0 18px; padding: 0; list-style: none; }
+      .up-sheet .up-time li { position: relative; padding: 0 0 12px 22px; font-size: 14px; line-height: 1.45; }
+      .up-sheet .up-time li::before { content: ""; position: absolute; left: 3px; top: 6px; width: 9px; height: 9px; border-radius: 50%; background: var(--ui-pink-d, #e5718a); }
+      .up-sheet .up-time li:not(:last-child)::after { content: ""; position: absolute; left: 7px; top: 17px; bottom: -4px; width: 1.5px; background: var(--ui-line2, rgba(59,34,24,.18)); }
+      .up-sheet .up-time li:last-child { padding-bottom: 0; }
+      .up-sheet .up-time b { display: block; }
+      .up-sheet .up-go { width: 100%; min-height: 52px; border: 0; border-radius: 99px; background: var(--ui-ink, #3b2218); color: var(--ui-on-ink, #fff); font: 700 16px "DM Sans", sans-serif; cursor: pointer; }
+      .up-sheet .up-go:disabled { opacity: .6; }
+      .up-sheet .up-fine { margin: 12px 0 0; text-align: center; font-size: 12.5px; line-height: 1.5; color: var(--ui-ink2, #5e4336); }
+      .up-sheet .up-no { display: block; margin: 6px auto 0; min-height: 44px; padding: 0 16px; border: 0; background: none; color: var(--ui-ink2, #5e4336); font: 600 14px "DM Sans", sans-serif; cursor: pointer; }
+      @media (max-width: 520px) { .modal-overlay.up-overlay { align-items: flex-end; padding: 0; } .modal-card.up-sheet { border-radius: 26px 26px 0 0; max-height: 94vh; padding: 22px 20px calc(12px + env(safe-area-inset-bottom)); } .up-sheet .up-go { position: sticky; bottom: 0; } }`;
+    document.head.appendChild(st);
+  }
+  return new Promise((resolve) => {
+    let billing = "monthly";
+    const before = document.activeElement;
+    const overlay = openDialogModal(
+      `<button type="button" class="up-x" aria-label="Close">&#10005;</button>
+       <h2 id="up-title">Go into the talk prepared</h2>
+       <p class="up-reason"></p>
+       <ul class="up-perks">${perks.map((p) => `<li>${tick}<span>${escapeHtml(p)}</span></li>`).join("")}</ul>
+       <div class="up-bill">
+         <button type="button" data-b="monthly"><span>Monthly</span><b data-no-i18n>${eur(PRO_PRICE.month)}</b></button>
+         <button type="button" data-b="yearly"><span>Yearly</span><b data-no-i18n>${eur(PRO_PRICE.year)}</b><small>Save 42%</small></button>
+       </div>
+       ${trial ? `<ul class="up-time">
+         <li><b>Today</b><span>You pay nothing. Everything is open.</span></li>
+         <li><b data-no-i18n>${day(PRO_PRICE.trialDays - 2)}</b><span>We remind you by email.</span></li>
+         <li><b data-no-i18n>${day(PRO_PRICE.trialDays)}</b><span>The first payment. Cancel before and you pay nothing.</span></li>
+       </ul>` : ""}
+       <button type="button" class="up-go">${trial ? "Start my free week" : "Continue to payment"}</button>
+       <p class="up-fine">${trial ? "Next is Stripe's secure page. It asks for a card, nothing is charged today." : "Next is Stripe's secure page."}</p><p class="up-fine" style="margin-top:0">Cancel anytime in Me, Plan &amp; settings.</p>
+       <button type="button" class="up-no">Not now</button>`,
+      (card) => {
+        card.classList.add("up-sheet");
+        card.style.position = "relative";
+        card.setAttribute("role", "dialog");
+        card.setAttribute("aria-modal", "true");
+        card.setAttribute("aria-labelledby", "up-title");
+        const why = card.querySelector(".up-reason");
+        why.textContent = reason;
+        if (!reason) why.remove();
+      }
+    );
+    overlay.classList.add("up-overlay");
+    const mark = () => overlay.querySelectorAll("[data-b]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.b === billing)));
+    mark();
+    const close = () => {
+      document.removeEventListener("keydown", onKey);
+      overlay.remove();
+      if (before && before.focus) before.focus();
+      resolve();
+    };
+    function onKey(e) {
+      if (e.key === "Escape") return close();
+      if (e.key !== "Tab") return;
+      const f = [...overlay.querySelectorAll("button:not(:disabled)")];
+      if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+      else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+    }
+    document.addEventListener("keydown", onKey);
+    overlay.addEventListener("click", (e) => { if (e.target === overlay) close(); });
+    overlay.querySelectorAll("[data-b]").forEach((b) => b.addEventListener("click", () => { billing = b.dataset.b; mark(); }));
+    overlay.querySelector(".up-x").addEventListener("click", close);
+    overlay.querySelector(".up-no").addEventListener("click", close);
+    const go = overlay.querySelector(".up-go");
+    go.addEventListener("click", async () => {
+      go.disabled = true;
+      trackEvent("upgrade_sheet_go", billing);
+      await goToCheckout("pro", billing);
+      go.disabled = false; // still here: checkout could not open and the person saw why
+    });
+    go.focus({ preventScroll: true });
+  });
+}
+
+async function goToCheckout(plan, billing) {
   try {
     if (typeof plan === "string" && plan.includes(":")) [plan, billing] = plan.split(":");
     const res = await authFetch("/api/billing/checkout", {
