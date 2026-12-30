@@ -33,6 +33,8 @@ Amie Gordon and Serena Chen at UC Berkeley tracked 78 people in relationships fo
 
 In a second study, couples discussed a problem in the lab. People who had slept poorly felt more negative emotions and were worse at seeing their partner's side. And it worked both ways: when your partner slept badly, you also felt worse during the talk. Couples were most likely to solve the problem when both partners were well rested.
 
+If one of you keeps the other awake every night, our guide to [sleep divorce](/blog/sleep-divorce/) looks at whether sleeping apart helps.
+
 So the tired small thing is real. It looks like this: she's usually patient, but today everything bothers her, and tomorrow it's gone. The mug isn't the issue. Her battery is.
 
 What helps: don't argue about the mug. Don't explain why it's not a big deal. Name the day instead.

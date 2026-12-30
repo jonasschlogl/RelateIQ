@@ -35,7 +35,7 @@ That's more reassuring than it sounds. If you feel distant from your partner six
 
 The fights after a baby often look petty from the outside. They're usually about three bigger things.
 
-**Exhaustion.** Sleep loss makes everyone more irritable and less patient, and it makes it harder to read your partner generously. A comment that would have been funny before now sounds like criticism, which is where a few [rules for fighting fair](/blog/how-to-fight-fair-in-a-relationship/) earn their keep.
+**Exhaustion.** Sleep loss makes everyone more irritable and less patient, and it makes it harder to read your partner generously. A comment that would have been funny before now sounds like criticism, which is where a few [rules for fighting fair](/blog/how-to-fight-fair-in-a-relationship/) earn their keep. Some parents also take turns sleeping in another room for a while. Our guide to [sleep divorce](/blog/sleep-divorce/) looks at what the research says about that.
 
 **Unequal load.** A baby adds a huge amount of work, and much of it is invisible: remembering the vaccination, noticing the diapers are running low, tracking when the last feed was. When one partner carries most of that thinking, resentment builds fast. Our article on [the mental load in a relationship](/blog/mental-load-in-a-relationship/) explains why "just tell me what to do" rarely fixes it.
 
