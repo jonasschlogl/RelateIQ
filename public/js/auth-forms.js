@@ -20,6 +20,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const successBox = document.getElementById("form-success");
   // Umami funnel events for the sign-up / log-in flow (no email or code is ever sent to Umami).
   const authPage = /register/.test(location.pathname) ? "register" : (/login/.test(location.pathname) ? "login" : "other");
+  // First step of the funnel in Admin.
+  if (authPage === "register" && typeof trackEvent === "function") trackEvent("register_view");
   function track(name, data) {
     try { if (window.umami && window.umami.track) window.umami.track(name, Object.assign({ page: authPage }, data || {})); } catch (e) { /* ignore */ }
   }

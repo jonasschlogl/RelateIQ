@@ -73,7 +73,6 @@ function renderAdmin(data) {
     </div>
     <div class="stat-grid" style="margin-top:20px;">
       ${statTile("Conversations", data.conversationsTotal, `${data.coachConvos} coach &middot; ${data.practiceConvos} practice`)}
-      ${statTile("Referred signups", data.referredTotal, `${data.referredRewarded} rewarded`)}
       ${statTile("Push subscribers", data.pushSubCount)}
     </div>
     <div class="dashboard-card" style="margin-top:20px;">
@@ -334,7 +333,7 @@ function renderFunnel(container, f) {
     else if (results.length) note.innerHTML = `<b>${pass} of ${results.length} passed</b>, average grade ${avg} of 5 (${escapeHtml(d.model || "")}).`;
     else note.textContent = `${d.cases} situations ready. Not run yet.`;
     hist.innerHTML = (d.history || []).length > 1
-      ? `<div class="q-hist"><b>Earlier runs</b><br>${d.history.map((h) => `${new Date(h.at).toLocaleString()}: ${h.pass}/${h.total}, grade ${h.avg == null ? "-" : h.avg}${h.partial ? " (only some)" : ""}, ${escapeHtml(h.model || "")}`).join("<br>")}</div>`
+      ? `<div class="q-hist"><b>Earlier runs</b><br>${d.history.map((h) => `${new Date(h.at).toLocaleString()}: ${h.pass}/${h.total}, grade ${h.avg == null ? "-" : h.avg}${h.partial ? " (only some)" : ""}${h.trial ? " (trial of a new prompt)" : ""}, ${escapeHtml(h.model || "")}`).join("<br>")}</div>`
       : "";
     list.innerHTML = results
       .slice()
