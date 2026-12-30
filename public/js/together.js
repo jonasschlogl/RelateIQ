@@ -114,13 +114,24 @@
     ["tg-jack1", "tg-jack2"].forEach(function (id) { $(id).addEventListener("change", upj); });
     $("tg-join-btn").addEventListener("click", doJoin);
 
-    $("tg-form").addEventListener("submit", function (e) { e.preventDefault(); sendSay(); });
-    $("tg-say").addEventListener("keydown", function (e) {
+    $("send-btn").addEventListener("click", sendSay);
+    // The same tools as in Coach, but private: the check looks at your words and at what the other person said last,
+    // and the card is only on this screen. Nothing of it goes to the partner, the mediator or the saved talk.
+    CoachTools.setup({
+      chatId: "tg-thread",
+      isPrivate: function () { return true; },
+      lastTheirs: function () { return S.lastTheirs || ""; },
+      onClose: function () { if (S.view === "room") renderControls(); }
+    });
+    $("readit-btn").addEventListener("click", function () { $("chat-file-input").click(); });
+    $("chat-file-input").addEventListener("change", function () { var f = Array.from(this.files || []); this.value = ""; CoachTools.readPrivate(f); });
+    $("tg-note-x").addEventListener("click", function () { $("tg-note-panel").classList.add("v2-hidden"); });
+    $("input").addEventListener("keydown", function (e) {
       if (e.key === "Enter" && !e.shiftKey && !e.isComposing && !("ontouchstart" in window)) { e.preventDefault(); sendSay(); }
     });
-    $("tg-say").addEventListener("input", function () {
-      if (S.softNew != null && $("tg-say").value !== S.softNew) { S.softNew = null; S.softOrig = null; }
-      renderControls(); sendTyping();
+    $("input").addEventListener("input", function () {
+      if (S.softNew != null && $("input").value !== S.softNew) { S.softNew = null; S.softOrig = null; }
+      renderControls(); if (!CoachTools.active()) sendTyping();
     });
     $("tg-done").addEventListener("click", sendDone);
     $("tg-soften").addEventListener("click", soften);
@@ -387,6 +398,7 @@
     list.forEach(function (m) {
       S.lastSeq = Math.max(S.lastSeq, m.seq);
       if (m.kind === "ai") { S.spoke = false; hadAi = true; } else if (m.mine && m.kind === "say") S.spoke = true;
+      if (!m.mine && m.kind === "say") S.lastTheirs = m.content;
       var d;
       if (m.kind === "ai") d = aiBubble(m.content, false);
       else {
@@ -528,7 +540,7 @@
   }
 
   function soften() {
-    var t = S.talk; var say = $("tg-say");
+    var t = S.talk; var say = $("input");
     if (!t) return;
     if (S.softNew != null && S.softOrig != null && say.value === S.softNew) {
       say.value = S.softOrig; S.softNew = null; S.softOrig = null;
@@ -556,7 +568,7 @@
     list.forEach(function (txt) {
       var b = document.createElement("button"); b.type = "button"; b.textContent = txt;
       b.addEventListener("click", function () {
-        var say = $("tg-say");
+        var say = $("input");
         say.value = (say.value && !/\s$/.test(say.value) ? say.value + " " : say.value) + txt.replace("…", " ");
         say.focus(); say.dispatchEvent(new Event("input", { bubbles: true }));
         var p = say.value.length; try { say.setSelectionRange(p, p); } catch (e) {}
@@ -567,23 +579,25 @@
 
   function renderControls() {
     var t = S.talk; if (!t) return;
+    if (CoachTools.active()) { $("send-btn").disabled = false; $("tg-soften").classList.add("v2-hidden"); return; } // the box belongs to the tool right now
     var comp = $("tg-composer");
     var can = t.status === "active" && t.myTurn && !t.aiBusy;
     comp.classList.toggle("off", !(t.status === "active" || t.status === "paused") || t.status === "closed");
     var hint = $("tg-hint");
     var other = t.other ? t.other.name : "your partner";
     if (t.status === "closed") { comp.classList.add("off"); hint.textContent = ""; renderChips(false); return; }
-    if (t.status === "paused") { hint.textContent = "Paused."; $("tg-say").disabled = true; $("tg-send").disabled = true; $("tg-done").disabled = true; renderChips(false); return; }
+    if (t.status === "paused") { hint.textContent = "Paused."; $("input").disabled = true; $("send-btn").disabled = true; $("tg-done").classList.add("v2-hidden"); renderChips(false); return; }
     var cur = { title: t.curTitle, hint: t.curHint };
     if (t.aiBusy) hint.textContent = "The mediator is answering. One moment.";
-    else if (t.myTurn) hint.textContent = (cur ? cur.hint + " " : "") + "Press the button when you are finished.";
+    else if (t.myTurn) hint.textContent = S.spoke === true ? "Add more if you like, or let the mediator answer." : cur ? cur.hint : "";
     else hint.textContent = (cur ? cur.title + ". " : "") + "Read along while " + other + " writes. Your turn comes next.";
-    var say = $("tg-say");
+    var say = $("input");
     say.disabled = !can;
     say.placeholder = can ? "Write your message here" : "Wait for your turn";
-    $("tg-send").disabled = !can || !say.value.trim();
+    $("send-btn").disabled = !can;
     var spoke = S.spoke === true;
     $("tg-done").disabled = !(can && spoke);
+    $("tg-done").classList.toggle("v2-hidden", !(can && spoke));
     $("tg-finish").classList.toggle("v2-hidden", !(t.openPhase && t.status === "active"));
     var sb = $("tg-soften"); var val = say.value.trim();
     var undo = S.softNew != null && say.value === S.softNew;
@@ -594,27 +608,29 @@
 
   function sendTyping() {
     var t = S.talk; if (!t || !t.myTurn || t.aiBusy || t.status !== "active") return;
-    if (!$("tg-say").value) return;
+    if (!$("input").value) return;
     var n = Date.now(); if (n - S.lastTyping < 3000) return;
     S.lastTyping = n;
     api("/" + encodeURIComponent(t.id) + "/typing", "POST").catch(function () {});
   }
 
+  window.showComposerError = function (msg) { err("tg-room-error", msg); }; // used by the tools and by dictation
   function sendSay() {
-    var t = S.talk; var say = $("tg-say"); var text = say.value.trim();
+    if (CoachTools.active()) { CoachTools.send(); return; }
+    var t = S.talk; var say = $("input"); var text = say.value.trim();
     if (!t || !text || S.busyPost) return;
     S.busyPost = true; err("tg-room-error", "");
     api("/" + encodeURIComponent(t.id) + "/say", "POST", { text: text }).then(function (x) {
       S.busyPost = false;
       if (!x.ok) { err("tg-room-error", x.d.error || "That didn't send."); return; }
       say.value = ""; say.dispatchEvent(new Event("input", { bubbles: true }));
-      S.spoke = true; renderControls();
+      S.spoke = true; CoachTools.sent(); renderControls();
       clearTimeout(S.timer); poll(false);
     }).catch(function () { S.busyPost = false; err("tg-room-error", "Couldn't connect. Try again."); });
   }
   function sendDone() {
     var t = S.talk; if (!t) return;
-    $("tg-done").disabled = true; err("tg-room-error", "");
+    $("tg-done").disabled = true; $("tg-done").classList.add("v2-hidden"); err("tg-room-error", "");
     api("/" + encodeURIComponent(t.id) + "/done", "POST").then(function (x) {
       if (!x.ok) { err("tg-room-error", x.d.error || "That didn't work."); renderControls(); return; }
       S.draft = ""; if (S.talk) { S.talk.aiBusy = true; S.talk.myTurn = false; renderRoom(); showDraft(); }

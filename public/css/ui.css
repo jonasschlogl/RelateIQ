@@ -197,7 +197,7 @@ html.is-embed body.ui.v2-coach { padding: 0; }
 html.is-embed .sidebar, html.is-embed .sidebar-backdrop, html.is-embed .chat-topbar { display: none !important; }
 html.is-embed .ui.v2-coach .chat-wrapper, html.is-embed.ui .chat-wrapper { left: 0; bottom: 0; }
 html.is-embed .ui.v2-coach .chat-messages { padding: 16px max(16px, calc((100% - 760px) / 2)) 10px; }
-html.is-embed #readit-btn, html.is-embed #tools-btn { display: none; }
+
 
 /* messages */
 .ui.v2-coach .chat-messages { flex: 1; min-height: 0; overflow-y: auto; padding: 8px max(20px, calc((100% - 760px) / 2)) 16px; display: block; scroll-behavior: smooth; }
@@ -216,8 +216,8 @@ html.is-embed #readit-btn, html.is-embed #tools-btn { display: none; }
 .ui .try-card-text { margin: 6px 0 10px; font: 500 15.5px/1.55 "DM Sans", sans-serif; }
 
 /* composer */
-.ui.v2-coach .input-area { flex: none; width: calc(100% - 40px); max-width: 760px; margin: 0 auto; padding: 0; background: var(--ui-card); border: 1px solid var(--ui-line2); border-radius: 26px; box-shadow: var(--ui-shadow); display: flex; flex-direction: column; transition: border-color .15s, box-shadow .15s; }
-.ui.v2-coach .input-area:focus-within { border-color: rgba(59, 34, 24, .45); box-shadow: 0 1px 2px rgba(59, 34, 24, .05), 0 10px 30px -10px rgba(59, 34, 24, .25); }
+.ui.v2-coach .input-area, .ui .tg-composer .input-area { flex: none; width: calc(100% - 40px); max-width: 760px; margin: 0 auto; padding: 0; background: var(--ui-card); border: 1px solid var(--ui-line2); border-radius: 26px; box-shadow: var(--ui-shadow); display: flex; flex-direction: column; transition: border-color .15s, box-shadow .15s; }
+.ui.v2-coach .input-area:focus-within, .ui .tg-composer .input-area:focus-within { border-color: rgba(59, 34, 24, .45); box-shadow: 0 1px 2px rgba(59, 34, 24, .05), 0 10px 30px -10px rgba(59, 34, 24, .25); }
 .ui .composer-row { display: flex; flex-direction: column; padding: 14px 14px 10px 18px; gap: 6px; background: none; border: 0; box-shadow: none; }
 .ui .composer-row textarea#input { width: 100%; border: 0; outline: 0; background: transparent; resize: none; font: 400 16px/1.55 "DM Sans", sans-serif; color: var(--ui-ink); padding: 2px 0; max-height: 40vh; box-shadow: none; }
 .ui .composer-row textarea#input::placeholder { color: var(--ui-muted); opacity: .8; }
@@ -343,7 +343,7 @@ body.plan-free .quality-row { display: none; }
   .ui.v2-coach .chat-topbar { padding: 0 12px; }
   .ui .usage-badge { display: none !important; }
   .ui.v2-coach .chat-messages { padding: 6px 16px 12px; }
-  .ui.v2-coach .input-area { width: calc(100% - 24px); border-radius: 22px; }
+  .ui.v2-coach .input-area, .ui .tg-composer .input-area { width: calc(100% - 24px); border-radius: 22px; }
   .ui .co-tools { grid-template-columns: 1fr; gap: 8px; margin-top: 22px; }
   .ui .co-tool { flex-direction: row; align-items: center; gap: 14px; padding: 12px 14px; }
   .ui .co-tool .tx { display: flex; flex-direction: column; gap: 2px; }
@@ -522,10 +522,7 @@ body.ui #tg-room { max-width: 760px; padding: 0 20px; }
 .ui .tg-msg.draft > span::after { background: var(--ui-pink-d); }
 .ui .tg-dots i { background: var(--ui-pink-d); }
 .ui .tg-ty { background: var(--ui-card); border: 1px solid var(--ui-line); color: var(--ui-muted); }
-.ui .tg-composer { background: var(--ui-bg); border-top: 1px solid var(--ui-line); padding-top: 12px; }
 .ui .tg-hint { color: var(--ui-muted); font: 500 13.5px/1.4 "DM Sans", sans-serif; }
-.ui .tg-form .v2-field { border-radius: 22px; padding: 12px 18px; border: 1px solid var(--ui-line2); background: var(--ui-card); }
-.ui .tg-send { background: var(--ui-ink); color: var(--ui-on-ink); width: 44px; height: 44px; }
 .ui .tg-done { height: 46px; font-size: 14.5px; }
 .ui .tg-chips button { border: 1px solid var(--ui-line2); background: var(--ui-card); color: var(--ui-ink2); font: 500 13px "DM Sans", sans-serif; }
 .ui .tg-chips button:hover { border-color: var(--ui-ink); color: var(--ui-ink); }
@@ -542,14 +539,6 @@ body.ui #tg-room { max-width: 760px; padding: 0 20px; }
 .ui .kn-foot { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-top: 18px; flex-wrap: wrap; }
 
 /* tool shortcuts above the message box: the three small tools are one tap away at any point of a chat */
-.ui .tool-shortcuts { display: none; flex: none; width: calc(100% - 40px); max-width: 760px; margin: 0 auto 10px; gap: 8px; overflow-x: auto; scrollbar-width: none; }
-.ui .tool-shortcuts::-webkit-scrollbar { display: none; }
-.ui .tool-shortcuts button { flex: none; display: inline-flex; align-items: center; gap: 7px; height: 34px; padding: 0 14px 0 11px; border-radius: 99px; border: 1px solid var(--ui-line2); background: var(--ui-card); color: var(--ui-ink2); font: 600 13px "DM Sans", sans-serif; cursor: pointer; white-space: nowrap; transition: background .15s, border-color .15s, color .15s; }
-.ui .tool-shortcuts button svg { width: 16px; height: 16px; color: var(--ui-pink-d); }
-.ui .tool-shortcuts button:hover { background: var(--ui-soft); color: var(--ui-ink); border-color: rgba(59, 34, 24, .3); }
-.ui .tool-shortcuts button:focus-visible { outline: 2px solid var(--ui-pink-d); outline-offset: 2px; }
-body.ui.v2-coach:not(:has(#empty-state)):not(.tool-on) .tool-shortcuts { display: flex; }
-@media (max-width: 900px) { .ui .tool-shortcuts { width: calc(100% - 24px); margin-bottom: 8px; } }
 
 /* ===== polish: reply cards, "Coach remembers", calm motion ===== */
 .ui .msg-seg { white-space: pre-wrap; overflow-wrap: anywhere; }
@@ -717,7 +706,6 @@ body.ui.v2-coach:has(#empty-state) .chat-wrapper::before { content: ""; position
 :root[data-theme="dark"] .ui .hc.v2-card { color: var(--ui-ink); }
 :root[data-theme="dark"] .ui .v2-btn.bt:hover:not(:disabled) { background: #fbe39f; }
 :root[data-theme="dark"] .ui .btn-primary:hover:not(:disabled), :root[data-theme="dark"] .ui .btn-gradient:hover:not(:disabled) { background: #ffa3bb; }
-html.is-embed .ui .tool-shortcuts { display: none !important; }
 :root[data-theme="dark"] { --muted: #a89486; --deep: #f0a98c; --kick: #f4879f; --line: rgba(255, 238, 224, .16); }
 :root[data-theme="dark"] .ui .v2-lang-slot .lang-list a[aria-current="true"] { color: #3b2218; }
 :root { --ui-on-accent: #3b2218; }
@@ -910,3 +898,80 @@ html.is-embed .lang-switch, html.is-embed .v2-lang-slot { display: none !importa
 
 .ui .tr-fine { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; padding: 12px 14px; border-radius: 14px; background: var(--ui-ok-s); color: var(--ui-ink); font: 500 15px "DM Sans", sans-serif; }
 .ui .tr-fine button { height: 34px; padding: 0 14px; border-radius: 99px; border: 1px solid var(--ui-line2); background: var(--ui-card); color: var(--ui-ink); font: 600 13px "DM Sans", sans-serif; cursor: pointer; }
+
+/* ---------------------------------------------------------------- one chat design
+   Coach is the model: your words in a pink bubble, the AI in plain text, one message box with +, dictation and send.
+   Practice and Together follow it. The only extra shape is the real other person in Together. */
+
+/* tools in private mode */
+.ui .tool-priv { display: inline-flex; align-items: center; gap: 6px; min-width: 0; color: var(--ui-ink2); font: 600 12.5px "DM Sans", sans-serif; }
+.ui .tool-priv[hidden], .ui .tool-hint[hidden], .ui .tool-theirs[hidden] { display: none; }
+.ui .tool-priv svg { width: 14px; height: 14px; flex: none; }
+.ui .tr-priv { display: flex; align-items: center; gap: 6px; margin: 0 0 12px; color: var(--ui-ink2); font: 600 12.5px/1.4 "DM Sans", sans-serif; }
+.ui .tr-priv svg { width: 14px; height: 14px; flex: none; }
+.ui .tr.priv { border-style: dashed; border-color: var(--ui-line2); width: 100%; box-sizing: border-box; }
+.ui .tr-ver button.use { background: var(--ui-ink); color: var(--ui-on-ink); border-color: var(--ui-ink); margin-right: 8px; }
+.ui .tr-ver button.use:hover { background: var(--ui-ink-h, var(--ui-ink)); }
+body.in-practice .coach-only { display: none !important; }
+
+/* Practice: the same top bar and the same plain answers */
+.ui .partner-banner, html.is-embed .ui .partner-banner { width: 100%; max-width: none; min-height: 56px; margin: 0; padding: 8px 20px; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+.ui .partner-banner-text { font: 600 15px/1.3 "DM Sans", sans-serif; color: var(--ui-ink); }
+.ui .partner-banner-text strong { font-weight: 600; }
+.ui .partner-banner-scenario, .ui .partner-banner-tags { font: 500 12.5px/1.35 "DM Sans", sans-serif; color: var(--ui-muted); }
+.ui .partner-banner #debrief-btn { flex: none; height: 34px; padding: 0 12px; border-radius: 99px; background: var(--ui-card); border: 1px solid var(--ui-line2); color: var(--ui-ink2); font: 600 13px "DM Sans", sans-serif; box-shadow: none; }
+.ui .partner-banner #debrief-btn:hover { border-color: var(--ui-ink); color: var(--ui-ink); }
+.ui .partner-msg { background: transparent; border: 0; border-radius: 0; padding: 2px 0 0; font: 400 16px/1.7 "DM Sans", sans-serif; }
+.ui #practice-cap-note { flex: none; width: calc(100% - 40px); max-width: 760px; margin: 0 auto 10px; padding: 9px 12px 9px 16px; border-radius: 14px; font: 500 13.5px/1.45 "DM Sans", sans-serif; }
+
+/* Together: full width room, the text column in the middle like in Coach */
+body.ui.v2 #tg-room, body.ui.v2.v2-app.app-side #tg-room { max-width: none; padding: 0; }
+.ui .tg-head { height: 56px; padding: 0 20px; border: 0; }
+.ui .tg-who b { font: 600 15px/1.3 "DM Sans", sans-serif; }
+.ui .tg-who span { font: 500 12.5px/1.35 "DM Sans", sans-serif; }
+.ui .tg-menu { right: 20px; }
+.ui .tg-stepper, .ui .tg-banner, .ui .tg-composer > *, .ui .tg-summary > *, .ui .tg-follow > * { width: calc(100% - 40px); max-width: 760px; margin-left: auto; margin-right: auto; box-sizing: border-box; }
+.ui .tg-stepper { padding: 0 0 8px; }
+.ui .tg-steps i { height: 3px; }
+.ui .tg-thread { display: block; padding: 12px max(20px, calc((100% - 760px) / 2)) 16px; }
+.ui .tg-msg { width: fit-content; margin: 0 0 26px; box-shadow: none; }
+.ui .tg-msg.mine { margin-left: auto; max-width: min(82%, 560px); background: var(--ui-me-bg); border: 1px solid var(--ui-me-line); color: var(--ui-ink); border-radius: 20px 20px 6px 20px; padding: 11px 16px; font: 400 16px/1.55 "DM Sans", sans-serif; }
+.ui .tg-msg.theirs { max-width: min(82%, 560px); background: var(--ui-card); border: 1px solid var(--ui-line2); color: var(--ui-ink); border-radius: 20px 20px 20px 6px; padding: 11px 16px; font: 400 16px/1.55 "DM Sans", sans-serif; }
+.ui .tg-msg.ai { display: block; width: 100%; max-width: 100%; background: transparent; border: 0; border-radius: 0; padding: 2px 0 0; color: var(--ui-ink); font: 400 16px/1.7 "DM Sans", sans-serif; }
+.ui .tg-msg.ai > img { display: none; }
+.ui .tg-msg small, .ui .tg-msg.ai small { margin: 0 0 3px; font: 600 12.5px/1.4 "DM Sans", sans-serif; letter-spacing: 0; text-transform: none; color: var(--ui-muted); opacity: 1; }
+.ui .tg-msg.sys { width: auto; margin: 0 auto 26px; }
+.ui .tg-ty { margin-bottom: 26px; }
+.ui .tg-composer { background: transparent; border: 0; padding: 4px 0 0; }
+.ui .tg-hint { margin-bottom: 8px; font: 400 13.5px/1.45 "DM Sans", sans-serif; }
+.ui .tg-hint:empty { display: none; }
+.ui .tg-composer .tg-chips { padding: 0 0 10px; }
+.ui .tg-chips button { height: 34px; padding: 0 14px; }
+.ui .tg-composer.off .input-area { display: none; }
+.ui .tg-soft { padding: 0 8px; font: 600 13px "DM Sans", sans-serif; color: var(--ui-accent); text-decoration: none; }
+.ui .tg-soft:hover { text-decoration: underline; }
+.ui .tg-composer .tg-done { display: flex; margin-top: 10px; }
+.ui .tg-composer .tg-done.v2-hidden, .ui .tg-composer .tg-finish.v2-hidden, .ui .tg-soft.v2-hidden { display: none; }
+.ui .tg-composer .chat-disclaimer { margin-top: 8px; margin-bottom: 12px; }
+.ui .composer-row textarea#input:disabled { opacity: .7; -webkit-text-fill-color: currentColor; cursor: default; }
+.ui .tg-note { padding: 14px 16px; border: 1px solid var(--ui-line2); border-radius: 20px; background: var(--ui-card); }
+.ui .tg-note-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; font: 600 14px "DM Sans", sans-serif; }
+.ui .tg-note-x { width: 30px; height: 30px; border: 0; border-radius: 50%; background: none; color: var(--ui-muted); cursor: pointer; }
+.ui #tg-room.closed .tg-head { padding-top: 0; }
+@media (max-width: 900px) {
+  .ui .partner-banner, html.is-embed .ui .partner-banner { padding: 8px 16px; }
+  .ui #practice-cap-note, .ui .tg-composer > * { width: calc(100% - 24px); }
+  .ui .tg-head { padding: 0 12px; }
+  .ui .tg-stepper, .ui .tg-banner { width: calc(100% - 32px); }
+  .ui .tg-thread { padding-left: 16px; padding-right: 16px; }
+  body.ui.tg-in-room .v2-tabs { display: flex; }
+  body.ui.v2.tg-in-room #tg-room:not(.closed) { height: calc(100dvh - 62px - env(safe-area-inset-bottom)); }
+}
+html.is-embed body.ui.v2.tg-in-room #tg-room:not(.closed) { height: 100dvh; }
+.ui .tg-composer textarea#input { min-height: 40px; }
+.ui .composer-bar #send-btn:disabled { background: var(--ui-ink); opacity: .25; }
+.ui .tool-priv { white-space: nowrap; }
+.ui .tg-composer .tg-done { background: var(--ui-ink); color: var(--ui-on-ink); }
+body.tool-on .tg-hint, body.tool-on .tg-chips, body.tool-on .tg-done { display: none !important; }
+@media (max-width: 900px) { .ui .tool-head { flex-wrap: wrap; justify-content: flex-start; gap: 8px 10px; } .ui .tool-left { margin-left: 0; } }
+.ui .tg-msg.sys { font: 500 13px/1.5 "DM Sans", sans-serif; color: var(--ui-muted); }

@@ -2,6 +2,9 @@
 //   "Check a message" (tone) and "Review an apology". Both call /api/message-check and show the answer as a card in the chat.
 // "Upload a chat" is handled by chat.js (the file picker), the menu only opens it.
 // Loaded before chat.js. chat.js calls CoachTools.active() / CoachTools.send() from sendMessage().
+//
+// In Practice and in Together the same tools are PRIVATE helpers: they look at what the person is about to send and offer better
+// words. The result is a card only this person sees. It is never sent to the partner, the AI partner or the mediator, and never saved.
 (function () {
   var TOOLS = {
     tone: {
@@ -21,6 +24,16 @@
   };
   var mode = null;
   var busy = false;
+  // What differs between pages. Together sets its own values with CoachTools.setup().
+  var host = {
+    chatId: "chat",
+    isPrivate: function () { return typeof currentMode !== "undefined" && currentMode === "practice"; },
+    // what the other person said last, so the check knows what the message answers
+    lastTheirs: function () { var all = document.querySelectorAll("#chat .partner-msg .msg-text"); var el = all[all.length - 1]; return el ? el.textContent : ""; },
+    onClose: null,
+  };
+  var PRIV_PLACEHOLDER = { tone: "Write what you want to say…", apology: "Write your apology…" };
+  var LOCK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>';
   var usage = null;
 
   // "5 of 8 checks left today" next to the tool chip, so the limit never comes as a surprise.
@@ -52,16 +65,21 @@
     if (!TOOLS[next]) return;
     mode = next;
     var t = TOOLS[next];
+    var priv = host.isPrivate();
     var area = $("input-area");
     if (area) area.classList.add("tool-on");
     document.body.classList.add("tool-on");
     if ($("tool-chip-label")) $("tool-chip-label").textContent = t.label;
-    if ($("tool-hint")) $("tool-hint").textContent = t.hint;
+    if ($("tool-hint")) { $("tool-hint").textContent = t.hint; $("tool-hint").hidden = priv; }
+    if ($("tool-priv")) $("tool-priv").hidden = !priv;
+    if ($("tool-theirs")) $("tool-theirs").hidden = priv;
     var inp = $("input");
-    if (inp) { inp.placeholder = t.placeholder; inp.focus(); }
+    if (inp) { inp.disabled = false; inp.placeholder = priv ? PRIV_PLACEHOLDER[next] : t.placeholder; inp.focus(); }
     closeMenu();
     showLeft();
     loadLeft();
+    // the words are already in the box: check them right away
+    if (priv && inp && inp.value.trim().length >= 3) { send(); return; }
     // a tool works without a conversation; the page may need the composer shown
     if (typeof showComposer === "function") showComposer(true);
   }
@@ -77,6 +95,7 @@
     if (tt) tt.value = "";
     var inp = $("input");
     if (inp && typeof composerPlaceholder === "function") inp.placeholder = composerPlaceholder(typeof currentMode !== "undefined" ? currentMode : "coach");
+    if (host.onClose) host.onClose();
   }
 
   function riskInfo(risk) {
@@ -91,18 +110,46 @@
     return '<span class="tr-meter" aria-hidden="true">' + h + "</span>";
   }
 
+  function copy(txt, btn) {
+    var done = function () { btn.textContent = "Copied"; setTimeout(function () { btn.textContent = "Copy"; }, 1600); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, done); else done();
+  }
+  // Puts the chosen words into the message box. The person still reads them and sends them.
+  function use(txt) {
+    close();
+    var inp = $("input");
+    if (!inp) return;
+    inp.value = txt;
+    inp.dispatchEvent(new Event("input", { bubbles: true }));
+    inp.focus();
+    try { inp.setSelectionRange(txt.length, txt.length); } catch (e) {}
+  }
+  // The help was for one message: once it is used or sent, its card goes away. A reading of an uploaded chat stays.
+  function sent() { document.querySelectorAll(".tr.priv:not(.upload)").forEach(function (c) { c.remove(); }); }
+  function verHtml(v, i, priv) {
+    return '<div class="tr-ver"><span class="lab">' + esc(v.label) + "</span><p data-no-i18n>" + esc(v.text) + "</p>" +
+      (priv ? '<button type="button" class="use" data-use="' + i + '">Use this</button>' : "") + '<button type="button" data-copy="' + i + '">Copy</button></div>';
+  }
+  function wireVersions(card, versions) {
+    card.querySelectorAll("[data-copy]").forEach(function (b) { b.addEventListener("click", function () { copy((versions[Number(b.dataset.copy)] || {}).text || "", b); }); });
+    card.querySelectorAll("[data-use]").forEach(function (b) { b.addEventListener("click", function () { use((versions[Number(b.dataset.use)] || {}).text || ""); sent(); }); });
+    var hide = card.querySelector('[data-act="hide"]');
+    if (hide) hide.addEventListener("click", function () { card.remove(); });
+  }
+  var PRIV_LINE = '<p class="tr-priv">' + LOCK + "<span>Only you see this</span></p>";
+  var HIDE = '<div class="tr-foot"><button type="button" data-act="hide">Hide</button></div>';
+
   function renderResult(card, d, t, draft, saved) {
+    var priv = card.classList.contains("priv");
     var r = riskInfo(d.risk);
-    var h = '<div class="tr-head"><span class="tr-kick">' + esc(t.kick) + '</span><span class="tr-tag ' + esc(d.risk) + '">' + meter(r.n) + esc(r.text) + "</span></div>";
+    var h = (priv ? PRIV_LINE : "") + '<div class="tr-head"><span class="tr-kick">' + esc(t.kick) + '</span><span class="tr-tag ' + esc(d.risk) + '">' + meter(r.n) + esc(r.text) + "</span></div>";
     h += '<p class="tr-draft" data-no-i18n>' + esc(draft) + "</p>";
     h += '<p class="tr-read" data-no-i18n>' + esc(d.read) + "</p>";
     if (d.subtext) h += '<p class="tr-sub"><b>They may hear:</b> \u201C' + esc(d.subtext) + "\u201D</p>";
     // A message that is already fine: say so first, other wordings are only an option.
     var fine = d.risk === "low" && !(d.checks || []).some(function (c) { return !c.ok; });
-    if (fine) h += '<div class="tr-fine"><b>Good to send as it is</b><button type="button" data-copyown="1">Copy</button></div><details class="tr-why"><summary><span>Other ways to say it</span></summary>';
-    h += '<div class="tr-vers">' + (d.versions || []).map(function (v, i) {
-      return '<div class="tr-ver"><span class="lab">' + esc(v.label) + "</span><p data-no-i18n>" + esc(v.text) + '</p><button type="button" data-copy="' + i + '">Copy</button></div>';
-    }).join("") + "</div>";
+    if (fine) h += '<div class="tr-fine"><b>Good to send as it is</b>' + (priv ? "" : '<button type="button" data-copyown="1">Copy</button>') + '</div><details class="tr-why"><summary><span>Other ways to say it</span></summary>';
+    h += '<div class="tr-vers">' + (d.versions || []).map(function (v, i) { return verHtml(v, i, priv); }).join("") + "</div>";
     if (fine) h += "</details>";
     // Everything else is one tap away. What the checks already say is not repeated as a flag.
     var bad = (d.checks || []).filter(function (c) { return !c.ok; });
@@ -116,22 +163,15 @@
     if (d.tip) extra += "<div><b>Tip</b><span data-no-i18n>" + esc(d.tip) + "</span></div>";
     if (extra) why += '<div class="tr-extra">' + extra + "</div>";
     if (why) h += '<details class="tr-why"><summary><span>' + (d.checks && d.checks.length ? "See why" : "More") + "</span>" + (d.checks && d.checks.length ? '<span class="tr-score" data-no-i18n>' + good.length + "/" + d.checks.length + "</span>" : "") + "</summary>" + why + "</details>";
-    h += '<div class="tr-foot"><button type="button" data-act="again">Check another</button><button type="button" data-act="coach">Talk about this with Coach</button></div>';
+    if (priv) h += HIDE;
+    else h += '<div class="tr-foot"><button type="button" data-act="again">Check another</button><button type="button" data-act="coach">Talk about this with Coach</button></div>';
     if (saved) h += '<p class="tr-saved">Saved in this chat. Coach knows you checked this.</p>';
     card.innerHTML = h;
     if (d.help && window.HelpCard) { var hc = HelpCard.build(d.help); if (hc) card.appendChild(hc); }
     var own = card.querySelector("[data-copyown]");
-    if (own) own.addEventListener("click", function () {
-      var ok = function () { own.textContent = "Copied"; setTimeout(function () { own.textContent = "Copy"; }, 1600); };
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(draft).then(ok, ok); else ok();
-    });
-    card.querySelectorAll("[data-copy]").forEach(function (b) {
-      b.addEventListener("click", function () {
-        var txt = (d.versions[Number(b.dataset.copy)] || {}).text || "";
-        var done = function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1600); };
-        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, done); else done();
-      });
-    });
+    if (own) own.addEventListener("click", function () { copy(draft, own); });
+    wireVersions(card, d.versions || []);
+    if (priv) return;
     card.querySelector('[data-act="again"]').addEventListener("click", function () {
       var m = (t && t.key) || mode || "tone";
       open(m);
@@ -152,37 +192,35 @@
     var inp = $("input");
     var draft = (inp ? inp.value : "").trim();
     var t = TOOLS[mode];
+    var priv = host.isPrivate();
     if (draft.length < 3) { if (typeof showComposerError === "function") showComposerError(mode === "apology" ? "Paste the apology you want to review." : "Paste the message you are thinking of sending."); return; }
     if (typeof freeDailyLimitReached === "function" && freeDailyLimitReached()) { if (typeof showDailyLimitUpgradeModal === "function") await showDailyLimitUpgradeModal(); return; }
-    var theirs = ($("tool-theirs-text") || {}).value || "";
+    var theirs = priv ? String(host.lastTheirs() || "").slice(0, 1500) : ($("tool-theirs-text") || {}).value || "";
     var keepMode = mode;
     // The result is kept inside a Coach conversation, so there has to be one. Starting it closes the tool, so open it again after.
-    if (typeof currentConversationId !== "undefined" && !currentConversationId && typeof startNewChat === "function") {
+    if (!priv && typeof currentConversationId !== "undefined" && !currentConversationId && typeof startNewChat === "function") {
       busy = true;
       try { await startNewChat("coach"); } catch (e) {}
       busy = false;
       open(keepMode);
     }
-    var chat = $("chat");
+    var chat = $(host.chatId);
     if (!chat) return;
     var empty = $("empty-state"); if (empty) empty.remove();
     var card = document.createElement("div");
-    card.className = "tr";
-    card.innerHTML = '<div class="tr-head"><span class="tr-kick">' + esc(t.kick) + '</span></div><p class="tr-draft">' + esc(draft) + '</p><div class="tr-busy" style="margin-top:14px"><span class="tr-spin"></span>Reading it carefully\u2026</div>';
+    card.className = "tr" + (priv ? " priv" : "");
+    card.innerHTML = (priv ? PRIV_LINE : "") + '<div class="tr-head"><span class="tr-kick">' + esc(t.kick) + '</span></div><p class="tr-draft">' + esc(draft) + '</p><div class="tr-busy" style="margin-top:14px"><span class="tr-spin"></span>Reading it carefully\u2026</div>';
     chat.appendChild(card);
     chat.scrollTop = chat.scrollHeight;
     busy = true;
     var sendBtn = $("send-btn"); if (sendBtn) sendBtn.disabled = true;
-    var convId = typeof currentConversationId !== "undefined" && currentConvCtx && currentConvCtx.mode !== "practice" ? currentConversationId : null;
+    var convId = !priv && typeof currentConversationId !== "undefined" && currentConvCtx && currentConvCtx.mode !== "practice" ? currentConversationId : null;
     try {
       var res = await authFetch("/api/message-check", { method: "POST", body: JSON.stringify({ draft: draft, theirMessage: theirs.trim() || undefined, mode: mode, conversationId: convId || undefined }) });
       var data = await safeJson(res);
       if (!res.ok) {
         if (data.usage) showLeft(data.usage);
-        card.innerHTML = '<div class="tr-head"><span class="tr-kick">' + esc(t.kick) + '</span></div><p class="tr-read">' + esc(data.error || "Couldn't check that right now. Please try again.") + "</p>" +
-          (data.upgradeRequired ? '<div class="tr-foot"><button type="button" data-act="pro">Try Pro free</button></div>' : "");
-        var pro = card.querySelector('[data-act="pro"]');
-        if (pro) pro.addEventListener("click", function () { if (typeof startCheckout === "function") startCheckout("pro"); });
+        failCard(card, t.kick, data);
       } else {
         if (data.usage) showLeft(data.usage);
         renderResult(card, data, t, draft, !!data.message);
@@ -191,15 +229,68 @@
           card.classList.add("tool-row");
           if (typeof onToolSaved === "function") onToolSaved(convId, data.message);
         }
-        if (inp) { inp.value = ""; inp.dispatchEvent(new Event("input", { bubbles: true })); }
+        // In private the draft stays in the box: it can be sent as it is.
+        if (inp && !priv) { inp.value = ""; inp.dispatchEvent(new Event("input", { bubbles: true })); }
         if (typeof refreshPlanBadge === "function") refreshPlanBadge();
       }
     } catch (e) {
       card.innerHTML = '<div class="tr-head"><span class="tr-kick">' + esc(t.kick) + '</span></div><p class="tr-read">Couldn\u2019t check that right now. Please try again.</p>';
     }
     busy = false;
-    mode = keepMode;
     if (sendBtn) sendBtn.disabled = false;
+    // Private: the tool closes by itself, so the next tap on Send really sends.
+    if (priv) close(); else mode = keepMode;
+    try { card.scrollIntoView({ block: "start", behavior: "smooth" }); } catch (e) { chat.scrollTop = chat.scrollHeight; }
+  }
+
+  function failCard(card, kick, data) {
+    card.innerHTML = (card.classList.contains("priv") ? PRIV_LINE : "") + '<div class="tr-head"><span class="tr-kick">' + esc(kick) + '</span></div><p class="tr-read">' + esc(data.error || "Couldn't check that right now. Please try again.") + "</p>" +
+      (data.upgradeRequired ? '<div class="tr-foot"><button type="button" data-act="pro">Try Pro free</button></div>' : "");
+    var pro = card.querySelector('[data-act="pro"]');
+    if (pro) pro.addEventListener("click", function () { if (typeof startCheckout === "function") startCheckout("pro"); });
+  }
+
+  // "Upload a chat" in Practice and Together: a private reading of a real conversation, with words the person can use.
+  // It goes to /api/read-it, which keeps neither the chat nor the pictures.
+  async function readPrivate(files) {
+    if (busy || !files || !files.length || !window.ChatFile) return;
+    var complain = function (m) { if (typeof showComposerError === "function") showComposerError(m); };
+    if (typeof freeDailyLimitReached === "function" && freeDailyLimitReached()) { if (typeof showDailyLimitUpgradeModal === "function") await showDailyLimitUpgradeModal(); return; }
+    var r;
+    try { r = await ChatFile.read(files, ((typeof getUser === "function" && getUser()) || {}).name); } catch (e) { complain("I couldn't open that file."); return; }
+    if (r.error) { complain(r.error); return; }
+    var body = { ask: "reply" };
+    if (r.kind === "images") {
+      var shots = await ChatFile.shrinkAll(r.files);
+      if (!shots.length) { complain("Those pictures couldn't be opened."); return; }
+      body.images = shots.map(function (s) { return { dataUrl: s.dataUrl }; });
+    } else body.text = r.text;
+    var chat = $(host.chatId);
+    if (!chat) return;
+    var card = document.createElement("div");
+    card.className = "tr priv upload";
+    var head = '<div class="tr-head"><span class="tr-kick">Your uploaded chat</span></div>';
+    card.innerHTML = PRIV_LINE + head + '<div class="tr-busy" style="margin-top:14px"><span class="tr-spin"></span>Reading it carefully\u2026</div>';
+    chat.appendChild(card);
+    chat.scrollTop = chat.scrollHeight;
+    busy = true;
+    try {
+      var res = await authFetch("/api/read-it", { method: "POST", body: JSON.stringify(body) });
+      var d = await safeJson(res);
+      if (!res.ok) failCard(card, "Your uploaded chat", d);
+      else {
+        var row = function (k, v, w) { return v ? "<div><b>" + k + "</b><span data-no-i18n>" + esc(v) + (w ? " \u00B7 " + esc(w) : "") + "</span></div>" : ""; };
+        var h = PRIV_LINE + head + '<p class="tr-read" data-no-i18n>' + esc(d.headline) + "</p>";
+        h += '<div class="tr-extra">' + row("What they likely need", d.theyNeed, d.theyNeedWhy) + row("What you can do", d.yourPart, d.yourPartWhy) + "</div>";
+        h += '<div class="tr-vers">' + (d.replies || []).map(function (v, i) { return verHtml(v, i, true); }).join("") + "</div>";
+        if (d.patternWhy) h += '<details class="tr-why"><summary><span>See why</span></summary><div class="tr-extra"><div><b data-no-i18n>' + esc(d.pattern || "") + "</b><span data-no-i18n>" + esc(d.patternWhy) + "</span></div></div></details>";
+        card.innerHTML = h + HIDE;
+        if (d.safety && window.HelpCard) { var hc = HelpCard.build("violence"); if (hc) card.appendChild(hc); }
+        wireVersions(card, d.replies || []);
+        if (typeof refreshPlanBadge === "function") refreshPlanBadge();
+      }
+    } catch (e) { failCard(card, "Your uploaded chat", {}); }
+    busy = false;
     try { card.scrollIntoView({ block: "start", behavior: "smooth" }); } catch (e) { chat.scrollTop = chat.scrollHeight; }
   }
 
@@ -249,5 +340,5 @@
     });
   });
 
-  window.CoachTools = { renderStored: renderStored, open: open, close: close, send: send, active: function () { return !!mode; } };
+  window.CoachTools = { setup: function (o) { Object.assign(host, o); }, isPrivate: function () { return host.isPrivate(); }, readPrivate: readPrivate, sent: sent, renderStored: renderStored, open: open, close: close, send: send, active: function () { return !!mode; } };
 })();

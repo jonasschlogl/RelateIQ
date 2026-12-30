@@ -11,19 +11,19 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/v2.css?v=2" />
   <link rel="stylesheet" href="css/dialog.css?v=1" />
-  <link rel="stylesheet" href="css/together.css?v=5" />
+  <link rel="stylesheet" href="css/together.css?v=6" />
   <link rel="stylesheet" href="css/dark-base.css?v=1" />
-  <link rel="stylesheet" href="css/ui.css?v=23" />
+  <link rel="stylesheet" href="css/ui.css?v=24" />
   <script src="js/theme.js?v=1"></script>
   <script>if(/[?&]embed=1/.test(location.search)){document.documentElement.classList.add("is-embed");window.V2_EMBED=true;}</script>
-  <script src="js/i18n.js?v=5"></script>
+  <script src="js/i18n.js?v=6"></script>
   <link rel="manifest" href="/manifest.webmanifest" />
   <meta name="theme-color" content="#fffaf4" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="RelationshipAI" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
 </head>
-<body class="v2" id="tg-body">
+<body class="v2 ui" id="tg-body">
   <script src="js/app-nav.js?v=13"></script>
 
   <!-- Not signed in (opened from an invitation) -->
@@ -148,26 +148,60 @@
     <div class="tg-summary v2-hidden" id="tg-summary"></div>
     <div class="tg-follow v2-hidden" id="tg-follow"></div>
     <footer class="tg-composer" id="tg-composer">
-      <button type="button" class="tg-link-btn tg-note-toggle" id="tg-note-toggle">Your private note</button>
+      <p class="tg-hint" id="tg-hint"></p>
+      <div class="v2-error v2-hidden" id="tg-room-error" role="alert"></div>
+      <div class="tg-chips v2-hidden" id="tg-chips"></div>
       <div class="tg-note v2-hidden" id="tg-note-panel">
+        <div class="tg-note-top"><b>Your private note</b><button type="button" class="tg-note-x" id="tg-note-x" aria-label="Close">&#10005;</button></div>
         <textarea class="v2-field" id="tg-note-text" rows="3" maxlength="1000" placeholder="Only you see this. What do you want to say, and what do you need?"></textarea>
         <div class="tg-row"><button type="button" class="tg-sbtn" id="tg-note-save">Save</button><span class="tg-saved" id="tg-note-saved"></span></div>
         <p class="v2-small">The mediator uses your note to understand you, but never repeats it to your partner.</p>
       </div>
-      <p class="tg-hint" id="tg-hint"></p>
-      <div class="v2-error v2-hidden" id="tg-room-error" role="alert"></div>
-      <div class="tg-chips v2-hidden" id="tg-chips"></div>
-      <div class="tg-tools"><button type="button" class="tg-soft v2-hidden" id="tg-soften">Make it softer</button></div>
-      <form class="tg-form" id="tg-form" autocomplete="off">
-        <textarea class="v2-field" id="tg-say" rows="1" maxlength="1500" placeholder="Say what is going on for you"></textarea>
-        <button type="submit" class="tg-send" id="tg-send" aria-label="Send"><svg class="v2-ico" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      </form>
-      <button type="button" class="v2-btn tg-done" id="tg-done" disabled>I'm done, let the mediator answer</button>
+      <div class="input-area" id="input-area">
+        <div class="tool-panel" id="tool-panel">
+          <div class="tool-head">
+            <span class="tool-chip"><span id="tool-chip-label"></span><button type="button" id="tool-chip-x" aria-label="Close this tool">&#10005;</button></span>
+            <span class="tool-hint" id="tool-hint"></span>
+            <span class="tool-priv" id="tool-priv" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 018 0v3"/></svg><span>Only you see this</span></span>
+            <span class="tool-left" id="tool-left" hidden></span>
+          </div>
+          <div class="tool-theirs" id="tool-theirs">
+            <button type="button" class="tool-theirs-toggle" id="tool-theirs-toggle">+ Add what they wrote first (optional)</button>
+            <textarea id="tool-theirs-text" rows="2" maxlength="1500" placeholder="Paste their message here"></textarea>
+          </div>
+        </div>
+        <div class="composer-row" id="composer">
+          <input type="file" id="chat-file-input" accept=".txt,.json,.zip,image/png,image/jpeg,image/webp" multiple style="display:none;" />
+          <textarea id="input" rows="1" maxlength="1500" placeholder="Say what is going on for you"></textarea>
+          <div class="composer-bar">
+            <button class="tools-btn" id="tools-btn" type="button" aria-haspopup="menu" aria-expanded="false" aria-label="Open a private tool" title="Open a private tool"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+            <div class="tools-menu" id="tools-menu" role="menu" hidden>
+              <button type="button" role="menuitem" id="readit-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 001 1h14a1 1 0 001-1v-3"/></svg>Upload a chat</button>
+              <button type="button" role="menuitem" data-tool="tone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h3l3-8 4 16 3-8h5"/></svg>Check a message</button>
+              <button type="button" role="menuitem" data-tool="apology"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>Review an apology</button>
+              <hr />
+              <button type="button" role="menuitem" id="tg-note-toggle"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9a2.8 2.8 0 00-4-4L4 16v4z"/></svg>Your private note</button>
+            </div>
+            <button type="button" class="tg-soft v2-hidden" id="tg-soften">Make it softer</button>
+            <span class="grow"></span>
+            <button class="btn btn-primary" id="send-btn" type="button" aria-label="Send">Send</button>
+          </div>
+        </div>
+      </div>
+      <button type="button" class="v2-btn tg-done v2-hidden" id="tg-done" disabled>I'm done, let the mediator answer</button>
       <button type="button" class="tg-link-btn tg-finish v2-hidden" id="tg-finish">We both feel finished: end the talk and get a summary</button>
+      <p class="chat-disclaimer">Not a replacement for therapy.</p>
     </footer>
   </main>
 
   <script src="js/shared.js?v=30"></script>
-  <script src="js/together.js?v=6"></script>
+  <script src="js/chatparse.js?v=1"></script>
+  <script src="js/chatfile.js?v=3"></script>
+  <script src="js/safety.js?v=2"></script>
+  <script src="js/help-data.js?v=2"></script>
+  <script src="js/helpcard.js?v=1"></script>
+  <script src="js/coachtools.js?v=6"></script>
+  <script src="js/voice.js?v=2"></script>
+  <script src="js/together.js?v=7"></script>
 </body>
 </html>

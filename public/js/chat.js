@@ -330,6 +330,7 @@ function pushModeUrl(mode) {
 
 function setActiveTab(mode) {
   currentMode = mode;
+  document.body.classList.toggle("in-practice", mode === "practice");
   document.querySelectorAll(".mode-tab").forEach((tab) => {
     tab.classList.toggle("active", tab.dataset.mode === mode);
   });
@@ -2337,8 +2338,7 @@ function updatePracticeCap(cap) {
     el = document.createElement("div");
     el.id = "practice-cap-note";
     el.className = "practice-limit-banner";
-    el.style.marginBottom = "10px";
-    document.getElementById("composer")?.before(el);
+    document.getElementById("input-area")?.before(el);
   }
   el.innerHTML = "";
   el.style.display = "flex";
@@ -3187,6 +3187,7 @@ async function onChatFilesSelected(e) {
   const files = Array.from(input.files || []);
   input.value = "";
   if (!files.length || isSending) return;
+  if (window.CoachTools && CoachTools.isPrivate()) { CoachTools.readPrivate(files); return; }
   if (freeDailyLimitReached()) { await showDailyLimitUpgradeModal(); return; }
   let r;
   try {
@@ -3266,6 +3267,7 @@ async function sendMessage(opts) {
   // Once the rehearsal starts, fold the plan away so the conversation is not hidden behind it
   // (especially on phones). It stays one tap away under the partner banner.
   document.getElementById("practice-plan")?.removeAttribute("open");
+  if (window.CoachTools) CoachTools.sent();
 
   const input = document.getElementById("input");
   const message = up ? up.message : input.value.trim();
@@ -3541,7 +3543,7 @@ function renderLimitNote(remaining) {
     n = document.createElement("div");
     n.id = "limit-note";
     n.className = "limit-note";
-    const anchor = document.getElementById("tool-shortcuts") || document.getElementById("input-area");
+    const anchor = document.getElementById("input-area");
     if (!anchor || !anchor.parentNode) return;
     anchor.parentNode.insertBefore(n, anchor);
   }
