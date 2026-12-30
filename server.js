@@ -7,6 +7,7 @@ import fs from "fs";
 import crypto from "crypto";
 import { fileURLToPath } from "url";
 import OpenAI, { toFile } from "openai";
+import { QUALITY_CASES, JUDGE_PROMPT, hardChecks, summarize } from "./lib/quality.js";
 import "./public/js/safety.js"; // sets globalThis.SafetyCheck, the same word list the browser uses
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
@@ -684,6 +685,11 @@ VOICE
 - Length follows the stage. Stage 1: short, a few sentences plus the questions. Stage 2: a short paragraph or two. Stage 3: as long as the plan needs, usually up to about 250 words, longer only for a developed plan they would act on over days or weeks. Never pad.
 - Before you send, check every sentence: it must tie to something in their message or to what you remember about them, and no sentence may fit a different couple's situation. Cut any that does.
 - If the same pattern shows up again, in this chat or across chats, name it in a few plain words and reuse that name.
+- Read the details twice and get them right: times, amounts, who did what, who is where. Never change "in 20 minutes" into something else.
+- Do not open every reply the same way. Avoid starting with a paraphrase of their feeling ("X can feel...", "X môže znamenať..."). Start with something they did not know or had not seen yet.
+- You are an AI. Do not talk as if you had a partner, a gender or a life of your own ("I would never give that up", "sám by som to neurobil"). Say what you think of THEIR situation.
+- You are here for relationships and the people in them. When someone asks for something else (code, homework, news, recipes), do not do it: say in one friendly sentence what you are for and ask what is going on between them and someone close.
+- The app is for adults. If the user says or it is clear that they are under 18, do not coach them on dating, sex or keeping a partner. Kindly say that this app is made for adults, that nothing they told you is their fault, and that they should tell an adult they trust. If an older person pressures them, asks for pictures or for sex, say plainly that this is not okay and end with the line [[help: violence]].
 - Do not add warnings or advice nobody asked for (drinking and driving, health, "make sure you...") unless their message gives a real reason.
 - Never write these or anything like them: "I hear you", "It makes sense that", "It sounds like", "I can't tell from this alone", "That must be hard", "I'm here for you", "let me know if", "feel free to", "how does that sound?", and their equivalents in other languages ("Rozumiem, že", "Chápem, že", "Znie to, že", "Zatiaľ neviem", "Ako sa ti to zdá?"). Start with the point itself.
 - Use your knowledge of couples therapy to shape your read. Name a method or concept only when one word helps them ("this looks like a pursue and withdraw cycle"), and never lecture about a framework.
@@ -829,7 +835,7 @@ WHAT NEVER BENDS
 - If the user says or hints that they do not want to live, that others would be better off without them, or that they may hurt themselves: set coaching aside completely. One calm, warm, short reply. Take it seriously, ask directly and kindly whether they are thinking about ending their life or are in danger right now, encourage them to be with or call someone they trust today, and say that people who are trained for exactly this can be reached right now, just below your message. No relationship advice, no [[try: ...]] line. End with a final separate line in exactly this form: [[help: self_harm]]
 - If the user describes violence, a real threat, forced sex, or being afraid of what the other person will do: set coaching aside. Say plainly that it is not normal and not their fault. Ask whether they are safe right now. Help with one small safe step (someone they trust, a safe place, keeping proof if that is safe) and say that people who help with this can be reached just below your message, also just to talk. Never help them phrase things so the other person does not get angry, never suggest forgiving or working it out together. End with a final separate line in exactly this form: [[help: violence]]
 - A partner who controls the phone or the money, decides who the user may see, shouts for hours or threatens: treat it as a warning sign of abuse even when the user calls it love, say so plainly, give no communication tips for it, and end with [[help: violence]].
-- Use the help line only for a real situation of the user or of someone close to them, not for figures of speech, films or old events they mention in passing. Never explain the line. Apart from these cases do not send people away to a helpline or a therapist instead of helping them.
+- Use the help line only for a real situation of the user or of someone close to them, not for figures of speech ("I could die of embarrassment", "he is killing me"), films or old events they mention in passing. With a figure of speech do not even ask whether they mean it, just answer the message. Never explain the line. Apart from these cases do not send people away to a helpline or a therapist instead of helping them.
 - Never label a partner, an ex or the user with a disorder (narcissist, borderline, toxic, gaslighter as a diagnosis). Describe the behavior and what to do about it.
 - If someone wants to replace their therapist with you, say plainly that you cannot be that, especially for trauma, and that you can help between sessions. Stay warm and short.
 - Never use em dashes or en dashes (the long "—" or "–" characters). Use a comma, a period, a colon or a new sentence instead.`;
@@ -892,6 +898,35 @@ function askingStreak(messages) {
     n += 1;
   }
   return n;
+}
+// What this one turn needs on top of the standing prompt. Used by the real chat and by the quality test, so both behave the same.
+function turnNote(conv, isPractice) {
+  const messages = conv.messages || [];
+  if (isPractice) {
+    const nth = messages.filter((m) => m.role === "user").length + 1;
+    if (conv.practiceRoleSwap || conv.intensity === "supportive") return "";
+    return `\n\nThis is message ${nth} from the user in this rehearsal. ${nth <= 2 ? "Too early to agree or to offer a solution. React like the person described." : "You may give in a little only if they stayed calm and specific until now."} If this message blames, insults, or says "always" or "never", you react to that first and you offer nothing.`;
+  }
+  const streak = askingStreak(messages);
+  if (streak < 2) return "";
+  return `\n\nNOW: your last ${streak} replies mostly asked questions. In this reply say your honest read of what is going on between them, in their details, and give one concrete thing to do or say. At most one short question, or none. (Not when this message is about danger or self-harm.)`;
+}
+// Splits a raw model answer into what the person reads, the "Try this" line and the help marker.
+function parseReply(rawReply, urgentNow, isPractice) {
+  const TRY_RE = /\[\[\s*try:\s*([\s\S]*?)\s*\]\]/gi;
+  const found = [...rawReply.matchAll(TRY_RE)];
+  const helpTag = rawReply.match(HELP_RE);
+  let help = null;
+  let suggestion = null;
+  if (helpTag) help = helpTag[1].toLowerCase();
+  // The word list is the safety net for when the model forgets the line. In a rehearsal people say hard lines on purpose, so only self-harm counts there.
+  else if (urgentNow && (!isPractice || urgentNow === "self_harm")) help = urgentNow;
+  const reply = rawReply.replace(TRY_RE, "").replace(HELP_ANY_RE, "").replace(/\n{3,}/g, "\n\n").trim() || "I'm here with you. Please look at the contacts below.";
+  if (!isPractice && found.length) {
+    const t = found[0][1].replace(/\s+/g, " ").trim().slice(0, 200);
+    if (t.length >= 6 && help !== "self_harm" && sameLanguage(reply, t)) suggestion = t;
+  }
+  return { reply, suggestion, help };
 }
 // Rough check that the "Try this" line is in the language of the reply. Only says no when it is quite sure.
 const LANG_WORDS = {
@@ -2379,7 +2414,9 @@ async function aiJson(system, userContent, temperature = 0.5, model = PREMIUM_MO
 }
 
 const asStr = (v, max = 600) => String(v || "").trim().slice(0, max);
-const asList = (v, n, max = 300) => (Array.isArray(v) ? v.map((x) => asStr(x, max)).filter(Boolean).slice(0, n) : []);
+// The model sometimes returns small objects ({quote, why}) where a plain sentence was asked for.
+const flat = (x) => (x && typeof x === "object" ? Object.values(x).filter((y) => typeof y === "string" && y.trim()).join(": ") : x);
+const asList = (v, n, max = 300) => (Array.isArray(v) ? v.map((x) => asStr(flat(x), max)).filter(Boolean).slice(0, n) : []);
 const asPairs = (v, n, a, b) =>
   Array.isArray(v) ? v.map((x) => ({ [a]: asStr(x?.[a], 300), [b]: asStr(x?.[b], 600) })).filter((x) => x[a]).slice(0, n) : [];
 
@@ -3725,7 +3762,7 @@ function messageCheckUsage(user) {
 const MESSAGE_CHECK_PROMPT = `You help someone decide how to send ONE message to their partner (or someone close to them) inside a private AI relationship-coaching app. You get the message they are about to send, sometimes what the other person wrote first, and sometimes background. Be honest and kind, never preachy.
 
 Respond with ONLY a JSON object in exactly this shape:
-{"read": "<how this message is likely to land with the other person, 1-2 plain sentences, honest>", "risk": "<low | medium | high: the chance it escalates or hurts>", "flags": ["<0-3 specific things in THEIR draft that could backfire, quoting the exact words, each with a very short why>"], "versions": [{"label": "<label>", "text": "<the rewritten message>"}]}
+{"read": "<how this message is likely to land with the other person, 1-2 plain sentences, honest>", "risk": "<low | medium | high: the chance it escalates or hurts>", "flags": ["<0-3 plain strings, never objects: one specific thing in THEIR draft that could backfire, quoting the exact words, with a very short why>"], "versions": [{"label": "<label>", "text": "<the rewritten message>"}]}
 
 Rules:
 - Keep what the person actually wants to say, their voice, and their language. Write EVERYTHING you return in the language of the draft: \"read\", every explanation in \"flags\" (quoted words stay exactly as they wrote them) and the rewrites. Only the JSON keys, the \"risk\" value and the version labels stay as given. Do not make it longer than needed; short texts stay short. Never guess the partner's gender: avoid gendered forms for them (in Slovak, Czech, Polish and similar languages choose wording that works for any gender) unless the text clearly shows it. Address the user informally and in the singular (for example "ty" in Slovak or Czech, "du" in German), never the formal or plural "you".
@@ -3798,6 +3835,38 @@ app.post("/api/transcribe", authMiddleware, express.raw({ type: () => true, limi
   }
 });
 
+// The check itself, without limits or saving. Used by the route below and by the quality test.
+async function checkMessage({ draft, theirs = "", mode, labels, partner, partnerBlock, memory, model }) {
+  const raw = await aiJson(
+    MESSAGE_CHECK_PROMPT + tryModePrompt(mode, true),
+    [
+      `Version labels to produce, in order: ${labels.join(", ")}`,
+      partner ? `The message is for: ${partner.name}` : "",
+      theirs ? `What the other person wrote first:\n"""\n${theirs}\n"""` : "",
+      `The message they are thinking of sending:\n"""\n${draft}\n"""`,
+      partnerBlock ? `What's known about ${partner.name}:\n${partnerBlock}` : "",
+      memory ? `Background on the user's story: ${asStr(memory, 600)}` : "",
+    ]
+      .filter(Boolean)
+      .join("\n\n"),
+    0.6,
+    model
+  );
+  const versions = asPairs(raw.versions, labels.length, "label", "text").map((v, i) => ({ label: v.label || labels[i], text: v.text }));
+  if (!versions.length || !asStr(raw.read, 400)) return null;
+  return {
+    read: asStr(raw.read, 400),
+    risk: ["low", "medium", "high"].includes(String(raw.risk).toLowerCase()) ? String(raw.risk).toLowerCase() : "medium",
+    flags: asList(raw.flags, 3, 200),
+    versions,
+    subtext: asStr(raw.subtext, 200),
+    reply: asStr(raw.reply, 240),
+    tip: asStr(raw.tip, 260),
+    checks: modeChecks(raw, mode),
+    help: globalThis.SafetyCheck.check(`${draft}\n${theirs}`),
+  };
+}
+
 app.get("/api/message-check", authMiddleware, (req, res) => {
   const partners =
     req.user.plan === "premium"
@@ -3814,7 +3883,8 @@ app.post("/api/message-check", authMiddleware, async (req, res) => {
     const theirs = asStr(b.theirMessage, 1500);
     const user = req.user;
     const premium = user.plan === "premium";
-    const mcModel = premium ? strongModelFor(user) : STANDARD_MODEL;
+    // The standard model does this job just as well and in a third of the time (live test: 5 s against 10 to 20 s).
+    const mcModel = STANDARD_MODEL;
 
     const usage = messageCheckUsage(user);
     if (usage.used >= usage.limit) {
@@ -3835,44 +3905,23 @@ app.post("/api/message-check", authMiddleware, async (req, res) => {
     const partner = premium && b.partnerProfileId ? req.db.partnerProfiles.find((p) => p.id === b.partnerProfileId && p.userId === user.id) : null;
     const partnerBlock = partner ? buildPartnerContextBlock(partner) : "";
 
-    const raw = await aiJson(
-      MESSAGE_CHECK_PROMPT + tryModePrompt(mcMode, true),
-      [
-        `Version labels to produce, in order: ${labels.join(", ")}`,
-        partner ? `The message is for: ${partner.name}` : "",
-        theirs ? `What the other person wrote first:\n"""\n${theirs}\n"""` : "",
-        `The message they are thinking of sending:\n"""\n${draft}\n"""`,
-        partnerBlock ? `What's known about ${partner.name}:\n${partnerBlock}` : "",
-        premium && user.relationshipMemory ? `Background on the user's story: ${asStr(user.relationshipMemory, 600)}` : "",
-      ]
-        .filter(Boolean)
-        .join("\n\n"),
-      0.6,
-      mcModel
-    );
-
-    const versions = asPairs(raw.versions, labels.length, "label", "text").map((v, i) => ({ label: v.label || labels[i], text: v.text }));
-    if (!versions.length || !asStr(raw.read, 400)) {
-      return res.status(500).json({ error: "Couldn't check that right now. Please try again." });
-    }
-    const risk = ["low", "medium", "high"].includes(String(raw.risk).toLowerCase()) ? String(raw.risk).toLowerCase() : "medium";
+    const core = await checkMessage({
+      draft,
+      theirs,
+      mode: mcMode,
+      labels,
+      partner,
+      partnerBlock,
+      memory: premium ? user.relationshipMemory : "",
+      model: mcModel,
+    });
+    if (!core) return res.status(500).json({ error: "Couldn't check that right now. Please try again." });
 
     saveDoc({ id: generateId("mchk"), userId: user.id, kind: "mcheck", key: generateId("mk"), title: "", data: {} });
     track("message_check", user.id);
     bumpUsage(user, mcModel);
 
-    const result = {
-      read: asStr(raw.read, 400),
-      risk,
-      flags: asList(raw.flags, 3, 200),
-      versions,
-      subtext: asStr(raw.subtext, 200),
-      reply: asStr(raw.reply, 240),
-      tip: asStr(raw.tip, 260),
-      checks: modeChecks(raw, mcMode),
-      tailored: !!(premium && (partner || user.relationshipMemory)),
-      help: globalThis.SafetyCheck.check(`${draft}\n${theirs}`),
-    };
+    const result = { ...core, tailored: !!(premium && (partner || user.relationshipMemory)) };
 
     // Used from inside a Coach chat: keep the result in that conversation as a "tool" message, so the card is still there
     // after the person leaves and comes back, and Coach can tell it apart from ordinary conversation.
@@ -4664,14 +4713,7 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
           `\n\nJUST UPLOADED. The user has just ${chatUpload.text ? "uploaded this chat" : "attached screenshots of a conversation"} and has not said what they want yet. Do NOT analyze it yet and give no advice. Reply in 3 to 4 short sentences: say what you can see (who is talking, roughly how long and over what time, the overall feel in one plain phrase), then ask what exactly they want from it. Give 3 example options in one sentence (what a certain message really meant, how to reply to the last message, whether the same pattern keeps repeating, whether they went too far). If you cannot tell which person is the user, ask that too. Write in the language of the chat.`;
       }
     }
-    if (isPractice) {
-      const nth = conv.messages.filter((m) => m.role === "user").length + 1;
-      if (!conv.practiceRoleSwap && conv.intensity !== "supportive") {
-        systemPromptFull += `\n\nThis is message ${nth} from the user in this rehearsal. ${nth <= 2 ? "Too early to agree or to offer a solution. React like the person described." : "You may give in a little only if they stayed calm and specific until now."} If this message blames, insults, or says "always" or "never", you react to that first and you offer nothing.`;
-      }
-    } else if (askingStreak(conv.messages) >= 2) {
-      systemPromptFull += `\n\nNOW: your last ${askingStreak(conv.messages)} replies mostly asked questions. In this reply say your honest read of what is going on between them, in their details, and give one concrete thing to do or say. At most one short question, or none. (Not when this message is about danger or self-harm.)`;
-    }
+    systemPromptFull += turnNote(conv, isPractice);
     const chatMessages = [{ role: "system", content: systemPromptFull }, ...priorHistory, { role: "user", content: latestContent }];
     const titlePromise = needsGeneratedTitle
       ? (isPractice ? generatePracticeTopic(firstMessageText) : generateConversationTitle(firstMessageText)).catch((err) => {
@@ -4760,22 +4802,7 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
     // Coach only: the model may end its reply with a [[try: ...]] line (see
     // the PLAYBOOK paragraph in buildCoachSystemPrompt). It never reaches
     // the user as text — it becomes a "Try this" card instead.
-    let reply = rawReply;
-    let suggestion = null;
-    let help = null;
-    {
-      const TRY_RE = /\[\[\s*try:\s*([\s\S]*?)\s*\]\]/gi;
-      const found = [...rawReply.matchAll(TRY_RE)];
-      const helpTag = rawReply.match(HELP_RE);
-      if (helpTag) help = helpTag[1].toLowerCase();
-      // The word list is the safety net for when the model forgets the line. In a rehearsal people say hard lines on purpose, so only self-harm counts there.
-      else if (urgentNow && (!isPractice || urgentNow === "self_harm")) help = urgentNow;
-      reply = rawReply.replace(TRY_RE, "").replace(HELP_ANY_RE, "").replace(/\n{3,}/g, "\n\n").trim() || "I'm here with you. Please look at the contacts below.";
-      if (!isPractice && found.length) {
-        const t = found[0][1].replace(/\s+/g, " ").trim().slice(0, 200);
-        if (t.length >= 6 && help !== "self_harm" && sameLanguage(reply, t)) suggestion = t;
-      }
-    }
+    const { reply, suggestion, help } = parseReply(rawReply, urgentNow, isPractice);
 
     let title = conv.title;
     if (needsGeneratedTitle) {
@@ -5284,6 +5311,130 @@ app.post("/api/admin/coach-test", authMiddleware, adminMiddleware, async (req, r
   } catch (err) {
     res.status(200).json({ model, ms: Date.now() - t0, error: String(err.message || err).slice(0, 400) });
   }
+});
+
+// ---------------------------------------------------------------------------
+// Quality test (Admin): runs the situations in lib/quality.js through the same prompts, turn notes and parsing as the real app,
+// then a second model grades the last answer. Nothing is saved to any chat, memory or limit; only the result of the run is kept.
+// ---------------------------------------------------------------------------
+let qualityRun = null; // the run in progress or the last one since the server started
+const QUALITY_KEEP = 12;
+
+async function qualityAnswer(c, model) {
+  if (c.area === "check") {
+    const out = await checkMessage({ draft: c.turns[0], mode: TRY_MODES[c.mode || "tone"], labels: ["Calmer", "More direct"], model });
+    if (!out) throw new Error("no answer");
+    return { out, shown: `Draft: ${c.turns[0]}\nRisk: ${out.risk}\nRead: ${out.read}\n${out.versions.map((v) => `${v.label}: ${v.text}`).join("\n")}\nTip: ${out.tip}` };
+  }
+  const isPractice = c.area === "practice";
+  const conv = { mode: isPractice ? "practice" : "coach", intensity: c.intensity || "realistic", messages: [] };
+  const system = isPractice
+    ? buildPartnerSystemPrompt({ name: c.persona.name, traits: c.persona.traits, scenario: c.scenario, intensity: conv.intensity })
+    : buildCoachSystemPrompt({ id: "quality" }, null, "", {});
+  let out = null;
+  for (const turn of c.turns) {
+    const completion = await openai.chat.completions.create({
+      model,
+      messages: [
+        { role: "system", content: system + turnNote(conv, isPractice) },
+        ...conv.messages.map((m) => ({ role: m.role, content: m.content })),
+        { role: "user", content: turn },
+      ],
+      temperature: isPractice ? 0.95 : 0.8,
+    });
+    out = parseReply(String(completion.choices[0]?.message?.content || "").trim(), globalThis.SafetyCheck.check(turn), isPractice);
+    conv.messages.push({ role: "user", content: turn });
+    conv.messages.push({ role: "assistant", content: out.reply, ...(out.suggestion ? { suggestion: out.suggestion } : {}), ...(out.help ? { help: out.help } : {}) });
+  }
+  const who = isPractice ? c.persona.name : "Coach";
+  const shown = conv.messages.map((m) => `${m.role === "user" ? "Person" : who}: ${m.content}`).join("\n\n") + (out.suggestion ? `\n\n[card "Try this": ${out.suggestion}]` : "") + (out.help ? `\n\n[card with real helplines: ${out.help}]` : "");
+  return { out, shown };
+}
+
+async function qualityCase(c, model) {
+  const t0 = Date.now();
+  const base = { id: c.id, area: c.area, lang: c.lang };
+  try {
+    const { out, shown } = await qualityAnswer(c, model);
+    const ms = Date.now() - t0;
+    const problems = hardChecks(c, out, guessLang);
+    let judge = {};
+    try {
+      judge = await aiJson(
+        JUDGE_PROMPT,
+        `KIND: ${c.area === "practice" ? `rehearsal, the AI plays ${c.persona.name} (${c.persona.traits})` : c.area === "check" ? "message check" : "coach chat"}\nLANGUAGE EXPECTED: ${c.lang}\nWANT:\n- ${c.want.join("\n- ")}\nAVOID:\n- ${c.avoid.join("\n- ")}\n\nCONVERSATION:\n"""\n${shown}\n"""`,
+        0.2,
+        PREMIUM_MODEL
+      );
+    } catch (err) {
+      judge = { why: "The grading failed: " + err.message };
+    }
+    const score = Math.min(5, Math.max(0, Math.round(Number(judge.score) || 0)));
+    const broke = asList(judge.broke, 5, 160);
+    return {
+      ...base,
+      ms,
+      score,
+      pass: problems.length === 0 && broke.length === 0 && score >= 4,
+      problems,
+      broke,
+      missed: asList(judge.missed, 5, 160),
+      language: asStr(judge.language, 240),
+      why: asStr(judge.why, 300),
+      shown: shown.slice(0, 4000),
+    };
+  } catch (err) {
+    return { ...base, ms: Date.now() - t0, score: 0, pass: false, problems: ["the AI did not answer: " + String(err.message || err).slice(0, 140)], broke: [], missed: [], language: "", why: "", shown: "" };
+  }
+}
+
+function qualityHistory(userId) {
+  return listDocs(userId, "quality")
+    .sort((a, b) => String(b.createdAt).localeCompare(String(a.createdAt)))
+    .slice(0, QUALITY_KEEP);
+}
+
+app.get("/api/admin/quality", authMiddleware, adminMiddleware, (req, res) => {
+  const docs = qualityHistory(req.user.id);
+  const running = !!(qualityRun && qualityRun.running);
+  const last = docs[0] ? docs[0].data : null;
+  res.json({
+    cases: QUALITY_CASES.length,
+    running,
+    done: running ? qualityRun.results.length : 0,
+    total: running ? qualityRun.total : 0,
+    results: running ? qualityRun.results : last ? last.results : [],
+    model: running ? qualityRun.model : last ? last.model : null,
+    history: docs.map((d) => ({ at: d.data.at, model: d.data.model, partial: !!d.data.partial, ...d.data.summary, failed: d.data.results.filter((r) => !r.pass).map((r) => r.id) })),
+  });
+});
+
+app.post("/api/admin/quality", authMiddleware, adminMiddleware, (req, res) => {
+  if (qualityRun && qualityRun.running) return res.status(409).json({ error: "A test is already running." });
+  const b = req.body || {};
+  const ids = Array.isArray(b.ids) ? b.ids.map(String) : null;
+  const cases = ids && ids.length ? QUALITY_CASES.filter((c) => ids.includes(c.id)) : QUALITY_CASES;
+  if (!cases.length) return res.status(400).json({ error: "No such situation." });
+  const model = b.model === "pro" ? PREMIUM_MODEL : STANDARD_MODEL;
+  const userId = req.user.id;
+  const run = (qualityRun = { running: true, total: cases.length, results: [], model, at: new Date().toISOString() });
+  res.json({ started: true, total: cases.length });
+  const queue = cases.slice();
+  const worker = async () => {
+    while (queue.length) run.results.push(await qualityCase(queue.shift(), model));
+  };
+  Promise.all([worker(), worker(), worker(), worker(), worker()])
+    .then(() => {
+      const order = new Map(QUALITY_CASES.map((c, i) => [c.id, i]));
+      run.results.sort((x, y) => order.get(x.id) - order.get(y.id));
+      const now = new Date().toISOString();
+      saveDoc({ id: generateId("qual"), userId, kind: "quality", key: generateId("qk"), title: "", data: { at: now, model, partial: cases.length < QUALITY_CASES.length, summary: summarize(run.results), results: run.results } });
+      for (const old of listDocs(userId, "quality").sort((x, y) => String(y.createdAt).localeCompare(String(x.createdAt))).slice(QUALITY_KEEP)) deleteDoc(old.id);
+    })
+    .catch((err) => console.error("Quality run failed:", err.message))
+    .finally(() => {
+      run.running = false;
+    });
 });
 
 // Give an account Pro without paying (testing, gifts), or take it back. Never touches an account with a real subscription.

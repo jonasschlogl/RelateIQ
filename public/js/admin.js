@@ -306,3 +306,63 @@ function renderFunnel(container, f) {
     }
   });
 })();
+
+// The AI quality test (see lib/quality.js and /api/admin/quality).
+(function () {
+  const card = document.getElementById("quality-card");
+  const me = getUser();
+  if (!card || !me || !me.isAdmin) return;
+  card.style.display = "";
+  const note = document.getElementById("quality-note");
+  const list = document.getElementById("quality-list");
+  const hist = document.getElementById("quality-history");
+  const buttons = [...card.querySelectorAll("[data-quality]")];
+  let failed = [];
+  let timer = null;
+  const li = (title, arr) => (arr && arr.length ? `<b>${title}</b><ul>${arr.map((x) => `<li>${escapeHtml(x)}</li>`).join("")}</ul>` : "");
+
+  function draw(d) {
+    buttons.forEach((b) => (b.disabled = d.running));
+    const results = d.results || [];
+    const open = new Set([...list.querySelectorAll("details[open]")].map((x) => x.dataset.id));
+    failed = d.running ? failed : results.filter((r) => !r.pass).map((r) => r.id);
+    card.querySelector('[data-quality="failed"]').hidden = d.running || !failed.length;
+    const pass = results.filter((r) => r.pass).length;
+    const scored = results.filter((r) => r.score);
+    const avg = scored.length ? (scored.reduce((s, r) => s + r.score, 0) / scored.length).toFixed(1) : "-";
+    if (d.running) note.textContent = `Testing: ${d.done} of ${d.total} done.`;
+    else if (results.length) note.innerHTML = `<b>${pass} of ${results.length} passed</b>, average grade ${avg} of 5 (${escapeHtml(d.model || "")}).`;
+    else note.textContent = `${d.cases} situations ready. Not run yet.`;
+    hist.innerHTML = (d.history || []).length > 1
+      ? `<div class="q-hist"><b>Earlier runs</b><br>${d.history.map((h) => `${new Date(h.at).toLocaleString()}: ${h.pass}/${h.total}, grade ${h.avg == null ? "-" : h.avg}${h.partial ? " (only some)" : ""}, ${escapeHtml(h.model || "")}`).join("<br>")}</div>`
+      : "";
+    list.innerHTML = results
+      .slice()
+      .sort((a, b) => (a.pass === b.pass ? 0 : a.pass ? 1 : -1))
+      .map((r) => `<details class="q-row" data-id="${escapeHtml(r.id)}"${open.has(r.id) ? " open" : ""}><summary><span class="q-pill${r.pass ? "" : " bad"}">${r.score ? r.score + "/5" : "error"}</span><b>${escapeHtml(r.id)}</b><span class="q-why">${escapeHtml((r.problems && r.problems[0]) || (r.broke && r.broke[0]) || r.why || "")}</span></summary><div class="q-body">${li("Found by the app", r.problems)}${li("Did what it should not", r.broke)}${li("Missing", r.missed)}${r.language && !/^ok\.?$/i.test(r.language) ? `<b>Language</b><br>${escapeHtml(r.language)}<br>` : ""}<b>Grader</b><br>${escapeHtml(r.why || "")}<pre>${escapeHtml(r.shown || "")}</pre><span class="q-hist">${(r.ms / 1000).toFixed(1)} s</span></div></details>`)
+      .join("");
+    clearTimeout(timer);
+    if (d.running) timer = setTimeout(load, 2500);
+  }
+  async function load() {
+    try {
+      const res = await authFetch("/api/admin/quality");
+      const d = await safeJson(res);
+      if (res.ok) draw(d);
+      else note.textContent = d.error || "Couldn't load the test.";
+    } catch (e) {
+      timer = setTimeout(load, 5000);
+    }
+  }
+  buttons.forEach((b) =>
+    b.addEventListener("click", async () => {
+      const kind = b.dataset.quality;
+      buttons.forEach((x) => (x.disabled = true));
+      note.textContent = "Starting…";
+      const res = await authFetch("/api/admin/quality", { method: "POST", body: JSON.stringify(kind === "failed" ? { ids: failed } : { model: kind }) });
+      if (!res.ok) note.textContent = (await safeJson(res)).error || "Couldn't start the test.";
+      load();
+    })
+  );
+  load();
+})();

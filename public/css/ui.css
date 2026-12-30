@@ -906,3 +906,6 @@ html.is-embed .lang-switch, html.is-embed .v2-lang-slot { display: none !importa
   .ui .limit-note .ln-go { padding: 0 12px; }
 }
 .ui .limit-note .ln-x { flex: none; }
+
+.ui .tr-fine { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; padding: 12px 14px; border-radius: 14px; background: var(--ui-ok-s); color: var(--ui-ink); font: 500 15px "DM Sans", sans-serif; }
+.ui .tr-fine button { height: 34px; padding: 0 14px; border-radius: 99px; border: 1px solid var(--ui-line2); background: var(--ui-card); color: var(--ui-ink); font: 600 13px "DM Sans", sans-serif; cursor: pointer; }

@@ -97,9 +97,13 @@
     h += '<p class="tr-draft" data-no-i18n>' + esc(draft) + "</p>";
     h += '<p class="tr-read" data-no-i18n>' + esc(d.read) + "</p>";
     if (d.subtext) h += '<p class="tr-sub"><b>They may hear:</b> \u201C' + esc(d.subtext) + "\u201D</p>";
+    // A message that is already fine: say so first, other wordings are only an option.
+    var fine = d.risk === "low" && !(d.checks || []).some(function (c) { return !c.ok; });
+    if (fine) h += '<div class="tr-fine"><b>Good to send as it is</b><button type="button" data-copyown="1">Copy</button></div><details class="tr-why"><summary><span>Other ways to say it</span></summary>';
     h += '<div class="tr-vers">' + (d.versions || []).map(function (v, i) {
       return '<div class="tr-ver"><span class="lab">' + esc(v.label) + "</span><p data-no-i18n>" + esc(v.text) + '</p><button type="button" data-copy="' + i + '">Copy</button></div>';
     }).join("") + "</div>";
+    if (fine) h += "</details>";
     // Everything else is one tap away. What the checks already say is not repeated as a flag.
     var bad = (d.checks || []).filter(function (c) { return !c.ok; });
     var good = (d.checks || []).filter(function (c) { return c.ok; });
@@ -116,6 +120,11 @@
     if (saved) h += '<p class="tr-saved">Saved in this chat. Coach knows you checked this.</p>';
     card.innerHTML = h;
     if (d.help && window.HelpCard) { var hc = HelpCard.build(d.help); if (hc) card.appendChild(hc); }
+    var own = card.querySelector("[data-copyown]");
+    if (own) own.addEventListener("click", function () {
+      var ok = function () { own.textContent = "Copied"; setTimeout(function () { own.textContent = "Copy"; }, 1600); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(draft).then(ok, ok); else ok();
+    });
     card.querySelectorAll("[data-copy]").forEach(function (b) {
       b.addEventListener("click", function () {
         var txt = (d.versions[Number(b.dataset.copy)] || {}).text || "";

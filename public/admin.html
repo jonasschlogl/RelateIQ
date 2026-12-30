@@ -16,6 +16,20 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..700,0..100;1,9..144,400..700,0..100&family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css?v=65" />
   <link rel="stylesheet" href="css/app-theme.css?v=26" />
+  <style>
+    .q-row { border-top: 1px solid rgba(59,34,24,.12); }
+    .q-row > summary { display: flex; align-items: center; gap: 10px; min-height: 44px; cursor: pointer; font-size: 14px; list-style: none; }
+    .q-row > summary::-webkit-details-marker { display: none; }
+    .q-pill { flex: none; width: 58px; text-align: center; padding: 3px 0; border-radius: 99px; font-size: 12px; font-weight: 700; background: #e7f4ec; color: #22603f; }
+    .q-pill.bad { background: #fbe3de; color: #8f2f1f; }
+    .q-row .q-why { color: #6b5145; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .q-row[open] .q-why { white-space: normal; }
+    .q-body { padding: 2px 0 16px 68px; font-size: 13.5px; line-height: 1.55; }
+    .q-body pre { white-space: pre-wrap; font: inherit; background: rgba(59,34,24,.05); border-radius: 12px; padding: 12px 14px; margin: 8px 0 0; }
+    .q-body ul { margin: 4px 0; padding-left: 18px; }
+    .q-hist { font-size: 13px; color: #6b5145; }
+    @media (max-width: 600px) { .q-body { padding-left: 0; } .q-row > summary { flex-wrap: wrap; padding: 8px 0; } .q-row .q-why { flex-basis: 100%; } }
+  </style>
 </head>
 <body>
 
@@ -38,6 +52,19 @@
       <p class="text-muted">Loading…</p>
     </div>
 
+    <div class="dashboard-card" id="quality-card" style="margin-top:20px; display:none;">
+      <div class="dashboard-card-header"><h2 style="font-size:16px;">AI quality test</h2></div>
+      <p class="text-muted" style="font-size:13.5px;">Runs real-life situations through the live Coach, Practice and Message check, and grades every answer. Run it before and after each change of a prompt or model. Nothing is saved to chats or memory. Takes about two minutes and costs real AI credit.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
+        <button class="btn btn-primary btn-sm" type="button" data-quality="standard">Run the test</button>
+        <button class="btn btn-ghost btn-sm" type="button" data-quality="pro">Run with the Advanced model</button>
+        <button class="btn btn-ghost btn-sm" type="button" data-quality="failed" hidden>Run only the failed ones</button>
+      </div>
+      <p id="quality-note" role="status" style="font-size:14px;margin:14px 0 0;"></p>
+      <div id="quality-history" style="margin-top:12px;"></div>
+      <div id="quality-list" style="margin-top:12px;"></div>
+    </div>
+
     <div class="dashboard-card" id="give-pro-card" style="margin-top:20px; display:none;">
       <div class="dashboard-card-header"><h2 style="font-size:16px;">Give Pro</h2></div>
       <p class="text-muted" style="font-size:13.5px;">Turns Pro on for an account without paying, for testing or as a gift. Accounts with a real subscription are not touched.</p>
@@ -58,6 +85,6 @@
   </main>
 
   <script src="js/shared.js?v=29"></script>
-  <script src="js/admin.js?v=6"></script>
+  <script src="js/admin.js?v=7"></script>
 </body>
 </html>
