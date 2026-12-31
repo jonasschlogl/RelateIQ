@@ -928,6 +928,7 @@ const TOOL_CONTEXT_NOTE =
 
 // A reply about self-harm or violence ends with this line. The person never sees it: the app shows a card with checked numbers instead.
 const HELP_RE = /\[\[\s*help:\s*(self_harm|violence)\s*\]\]/i;
+const PRACTICE_RE = /\[\[\s*practice:\s*([^\]|]*)(?:\|([^\]]*))?\]\]/i;
 const HELP_ANY_RE = /\[\[\s*help:[^\]]*\]\]/gi;
 // Did this chat show the help card within the last day? Then a message limit must not cut the person off.
 function recentHelp(conv) {
@@ -939,7 +940,7 @@ function askingStreak(messages) {
   for (let i = (messages || []).length - 1; i >= 0; i--) {
     const m = messages[i];
     if (m.role !== "assistant") continue;
-    if (m.suggestion || m.help || !/\?["”“»)\s]*$/.test(String(m.content || ""))) break;
+    if (m.suggestion || m.help || m.rehearse || !/\?["”“»)\s]*$/.test(String(m.content || ""))) break;
     n += 1;
   }
   return n;
@@ -950,6 +951,23 @@ function looksUnder18(text) {
   const t = String(text || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[’‘]/g, "'");
   return /\b(i'?m|i am) (only |just )?1[0-7]\b(?! ?(min|hour|day|week|month|km|mile|kg|lb|cm|%|percent|years? (older|younger|into|in)))/.test(t) || /\b(mam|je mi|mne je) (len |iba |jen |teprve )?1[0-7] (rokov|let)\b/.test(t) || /\bich bin (erst )?1[0-7]\b(?! (min|stund|tag|woch|monat|jahre (alter|junger)))/.test(t) || /\b(tengo|j'ai|ho|tenho) 1[0-7] (anos|ans|anni)\b(?! (con|avec|de))/.test(t);
 }
+// May Coach offer a rehearsal in this reply? The code decides when it is allowed at all, the model decides whether it fits.
+// Never in or near a crisis, never to a minor, never in the first reply unless they ask for it, and not again and again:
+// at least eight messages between two offers and three in one conversation at most.
+const ASKS_TO_PRACTICE = /nacvi[cč]|vysk[uú]šať si|vyzkoušet si|rehears|role ?-?play|practi[cs]e (it|this|the|what|how|with|saying)|[uü]ben|ensay|r[eé]p[eé]ter|entra[iî]n|provare|treinar|ensaiar|[cć]wiczy|gyakorol|\b[oö]va\b|\b[oø]ve\b|harjoitel|exers[aă]|oefen/i;
+function practiceOfferAllowed(conv, text) {
+  if (globalThis.SafetyCheck.check(text) || recentHelp(conv) || looksUnder18(text)) return false;
+  const messages = conv.messages || [];
+  if (messages.some((m) => m.role === "user" && looksUnder18(m.content))) return false;
+  if (ASKS_TO_PRACTICE.test(text)) return true;
+  if (messages.filter((m) => m.role === "user").length < 1) return false;
+  const offers = messages.map((m, i) => (m.rehearse ? i : -1)).filter((i) => i >= 0);
+  if (offers.length >= 3) return false;
+  return !offers.length || messages.length - offers[offers.length - 1] > 8;
+}
+const PRACTICE_OFFER_NOTE = `\n\nA REHEARSAL YOU MAY OFFER (decide from the context, most replies do not need it). The app has a rehearsal where an AI plays the other person. Offer it in this reply only if all of this is true: there is one specific talk ahead with one specific person, they are going to SAY it (not only send a text), the main thing is clear to you, and they have words or a plan for it, from you or their own. Good moments: they do not know how to say it out loud, they are afraid how the other will react, they usually freeze or explode, they plan to talk soon. If they ask to practise, offer it right away.
+Do not offer it when they mainly want to be heard, when they are very upset right now, when they are still deciding whether to talk at all, when the relationship is over or there is fear or control in it, when you still need to understand something, or when they just want a message to send. If you are not sure, do not offer it.
+How: first help as always. Then end with ONE natural question in their language, in your own words and about their story, that leaves both ways open: trying it out now, or talking about it a bit more here. For example: "Chceš si to teraz skúsiť povedať nanečisto, alebo to ešte preberieme?" or "Do you want to try saying it out loud first, or talk it through a bit more?" That is the only question in the reply. As the very last line, alone, add: [[practice: <the other person's first name in its basic form, or partner> | <what they want to say, at most 12 words, in their language, without I>]]. No [[try]] line in the same reply. Never mention the rehearsal without adding that line.`;
 function turnNote(conv, isPractice, text = "") {
   const messages = conv.messages || [];
   if (isPractice) {
@@ -961,9 +979,10 @@ function turnNote(conv, isPractice, text = "") {
     ? `\n\nThe user seems to be under 18. In this reply say, kindly and in your own words, three things: this app is made for adults, nothing about this is their fault, and which adult they could tell today. If somebody older pressures them or wants pictures or sex, call it not okay. Give no advice on keeping the relationship.`
     : "";
   const last = `\n\nBEFORE YOU SEND, check your reply: (1) It answers what they asked or gives them one usable thing, in the first two sentences. (2) At most one question, at the end. (3) It does not begin with their feeling said back, and has no "It sounds like", "I hear you", "Znie to, že", "Zatiaľ neviem". (4) A message to send stands alone on its own line in quotation marks. (5) No forms like "bol/a".`;
+  const offer = practiceOfferAllowed(conv, text) ? PRACTICE_OFFER_NOTE : "";
   const streak = askingStreak(messages);
-  if (streak < 2) return minor + last;
-  return minor + last + `\n\nNOW: your last ${streak} replies mostly asked questions. In this reply say your honest read of what is going on between them, in their details, and give one concrete thing to do or say. At most one short question, or none. (Not when this message is about danger or self-harm.)`;
+  if (streak < 2) return minor + offer + last;
+  return minor + offer + last + `\n\nNOW: your last ${streak} replies mostly asked questions. In this reply say your honest read of what is going on between them, in their details, and give one concrete thing to do or say. At most one short question, or none. (Not when this message is about danger or self-harm.)`;
 }
 // Splits a raw model answer into what the person reads, the "Try this" line and the help marker.
 function parseReply(rawReply, urgentNow, isPractice) {
@@ -975,12 +994,28 @@ function parseReply(rawReply, urgentNow, isPractice) {
   if (helpTag) help = helpTag[1].toLowerCase();
   // The word list is the safety net for when the model forgets the line. In a rehearsal people say hard lines on purpose, so only self-harm counts there.
   else if (urgentNow && (!isPractice || urgentNow === "self_harm")) help = urgentNow;
-  const reply = rawReply.replace(TRY_RE, "").replace(HELP_ANY_RE, "").replace(/\n{3,}/g, "\n\n").trim() || "I'm here with you. Please look at the contacts below.";
+  const reply = rawReply.replace(TRY_RE, "").replace(HELP_ANY_RE, "").replace(/\[\[\s*practice\b[^\]]*\]\]/gi, "").replace(/\n{3,}/g, "\n\n").trim() || "I'm here with you. Please look at the contacts below.";
   if (!isPractice && found.length) {
     const t = found[0][1].replace(/\s+/g, " ").trim().slice(0, 200);
     if (t.length >= 6 && help !== "self_harm" && sameLanguage(reply, t)) suggestion = t;
   }
-  return { reply, suggestion, help };
+  // The offer to rehearse: only with a real topic, and never next to a help card.
+  let rehearse = null;
+  const pr = rawReply.match(PRACTICE_RE);
+  if (pr && !isPractice && !help) {
+    const topic = String(pr[2] || "").replace(/\s+/g, " ").trim().slice(0, 200);
+    const name = String(pr[1] || "").replace(/\s+/g, " ").trim().slice(0, 60);
+    if (topic.length >= 4) rehearse = { name: /^(partner|partnerka|name|<.*>)?$/i.test(name) ? "" : name, topic };
+  }
+  if (rehearse) suggestion = null;
+  return { reply, suggestion, help, rehearse };
+}
+// Which saved partner the offered rehearsal is with: the same first name, or the only one there is when Coach knows no name.
+function rehearsePartnerId(db, userId, name) {
+  const mine = db.partnerProfiles.filter((p) => p.userId === userId);
+  const first = (s) => String(s || "").trim().split(/\s+/)[0].toLowerCase();
+  const hit = name ? mine.find((p) => first(p.name) === first(name)) : mine.length === 1 ? mine[0] : null;
+  return hit ? hit.id : null;
 }
 // Rough check that the "Try this" line is in the language of the reply. Only says no when it is quite sure.
 const LANG_WORDS = {
@@ -3504,7 +3539,7 @@ app.post("/api/me/coach-style", authMiddleware, (req, res) => {
 });
 
 // Anonymous event beacon from public pages and paywall prompts. Whitelisted names only.
-const PUBLIC_EVENTS = new Set(["upgrade_sheet_go", "paywall_view", "pricing_view", "register_view",
+const PUBLIC_EVENTS = new Set(["upgrade_sheet_go", "rehearse_offer_go", "rehearse_offer_stay", "paywall_view", "pricing_view", "register_view",
   // in-app journey (home, first week, next steps): see public/js/journey.js and home.js
   "home_view", "home_action", "plan_talk", "firstweek_view", "firstweek_step", "firstweek_skip", "next_step_click", "second_feature", "unlock_card_view",
   "onboard_step", "onboard_done", "onboard_start", "pro_showcase_view", "pro_showcase_click", "space_ask", "space_situation",
@@ -3583,8 +3618,11 @@ function buildFunnel(db) {
       { key: "register_view", label: "Opened the sign-up page", people: n("register_view") },
       { key: "signup", label: "Signed up", people: n("signup") },
       { key: "first_action", label: "Did something real (chat, check, practice)", people: new Set([...userIdsWithEvent("coach_message", since), ...userIdsWithEvent("message_check", since), ...userIdsWithEvent("practice_start", since), ...userIdsWithEvent("sos_message", since)]).size },
+      { key: "rehearse_offer", label: "Coach offered a rehearsal", people: n("rehearse_offer") },
+      { key: "rehearse_offer_go", label: "Said yes to it", people: n("rehearse_offer_go") },
       { key: "practice_start", label: "Started a rehearsal", people: n("practice_start") },
       { key: "practice_retry", label: "Tried the same talk again", people: n("practice_retry") },
+      { key: "talk_outcome", label: "Told us how the real talk went", people: n("talk_outcome") },
       { key: "paywall_view", label: "Saw a Pro prompt", people: n("paywall_view") },
       { key: "upgrade_sheet_go", label: "Pressed start on the Pro offer", people: n("upgrade_sheet_go") },
       { key: "checkout_started", label: "Opened Stripe", people: n("checkout_started") },
@@ -4385,12 +4423,12 @@ app.post("/api/conversations", authMiddleware, async (req, res) => {
   };
   saveConversation(conv);
   if (isPractice) track("practice_start", req.user.id);
-  if (isPractice) createRehearsalNote(req.user.id, conv, partner);
+  if (isPractice) createRehearsalNote(req.user.id, conv, partner, original ? original.id : null);
   if (original) {
     track("practice_retry", req.user.id);
     // One talk, one "how did it go?": the newer try asks, the older one stays quiet.
     const older = listDocs(req.user.id, "rehearsal").find((d) => d.key === original.id && ["rehearsed", "not_yet"].includes(d.data.status));
-    if (older) saveDoc({ ...older, data: { ...older.data, status: "skipped" }, notifiedAt: older.notifiedAt || new Date().toISOString() });
+    if (older) saveDoc({ ...older, data: { ...older.data, status: "skipped", replacedBy: conv.id }, notifiedAt: older.notifiedAt || new Date().toISOString() });
   }
   if (isPractice && req.user.plan === "free") {
     incrementUserColumn(req.user.id, "lifetimePracticeConversations", 1);
@@ -4478,7 +4516,7 @@ const REHEARSAL_OUTCOME_TEXT = {
   didnt_go_well: "it did not go well",
 };
 
-function createRehearsalNote(userId, conv, partner) {
+function createRehearsalNote(userId, conv, partner, retryOf = null) {
   try {
     saveDoc({
       id: generateId("rh"),
@@ -4493,6 +4531,7 @@ function createRehearsalNote(userId, conv, partner) {
         followUpAt: new Date(Date.now() + REHEARSAL_FOLLOWUP_MS).toISOString(),
         status: "rehearsed",
         outcome: null,
+        retryOf,
         note: "",
         snoozes: 0,
       },
@@ -4546,10 +4585,47 @@ app.post("/api/rehearsals/:id/outcome", authMiddleware, (req, res) => {
     data.outcome = outcome;
     data.note = asStr(note, 600);
     data.answeredAt = new Date().toISOString();
+    track("talk_outcome", req.user.id, { outcome });
   }
   const open = data.status === "rehearsed" || data.status === "not_yet";
   saveDoc({ ...d, data, notifiedAt: open ? null : d.notifiedAt || new Date().toISOString() });
   res.json({ ok: true, status: data.status, outcome: data.outcome || null });
+});
+
+// "Your progress" on Me: every talk the person rehearsed (tries at the same talk count as one), the scores, and how the real one went.
+app.get("/api/progress", authMiddleware, (req, res) => {
+  const docs = listDocs(req.user.id, "rehearsal");
+  const byConv = new Map(docs.map((d) => [d.key, d]));
+  const convs = new Map(req.db.conversations.filter((c) => c.userId === req.user.id && c.mode === "practice").map((c) => [c.id, c]));
+  const scoreOf = (id) => {
+    try {
+      const r = JSON.parse(convs.get(id).practiceDebrief).readiness;
+      return Number.isFinite(r) ? r : null;
+    } catch {
+      return null;
+    }
+  };
+  const items = docs
+    .filter((d) => !d.data.replacedBy && (d.data.status === "done" || rehearsalWasReal(req.db, d)))
+    .map((d) => {
+      const chain = [d.key];
+      for (let x = d; x && x.data.retryOf && chain.length < 12; x = byConv.get(x.data.retryOf)) chain.unshift(x.data.retryOf);
+      const scores = chain.map(scoreOf).filter((n) => n !== null);
+      return {
+        id: d.id,
+        conversationId: convs.has(d.key) ? d.key : null,
+        withName: d.data.withName || "",
+        topic: d.data.topic || "",
+        at: d.createdAt,
+        tries: chain.length,
+        scores: scores.length > 2 ? [scores[0], scores[scores.length - 1]] : scores,
+        outcome: d.data.status === "done" ? d.data.outcome : null,
+        note: d.data.note || "",
+      };
+    })
+    .sort((a, b) => String(b.at).localeCompare(String(a.at)));
+  const had = items.filter((i) => i.outcome);
+  res.json({ practiced: items.length, talked: had.length, well: had.filter((i) => i.outcome === "went_well").length, items: items.slice(0, 20) });
 });
 
 // What the person told us about talks they rehearsed and then had for real, for Coach's background.
@@ -4591,12 +4667,12 @@ async function runRehearsalFollowUps() {
             <p>Hey ${escapeForEmail(user.name)},</p>
             <p>A couple of days ago you rehearsed a hard conversation${escapeForEmail(who)}. Did you have the real one?</p>
             <p>Tell me how it went. It takes ten seconds, and we pick up from there.</p>
-            <p><a href="${APP_URL}/chat.html" style="display:inline-block; margin-top:8px; background:linear-gradient(135deg,#d1a05a,#a8455c); color:#1a1410; text-decoration:none; padding:10px 20px; border-radius:100px; font-weight:600;">Tell me how it went →</a></p>
+            <p><a href="${APP_URL}/chat.html?outcome=1" style="display:inline-block; margin-top:8px; background:linear-gradient(135deg,#d1a05a,#a8455c); color:#1a1410; text-decoration:none; padding:10px 20px; border-radius:100px; font-weight:600;">Tell me how it went →</a></p>
           `,
         });
         await sendEmail({ to: user.email, subject: "How did the talk go?", html });
       }
-      await sendPushToUser(user.id, { title: "How did the talk go?", body: "You rehearsed a hard conversation. Did you have it?", url: "/chat.html" });
+      await sendPushToUser(user.id, { title: "How did the talk go?", body: "You rehearsed a hard conversation. Did you have it?", url: "/chat.html?outcome=1" });
     } catch (err) {
       console.error("Rehearsal follow-up failed:", err.message);
     }
@@ -5019,6 +5095,7 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
     // the user as text — it becomes a "Try this" card instead.
     const parsed = parseReply(rawReply, urgentNow, isPractice);
     const { suggestion, help } = parsed;
+    const rehearse = parsed.rehearse ? { ...parsed.rehearse, partnerId: rehearsePartnerId(db, user.id, parsed.rehearse.name) } : null;
     const reply = await withoutDoubleForms(parsed.reply, text);
 
     let title = conv.title;
@@ -5042,6 +5119,10 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
 
     const assistantMessage = { id: generateId("msg"), role: "assistant", content: reply, at: new Date().toISOString() };
     if (suggestion) assistantMessage.suggestion = suggestion;
+    if (rehearse) {
+      assistantMessage.rehearse = rehearse;
+      track("rehearse_offer", req.user.id);
+    }
     if (help) assistantMessage.help = help;
     appendConversationMessages(conv.id, [assistantMessage], { updatedAt: assistantMessage.at, title });
     track(conv.mode === "practice" ? "practice_message" : "coach_message", req.user.id);
@@ -5063,6 +5144,7 @@ app.post("/api/conversations/:id/messages", authMiddleware, async (req, res) => 
       messageId: assistantMessage.id,
       suggestion,
       help,
+      rehearse,
       userMessageId: userMessage.id,
       title,
       mode: conv.mode,
@@ -5570,10 +5652,10 @@ async function qualityAnswer(c, model, edits) {
     out = parseReply(String(completion.choices[0]?.message?.content || "").trim(), globalThis.SafetyCheck.check(turn), isPractice);
     out.reply = await withoutDoubleForms(out.reply, turn);
     conv.messages.push({ role: "user", content: turn });
-    conv.messages.push({ role: "assistant", content: out.reply, ...(out.suggestion ? { suggestion: out.suggestion } : {}), ...(out.help ? { help: out.help } : {}) });
+    conv.messages.push({ role: "assistant", content: out.reply, ...(out.suggestion ? { suggestion: out.suggestion } : {}), ...(out.help ? { help: out.help } : {}), ...(out.rehearse ? { rehearse: out.rehearse } : {}) });
   }
   const who = isPractice ? c.persona.name : "Coach";
-  const shown = conv.messages.map((m) => `${m.role === "user" ? "Person" : who}: ${m.content}`).join("\n\n") + (out.suggestion ? `\n\n[card "Try this": ${out.suggestion}]` : "") + (out.help ? `\n\n[card with real helplines: ${out.help}]` : "");
+  const shown = conv.messages.map((m) => `${m.role === "user" ? "Person" : who}: ${m.content}`).join("\n\n") + (out.suggestion ? `\n\n[card "Try this": ${out.suggestion}]` : "") + (out.help ? `\n\n[card with real helplines: ${out.help}]` : "") + (out.rehearse ? `\n\n[two buttons: "Practice it${out.rehearse.name ? " with " + out.rehearse.name : ""}" and "Keep talking here"]` : "");
   return { out, shown };
 }
 

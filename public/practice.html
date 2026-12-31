@@ -13,10 +13,10 @@
   <link rel="stylesheet" href="css/v2.css?v=2" />
   <link rel="stylesheet" href="css/dialog.css?v=1" />
   <link rel="stylesheet" href="css/dark-base.css?v=1" />
-  <link rel="stylesheet" href="css/ui.css?v=25" />
+  <link rel="stylesheet" href="css/ui.css?v=26" />
   <script src="js/theme.js?v=1"></script>
   <script>if(/[?&]embed=1/.test(location.search)){document.documentElement.classList.add("is-embed");window.V2_EMBED=true;}</script>
-  <script src="js/i18n.js?v=7"></script>
+  <script src="js/i18n.js?v=8"></script>
   <link rel="manifest" href="/manifest.webmanifest" />
   <meta name="theme-color" content="#fffaf4" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -33,11 +33,20 @@
     var q = new URLSearchParams(location.search);
     var url = "chat.html?embed=1";
     if (q.get("c")) url += "&c=" + encodeURIComponent(q.get("c"));
+    else if (q.get("again")) url += "&again=" + encodeURIComponent(q.get("again"));
     else url += "&mode=practice" + (q.get("s") ? "&s=" + encodeURIComponent(q.get("s").slice(0, 300)) : "");
     document.getElementById("practice-frame").setAttribute("src", url);
     window.addEventListener("message", function (e) {
       if (e.origin !== location.origin) return;
       var d = e.data || {};
+      if (window.parent !== window) { window.parent.postMessage(d, location.origin); return; } // in the split view the page around us handles it
+      if (d.readit === "coach" && d.text) {
+        // "Talk it through with Coach": back to the chat the rehearsal came from, or a new one. The words stay in this tab.
+        var from = null; try { from = sessionStorage.getItem("rai_from_coach") || null; } catch (x) {}
+        try { sessionStorage.setItem("rai_to_coach", JSON.stringify({ text: d.text, conv: from })); } catch (x) {}
+        location.href = "chat.html?from=talk";
+        return;
+      }
       if (d.readit === "upgrade") { if (d.reason) showUpgradeSheet({ reason: String(d.reason).slice(0, 400) }); else startCheckout("pro"); }
     });
   })();

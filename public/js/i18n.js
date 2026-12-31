@@ -25,7 +25,7 @@
     { code: "ro", htmlLang: "ro", name: "Română", short: "RO", locale: "ro-RO" },
     { code: "hu", htmlLang: "hu", name: "Magyar", short: "HU", locale: "hu-HU" },
   ];
-  var VERSION = "7";
+  var VERSION = "8";
   var KEY = "relateiq_lang";
 
   function find(code) {
@@ -521,6 +521,9 @@
     translateTree(document.body);
     ready = true;
   }
+
+  // For the few texts the app writes on the person's behalf (words that go to Coach): their language, not English.
+  window.appT = function (s) { return lang === "en" ? s : lookup(collapse(String(s)), 0) || s; };
 
   var dictP = null;
   function init() {

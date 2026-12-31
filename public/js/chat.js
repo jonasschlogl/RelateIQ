@@ -263,6 +263,11 @@ document.addEventListener("DOMContentLoaded", async () => {
   await Promise.all([loadConversations(), loadPartners()]);
 
   await renderFromUrl();
+  // Two days after a rehearsal: "How did the talk go?", above the message box, whichever chat is open.
+  if (!IS_EMBED && window.TalkOutcome) {
+    const oc = await TalkOutcome.due();
+    if (oc && currentMode !== "practice" && !chatHasHelp()) document.getElementById("input-area")?.before(oc);
+  }
 
   // Switching between Coach Chat and Partner Practice happens in the page, so
   // the tabs add a history entry (see the tab click handler). Back/forward then
@@ -284,7 +289,34 @@ async function renderFromUrl() {
     location.replace("practice.html" + (sc ? "?s=" + encodeURIComponent(sc) : ""));
     return;
   }
-  const requested = params.get("c");
+  let requested = params.get("c");
+  // Words waiting for Coach (feedback from a rehearsal, how a talk went): they start or continue a chat.
+  if (!IS_EMBED && params.get("from") === "talk") {
+    let hand = null;
+    try { hand = JSON.parse(sessionStorage.getItem("rai_to_coach") || "null"); sessionStorage.removeItem("rai_to_coach"); } catch (_) {}
+    try { history.replaceState(null, "", location.pathname); } catch (_) {}
+    if (hand && hand.text) {
+      if (hand.conv && conversations.some((c) => c.id === hand.conv)) await openConversation(hand.conv);
+      else await startNewChat("coach");
+      const box = document.getElementById("input");
+      if (box) { box.value = hand.text; box.dispatchEvent(new Event("input", { bubbles: true })); sendMessage(); }
+      return;
+    }
+    params = new URLSearchParams();
+  }
+  if (params.get("outcome") === "1") {
+    try { history.replaceState(null, "", location.pathname); } catch (_) {}
+    await startNewChat("coach");
+    return;
+  }
+  if (IS_EMBED && params.get("again")) {
+    setActiveTab("practice");
+    const r = await startPracticeConversation({ retryOf: params.get("again") });
+    if (r.ok) return;
+    requested = null;
+    params = new URLSearchParams("mode=practice");
+    setTimeout(() => showPracticeSetupError(r.error || "Couldn't start that practice conversation.", { upgradeRequired: r.upgradeRequired }), 600);
+  }
   if (params.get("mode") === "practice") {
     setActiveTab("practice");
     currentConversationId = null;
@@ -1814,6 +1846,33 @@ async function renderPracticeSetup() {
 
   await loadPartners();
   renderPartnerList();
+  applyRehearseOffer();
+  if (window.TalkOutcome) {
+    const oc = await TalkOutcome.due();
+    const intro = document.querySelector("#practice-setup .practice-setup-intro");
+    if (oc && intro) intro.after(oc);
+  }
+}
+
+// Coming from Coach's question "try it out now?": what to say is already written and the right person is picked.
+function applyRehearseOffer() {
+  let r = null;
+  try { r = JSON.parse(sessionStorage.getItem("rai_rehearse") || "null"); sessionStorage.removeItem("rai_rehearse"); } catch (_) {}
+  if (!r) return;
+  try { sessionStorage.setItem("rai_from_coach", r.from || ""); } catch (_) {}
+  const sc = document.getElementById("practice-scenario");
+  if (sc && r.topic) sc.value = r.topic;
+  const known = partners.find((p) => p.id === r.partnerId);
+  if (known) {
+    const card = document.querySelector(`.partner-card[data-id="${CSS.escape(known.id)}"]`);
+    card?.classList.add("is-picked");
+    card?.scrollIntoView({ block: "center" });
+    return;
+  }
+  openPartnerForm(null);
+  const nm = document.getElementById("partner-name");
+  if (nm) { nm.value = r.name || ""; if (!r.name) nm.focus(); }
+  document.getElementById("partner-form")?.scrollIntoView({ block: "center" });
 }
 
 // Free-plan-only "N of LIMIT free rehearsals left this month" banner on the Practice
@@ -1980,6 +2039,7 @@ function buildPartnerCard(p) {
   const styleLabel = ATTACHMENT_STYLE_LABELS[p.attachmentStyle];
   const card = document.createElement("div");
   card.className = "partner-card";
+  card.dataset.id = p.id;
   card.innerHTML = `
     <div class="partner-card-avatar">${escapeHtml((p.name || "?").trim().charAt(0).toUpperCase())}</div>
     <div class="partner-card-info">
@@ -2342,7 +2402,7 @@ async function openConversation(id, preloadedConv) {
         if (window.CoachTools) CoachTools.renderStored(msg);
         return;
       }
-      appendMessage(msg.role, msg.content, false, currentConvCtx, msg.attachments, msg.id, msg.feedback, msg.suggestion, msg.help);
+      appendMessage(msg.role, msg.content, false, currentConvCtx, msg.attachments, msg.id, msg.feedback, msg.suggestion, msg.help, msg === conv.messages[conv.messages.length - 1] ? msg.rehearse : null);
     });
     chatDiv.scrollTop = chatDiv.scrollHeight;
     refreshEditAffordance();
@@ -2494,7 +2554,34 @@ function softenDashes(text) {
     .replace(/,\s*([.!?])/g, "$1");
 }
 
-function appendMessage(role, text, animate, ctx, attachments, messageId, feedback, suggestion, help) {
+// Coach asked whether to try the talk out now or keep talking: the two answers as buttons. Writing a message is an answer too.
+function buildRehearseRow(r) {
+  const row = document.createElement("div");
+  row.className = "rehearse-row";
+  const go = document.createElement("button");
+  go.type = "button";
+  go.className = "rr-go";
+  go.textContent = r.name ? `Practice it with ${r.name}` : "Practice it now";
+  go.addEventListener("click", () => {
+    trackEvent("rehearse_offer_go");
+    // The topic and the name travel in this tab only, never in the address.
+    try { sessionStorage.setItem("rai_rehearse", JSON.stringify({ name: r.name || "", topic: r.topic || "", partnerId: r.partnerId || null, from: currentConversationId })); } catch (_) {}
+    window.top.location.href = "practice.html";
+  });
+  const stay = document.createElement("button");
+  stay.type = "button";
+  stay.className = "rr-stay";
+  stay.textContent = "Keep talking here";
+  stay.addEventListener("click", () => {
+    trackEvent("rehearse_offer_stay");
+    row.remove();
+    document.getElementById("input")?.focus();
+  });
+  row.append(go, stay);
+  return row;
+}
+
+function appendMessage(role, text, animate, ctx, attachments, messageId, feedback, suggestion, help, rehearse) {
   const chatDiv = document.getElementById("chat");
   const isUserRole = role === "user";
   if (!isUserRole) text = softenDashes(text);
@@ -2544,6 +2631,9 @@ function appendMessage(role, text, animate, ctx, attachments, messageId, feedbac
   if (!isUser && !isPractice && messageId && suggestion) {
     bubble.appendChild(buildTryCard(suggestion, messageId));
   }
+
+  if (isUser) document.querySelectorAll(".rehearse-row").forEach((el) => el.remove());
+  if (!isUser && !isPractice && rehearse && !help) bubble.appendChild(buildRehearseRow(rehearse));
 
   // A serious message (self-harm, violence): real contacts right under the reply, and no upgrade offers in this chat.
   if (!isUser && help) {
@@ -2923,11 +3013,13 @@ function appendPracticeDebrief(debrief, ctx) {
   coachLink.addEventListener("click", () => {
     if (IS_EMBED) {
       // The rehearsal is in the side panel: hand the feedback to the Coach chat next to it.
-      const parts = ["I just rehearsed a hard talk" + (debrief.progressWith ? " with " + debrief.progressWith : "") + " and got this feedback."];
-      if (debrief.wentWell) parts.push("What went well: " + debrief.wentWell);
-      if (debrief.watchFor) parts.push("Watch for: " + debrief.watchFor);
-      if (debrief.tip) parts.push("Try this: " + debrief.tip);
-      parts.push("Help me get ready for the real conversation.");
+      const t = window.appT || ((s) => s);
+      const who = ctx && ctx.partnerName;
+      const parts = [t(who ? `I just rehearsed a hard talk with ${who} and got this feedback.` : "I just rehearsed a hard talk and got this feedback.")];
+      if (debrief.wentWell) parts.push(t("What went well") + ": " + debrief.wentWell);
+      if (debrief.watchFor) parts.push(t("Watch for") + ": " + debrief.watchFor);
+      if (debrief.tip) parts.push(t("Try this in the real conversation") + ": " + debrief.tip);
+      parts.push(t("Help me get ready for the real conversation."));
       try { window.parent.postMessage({ readit: "coach", text: parts.join(" ") }, location.origin); } catch (_) {}
       return;
     }
@@ -3377,7 +3469,7 @@ async function sendMessage(opts) {
 
     thinkingBubble.closest(".message-row")?.remove();
     // Already shown word by word when streamed, so no second typing effect.
-    appendMessage("assistant", data.reply, !streamed, currentConvCtx, undefined, data.messageId, null, data.suggestion, data.help);
+    appendMessage("assistant", data.reply, !streamed, currentConvCtx, undefined, data.messageId, null, data.suggestion, data.help, data.rehearse);
     if (data.help) {
       // show the reply from its first words, with the contacts under it
       const rows = document.querySelectorAll("#chat .message-row");

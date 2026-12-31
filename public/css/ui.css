@@ -1007,3 +1007,55 @@ body.tool-on .tg-hint, body.tool-on .tg-chips, body.tool-on .tg-done { display: 
 .ui .tg-item-x svg { width: 19px; height: 19px; }
 .ui .tg-wait-ctx { margin-top: 14px; }
 .ui .tg-wait-ctx .tr { margin: 0; animation: none; }
+
+/* Coach's question "try it out now or keep talking?" */
+.ui .rehearse-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; animation: uiRise .4s ease both; }
+.ui .rehearse-row button, .ui .out-b { height: 38px; padding: 0 16px; border-radius: 99px; border: 1px solid var(--ui-line2); background: var(--ui-card); color: var(--ui-ink); font: 600 14px "DM Sans", sans-serif; cursor: pointer; }
+.ui .rehearse-row button:hover, .ui .out-b:hover { border-color: var(--ui-ink); }
+.ui .rehearse-row .rr-go, .ui .out-b.on { background: var(--ui-ink); color: var(--ui-on-ink); border-color: var(--ui-ink); }
+.ui .partner-card.is-picked { border-color: var(--ui-ink); box-shadow: 0 0 0 1px var(--ui-ink); }
+@media (prefers-reduced-motion: reduce) { .ui .rehearse-row, .ui .out-card { animation: none; } }
+
+/* "How did the talk go?" */
+.ui .out-card { flex: none; box-sizing: border-box; width: calc(100% - 40px); max-width: 760px; margin: 0 auto 12px; padding: 16px 18px; border-radius: 20px; background: var(--ui-soft); color: var(--ui-ink); animation: uiRise .4s ease both; }
+.ui .practice-setup .out-card { width: 100%; margin: 0 0 14px; }
+.ui .out-h { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.ui .out-h b { font: 600 16px/1.35 "DM Sans", sans-serif; }
+.ui .out-x { flex: none; width: 30px; height: 30px; margin: -4px -6px 0 0; border: 0; border-radius: 50%; background: none; color: var(--ui-ink2); display: grid; place-items: center; cursor: pointer; }
+.ui .out-x svg { width: 16px; height: 16px; }
+.ui .out-t { margin: 4px 0 0; font: 400 14px/1.45 "DM Sans", sans-serif; color: var(--ui-ink2); }
+.ui .out-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.ui .out-row:empty { display: none; }
+.ui .out-n { display: block; box-sizing: border-box; width: 100%; margin-top: 12px; padding: 11px 14px; border: 1px solid var(--ui-line2); border-radius: 14px; background: var(--ui-card); color: var(--ui-ink); font: 400 15px/1.5 "DM Sans", sans-serif; resize: none; }
+.ui .out-err { margin: 10px 0 0; color: var(--ui-bad); font: 500 13.5px "DM Sans", sans-serif; }
+@media (max-width: 900px) { .ui .out-card { width: calc(100% - 24px); } .ui .out-b { height: 40px; } }
+
+/* Me: your progress */
+.ui a.out-b { display: inline-flex; align-items: center; margin-top: 14px; text-decoration: none; }
+.ui .me-prog-e { margin: 0; font: 400 15px/1.55 "DM Sans", sans-serif; color: var(--ui-ink2); }
+.ui .me-prog .me-style-n { margin: 0; }
+.ui .me-nums { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.ui .me-nums div { padding: 14px; border-radius: 16px; background: var(--ui-bg); }
+.ui .me-nums b { display: block; font: 500 30px/1 "Fraunces", Georgia, serif; }
+.ui .me-nums span { display: block; margin-top: 6px; font: 500 12.5px/1.3 "DM Sans", sans-serif; color: var(--ui-ink2); }
+.ui .me-talks { list-style: none; margin: 14px 0 0; padding: 0; }
+.ui .me-talks li { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 13px 0; border-top: 1px solid var(--ui-line); }
+.ui .me-talks li.open { display: block; }
+.ui .me-talks .out-card { width: 100%; margin: 0; animation: none; }
+.ui .mt-x { min-width: 0; }
+.ui .mt-x b { display: block; font: 600 15px/1.4 "DM Sans", sans-serif; overflow-wrap: anywhere; }
+.ui .mt-x small { display: flex; flex-wrap: wrap; gap: 2px 12px; margin-top: 2px; font: 400 13px/1.4 "DM Sans", sans-serif; color: var(--ui-muted); }
+.ui .mt-n { margin: 6px 0 0; font: 400 14px/1.5 "DM Sans", sans-serif; color: var(--ui-ink2); overflow-wrap: anywhere; }
+.ui .mt-o { flex: none; padding: 5px 12px; border-radius: 99px; font: 600 12.5px "DM Sans", sans-serif; background: var(--ui-butter-s); }
+.ui .mt-o.good { background: var(--ui-ok-s); color: var(--ui-ok); }
+.ui .mt-o.low { background: var(--ui-soft); }
+.ui .mt-ask, .ui .me-more { flex: none; height: 34px; padding: 0 14px; border-radius: 99px; border: 1px solid var(--ui-line2); background: var(--ui-card); color: var(--ui-ink); font: 600 13px "DM Sans", sans-serif; cursor: pointer; }
+.ui .mt-ask:hover, .ui .me-more:hover { border-color: var(--ui-ink); }
+.ui .me-more { margin-top: 6px; }
+body.in-practice .limit-note { display: none; }
+
+/* One card at a time above the message box: the question about the real talk comes first. */
+:has(> .out-card) > .limit-note { display: none; }
+.ui .limit-note > span:first-child { flex: 1 1 0; min-width: 0; }
+.ui .limit-note > span:last-child { flex: none; }
+.ui .limit-note .ln-go { white-space: nowrap; }

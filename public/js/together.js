@@ -414,7 +414,7 @@
     d.className = "tg-msg ai" + (draft ? " draft" : "");
     var img = document.createElement("img"); img.src = "/logo-mark.svg"; img.alt = ""; img.width = 30; img.height = 30;
     var sm = document.createElement("small"); sm.textContent = "Mediator";
-    var sp = document.createElement("span"); sp.textContent = text;
+    var sp = document.createElement("span"); sp.setAttribute("data-no-i18n", ""); sp.textContent = text;
     d.appendChild(img); d.appendChild(sm); d.appendChild(sp);
     return d;
   }
@@ -465,7 +465,9 @@
         d = document.createElement("div");
         d.className = "tg-msg " + (m.kind === "system" ? "sys" : m.mine ? "mine" : "theirs");
         if (!m.mine && m.kind !== "system") { var sm = document.createElement("small"); sm.textContent = m.author; d.appendChild(sm); }
-        d.appendChild(document.createTextNode(m.content));
+        var body = document.createElement("span"); body.textContent = m.content;
+        if (m.kind !== "system") body.setAttribute("data-no-i18n", ""); // people's own words are never translated
+        d.appendChild(body);
       }
       th.appendChild(d);
     });
