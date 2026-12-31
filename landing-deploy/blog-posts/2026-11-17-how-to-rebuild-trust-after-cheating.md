@@ -44,6 +44,7 @@ The first weeks and months are usually the most chaotic: anger, grief, questions
 
 :::read Related reading
 /blog/trust-issues-in-a-relationship/ | How to get over trust issues | When doubt keeps coming back
+/blog/emotional-cheating/ | Emotional cheating | Where most people draw the line
 /blog/how-to-apologize-to-your-partner/ | How to apologize to your partner sincerely | What a real apology includes
 /blog/should-i-break-up-with-my-partner/ | Should I break up with my partner? | If you're not sure staying is right
 /blog/jealousy-in-a-relationship/ | Is jealousy normal? | Seven myths, checked

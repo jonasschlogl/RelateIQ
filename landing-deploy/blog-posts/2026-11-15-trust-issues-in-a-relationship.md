@@ -58,6 +58,7 @@ Psychologists Shallcross and Jeffry Simpson tested this in the lab with "strain 
 
 :::read Related reading
 /blog/jealousy-in-a-relationship/ | Is jealousy normal in a relationship? | 7 myths that make it worse
+/blog/emotional-cheating/ | Emotional cheating | 3 signs a friendship has crossed the line
 /blog/how-to-rebuild-trust-after-cheating/ | How to rebuild trust after cheating | The 4 stages couples go through
 /blog/relationship-anxiety/ | Relationship anxiety for no reason | When the doubt isn't about them
 :::
