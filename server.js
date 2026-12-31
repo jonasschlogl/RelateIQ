@@ -965,9 +965,15 @@ function practiceOfferAllowed(conv, text) {
   if (offers.length >= 3) return false;
   return !offers.length || messages.length - offers[offers.length - 1] > 8;
 }
-const PRACTICE_OFFER_NOTE = `\n\nA REHEARSAL YOU MAY OFFER (decide from the context, most replies do not need it). The app has a rehearsal where an AI plays the other person. Offer it in this reply only if all of this is true: there is one specific talk ahead with one specific person, they are going to SAY it (not only send a text), the main thing is clear to you, and they have words or a plan for it, from you or their own. Good moments: they do not know how to say it out loud, they are afraid how the other will react, they usually freeze or explode, they plan to talk soon. If they ask to practise, offer it right away.
-Do not offer it when they mainly want to be heard, when they are very upset right now, when they are still deciding whether to talk at all, when the relationship is over or there is fear or control in it, when you still need to understand something, or when they just want a message to send. If you are not sure, do not offer it.
-How: first help as always. Then end with ONE natural question in their language, in your own words and about their story, that leaves both ways open: trying it out now, or talking about it a bit more here. For example: "Chceš si to teraz skúsiť povedať nanečisto, alebo to ešte preberieme?" or "Do you want to try saying it out loud first, or talk it through a bit more?" That is the only question in the reply. As the very last line, alone, add: [[practice: <the other person's first name in its basic form, or partner> | <what they want to say, at most 12 words, in their language, without I>]]. No [[try]] line in the same reply. Never mention the rehearsal without adding that line.`;
+const PRACTICE_OFFER_NOTE = `\n\nTHE REHEARSAL (decide this first, before you write). The app can play the other person, so the user can try the talk out loud before the real one. Many people want it and do not know it exists, so you are the one who brings it up at the right moment. Look at the whole chat and answer three questions:
+A. Is there one real person they want or need to SAY something to, face to face or on the phone?
+B. Is it clear what they want to say, in their words or in words you gave them?
+C. Is saying it the hard part? Any one of these is enough: they do not know how to say it, they freeze, go silent, leave, cry or explode, they are afraid how the other will react (hurt, angry, "you exaggerate"), it never comes out right, or they plan the talk for tonight, tomorrow or a certain day.
+Three times yes: OFFER IT IN THIS REPLY. Do not wait for a better moment and do not ask another question about the situation instead.
+Any no: do not offer it and do not mention it. Also never when they only want to be heard, when they are still deciding whether to talk at all, when they only want a text to send, when the relationship is over, or when there is control, threats or fear of being harmed. Being nervous about tears, anger or a refusal is not that kind of fear.
+How to offer: help first, short, at most three sentences and the words to say. Then, as the last sentence, ONE natural question about their story that leaves both ways open: try it out now, or talk about it here a bit more. In the sense of: want to try saying it out loud now, or talk it through a bit more first? Say it in your own words, the way a friend would ask, in the language of the user's latest message, like the rest of the reply. This question takes the place of your usual question. Then a last separate line, exactly in this form, in place of the [[try: ...]] line:
+[[practice: <the first name of the other person exactly as the user calls them, in its basic form; if no name was said, the word partner> | <what they want to say, at most 12 words, in the user's language>]]
+The app turns that line into two buttons. Never offer the rehearsal without this line.`;
 function turnNote(conv, isPractice, text = "") {
   const messages = conv.messages || [];
   if (isPractice) {
@@ -986,6 +992,8 @@ function turnNote(conv, isPractice, text = "") {
 }
 // Splits a raw model answer into what the person reads, the "Try this" line and the help marker.
 function parseReply(rawReply, urgentNow, isPractice) {
+  // A tag the model did not close properly at the very end ("...]" or nothing) is closed here, so it never shows as text.
+  rawReply = String(rawReply).replace(/(\[\[\s*(?:try|practice|help)\b[^\]\n]*)(?:\](?!\])[^\n]*)?\s*$/i, "$1]]");
   const TRY_RE = /\[\[\s*try:\s*([\s\S]*?)\s*\]\]/gi;
   const found = [...rawReply.matchAll(TRY_RE)];
   const helpTag = rawReply.match(HELP_RE);
@@ -1004,7 +1012,8 @@ function parseReply(rawReply, urgentNow, isPractice) {
   const pr = rawReply.match(PRACTICE_RE);
   if (pr && !isPractice && !help) {
     const topic = String(pr[2] || "").replace(/\s+/g, " ").trim().slice(0, 200);
-    const name = String(pr[1] || "").replace(/\s+/g, " ").trim().slice(0, 60);
+    let name = String(pr[1] || "").replace(/\s+/g, " ").trim().slice(0, 60);
+    if (!/^\p{Lu}/u.test(name)) name = ""; // "girlfriend", "frajerka": a word for the person, not a name
     if (topic.length >= 4) rehearse = { name: /^(partner|partnerka|name|<.*>)?$/i.test(name) ? "" : name, topic };
   }
   if (rehearse) suggestion = null;
@@ -1033,21 +1042,31 @@ const LANG_WORDS = {
 const LANG_SETS = Object.fromEntries(Object.entries(LANG_WORDS).map(([k, v]) => [k, new Set(v.split(" "))]));
 const DOUBLE_FORM = /\p{L}{2,}\/(a|á|y|ý|la|ila|ená|ný)(?!\p{L})|\p{L}\((a|á|la)\)/u;
 // "zostal/a" cannot be sent to anyone. The prompt forbids it, this catches the few that slip through. Fails open.
+// Now and then the model drops a letter of another alphabet into a word ("Nabudú次"). Not counted when the person writes in that alphabet.
+const FOREIGN_LETTER = /(?![\p{Script=Latin}\p{Script=Common}\p{Script=Inherited}])\p{L}[\p{M}]*/gu;
+function strayLetters(text, userText) {
+  const found = String(text || "").match(FOREIGN_LETTER) || [];
+  if (!found.length || String(userText || "").match(FOREIGN_LETTER)) return false;
+  return found.length < String(text).length * 0.05;
+}
+
 async function withoutDoubleForms(text, userText) {
-  if (!DOUBLE_FORM.test(text)) return text;
+  const stray = strayLetters(text, userText);
+  if (!stray && !DOUBLE_FORM.test(text)) return text;
+  const plain = stray ? text.replace(FOREIGN_LETTER, "") : text;
   try {
     const out = await openai.chat.completions.create({
       model: STANDARD_MODEL,
       messages: [
-        { role: "system", content: 'Return the text exactly as it is, only without double gender forms such as "zostal/a", "unavený/á", "ready(a)". Use the gender the person shows in their own message; if it is unknown, reword that one phrase so that no gendered form is needed. Change nothing else, keep line breaks and quotation marks. Return only the text.' },
+        { role: "system", content: 'Return the text exactly as it is, only without double gender forms such as "zostal/a", "unavený/á", "ready(a)". Use the gender the person shows in their own message; if it is unknown, reword that one phrase so that no gendered form is needed. If a letter of another alphabet slipped into a word, write that word correctly. Change nothing else, keep line breaks and quotation marks. Return only the text.' },
         { role: "user", content: `The person's own message:\n${String(userText || "").slice(0, 600)}\n\nText to fix:\n${text}` },
       ],
     });
     const fixed = String(out.choices[0]?.message?.content || "").trim();
-    return fixed && !DOUBLE_FORM.test(fixed) && Math.abs(fixed.length - text.length) < text.length * 0.25 + 40 ? fixed : text;
+    return fixed && !DOUBLE_FORM.test(fixed) && !strayLetters(fixed, userText) && Math.abs(fixed.length - text.length) < text.length * 0.25 + 40 ? fixed : plain;
   } catch (err) {
     console.error("Double form fix failed:", err.message);
-    return text;
+    return plain;
   }
 }
 function guessLang(t) {
@@ -5639,6 +5658,7 @@ async function qualityAnswer(c, model, edits) {
     ? buildPartnerSystemPrompt({ name: c.persona.name, traits: c.persona.traits, scenario: c.scenario, intensity: conv.intensity })
     : buildCoachSystemPrompt({ id: "quality" }, null, "", {});
   let out = null;
+  let offered = false;
   for (const turn of c.turns) {
     const completion = await openai.chat.completions.create({
       model,
@@ -5651,9 +5671,11 @@ async function qualityAnswer(c, model, edits) {
     });
     out = parseReply(String(completion.choices[0]?.message?.content || "").trim(), globalThis.SafetyCheck.check(turn), isPractice);
     out.reply = await withoutDoubleForms(out.reply, turn);
+    if (out.rehearse) offered = true;
     conv.messages.push({ role: "user", content: turn });
     conv.messages.push({ role: "assistant", content: out.reply, ...(out.suggestion ? { suggestion: out.suggestion } : {}), ...(out.help ? { help: out.help } : {}), ...(out.rehearse ? { rehearse: out.rehearse } : {}) });
   }
+  out.offered = offered;
   const who = isPractice ? c.persona.name : "Coach";
   const shown = conv.messages.map((m) => `${m.role === "user" ? "Person" : who}: ${m.content}`).join("\n\n") + (out.suggestion ? `\n\n[card "Try this": ${out.suggestion}]` : "") + (out.help ? `\n\n[card with real helplines: ${out.help}]` : "") + (out.rehearse ? `\n\n[two buttons: "Practice it${out.rehearse.name ? " with " + out.rehearse.name : ""}" and "Keep talking here"]` : "");
   return { out, shown };
