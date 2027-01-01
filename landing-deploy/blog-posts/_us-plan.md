@@ -28,6 +28,7 @@ Pick the next task from the top of this list unless something better shows up in
 - [x] my-girlfriend-gets-mad-over-small-things (2026-12-29): partner-POV pattern from GSC (pos ~6 pages), sleep + stress spillover research, 3-kinds framework; links from relationship-problems-that-keep-coming-back + my-girlfriend-says-shes-fine
 - [x] sleep-divorce (2026-12-30): new area sleep/home, own AASM 3-year comparison (no boom), research split; links from relationship-after-baby + my-girlfriend-gets-mad-over-small-things
 - [x] emotional-cheating (2026-12-31): new area boundaries/infidelity, own ranking from 2 YouGov surveys, Glass 3 signs; links from how-to-rebuild-trust-after-cheating + trust-issues-in-a-relationship
+- [x] cloaking-dating (2027-01-01): trend-picked (2026 dating word), ghosting research table + acceptability chart; links from breadcrumbing + how-to-get-over-a-breakup
 - [x] my-husband-doesnt-help-with-anything (2026-12-25): own ATUS time-use analysis; links from mental-load + relationship-after-baby
 - [x] how-to-explain-relationship-anxiety-to-your-partner (2026-12-23): partner-accommodation research; links from relationship-anxiety + trust-issues
 - [x] signs-your-husband-is-losing-interest (2026-12-21): own review of top 5 results; links from signs-your-partner + my-wife-angry

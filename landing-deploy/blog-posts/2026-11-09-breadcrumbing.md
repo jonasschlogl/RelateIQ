@@ -70,6 +70,7 @@ My take: breadcrumbing hurts because hope is tiring. You're not upset about one 
 
 :::read Related reading
 /blog/situationship/ | Situationship | Stay, define it or leave
+/blog/cloaking-dating/ | Cloaking in dating | When they block you everywhere
 /blog/signs-your-partner-is-losing-interest/ | Signs your partner is losing interest | What each signal can really mean
 /blog/how-to-stop-overthinking-in-a-relationship/ | How to stop overthinking | When every message gets analyzed
 :::

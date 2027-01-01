@@ -29,6 +29,7 @@ The first two days are not the time to understand anything. Eat, sleep, call a f
 
 :::read Related reading
 /blog/should-i-break-up-with-my-partner/ | How do you know when to break up? | If you're still deciding
+/blog/cloaking-dating/ | Cloaking in dating | If they blocked you with no goodbye
 /blog/relationship-anxiety/ | Relationship anxiety for no reason | For when it shows up in the next relationship
 /blog/how-to-stop-overthinking-in-a-relationship/ | How to stop overthinking | When your mind keeps replaying it
 :::
