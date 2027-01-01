@@ -1,9 +1,9 @@
 ---
 title: "Love bombing: how it unfolds week by week, and how to tell it from real love"
-seo_title: "Love Bombing: Week-by-Week Signs vs Real Love"
+seo_title: "Love Bombing Schedule: Week-by-Week Signs and Timeline"
 date: 2026-11-10
 updated: 2026-12-18
-description: "Love bombing rarely looks like a red flag at first. Follow one relationship from week 1 to month 3, with the turning points experts describe and what to do."
+description: "The love bombing timeline, week by week: what the first weeks look like, how it turns hot and cold by month 3, and how to tell it from real love."
 tags: love bombing, red flags
 ---
 Love bombing is hard to spot for a simple reason: at the start, it feels exactly like the romance people hope for. A list of red flags is easy to read in hindsight. In the moment, the flags look like flowers.

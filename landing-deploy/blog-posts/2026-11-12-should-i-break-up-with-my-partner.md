@@ -1,8 +1,8 @@
 ---
 title: "How do you know when to break up? 10 honest questions to help you decide"
-seo_title: "How Do You Know When to Break Up? 10 Honest Questions"
+seo_title: "Should I Break Up? 10 Honest Questions to Help You Decide"
 date: 2026-11-12
-description: "How do you know when to break up? 10 honest questions to help you decide, and what research on more than 37,000 people says about why relationships end."
+description: "Should you break up or stay? 10 honest questions to help you decide, and what research on more than 37,000 people says about why relationships end."
 tags: should I break up, relationship doubts
 updated: 2026-12-18
 ---

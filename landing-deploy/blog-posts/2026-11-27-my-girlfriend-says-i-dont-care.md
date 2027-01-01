@@ -1,9 +1,9 @@
 ---
 title: "My girlfriend says I don't care about her feelings: what she usually means, and how to show her you do"
-seo_title: "My Girlfriend Thinks I Don't Care: What She Really Means"
+seo_title: "She Thinks I Don't Care About Her? What She Really Means"
 date: 2026-11-27
 updated: 2026-12-18
-description: "Your girlfriend thinks you don't care about her, but you do? What she usually means, why fixing things can backfire, and what to say the next time."
+description: "Your girlfriend thinks you don't care about her, but you do? What she usually means, why trying to fix it can backfire, and exactly what to say next time."
 tags: my girlfriend says I don't care, feeling unheard
 ---
 You do care. You drove across town when her car broke down. You fixed the thing with her landlord. You remember her sister's birthday. And still, in the middle of an argument or out of nowhere on a quiet evening, she says it: "You don't care about my feelings."

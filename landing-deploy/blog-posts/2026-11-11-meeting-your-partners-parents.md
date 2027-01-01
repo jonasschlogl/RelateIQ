@@ -1,9 +1,9 @@
 ---
 title: "Meeting your partner's parents for the first time: what to say in the 12 most awkward moments"
-seo_title: "Meeting His or Her Parents for the First Time: What to Say"
+seo_title: "What to Talk About When Meeting Your Partner's Parents"
 date: 2026-11-11
 updated: 2026-12-18
-description: "Meeting your boyfriend's or girlfriend's parents for the first time? What to say in the 12 most awkward moments, what to talk about, and tips for him and her."
+description: "What to talk about when meeting his or her parents for the first time: good topics, what to say in the 12 most awkward moments, and what to avoid."
 tags: meeting your partner's parents, meeting the parents
 ---
 Dress nicely, bring flowers, be yourself. You already know that part about meeting your partner's parents. What keeps people awake the night before is the *moments*: the silence after "So, what do you do?", the question about marriage, the political comment from Dad.

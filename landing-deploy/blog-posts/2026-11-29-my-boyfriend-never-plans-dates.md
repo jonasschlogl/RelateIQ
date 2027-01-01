@@ -1,9 +1,9 @@
 ---
 title: "My boyfriend never plans dates: 7 real reasons, and what to say about each one"
-seo_title: "My Boyfriend Never Plans Dates: 7 Reasons + What to Say"
+seo_title: "Boyfriend Doesn't Plan Dates? 7 Reasons + What to Say"
 date: 2026-12-01
 updated: 2026-12-18
-description: "My boyfriend never plans dates, and I'm tired of always being the one. 7 real reasons it happens, what research says about date nights, and what to say."
+description: "Your boyfriend never plans dates and you're tired of always being the one? 7 real reasons it happens, what research says about date nights, and what to say."
 tags: my boyfriend never plans dates, planning dates in a relationship
 ---
 You pick the restaurant. You find the movie. You remember the concert tickets go on sale Friday. And when you finally ask, "Can you plan something for once?", he says "Sure, what do you want to do?" and the whole thing lands back in your lap.

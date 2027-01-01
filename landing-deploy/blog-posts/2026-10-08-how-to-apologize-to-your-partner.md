@@ -1,6 +1,6 @@
 ---
 title: "How to apologize to your partner sincerely: 5 steps, real examples and what not to say"
-seo_title: "How to Apologize to Your Partner Sincerely (With Examples)"
+seo_title: "How to Apologize Sincerely in a Relationship (Examples)"
 date: 2026-10-08
 description: "How to apologize to your partner sincerely: a 5-step structure based on apology research, real example apologies, and the phrases that make it worse."
 tags: how to apologize to your partner, apology

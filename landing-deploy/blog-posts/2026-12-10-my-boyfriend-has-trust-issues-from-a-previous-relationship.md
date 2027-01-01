@@ -1,9 +1,9 @@
 ---
 title: "My boyfriend has trust issues from a previous relationship: how to help without losing yourself"
-seo_title: "My Boyfriend Has Trust Issues From a Previous Relationship"
+seo_title: "Boyfriend Has Trust Issues Because of His Ex? How to Help"
 date: 2026-12-10
 updated: 2026-12-18
-description: "Your boyfriend has trust issues from a previous relationship. Why his past shows up with you, what actually helps, what to say, and where reassurance should stop."
+description: "Your boyfriend has trust issues because of his ex? Why his past shows up with you, what actually helps, what to say, and where reassurance should stop."
 tags: my boyfriend has trust issues from a previous relationship, trust issues from past relationship
 ---
 He asks who you were texting. He goes quiet when you mention a coworker. When you're out with friends, the messages start an hour in: "having fun?", then "who's there?", then nothing at all, which is somehow worse. And at some point he told you about his ex, the one who cheated, so you know where it comes from. You just don't know how long you're supposed to pay for it.

@@ -1,9 +1,9 @@
 ---
 title: "What to text after a fight: 20 messages for every moment, from cooling off to making up"
-seo_title: "What to Text After a Fight: 20 Messages That Actually Help"
+seo_title: "What to Text After a Fight: 20 Messages for Him or Her"
 date: 2026-11-24
 updated: 2026-12-18
-description: "What to text after a fight with your boyfriend, girlfriend or partner: 20 messages sorted by situation, when to send them, and what research says text can't do."
+description: "What to text your boyfriend or girlfriend after a fight: 20 messages sorted by situation, when to send them, what not to send, and when to call instead."
 tags: what to text after a fight, text after an argument
 ---
 In a 2021 experiment, researchers asked 43 couples to work through a real disagreement, either face to face or by text. Both groups made about the same progress toward solving it. The difference was elsewhere: over text, couples showed fewer of the warm, positive moves that soften a fight, like humor and affection, the same moves that set calmer couples apart in research on [how to fight fair](/blog/how-to-fight-fair-in-a-relationship/).
