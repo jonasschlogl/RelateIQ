@@ -3,6 +3,7 @@ title: "How to apologize to your wife (so she actually believes it this time)"
 seo_title: "How to Apologize to Your Wife (So She Actually Believes It)"
 date: 2026-12-18
 description: "How to apologize to your wife when sorry isn't working anymore: what makes her believe it, what to say word for word, and the 4 phrases that undo it."
+checker: apology
 tags: how to apologize to your wife, apology to wife
 ---
 You've said sorry. Maybe more than once. And she still looks at you like it didn't count. Or worse, the sorry started a second fight.

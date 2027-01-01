@@ -4,6 +4,7 @@ seo_title: "Boyfriend Takes Hours to Text Back? Red Flag or Not"
 date: 2026-12-01
 updated: 2026-12-18
 description: "Your boyfriend takes hours to text back, even long distance? A 1-minute check to tell a red flag from a texting style, and what to say without sounding needy."
+checker: tone
 tags: my boyfriend takes hours to text back, slow texter
 ---
 You sent a message at 11:40. It's now 3:15. He's been online. He posted a story. And the little "Delivered" under your text is starting to feel like a verdict.

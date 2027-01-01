@@ -4,6 +4,7 @@ seo_title: "My Boyfriend Never Apologizes: Why, and What Helps"
 date: 2026-12-02
 updated: 2026-12-18
 description: "My boyfriend never apologizes, even when he's clearly wrong. Why some people can't say sorry, what a new 2026 study found, and what to say instead."
+checker: apology
 tags: my boyfriend never apologizes, partner won't say sorry
 ---
 He forgot the dinner with your parents. Or he snapped at you in front of friends. You wait for the "sorry". Instead you get "Well, you didn't remind me", or a change of subject, or a peace offering two days later (coffee in bed, a joke, acting like nothing happened) without a word about what went wrong.

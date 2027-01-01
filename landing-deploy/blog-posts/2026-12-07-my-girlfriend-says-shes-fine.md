@@ -4,6 +4,7 @@ seo_title: "My Girlfriend Says She's Fine But She's Not: What to Say"
 date: 2026-12-07
 updated: 2026-12-18
 description: "Your girlfriend says she's fine but she's clearly not. Why people say \"I'm fine\", what research says about reading a partner, and what to say instead."
+checker: passive
 tags: my girlfriend says she's fine but she's not, partner says I'm fine
 ---
 You ask what's wrong. She says "nothing, I'm fine." But the replies are shorter, the kiss goodbye was quick, and the air in the room feels about five degrees colder. You go through the last two days in your head looking for what you did, and you come up empty or with three different guesses.

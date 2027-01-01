@@ -78,9 +78,6 @@ await import("./build-features.mjs");
 // free quizzes (/quiz/)
 await import("./build-quiz.mjs");
 
-// free tool pages (/tools/): quick check teaser, the full check lives in the app
-await import("./build-tools.mjs");
-
 // 404 page (Cloudflare serves it for missing paths, see not_found_handling in wrangler.jsonc); t.js sends a page-404 event.
 write("404.html", page({ title: "Page not found | RelationshipAI", description: "This page does not exist anymore.", path: "/404.html", noindex: true, cls: "sp-about",
   body: `<section class="sp-hero"><div class="wrap"><h1 class="sp-h1">This page is <em>gone.</em></h1><p class="sp-lead">It may have moved, or the link was mistyped. Here is where most people find what they need.</p>

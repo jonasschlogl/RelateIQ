@@ -144,3 +144,24 @@
 .uit .tool-hint { margin: 8px 0 0; }
 .uit .tr-extra .locked .bl { display: block; }
 .uit .tr-lock { white-space: nowrap; flex: none; }
+
+/* inside blog posts: the article's own p/li/a styles must not leak into the tool */
+.article-body .uit p, .article-body .uit li { color: var(--ui-ink) !important; margin: 0 !important; font-size: 15px !important; line-height: 1.5 !important; }
+.article-body .uit ul { padding-left: 0 !important; margin: 0 !important; }
+.article-body .uit li { margin: 0 !important; }
+.article-body .uit a { text-decoration: none; }
+.article-body .uit .uit-hello { font: 500 clamp(24px, 3.4vw, 32px)/1.15 "Fraunces", Georgia, serif !important; color: var(--ui-ink) !important; }
+.article-body .uit .uit-sub { margin: 8px auto 20px !important; font-size: 15.5px !important; color: var(--ui-muted) !important; }
+.article-body .uit .tool-hint { margin: 8px 0 0 !important; font-size: 13px !important; line-height: 1.4 !important; color: var(--ui-muted) !important; }
+.article-body .uit .tr-draft { margin: 14px 0 0 !important; color: var(--ui-ink2) !important; }
+.article-body .uit .tr-read { margin: 14px 0 0 !important; font-size: 16px !important; line-height: 1.65 !important; }
+.article-body .uit .tr-sub { margin: 10px 0 0 !important; font-size: 14.5px !important; line-height: 1.55 !important; color: var(--ui-ink2) !important; }
+.article-body .uit .tr-ver p { margin: 6px 0 10px !important; font-size: 16px !important; line-height: 1.55 !important; }
+.article-body .uit .tr-checks { margin: 14px 0 0 !important; display: grid; gap: 6px; }
+.article-body .uit .tr-checks li { font-size: 14px !important; line-height: 1.45 !important; }
+.article-body .uit .tr-foot .sm { margin: 2px 0 0 !important; font-size: 13px !important; color: var(--ui-muted) !important; }
+.article-body .uit .tr-help { margin-top: 14px !important; font-size: 14px !important; }
+.article-body .uit .uit-err { margin: 10px 0 0 !important; color: var(--ui-bad) !important; }
+.article-body .uit .tr-foot .go { color: var(--ui-on-ink) !important; }
+.article-body .uit .uit-foot a { color: var(--ui-ink) !important; }
+.article-body .uit .uit-msgs:empty { display: none; }

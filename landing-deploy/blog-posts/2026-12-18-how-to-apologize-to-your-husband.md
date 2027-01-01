@@ -3,6 +3,7 @@ title: "How to apologize to your husband when he shuts down"
 seo_title: "How to Apologize to Your Husband (Even When He Shuts Down)"
 date: 2026-12-18
 description: "How to apologize to your husband so it lands: when to say it, what to say in under 30 seconds, and what to do if he goes quiet instead of answering."
+checker: apology
 tags: how to apologize to your husband, apology to husband
 ---
 You know you were out of line. You want to make it right. But when you try, he goes quiet, says "it's fine" in a voice that means it isn't, or leaves the room.

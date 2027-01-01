@@ -4075,7 +4075,7 @@ function tryRoll() {
   }
 }
 const tryLeft = (ip) => Math.max(0, TRY_PER_IP_PER_DAY - (tryState.ips.get(ip) || 0));
-const PUBLIC_TRY_MODES = ["tone", "apology", "passive"];
+const PUBLIC_TRY_MODES = ["tone", "apology", "passive", "fight"];
 const PUBLIC_TRY_SHAPE = (m) => `{"read": "<how this message is likely to land with the other person, 1-2 plain sentences, honest>", "risk": "<low | medium | high: the chance it escalates or hurts>", "subtext": "<what the other person is likely to hear between the lines, 1 short sentence in their voice>", "checks": [{"label": "<label exactly as given>", "ok": <true|false>, "note": "<max 12 words: why, pointing at their words>"}]}
 "checks" has exactly these labels in this order: ${JSON.stringify(m.checks)} (translate the labels and notes into the language of the draft)`;
 

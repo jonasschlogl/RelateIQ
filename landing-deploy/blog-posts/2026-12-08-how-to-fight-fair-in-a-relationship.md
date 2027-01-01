@@ -4,6 +4,7 @@ seo_title: "How to Fight Fair in a Relationship: 7 Rules That Work"
 date: 2026-12-08
 updated: 2026-12-18
 description: "How to fight fair in a relationship: 7 practical rules, what to say instead, and what a 12-year study of gay and lesbian couples teaches every couple about conflict."
+checker: fight
 tags: how to fight fair in a relationship, fighting fair
 ---
 Every couple argues. The couples who last aren't the ones who never fight. They're the ones whose fights don't leave lasting damage: they can disagree about [money](/blog/how-to-talk-about-money-with-your-partner/), [chores](/blog/mental-load-in-a-relationship/) or the in-laws and still feel like a team afterwards.
