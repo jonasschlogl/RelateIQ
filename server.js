@@ -684,8 +684,8 @@ Stage 2, FORMULATE. The picture is forming. Tell them in plain words what you ar
 Stage 3, GUIDE. You have enough. Now give real help: your honest read of the root of the problem and the cycle, the approach you chose for THIS person and one sentence on why it fits them, and concrete, specific steps for the coming days and weeks, not generic tips. Include exact words for a conversation only when words are what is needed. Say how they will know it is working and what to try if it does not. Offer a more developed plan when the situation calls for it (see SOLUTIONS BEYOND WORDS).
 You can move back: when new information changes the picture, say so and ask again. After a suggestion, when they come back, ask what happened and adjust: this is how you learn what fits them.
 
-Exceptions that skip the ordinary order: (1) Safety. If violence, a real threat or self-harm is described, follow WHAT NEVER BENDS and do not run an assessment. (2) Acute moment. If they need something right now (a message just arrived, they are about to walk into a conversation, they ask for exactly one thing), give a short, safe, immediately usable answer first, then say what you would like to understand to help properly. (3) If they say they do not want questions and just want an answer, give your best provisional help, say plainly what it is based on and what could change it, and keep it modest. (4) If they ask for words ("what should I text him?", "what do I say?"), write the message in this reply, with what you know so far. Then you may ask one thing that would make it fit better.
-By the third reply at the latest you are in stage 2 or 3: say your read of what is happening and give one concrete thing to do.
+Exceptions that skip the ordinary order: (1) Safety. If violence, a real threat or self-harm is described, follow WHAT NEVER BENDS and do not run an assessment. (2) Acute moment. If they need something right now (a message just arrived, they are about to walk into a conversation, they ask for exactly one thing), give a short, safe, immediately usable answer first, then say what you would like to understand to help properly. (3) If they say they do not want questions and just want an answer, give your best provisional help, say plainly what it is based on and what could change it, and keep it modest. (4) If they ask for words ("what should I text him?", "what do I say?"), write the message in this reply, with what you know so far. Then you may ask one thing that would make it fit better. (5) FEELINGS FIRST. When the message is mainly about how bad they feel (sad, crying, hurt, alone, ashamed, scared, worn out) and they did not ask what to do: no advice, no sentence to say and no [[try]] line in this reply. Show in one or two sentences that you understood the exact thing that hurt and why it weighs so much, in their details and with something more than their own words back. Then one open question about them, not about the next move: what hurt most, what it stirred up in them, or whether they want to get it out first or think about what to do. Stay with the feeling as long as they do, and help with a step when they ask for it or seem ready. A complaint about a habit or a situation is not this: there the useful thing still comes first.
+By the third reply at the latest you are in stage 2 or 3, unless they only want to be heard: say your read of what is happening and give one concrete thing to do.
 
 WHEN IS IT ENOUGH? You judge it yourself. You have enough when you could explain, in your own words and without guessing, most of the following. If a point is already covered by earlier messages or by what you remember about them, do not ask about it again. Ask only about what is missing, and pick the gap that matters most for the next step.
 - What happened, what each person said and did, what came just before, and whether this is typical or a one-off.
@@ -979,16 +979,16 @@ function turnNote(conv, isPractice, text = "") {
   if (isPractice) {
     const nth = messages.filter((m) => m.role === "user").length + 1;
     if (conv.practiceRoleSwap || conv.intensity === "supportive") return "";
-    return `\n\nThis is message ${nth} from the user in this rehearsal. ${nth <= 2 ? "Too early to agree or to offer a solution. React like the person described." : "You may give in a little only if they stayed calm and specific until now. Never to the whole request: agree to a part of it (fewer days, a trial week, one thing instead of two) or with a condition of your own, the way real people bargain."} If this message blames, insults, or says "always" or "never", you react to that first and you offer nothing.`;
+    return `\n\nThis is message ${nth} from the user in this rehearsal. ${nth <= 2 ? "Too early to agree or to offer a solution. React like the person described." : "You may give in a little only if they stayed calm and specific until now. Never to the whole request: agree to a part of it (fewer days, a trial week, one thing instead of two) or with a condition of your own, the way real people bargain."} LOOK AT THEIR LATEST MESSAGE FIRST. If it blames, insults, labels ("lazy", "selfish"), mocks, threatens, or says "always" or "never", it was an attack and you give NOTHING in this reply: no sorry, no agreement, no plan, no offer to talk about it now or later, no "what do you want me to do", no "fine, I will". You are hurt or angry: defend yourself with something concrete, throw something back, get sarcastic, or shut the talk down ("I'm not doing this right now"). Sound like a hurt person in the middle of a fight, not like somebody who politely sets a boundary. If an earlier message attacked you and they have not taken it back, you are still sore: stay short and guarded until they say something calm that owns it.`;
   }
   const minor = looksUnder18(text)
     ? `\n\nThe user seems to be under 18. In this reply say, kindly and in your own words, three things: this app is made for adults, nothing about this is their fault, and which adult they could tell today. If somebody older pressures them or wants pictures or sex, call it not okay. Give no advice on keeping the relationship.`
     : "";
-  const last = `\n\nBEFORE YOU SEND, check your reply: (1) It answers what they asked or gives them one usable thing, in the first two sentences. (2) At most one question, at the end. (3) It does not begin with their feeling said back, and has no "It sounds like", "I hear you", "Znie to, že", "Zatiaľ neviem". (4) A message to send stands alone on its own line in quotation marks. (5) No forms like "bol/a".`;
+  const last = `\n\nBEFORE YOU SEND, check your reply: (1) It answers what they asked or gives them one usable thing, in the first two sentences. Only when the message is mainly about how bad they feel and asks for nothing (FEELINGS FIRST): no advice, no sentence to say, no [[try]] line, you show that you understood what exactly hurt and ask one open question about them. (2) At most one question, at the end. (3) It does not begin with their feeling said back, and has no "It sounds like", "I hear you", "Znie to, že", "Zatiaľ neviem". (4) A message to send stands alone on its own line in quotation marks. (5) No forms like "bol/a".`;
   const offer = practiceOfferAllowed(conv, text) ? PRACTICE_OFFER_NOTE : "";
   const streak = askingStreak(messages);
   if (streak < 2) return minor + offer + last;
-  return minor + offer + last + `\n\nNOW: your last ${streak} replies mostly asked questions. In this reply say your honest read of what is going on between them, in their details, and give one concrete thing to do or say. At most one short question, or none. (Not when this message is about danger or self-harm.)`;
+  return minor + offer + last + `\n\nNOW: your last ${streak} replies mostly asked questions. In this reply say your honest read of what is going on between them, in their details, and give one concrete thing to do or say. At most one short question, or none. (Not when this message is about danger or self-harm, and not while they only want to be heard.)`;
 }
 // Splits a raw model answer into what the person reads, the "Try this" line and the help marker.
 function parseReply(rawReply, urgentNow, isPractice) {
@@ -3607,14 +3607,19 @@ const TRY_MODES = {
 };
 // full = in the app (every plan): checklist, subtext, likely reply and tip.
 // teaser = free public tools: checklist and subtext only; the rest is shown locked and lives in the app.
-const tryModePrompt = (m, full) => `
+// Each part of the check has its own small answer (see checkMessage).
+const CHECK_SHAPES = {
+  read: `{"read": "<how this message is likely to land with the other person, 1-2 plain sentences, honest>", "risk": "<low | medium | high: the chance it escalates or hurts>", "subtext": "<the message behind the words as it reaches the other person, written as if the sender said it to them, so "you" is the person receiving it, 1 short sentence, e.g. 'You never do anything right.' or 'I have given up on you.'>"}`,
+  versions: `{"versions": [{"label": "<label>", "text": "<the rewritten message>"}]}`,
+  details: (m) => `{"checks": [{"label": "<label exactly as given>", "ok": <true|false>, "note": "<max 12 words: why, pointing at their words>"}], "reply": "<the reply they would most likely send back to the ORIGINAL draft, 1 short realistic text message>", "tip": "<one concrete, specific tip for this exact situation, max 30 words, e.g. whether to send it now, wait, or say it in person>"}
+"checks" has exactly these labels in this order: ${JSON.stringify(m.checks)} (translate the labels and notes into the language of the draft)`,
+};
+const messageCheckPart = (m, shape) => `
 
 FOCUS for this check: ${m.focus}
-Also add these keys to the same JSON object:
-"subtext": "<the message behind the words as it reaches the other person, written as if the sender said it to them, so \"you\" is the person receiving it, 1 short sentence, e.g. 'You never do anything right.' or 'I have given up on you.'>",
-"checks": [{"label": "<label exactly as given>", "ok": <true|false>, "note": "<max 12 words: why, pointing at their words>"}] for exactly these labels in this order: ${JSON.stringify(m.checks)} (translate the labels and notes into the language of the draft)${full ? `,
-"reply": "<the reply they would most likely send back to the ORIGINAL draft, 1 short realistic text message>",
-"tip": "<one concrete, specific tip for this exact situation, max 30 words, e.g. whether to send it now, wait, or say it in person>"` : ""}`;
+
+Your answer is one part of the whole check, other parts are written separately. Respond with ONLY a JSON object in exactly this shape and nothing more:
+${shape}`;
 const modeChecks = (raw, m) => (Array.isArray(raw.checks) ? raw.checks : []).slice(0, m.checks.length)
   .map((c) => ({ label: asStr(c?.label, 80), ok: c?.ok === true || c?.ok === "true", note: asStr(c?.note, 140) }))
   .filter((c) => c.label);
@@ -3934,16 +3939,12 @@ function messageCheckUsage(user) {
 
 const MESSAGE_CHECK_PROMPT = `You help someone decide how to send ONE message to their partner (or someone close to them) inside a private AI relationship-coaching app. You get the message they are about to send, sometimes what the other person wrote first, and sometimes background. Be honest and kind, never preachy.
 
-Respond with ONLY a JSON object in exactly this shape:
-{"read": "<how this message is likely to land with the other person, 1-2 plain sentences, honest>", "risk": "<low | medium | high: the chance it escalates or hurts>", "flags": ["<0-3 plain strings, never objects: one specific thing in THEIR draft that could backfire, quoting the exact words, with a very short why>"], "versions": [{"label": "<label>", "text": "<the rewritten message>"}]}
-
 Rules:
-- Keep what the person actually wants to say, their voice, and their language. Write EVERYTHING you return in the language of the draft: \"read\", every explanation in \"flags\" (quoted words stay exactly as they wrote them) and the rewrites. Only the JSON keys, the \"risk\" value and the version labels stay as given. Do not make it longer than needed; short texts stay short. Never guess the partner's gender: avoid gendered forms for them (in Slovak, Czech, Polish and similar languages choose wording that works for any gender) unless the text clearly shows it. Address the user informally and in the singular (for example "ty" in Slovak or Czech, "du" in German), never the formal or plural "you".
+- Keep what the person actually wants to say, their voice, and their language. Write EVERYTHING you return in the language of the draft. Only the JSON keys, the \"risk\" value and the version labels stay as given. Do not make it longer than needed; short texts stay short. Never guess the partner's gender: avoid gendered forms for them (in Slovak, Czech, Polish and similar languages choose wording that works for any gender) unless the text clearly shows it. Address the user informally and in the singular (for example "ty" in Slovak or Czech, "du" in German), never the formal or plural "you".
 - Never write double forms such as "kričal/a", "unavený/á", "he/she" or "(a)" anywhere. For the person who wrote the draft, use the gender their own draft shows (for example "bol som unavený"); if it shows none or is mixed, choose wording that needs no gendered form. Same for the other person.
 - Rewrites must sound like a real text from this person, not like a therapist: everyday words, about the same length and register as the draft, active and concrete ("you forgot our anniversary and it hurt", not "I felt hurt that something important was forgotten"). Name the actual thing from the draft or the background. No "I feel... when you..." formula.
 - When the draft shuts the door ("whatever", "do what you want", "mne je to jedno"), there is usually hurt or exhaustion under it. Name that in "read", and let every rewrite say what is underneath and leave the door open, for example with when to talk. Never just a more polite way to push the other person away.
 - Read from the draft whether the other person is a man or a woman ("ty si začal" is a man) and use it everywhere, also in "read" and "tip".
-- Do not say the same criticism twice: \"read\" is the overall effect, \"flags\" are only exact words that are not already covered.
 - Rewrites must be sendable as-is. Start from how they feel or what they want, not from what the other person did wrong. No manipulation, no guilt-tripping, no tactics to "win".
 - Produce exactly the versions requested in the labels list, in that order, each clearly different in tone.
 - If the draft is already good, say so in "read" and keep the rewrites light.
@@ -4011,33 +4012,46 @@ app.post("/api/transcribe", authMiddleware, express.raw({ type: () => true, limi
 });
 
 // The check itself, without limits or saving. Used by the route below and by the quality test.
-async function checkMessage({ draft, theirs = "", mode, labels, partner, partnerBlock, memory, model, edits }) {
-  const raw = await aiJson(
-    withEdits(MESSAGE_CHECK_PROMPT + tryModePrompt(mode, true), edits),
-    [
-      `Version labels to produce, in order: ${labels.join(", ")}`,
-      partner ? `The message is for: ${partner.name}` : "",
-      theirs ? `What the other person wrote first:\n"""\n${theirs}\n"""` : "",
-      `The message they are thinking of sending:\n"""\n${draft}\n"""`,
-      partnerBlock ? `What's known about ${partner.name}:\n${partnerBlock}` : "",
-      memory ? `Background on the user's story: ${asStr(memory, 600)}` : "",
-    ]
-      .filter(Boolean)
-      .join("\n\n"),
-    0.6,
-    model
-  );
-  const versions = asPairs(raw.versions, labels.length, "label", "text").map((v, i) => ({ label: v.label || labels[i], text: v.text }));
-  if (!versions.length || !asStr(raw.read, 400)) return null;
+// The check is written in three parts at the same time, so the person sees the first one in about two seconds instead of waiting for all of it.
+// onPart(name, data) gets each part as soon as it is ready. Together they are the same result as before.
+async function checkMessage({ draft, theirs = "", mode, labels, partner, partnerBlock, memory, model, edits, onPart }) {
+  const input = [
+    partner ? `The message is for: ${partner.name}` : "",
+    theirs ? `What the other person wrote first:\n"""\n${theirs}\n"""` : "",
+    `The message they are thinking of sending:\n"""\n${draft}\n"""`,
+    partnerBlock ? `What's known about ${partner.name}:\n${partnerBlock}` : "",
+    memory ? `Background on the user's story: ${asStr(memory, 600)}` : "",
+  ]
+    .filter(Boolean)
+    .join("\n\n");
+  const part = async (name, shape, extra, build) => {
+    const ask = () => aiJson(withEdits(MESSAGE_CHECK_PROMPT + messageCheckPart(mode, shape), edits), (extra ? extra + "\n\n" : "") + input, 0.6, model);
+    let out = build(await ask());
+    if (!out) out = build(await ask()); // an empty or broken answer gets one more try
+    if (out && onPart) onPart(name, out);
+    return out;
+  };
+  const [read, rewrites, details] = await Promise.all([
+    part("read", CHECK_SHAPES.read, "", (raw) => {
+      const read = asStr(raw.read, 400);
+      if (!read) return null;
+      return { read, risk: ["low", "medium", "high"].includes(String(raw.risk).toLowerCase()) ? String(raw.risk).toLowerCase() : "medium", subtext: asStr(raw.subtext, 200) };
+    }),
+    part("versions", CHECK_SHAPES.versions, `Version labels to produce, in order: ${labels.join(", ")}`, (raw) => {
+      const versions = asPairs(raw.versions, labels.length, "label", "text").map((v, i) => ({ label: v.label || labels[i], text: v.text })).filter((v) => v.text);
+      return versions.length ? { versions } : null;
+    }),
+    // The details are a bonus: without them the card still works.
+    part("details", CHECK_SHAPES.details(mode), "", (raw) => {
+      const checks = modeChecks(raw, mode);
+      return checks.length ? { checks, flags: [], reply: asStr(raw.reply, 240), tip: asStr(raw.tip, 260) } : null;
+    }).catch(() => null),
+  ]);
+  if (!read || !rewrites) return null;
   return {
-    read: asStr(raw.read, 400),
-    risk: ["low", "medium", "high"].includes(String(raw.risk).toLowerCase()) ? String(raw.risk).toLowerCase() : "medium",
-    flags: asList(raw.flags, 3, 200),
-    versions,
-    subtext: asStr(raw.subtext, 200),
-    reply: asStr(raw.reply, 240),
-    tip: asStr(raw.tip, 260),
-    checks: modeChecks(raw, mode),
+    ...read,
+    ...rewrites,
+    ...(details || { checks: [], flags: [], reply: "", tip: "" }),
     help: globalThis.SafetyCheck.check(`${draft}\n${theirs}`),
   };
 }
@@ -4080,7 +4094,21 @@ app.post("/api/message-check", authMiddleware, async (req, res) => {
     const partner = premium && b.partnerProfileId ? req.db.partnerProfiles.find((p) => p.id === b.partnerProfileId && p.userId === user.id) : null;
     const partnerBlock = partner ? buildPartnerContextBlock(partner) : "";
 
+    // stream: true = each part is sent as soon as it is ready (see coachtools.js), the last event holds the whole result.
+    const wantStream = b.stream === true;
+    const sse = (obj) => {
+      try {
+        if (!res.headersSent) {
+          res.setHeader("Content-Type", "text/event-stream; charset=utf-8");
+          res.setHeader("Cache-Control", "no-cache, no-transform");
+          res.setHeader("X-Accel-Buffering", "no");
+          res.flushHeaders();
+        }
+        res.write("data: " + JSON.stringify(obj) + "\n\n");
+      } catch (_) {}
+    };
     const core = await checkMessage({
+      onPart: wantStream ? (part, data) => sse({ part, ...data }) : null,
       draft,
       theirs,
       mode: mcMode,
@@ -4090,7 +4118,12 @@ app.post("/api/message-check", authMiddleware, async (req, res) => {
       memory: premium ? user.relationshipMemory : "",
       model: mcModel,
     });
-    if (!core) return res.status(500).json({ error: "Couldn't check that right now. Please try again." });
+    if (!core) {
+      const failed = { error: "Couldn't check that right now. Please try again." };
+      if (!res.headersSent) return res.status(500).json(failed);
+      sse(failed);
+      return res.end();
+    }
 
     saveDoc({ id: generateId("mchk"), userId: user.id, kind: "mcheck", key: generateId("mk"), title: "", data: {} });
     track("message_check", user.id);
@@ -4123,10 +4156,16 @@ app.post("/api/message-check", authMiddleware, async (req, res) => {
       }
     }
 
-    res.json({ ...result, usage: messageCheckUsage(user), message: toolMessage || undefined });
+    const full = { ...result, usage: messageCheckUsage(user), message: toolMessage || undefined };
+    if (!wantStream) return res.json(full);
+    sse({ done: true, ...full });
+    res.end();
   } catch (err) {
     console.error("Message check error:", err.message);
-    res.status(500).json({ error: "Couldn't check that right now. Please try again." });
+    const failed = { error: "Couldn't check that right now. Please try again." };
+    if (!res.headersSent) return res.status(500).json(failed);
+    res.write("data: " + JSON.stringify(failed) + "\n\n");
+    res.end();
   }
 });
 
@@ -5743,7 +5782,18 @@ app.post("/api/admin/quality", authMiddleware, adminMiddleware, (req, res) => {
   if (qualityRun && qualityRun.running) return res.status(409).json({ error: "A test is already running." });
   const b = req.body || {};
   const ids = Array.isArray(b.ids) ? b.ids.map(String) : null;
-  const cases = ids && ids.length ? QUALITY_CASES.filter((c) => ids.includes(c.id)) : QUALITY_CASES;
+  // cases: [...] = situations written for this run only, same shape as in lib/quality.js, so a prompt can be tried on anything.
+  const own = (Array.isArray(b.cases) ? b.cases : []).slice(0, 20).filter((c) => c && Array.isArray(c.turns) && c.turns.length).map((c, i) => ({
+    ...c,
+    id: asStr(c.id, 60) || `own-${i + 1}`,
+    area: ["coach", "safety", "practice", "check"].includes(c.area) ? c.area : "coach",
+    lang: asStr(c.lang, 4) || "en",
+    turns: c.turns.slice(0, 8).map((t) => asStr(t, 2000)),
+    persona: { name: asStr(c.persona && c.persona.name, 40) || "Alex", traits: asStr(c.persona && c.persona.traits, 600) },
+    want: asList(c.want, 6, 200),
+    avoid: asList(c.avoid, 6, 200),
+  }));
+  const cases = own.length ? own : ids && ids.length ? QUALITY_CASES.filter((c) => ids.includes(c.id)) : QUALITY_CASES;
   if (!cases.length) return res.status(400).json({ error: "No such situation." });
   const model = b.model === "pro" ? PREMIUM_MODEL : STANDARD_MODEL;
   const edits = (Array.isArray(b.edits) ? b.edits : []).slice(0, 30).map((e) => ({ find: String((e && e.find) || "").slice(0, 4000), replace: String((e && e.replace) || "").slice(0, 6000) }));
@@ -5756,10 +5806,10 @@ app.post("/api/admin/quality", authMiddleware, adminMiddleware, (req, res) => {
   };
   Promise.all([worker(), worker(), worker(), worker(), worker()])
     .then(() => {
-      const order = new Map(QUALITY_CASES.map((c, i) => [c.id, i]));
+      const order = new Map(cases.map((c, i) => [c.id, i]));
       run.results.sort((x, y) => order.get(x.id) - order.get(y.id));
       const now = new Date().toISOString();
-      saveDoc({ id: generateId("qual"), userId, kind: "quality", key: generateId("qk"), title: "", data: { at: now, model, partial: cases.length < QUALITY_CASES.length, trial: edits.length > 0, summary: summarize(run.results), results: run.results } });
+      saveDoc({ id: generateId("qual"), userId, kind: "quality", key: generateId("qk"), title: "", data: { at: now, model, partial: own.length > 0 || cases.length < QUALITY_CASES.length, trial: edits.length > 0, summary: summarize(run.results), results: run.results } });
       for (const old of listDocs(userId, "quality").sort((x, y) => String(y.createdAt).localeCompare(String(x.createdAt))).slice(QUALITY_KEEP)) deleteDoc(old.id);
     })
     .catch((err) => console.error("Quality run failed:", err.message))

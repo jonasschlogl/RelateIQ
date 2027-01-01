@@ -140,13 +140,52 @@
   var PRIV_LINE = '<p class="tr-priv">' + LOCK + "<span>Only you see this</span></p>";
   var HIDE = '<div class="tr-foot"><button type="button" data-act="hide">Hide</button></div>';
 
+  // The check arrives in three parts (see checkMessage on the server). What is ready is shown, the rest keeps a quiet "working" line.
+  function renderPart(card, d, t, draft) {
+    var priv = card.classList.contains("priv");
+    var wait = function (s) { return '<div class="tr-busy" style="margin-top:14px"><span class="tr-spin"></span>' + s + "</div>"; };
+    var head = '<div class="tr-head"><span class="tr-kick">' + esc(t.kick) + "</span>";
+    if (d.read) { var r = riskInfo(d.risk); head += '<span class="tr-tag ' + esc(d.risk) + '">' + meter(r.n) + esc(r.text) + "</span>"; }
+    var h = (priv ? PRIV_LINE : "") + head + '</div><p class="tr-draft" data-no-i18n>' + esc(draft) + "</p>";
+    if (!d.read) h += wait("Reading it carefully\u2026");
+    else {
+      h += '<p class="tr-read" data-no-i18n>' + esc(d.read) + "</p>";
+      if (d.subtext) h += '<p class="tr-sub"><b>They may hear:</b> <span data-no-i18n>\u201C' + esc(d.subtext) + "\u201D</span></p>";
+      // With a low risk the other wordings are folded away in the end, so they do not flash here.
+      if (d.versions && d.risk !== "low") h += '<div class="tr-vers">' + d.versions.map(function (v, i) { return verHtml(v, i, priv); }).join("") + "</div>";
+      h += wait(d.versions ? "Looking at the details\u2026" : "Finding better words\u2026");
+    }
+    card.innerHTML = h;
+    wireVersions(card, d.versions || []);
+  }
+
+  // Reads the answer: parts while they come, and the whole result at the end. An older server just sends the whole result.
+  async function readCheck(res, onPart) {
+    if (!(res.ok && /text\/event-stream/i.test(res.headers.get("content-type") || "") && res.body && res.body.getReader)) return safeJson(res);
+    var reader = res.body.getReader(), dec = new TextDecoder(), buf = "", out = null;
+    for (;;) {
+      var step = await reader.read();
+      if (step.done) break;
+      buf += dec.decode(step.value, { stream: true });
+      var at;
+      while ((at = buf.indexOf("\n\n")) !== -1) {
+        var line = buf.slice(0, at); buf = buf.slice(at + 2);
+        if (line.slice(0, 5) !== "data:") continue;
+        var ev; try { ev = JSON.parse(line.slice(5)); } catch (e) { continue; }
+        if (ev.done || ev.error) out = ev; else if (ev.part) onPart(ev);
+      }
+    }
+    if (!out) throw new Error("The check stopped early");
+    return out;
+  }
+
   function renderResult(card, d, t, draft, saved) {
     var priv = card.classList.contains("priv");
     var r = riskInfo(d.risk);
     var h = (priv ? PRIV_LINE : "") + '<div class="tr-head"><span class="tr-kick">' + esc(t.kick) + '</span><span class="tr-tag ' + esc(d.risk) + '">' + meter(r.n) + esc(r.text) + "</span></div>";
     h += '<p class="tr-draft" data-no-i18n>' + esc(draft) + "</p>";
     h += '<p class="tr-read" data-no-i18n>' + esc(d.read) + "</p>";
-    if (d.subtext) h += '<p class="tr-sub"><b>They may hear:</b> \u201C' + esc(d.subtext) + "\u201D</p>";
+    if (d.subtext) h += '<p class="tr-sub"><b>They may hear:</b> <span data-no-i18n>\u201C' + esc(d.subtext) + "\u201D</span></p>";
     // A message that is already fine: say so first, other wordings are only an option.
     var fine = d.risk === "low" && !(d.checks || []).some(function (c) { return !c.ok; });
     if (fine) h += '<div class="tr-fine"><b>Good to send as it is</b>' + (priv ? "" : '<button type="button" data-copyown="1">Copy</button>') + '</div><details class="tr-why"><summary><span>Other ways to say it</span></summary>';
@@ -217,9 +256,14 @@
     var sendBtn = $("send-btn"); if (sendBtn) sendBtn.disabled = true;
     var convId = !priv && typeof currentConversationId !== "undefined" && currentConvCtx && currentConvCtx.mode !== "practice" ? currentConversationId : null;
     try {
-      var res = await authFetch("/api/message-check", { method: "POST", body: JSON.stringify({ draft: draft, theirMessage: theirs.trim() || undefined, mode: mode, conversationId: convId || undefined }) });
-      var data = await safeJson(res);
-      if (!res.ok) {
+      var res = await authFetch("/api/message-check", { method: "POST", body: JSON.stringify({ draft: draft, theirMessage: theirs.trim() || undefined, mode: mode, conversationId: convId || undefined, stream: true }) });
+      var got = {};
+      var data = await readCheck(res, function (ev) {
+        Object.assign(got, ev);
+        renderPart(card, got, t, draft);
+        if (chat.scrollHeight - chat.scrollTop - chat.clientHeight < 400) { try { card.scrollIntoView({ block: "nearest" }); } catch (e) {} }
+      });
+      if (!res.ok || data.error) {
         if (data.usage) showLeft(data.usage);
         failCard(card, t.kick, data);
       } else {
