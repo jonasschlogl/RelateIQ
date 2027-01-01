@@ -6,7 +6,7 @@ import path from "node:path";
 import { page, LANDING, esc } from "./shell.mjs";
 
 const write = (rel, html) => { const f = path.join(LANDING, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
-const HEAD = `  <link rel="stylesheet" href="/css/quiz.css?v=7" />`;
+const HEAD = `  <link rel="stylesheet" href="/css/quiz.css?v=8" />`;
 const REG = "https://app.relationshipaiadvice.com/register.html";
 
 export const QUIZZES = [
@@ -667,14 +667,35 @@ const card = (q, ev) => `<a class="post-card qz-pc" href="/quiz/${q.slug}/" data
 }
 
 // ---------- each quiz: blog article layout ----------
+// Safety note: these answers (question index, option index, as written above) always show a safety note on the result,
+// whatever the main result is, so one serious answer is never hidden behind a "healthy" majority.
+const FEAR = "Some of your answers describe control or pressure. If you ever feel afraid of your partner, or watched or checked on, please talk to someone you trust. In the US, the National Domestic Violence Hotline is at 1-800-799-7233. If you're in danger, call 911.";
+const ALERTS = {
+  "toxic-relationship": { at: [[1, 3], [2, 3], [4, 3], [5, 3], [6, 3]], text: FEAR },
+  "love-bombing": { at: [[1, 3], [2, 3], [4, 3], [5, 3]], text: FEAR },
+  "am-i-toxic": { at: [[0, 3], [1, 3], [3, 3], [5, 3]], text: "Some of your answers describe behavior that can frighten or control a partner. You can change it, and you don't have to do it alone: a therapist can help, and the National Domestic Violence Hotline (1-800-799-7233) also talks with people worried about their own behavior." },
+};
+const shortName = (q) => q.kicker.replace(/ quiz$/i, "").toLowerCase();
+const stripNote = (t) => t.replace(/^This quiz is for self-reflection\.\s*/i, "");
+const faqFor = (q) => {
+  const n = q.results.length, names = q.results.map((r) => r.name);
+  const list = names.slice(0, -1).join(", ") + " or " + names[names.length - 1];
+  return [
+    [`How accurate is this ${shortName(q)} quiz?`, `It's a self-reflection tool built around everyday situations, not a clinical test or a diagnosis. ${stripNote(q.note)} Use your result as a starting point for an honest look, or for a conversation with your partner.`.replace(/\s+/g, " ").trim(), ""],
+    ["How does the scoring work?", `Each answer points to one of ${n} results: ${list}. You get the result you chose most often, plus a second one when it's close, because most people are a mix. The answers are shuffled, so there is no right letter to pick.`, ""],
+    ["Is the quiz free and private?", "Yes. It takes about 2 minutes, there's no sign-up, and your answers stay in your browser. Nothing you pick is saved or sent to us.", ""],
+    ["What should I do with my result?", `Start with the tip for your result and try it this week. For more depth, read <a href="${q.article[0]}">${esc(q.article[1])}</a>. If you want help with your own situation, <a href="${q.tool[0]}">${esc(q.tool[1])}</a>.`, `Start with the tip for your result and try it this week. For more depth, read ${q.article[1]}. If you want help with your own situation, ${q.tool[1]}.`],
+  ];
+};
+
 for (const q of QUIZZES) {
-  const data = { slug: q.slug, kicker: q.kicker, tint: q.tint, qs: q.qs, results: q.results, article: q.article, tool: q.tool, reg: REG };
+  const data = { slug: q.slug, kicker: q.kicker, tint: q.tint, qs: q.qs, results: q.results, article: q.article, tool: q.tool, reg: REG, alert: ALERTS[q.slug] || null };
   const others = QUIZZES.filter((o) => o.slug !== q.slug);
   const sameFirst = [...others.filter((o) => o.cat === q.cat), ...others.filter((o) => o.cat !== q.cat)].slice(0, 3);
   const types = q.results.map((r) => `<li><span>${esc(r.name)}</span></li>`).join("");
   write(`quiz/${q.slug}/index.html`, page({
     title: q.title, description: q.desc, path: `/quiz/${q.slug}/`, cls: "sp-blog qz-page qz-quizpage", head: HEAD, image: `${SITE}${img(q)}`,
-    jsonld: { "@context": "https://schema.org", "@type": "Quiz", name: q.kicker, about: q.desc, educationalUse: "self-reflection", url: `${SITE}/quiz/${q.slug}/`, image: `${SITE}${img(q)}` },
+    jsonld: { "@context": "https://schema.org", "@graph": [{ "@type": "Quiz", name: q.kicker, about: q.desc, educationalUse: "self-reflection", url: `${SITE}/quiz/${q.slug}/`, image: `${SITE}${img(q)}` }, { "@type": "FAQPage", mainEntity: faqFor(q).map(([qq, a, plainA]) => ({ "@type": "Question", name: qq, acceptedAnswer: { "@type": "Answer", text: plainA || a } })) }] },
     body: `  <main>
     <article class="article qz-article" style="--tint:${q.tint}">
       <div class="container article-layout">
@@ -688,6 +709,17 @@ for (const q of QUIZZES) {
           </div>
           <p class="qz-note">${esc(q.note)}</p>
           <figure class="article-fig article-hero qz-hero qz-hero-after"><img src="${img(q)}" alt="" width="1200" height="800" decoding="async" loading="lazy" /></figure>
+          <div class="article-body qz-seo">
+            <h2>How the ${esc(shortName(q))} quiz works</h2>
+            <p>You answer ${q.qs.length} questions about ordinary moments in your relationship. Each answer fits one of ${q.results.length} patterns, and your result is the one you picked most often. If a second pattern comes close, you see that too. It takes about 2 minutes, it's free, and nothing you answer is saved.</p>
+            <h2>The ${q.results.length} possible results</h2>
+            ${q.results.map((r) => `<h3>${esc(r.name)}</h3>\n            <p><strong>${esc(r.line)}</strong> ${esc(r.text)}</p>`).join("\n            ")}
+            <h2>What the quiz asks about</h2>
+            <ol>${q.qs.map((x) => `<li>${esc(x[0].replace(/…$/, "..."))}</li>`).join("")}</ol>
+            <h2>Questions about the ${esc(shortName(q))} quiz</h2>
+            <div class="faq-list">${faqFor(q).map(([qq, a]) => `<details class="faq-item"><summary>${esc(qq)}</summary><div class="faq-a"><p>${a}</p></div></details>`).join("")}</div>
+            <p class="qz-seo-more">Go deeper: <a href="${q.article[0]}" data-umami-event="quiz-article-bottom-${q.slug}">${esc(q.article[1])}</a></p>
+          </div>
         </div>
         <aside class="article-aside">
           <nav class="toc qz-facts" aria-label="About this quiz">
@@ -700,7 +732,7 @@ for (const q of QUIZZES) {
               <span class="ad-ic" aria-hidden="true"></span>
               <h3>${esc(q.tool[1])}</h3>
               <p>${esc(q.tool[2])}</p>
-              <a href="${REG}" class="btn btn-gradient" data-umami-event="cta-quiz-sidebar">Try it free</a>
+              <a href="${REG}?src=quiz-${q.slug}" class="btn btn-gradient" data-umami-event="cta-quiz-sidebar">Try it free</a>
               <small>Free to start. No card needed.</small>
             </div>
           </div>
@@ -715,7 +747,7 @@ for (const q of QUIZZES) {
     </section>
   </main>
 <script type="application/json" id="quiz-data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>
-<script defer src="/js/quiz.js?v=6"></script>`,
+<script defer src="/js/quiz.js?v=7"></script>`,
   }));
 }
 // ---------- /links/: the page behind the link in bio ----------

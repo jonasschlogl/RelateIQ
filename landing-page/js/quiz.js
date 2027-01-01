@@ -6,8 +6,9 @@
   var raw = document.getElementById("quiz-data");
   if (!box || !raw) return;
   var D = JSON.parse(raw.textContent);
-  var L = "ABCDE";
   var answers = [];
+  // Answer order is shuffled per question (once per visit), so the healthy answer is not always first.
+  var order = D.qs.map(function (q) { var o = q[1].map(function (_, k) { return k; }); for (var j = o.length - 1; j > 0; j--) { var r = Math.floor(Math.random() * (j + 1)); var t = o[j]; o[j] = o[r]; o[r] = t; } return o; });
   var started = false;
 
   // where the visitor came from (set on /links/ or any page with ?utm_source=)
@@ -43,8 +44,9 @@
     var bar = el("div", "qz-bar"); var fill = el("span"); fill.style.width = (i / D.qs.length * 100) + "%"; bar.appendChild(fill); box.appendChild(bar);
     var h = el("h3", "qz-q", esc(q[0])); h.tabIndex = -1; box.appendChild(h);
     var list = el("div", "qz-opts");
-    q[1].forEach(function (text, k) {
-      var o = el("button", "qz-opt", "<b>" + L[k] + "</b><span>" + esc(text) + "</span>");
+    order[i].forEach(function (k, pos) {
+      var text = q[1][k];
+      var o = el("button", "qz-opt", "<b>" + (pos + 1) + "</b><span>" + esc(text) + "</span>");
       o.type = "button";
       o.onclick = function () {
         o.classList.add("is-on");
@@ -124,11 +126,13 @@
     var main = order[0][1], second = order[1][0] > 0 && order[1][0] >= order[0][0] - 1 ? order[1][1] : -1;
     var R = D.results[main];
     track("quiz-result", { result: R.name });
-    var letters = answers.map(function (a) { return L[a]; }).join(" ");
     box.innerHTML = "";
     var r = el("div", "qz-result");
-    r.appendChild(el("span", "qz-count", "Your result · your answers: " + letters));
-    r.appendChild(el("h3", "qz-r-name", "Mostly " + L[main] + ": <em>" + esc(R.name) + "</em>"));
+    r.appendChild(el("span", "qz-count", "Your result \u00b7 " + esc(D.kicker || "Quiz")));
+    r.appendChild(el("h3", "qz-r-name", "<em>" + esc(R.name) + "</em>"));
+    // One serious answer always shows the safety note, whatever the main result is.
+    var flagged = D.alert && (D.alert.at || []).some(function (p) { return answers[p[0]] === p[1]; });
+    if (flagged) { r.appendChild(el("div", "qz-r-alert", "<b>Please read this first</b><p>" + esc(D.alert.text) + "</p>")); track("quiz-safety-note"); }
     r.appendChild(el("p", "qz-r-line", esc(R.line)));
     var shareRow = el("div", "qz-r-share");
     var shareImg = el("button", "qz-share-img", "Share my result " + arrow);
@@ -168,8 +172,8 @@
     r.appendChild(cols);
     r.appendChild(el("div", "qz-r-tip", "<h4>Try this week</h4><p>" + esc(R.tip) + "</p>"));
     var cta = el("div", "qz-r-cta");
-    cta.innerHTML = "<p>" + esc(D.tool[3]) + "</p>" +
-      '<div class="qz-r-btns"><a class="hx-btn" href="' + D.reg + '?quiz=' + encodeURIComponent(D.slug) + '&qr=' + main + '" data-umami-event="quiz-cta-register-' + D.slug + '">Try it free</a></div>';
+    cta.innerHTML = "<h4>" + esc(D.tool[3]) + "</h4><p>" + esc(D.tool[2]) + " You can tell it your result (" + esc(R.name) + ") and start from there.</p>" +
+      '<div class="qz-r-btns"><a class="hx-btn" href="' + D.reg + '?src=quiz-' + encodeURIComponent(D.slug) + '&quiz=' + encodeURIComponent(D.slug) + '&qr=' + main + '" data-umami-event="quiz-cta-register-' + D.slug + '">Start free, no card</a><a class="qz-cta-more" href="' + D.tool[0] + '" data-umami-event="quiz-cta-learn-' + D.slug + '">' + esc(D.tool[1]) + " " + arrow + "</a></div>";
     r.appendChild(cta);
     var acts = el("div", "qz-r-acts");
     acts.innerHTML = '<a class="qz-link" href="' + D.article[0] + '" data-umami-event="quiz-article-' + D.slug + '">Read: ' + esc(D.article[1]) + " " + arrow + "</a>";
