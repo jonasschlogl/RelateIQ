@@ -39,6 +39,11 @@ Putting the clocks together, a fair answer is this: the rush, with the constant 
 
 What doesn't have a set end date is love itself. The studies that followed couples for longer found a gradual slope, not a cliff, and a large share of long-married couples who still describe their love as intense. We didn't find a study that followed couples over time behind the popular claim that love "lasts three years."
 
+:::read Related reading
+/quiz/losing-feelings/ | Losing feelings quiz | Settling down or falling out of love?
+/blog/how-to-keep-the-spark-alive/ | How to keep the spark alive | Small habits that keep love going
+:::
+
 ## What changes when it ends
 
 When the honeymoon phase fades, most people notice some of these:

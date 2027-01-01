@@ -94,6 +94,7 @@ Subtle control is also the kind people most often miss. In a 2025 study of 1,872
 I want to be very direct about this level: an app, an article or a better way of talking won't fix it. If this section sounds familiar, the helplines below are the next step.
 
 :::read Related reading
+/quiz/am-i-toxic/ | Am I the toxic one? | A free 2-minute self-check
 /blog/gaslighting-in-a-relationship/ | Is my partner gaslighting me? | 5 questions that tell it apart from a disagreement
 /blog/love-bombing/ | Love bombing | How it unfolds week by week
 /blog/codependent-relationship/ | Am I codependent or just caring? | When helping turns into losing yourself

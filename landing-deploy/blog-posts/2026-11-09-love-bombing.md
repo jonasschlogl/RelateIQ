@@ -52,6 +52,7 @@ In a 2024 survey of 225 university students in Turkey, researchers Duman and Naz
 For example: "I'm really enjoying this, and I'd like to take it a bit slower. Can we keep the trip for later?"
 
 :::read Related reading
+/quiz/love-bombing/ | Love bombing quiz | Am I being love bombed? A 2-minute check
 /blog/breadcrumbing/ | Am I being breadcrumbed? | When attention comes in small, unpredictable doses
 /blog/signs-of-a-toxic-relationship/ | Is my relationship toxic? | A 3-level check for unhealthy, toxic and controlling
 /blog/clear-coding-dating/ | Clear coding in dating | What healthy enthusiasm sounds like
