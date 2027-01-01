@@ -1,17 +1,20 @@
-// Free quick check on the tool pages (/tools/...): a chat inside a phone. No account, nothing saved.
-// A teaser: how it lands, the subtext and the checklist with one explained problem. Rewrites, the other
-// notes, their likely reply and the tip live in the app.
+// Free quick check on the tool pages (/tools/...). Looks like the tools inside the app: the composer with a tool chip,
+// and the answer as the same result card (see public/js/coachtools.js + public/css/ui.css). No account, nothing saved.
+// A teaser: how it lands, the subtext and the checklist with one explained problem. The rewrites, the other notes,
+// their likely reply and the tip are shown locked; they live in the app.
 (function () {
   var card = document.getElementById("try-card");
   if (!card) return;
   var local = /^(localhost|127\.)/.test(location.hostname);
   var API = local ? "http://localhost:3010" : "https://app.relationshipaiadvice.com";
   var WHERE = card.getAttribute("data-where") || "landing";
-  var MODE = card.getAttribute("data-mode") || "";
-  var REG = "https://app.relationshipaiadvice.com/register.html?src=" + (WHERE === "landing" ? "landing-try" : "try-" + WHERE);
-  var draft = document.getElementById("try-draft"), go = document.getElementById("try-go"), err = document.getElementById("try-err"),
+  var MODE = card.getAttribute("data-mode") || "tone";
+  var KICK = card.getAttribute("data-kick") || "Message check";
+  var REG = "https://app.relationshipaiadvice.com/register.html?src=try-" + WHERE;
+  var draftEl = document.getElementById("try-draft"), go = document.getElementById("try-go"), err = document.getElementById("try-err"),
       msgs = document.getElementById("try-msgs"), left = document.getElementById("try-left");
-  var busy = false, remaining = null;
+  var busy = false, remaining = null, perDay = 2;
+  var LOCK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>';
 
   function anon() {
     try {
@@ -21,119 +24,112 @@
     } catch (e) { return null; }
   }
   function beacon(name, where) {
-    try { fetch(API + "/api/events", { method: "POST", headers: { "Content-Type": "application/json" }, keepalive: true, body: JSON.stringify({ name: name, where: where || "landing", anonId: anon() }) }).catch(function () {}); } catch (e) {}
+    try { fetch(API + "/api/events", { method: "POST", headers: { "Content-Type": "application/json" }, keepalive: true, body: JSON.stringify({ name: name, where: where || WHERE, anonId: anon() }) }).catch(function () {}); } catch (e) {}
   }
-  function umami(name) { try { if (window.umami && window.umami.track) window.umami.track(name); } catch (e) {} }
-  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; }
+  function umami(name, data) { try { if (window.umami && window.umami.track) window.umami.track(name, data || {}); } catch (e) {} }
+  function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function setErr(msg) { err.textContent = msg || ""; err.hidden = !msg; }
-  function leftText() {
-    if (remaining === null) return "";
-    if (remaining <= 0) return "0 checks left";
-    return remaining === 1 ? "1 free check left" : remaining + " free checks left";
+  function showLeft() {
+    if (remaining === null) return;
+    left.hidden = false;
+    left.classList.toggle("none", remaining <= 0);
+    left.textContent = remaining <= 0 ? "No free checks left today" : remaining + " of " + perDay + " free checks left today";
   }
-  function toBottom() { msgs.scrollTop = msgs.scrollHeight; }
-  function add(node) { msgs.appendChild(node); toBottom(); return node; }
-  function ctaBubble(title, text, where) {
-    var box = el("div", "tw-cta"); box.appendChild(el("b", "", title)); box.appendChild(el("span", "", text));
-    var a = el("a", "", "Create free account"); a.href = REG;
-    a.addEventListener("click", function () { beacon("try_cta_click", WHERE + "-" + where); umami("try-" + WHERE + "-cta-" + where); });
-    box.appendChild(a); return box;
+  function autosize() { draftEl.style.height = "auto"; draftEl.style.height = Math.min(draftEl.scrollHeight, 180) + "px"; }
+  function riskInfo(risk) {
+    if (risk === "low") return { text: "Likely to land well", n: 1 };
+    if (risk === "high") return { text: "Likely to escalate", n: 3 };
+    return { text: "Could land badly", n: 2 };
   }
-  function autosize() { draft.style.height = "auto"; draft.style.height = Math.min(draft.scrollHeight, 96) + "px"; }
+  function meter(n) { var h = ""; for (var i = 1; i <= 3; i++) h += "<i" + (i <= n ? ' class="on"' : "") + "></i>"; return '<span class="tr-meter" aria-hidden="true">' + h + "</span>"; }
+  var lockTag = '<span class="tr-lock">' + LOCK + "Free account</span>";
 
   var seen = false;
-  function onView() { if (seen) return; seen = true; beacon("try_view", WHERE); umami("try-" + WHERE + "-view"); }
+  function onView() { if (seen) return; seen = true; beacon("try_view"); umami("try-" + WHERE + "-view"); }
   if ("IntersectionObserver" in window) {
     new IntersectionObserver(function (es, o) { es.forEach(function (e) { if (e.isIntersecting) { onView(); o.disconnect(); } }); }, { threshold: 0.3 }).observe(card);
   } else onView();
 
   fetch(API + "/api/public/message-check").then(function (r) { return r.json(); }).then(function (d) {
-    if (typeof d.remaining === "number") { remaining = d.remaining; left.textContent = leftText(); }
+    if (typeof d.perDay === "number") perDay = d.perDay;
+    if (typeof d.remaining === "number") { remaining = d.remaining; showLeft(); }
   }).catch(function () {});
 
-  var LABEL = { low: "Low risk", medium: "Could go wrong", high: "High risk" };
-  function render(d) {
-    var first = null;
-    var read = el("div", "tw-b ai");
-    read.appendChild(el("span", "tw-risk " + (d.risk || "medium"), LABEL[d.risk] || "Read"));
-    read.appendChild(el("p", "t", d.read));
-    if ((d.flags || []).length) { var ul = el("ul"); d.flags.forEach(function (f) { ul.appendChild(el("li", "", f)); }); read.appendChild(ul); }
-    first = add(read);
-    if (d.subtext) { var st = el("div", "tw-b ai tw-sub"); st.appendChild(el("small", "", "What they may hear")); st.appendChild(el("p", "t", "\u201c" + d.subtext + "\u201d")); add(st); }
-    if ((d.checks || []).length) {
-      var ck = el("div", "tw-b ai tw-checks"), ok = d.checks.filter(function (c) { return c.ok; }).length;
-      ck.appendChild(el("small", "", "Checklist \u00b7 " + ok + " of " + d.checks.length));
-      var cl = el("ul");
-      d.checks.forEach(function (c) {
-        var li = el("li", c.ok ? "ok" : "no"); li.appendChild(el("b", "", c.label));
-        if (c.note) li.appendChild(el("span", "", c.note));
-        else if (!c.ok) li.appendChild(el("span", "tw-lk-note", "Why and how to fix it: in the app"));
-        cl.appendChild(li);
-      });
-      ck.appendChild(cl); add(ck);
-    }
-    if (d.help) {
-      var hp = el("div", "tw-b ai tw-sub"); hp.appendChild(el("small", "", "If you're not safe"));
-      hp.appendChild(el("p", "t", "If you feel afraid of someone, please talk to a person you trust or a local helpline. In the US: 1-800-799-7233.")); add(hp);
-    }
-    if (d.locked) { renderLocked(d.locked); return; }
-    var lock = el("div", "tw-b lock"); lock.appendChild(el("small", "", "Tailored to them · free account"));
-    lock.appendChild(el("p", "t", "Say who it is for and get a version that fits how they react.")); add(lock);
-    add(ctaBubble("Want this every time?", "Create a free account (no card): more checks, a coach that remembers your story, and a place to rehearse the hard talk.", "after"));
-    msgs.scrollTop = Math.max(0, first.offsetTop - 10);
+  function newCard(draft) {
+    var c = document.createElement("div");
+    c.className = "tr";
+    c.innerHTML = '<div class="tr-head"><span class="tr-kick">' + esc(KICK) + '</span></div><p class="tr-draft">' + esc(draft) +
+      '</p><div class="tr-busy" style="margin-top:14px"><span class="tr-spin"></span>Reading it carefully\u2026</div>';
+    msgs.appendChild(c);
+    return c;
+  }
+  function cta(where) {
+    return '<a class="go" href="' + REG + '" data-cta="' + where + '">Unlock the full review free</a>';
+  }
+  function wire(c) {
+    [].forEach.call(c.querySelectorAll("[data-cta]"), function (a) {
+      a.addEventListener("click", function () { beacon("try_cta_click", WHERE + "-" + a.getAttribute("data-cta")); umami("try-" + WHERE + "-unlock"); });
+    });
+    var again = c.querySelector('[data-act="again"]');
+    if (again) again.addEventListener("click", function () { draftEl.value = ""; autosize(); draftEl.focus(); });
   }
 
-  // Tool pages: the rest of the check lives in the app. Show it, blurred, so it's clear what's missing.
-  function lockedBubble(cls, label, fake) {
-    var b = el("div", "tw-b tw-locked " + cls); var h = el("div", "tw-head");
-    h.appendChild(el("small", "", label)); h.appendChild(el("span", "tw-lk", "Free account"));
-    b.appendChild(h); b.appendChild(el("p", "t tw-blur", fake)); b.setAttribute("aria-label", label + ": available with a free account");
-    return add(b);
+  function render(c, d, draft) {
+    var r = riskInfo(d.risk), l = d.locked || {};
+    var h = '<div class="tr-head"><span class="tr-kick">' + esc(KICK) + '</span><span class="tr-tag ' + esc(d.risk) + '">' + meter(r.n) + esc(r.text) + "</span></div>";
+    h += '<p class="tr-draft">' + esc(draft) + "</p>";
+    h += '<p class="tr-read">' + esc(d.read) + "</p>";
+    if (d.subtext) h += '<p class="tr-sub"><b>They may hear:</b> \u201C' + esc(d.subtext) + "\u201D</p>";
+    // The rewrites are not generated here: shown locked, like the versions in the app card.
+    var labels = (l.versions && l.versions.length ? l.versions : ["Better version"]);
+    h += '<div class="tr-vers">' + labels.map(function (lab) {
+      return '<div class="tr-ver locked" aria-label="' + esc(lab) + ': available with a free account"><div class="top"><span class="lab">' + esc(lab) + "</span>" + lockTag + "</div><p>Your message rewritten so it is easy to send as it is, in your own words.</p></div>";
+    }).join("") + "</div>";
+    var checks = d.checks || [], bad = checks.filter(function (x) { return !x.ok; }), good = checks.filter(function (x) { return x.ok; });
+    var why = "";
+    if (bad.length) why += '<ul class="tr-checks">' + bad.map(function (x) {
+      return '<li class="no"><span class="m">\u2715</span><span>' + esc(x.label) + (x.note ? "<small>" + esc(x.note) + "</small>" : '<small class="lk">Why, and how to fix it: in the app</small>') + "</span></li>";
+    }).join("") + "</ul>";
+    if (good.length) why += '<ul class="tr-checks">' + good.map(function (x) { return '<li class="ok"><span class="m">\u2713</span><span>' + esc(x.label) + "</span></li>"; }).join("") + "</ul>";
+    why += '<div class="tr-extra"><div class="locked"><div class="top"><b>They would probably answer</b>' + lockTag + "</div><span class=\"bl\">What they would most likely text back, so you know what you are walking into.</span></div>" +
+      '<div class="locked"><div class="top"><b>Tip</b>' + lockTag + "</div><span class=\"bl\">Whether to send it now, wait, or say it in person.</span></div></div>";
+    if (checks.length) h += '<details class="tr-why" open><summary><span>See why</span><span class="tr-score">' + good.length + "/" + checks.length + "</span></summary>" + why + "</details>";
+    if (d.help) h += '<p class="tr-help">If you feel afraid of someone, please talk to a person you trust or a local helpline. In the US: 1-800-799-7233.</p>';
+    h += '<div class="tr-foot">' + cta("unlock") + '<button type="button" data-act="again">Check another</button><p class="sm">Free account, no card: rewrites, every point explained, their likely reply and a tip, right inside Coach.</p></div>';
+    c.innerHTML = h;
+    wire(c);
   }
-  function renderLocked(l) {
-    var labels = (l.versions || []).join(" and ") || "two";
-    lockedBubble("note rose", "Rewritten: " + labels, "Your message rewritten so it is easy to send as it is, in two different tones you can pick from.");
-    if (l.notes > 0) lockedBubble("note", l.notes === 1 ? "1 more problem explained" : l.notes + " more problems explained", "Why each point did not pass, pointing at your exact words, and how to fix it.");
-    lockedBubble("them", "Their likely reply", "What they would most likely text back, so you know what you are walking into.");
-    lockedBubble("tip", "Tip for your situation", "Whether to send it now, wait, or say it in person, and what to do if they go quiet.");
-    var box = el("div", "tw-cta");
-    box.appendChild(el("b", "", "Get the full review and the rewrites"));
-    box.appendChild(el("span", "", "Free account, no card: the full check with rewrites, their likely reply and a tip, inside Coach. Pro has no daily limit."));
-    var a = el("a", "", "Unlock with a free account"); a.href = REG;
-    a.addEventListener("click", function () { beacon("try_cta_click", WHERE + "-unlock"); umami("try-" + WHERE + "-unlock"); });
-    box.appendChild(a); add(box);
+  function renderMsg(c, draft, text, gate) {
+    c.innerHTML = '<div class="tr-head"><span class="tr-kick">' + esc(KICK) + '</span></div><p class="tr-draft">' + esc(draft) + '</p><p class="tr-read">' + esc(text) + "</p>" +
+      (gate ? '<div class="tr-foot">' + cta("gate") + '<p class="sm">The free account has the full check with rewrites, every day.</p></div>' : "");
+    wire(c);
   }
 
   function submit(text) {
     if (busy) return;
-    text = (text || draft.value).trim();
+    text = (text || draftEl.value).trim();
     if (text.length < 3) { setErr("Paste the message you're thinking of sending."); return; }
-    setErr(""); busy = true; go.disabled = true; umami("try-" + WHERE + "-check");
-    card.classList.add("used");
-    add(el("div", "tw-b me", text)); draft.value = ""; autosize();
-    var typing = el("div", "tw-b ai"); var dots = el("span", "tw-dots"); dots.innerHTML = "<i></i><i></i><i></i>"; typing.appendChild(dots); add(typing);
-    fetch(API + "/api/public/message-check", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(MODE ? { draft: text, anonId: anon(), mode: MODE } : { draft: text, anonId: anon() }) })
+    setErr(""); busy = true; go.disabled = true; umami("try-" + WHERE + "-check", { mode: MODE });
+    draftEl.value = ""; autosize();
+    var c = newCard(text);
+    c.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    fetch(API + "/api/public/message-check", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ draft: text, anonId: anon(), mode: MODE }) })
       .then(function (r) { return r.json().then(function (d) { return { ok: r.ok, d: d }; }); })
       .then(function (res) {
         var d = res.d || {};
-        if (typeof d.remaining === "number") remaining = d.remaining;
-        left.textContent = leftText();
-        typing.remove();
-        if (!res.ok) {
-          if (d.needAccount) add(ctaBubble("That's your free checks for today", "Create a free account (no card) to keep checking, with rewrites, their likely reply and a tip.", "gate"));
-          else add(el("div", "tw-b ai", d.error || "Couldn't check that right now. Please try again."));
-          return;
-        }
-        render(d);
+        if (typeof d.remaining === "number") { remaining = d.remaining; showLeft(); }
+        if (!res.ok) { renderMsg(c, text, d.error || "Couldn't check that right now. Please try again.", !!d.needAccount); return; }
+        render(c, d, text);
+        umami("try-" + WHERE + "-result", { risk: d.risk || "" });
       })
-      .catch(function () { typing.remove(); add(el("div", "tw-b ai", "Couldn't connect. Please try again.")); })
+      .catch(function () { renderMsg(c, text, "Couldn't connect. Please try again.", false); })
       .then(function () { busy = false; go.disabled = false; });
   }
 
   go.addEventListener("click", function () { submit(); });
-  draft.addEventListener("input", autosize);
-  draft.addEventListener("keydown", function (e) { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); submit(); } });
-  [].forEach.call(card.querySelectorAll(".tw-ex button"), function (b) {
+  draftEl.addEventListener("input", autosize);
+  draftEl.addEventListener("keydown", function (e) { if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); submit(); } });
+  [].forEach.call(card.querySelectorAll(".uit-ex button"), function (b) {
     b.addEventListener("click", function () { submit(b.getAttribute("data-ex")); });
   });
 })();

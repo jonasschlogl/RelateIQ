@@ -112,27 +112,27 @@ export const CHECKERS = {
     examples: ["Thanks for finally replying.", "No worries, I'll just do it myself.", "Per my last message..."],
   },
 };
+const TOOL_CHIP = { tone: "Check a message", apology: "Review an apology", fight: "Check a message", passive: "Check a message" };
 export function checker(kind, where) {
   const c = CHECKERS[kind] || CHECKERS.tone;
   const ex = c.examples.map((e) => `<button type="button" data-ex="${esc(e)}">&ldquo;${esc(e)}&rdquo;</button>`).join("");
-  return `<div class="tw tw-in" id="try-card" data-where="${esc(where)}" data-mode="${esc(kind)}">
-  <div class="tw-in-head"><span class="f-tag"><b>${esc(c.kicker)}</b></span>
-    <p class="tw-in-h">${esc(c.title)}</p>
-    <p class="tw-in-sub">${esc(c.sub)}</p></div>
-  <div class="tw-ex" role="group" aria-label="Example messages"><span>Or try one</span>${ex}</div>
-  <div class="tw-scr">
-    <div class="tw-top"><span class="tw-pt"><i></i>${esc(c.kicker)}</span><span class="tw-left" id="try-left"></span></div>
-    <div class="tw-msgs" id="try-msgs" aria-live="polite"><div class="tw-b ai">${esc(c.intro)}</div></div>
-    <p class="tw-err" id="try-err" role="alert" hidden></p>
-    <div class="tw-bar">
-      <textarea id="try-draft" maxlength="800" rows="1" placeholder="Type or paste your message&hellip;" aria-label="The message you are thinking of sending"></textarea>
-      <button type="button" id="try-go" class="tw-send" aria-label="Check my message"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  // Same look as the tools inside the app (composer + result card, see public/css/ui.css); styles in /css/tool-ui.css.
+  return `<link rel="stylesheet" href="/css/tool-ui.css?v=1" />
+<div class="uit" id="try-card" data-where="${esc(where)}" data-mode="${esc(kind)}" data-kick="${esc(c.kicker)}">
+  <p class="uit-hello">${esc(c.title)}</p>
+  <p class="uit-sub">${esc(c.sub)}</p>
+  <div class="uit-msgs" id="try-msgs" aria-live="polite"></div>
+  <div class="input-area">
+    <div class="tool-panel"><div class="tool-head"><span class="tool-chip">${esc(TOOL_CHIP[kind] || "Check a message")}</span><span class="tool-left" id="try-left" hidden></span></div>
+      <p class="tool-hint">${esc(c.intro)}</p></div>
+    <div class="composer-row">
+      <textarea id="try-draft" maxlength="800" rows="2" placeholder="Paste the message you want to send&hellip;" aria-label="The message you are thinking of sending"></textarea>
+      <div class="composer-bar"><span class="grow"></span><button type="button" id="try-go" class="send-btn" aria-label="Check my message"></button></div>
     </div>
   </div>
-  <div class="tw-in-foot">
-    <div class="tw-in-foot-t"><b>Checking one text is just the start</b><ul><li>Talk it through with a coach who remembers your situation</li><li>Rehearse the hard conversation before you have it</li><li>See their likely reply before you hit send</li></ul></div>
-    <div class="tw-in-act"><a class="btn btn-gradient tw-in-cta" href="https://app.relationshipaiadvice.com/register.html?src=try-${esc(where)}" data-umami-event="try-${esc(where)}-foot">Try it free</a><small>No card needed</small></div>
-  </div>
-  <script defer src="/js/try.js?v=7"></script>
+  <p class="uit-err" id="try-err" role="alert" hidden></p>
+  <div class="uit-ex" role="group" aria-label="Example messages"><span>Or try one</span>${ex}</div>
+  <div class="uit-foot"><span>Free quick check, nothing saved. The full review with rewrites is in the app.</span><a href="https://app.relationshipaiadvice.com/register.html?src=try-${esc(where)}" data-umami-event="try-${esc(where)}-foot">Try it free &rarr;</a></div>
+  <script defer src="/js/try.js?v=8"></script>
 </div>`;
 }
