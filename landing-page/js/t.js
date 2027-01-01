@@ -67,7 +67,7 @@
       [50, 90].forEach(function (d) { if (!sent[d] && seen >= d / 100) { sent[d] = 1; track("blog-read-" + d, { slug: slug, lang: lang }); } });
       if (sent[90]) removeEventListener("scroll", onScroll);
     }
-    var tick = false; function onScroll() { if (!tick) { tick = true; requestAnimationFrame(function () { tick = false; depth(); }); } }
+    var tick = false; function onScroll() { if (!tick) { tick = true; setTimeout(function () { tick = false; depth(); }, 200); } }
     addEventListener("scroll", onScroll, { passive: true });
     var shown = 0, timer = setInterval(function () { if (document.visibilityState === "visible") shown += 5; if (shown >= 30) { clearInterval(timer); track("blog-engaged", { slug: slug, lang: lang }); } }, 5000);
   }
