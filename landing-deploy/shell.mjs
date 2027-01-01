@@ -89,14 +89,14 @@ ${body}
 export const CHECKERS = {
   tone: {
     kicker: "Text tone checker", title: "Not sure how your text sounds?",
-    sub: "Paste it here. See how it may land and get a calmer or clearer version. Free, no sign-up, nothing saved.",
+    sub: "Paste it here. See how it may land and what could backfire. Free, no sign-up, nothing saved.",
     intro: "Paste the text you're about to send. I'll read it the way they will.",
     examples: ["Fine. Do whatever you want.", "K.", "We need to talk."],
   },
   apology: {
     kicker: "Apology text checker", title: "Check your apology before you send it",
-    sub: "Paste your sorry text. See if it sounds sincere or defensive, and get a version that owns it. Free, no sign-up.",
-    intro: "Paste your apology. I'll tell you how it may land and suggest a version that sounds like you mean it.",
+    sub: "Paste your sorry text. See if it sounds sincere or defensive, and what is missing. Free, no sign-up.",
+    intro: "Paste your apology. I'll tell you how it may land and what is missing.",
     examples: ["I'm sorry you feel that way.", "Sorry, but you overreacted too.", "I'm sorry I snapped at you last night. That wasn't fair to you."],
   },
   fight: {
@@ -107,7 +107,7 @@ export const CHECKERS = {
   },
   passive: {
     kicker: "Passive-aggressive checker", title: "Is your text passive-aggressive?",
-    sub: "Paste it in. See if it reads as calm or as a jab, which words do it, and get a version that says what you mean.",
+    sub: "Paste it in. See if it reads as calm or as a jab, and which words do it.",
     intro: "Paste the text. I'll tell you if it reads as passive-aggressive and why.",
     examples: ["Thanks for finally replying.", "No worries, I'll just do it myself.", "Per my last message..."],
   },

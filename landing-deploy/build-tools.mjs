@@ -20,13 +20,13 @@ const TOOLS = [
   {
     slug: "text-tone-checker", kind: "tone",
     title: "Text Tone Checker: How Does My Text Sound? (Free)",
-    desc: "Free text message tone checker. Paste a text before you send it, see how it may come across, which words could backfire, and get a calmer version.",
-    card: ["Text tone checker", "See how your text sounds before you send it, and get a calmer or clearer version."],
+    desc: "Free text message tone checker. Paste a text before you send it, see how it may come across and which words could backfire. Rewrites with a free account.",
+    card: ["Text tone checker", "See how your text sounds before you send it, and what could backfire."],
     h1: "Text tone checker: see how your text sounds before you send it",
     lead: "You know what you meant. The problem is they only get the words. Paste your text below and see how it is likely to land, before you hit send.",
     body: `
 <h2>How to use the text tone checker</h2>
-${steps(["Paste the text you are about to send, or tap one of the examples.", "Read how it is likely to come across: a risk level, what they may hear between the lines, and a five-point tone checklist.", "Copy a better version. With a free account you also see their likely reply, a second version and a tip for your exact situation."])}
+${steps(["Paste the text you are about to send, or tap one of the examples.", "Read how it is likely to come across: a risk level, what they may hear between the lines, and a five-point tone checklist.", "See the first problem explained. With a free account you get two rewritten versions, every point explained, their likely reply and a tip for your exact situation."])}
 <p>It works for any personal message: a partner, a date, a friend, a family member. It answers in the language you write in.</p>
 
 <h2>Why texts get misread so often</h2>
@@ -55,13 +55,13 @@ ${swap([
 
 <h2>Quick answers</h2>
 <h3>Is the text tone checker free?</h3>
-<p>Yes. You get one free check a day without an account. A free account adds their likely reply, a second version and a tip for your situation.</p>
+<p>Yes. You get two free quick checks a day without an account. A free account adds the rewritten versions, every point explained, their likely reply and a tip.</p>
 <h3>Is my message saved?</h3>
 <p>No. The text you paste is not stored. Only a usage counter is kept, so the free checks can be limited per day.</p>
 <h3>How is this different from Grammarly's tone detector?</h3>
 <p>Grammarly's tone detector is a general writing tool, used mostly for work and school. This checker is built for personal messages: it reads how a text may make the other person feel, and how they might react, not just whether it sounds formal or friendly.</p>
 <h3>Does it work in other languages?</h3>
-<p>Yes. Write in your language and the read and the new versions come back in the same language.</p>
+<p>Yes. Write in your language and the check comes back in the same language.</p>
 
 <h2>Read next</h2>
 <ul class="tl-others">
@@ -71,22 +71,22 @@ ${swap([
 </ul>`,
     sources: ["kruger", "klin"],
     faq: [
-      ["Is the text tone checker free?", "Yes. You get one free check a day without an account. A free account adds their likely reply, a second version and a tip for your situation."],
+      ["Is the text tone checker free?", "Yes. You get two free quick checks a day without an account. A free account adds the rewritten versions, every point explained, their likely reply and a tip."],
       ["Is my message saved?", "No. The text you paste is not stored. Only a usage counter is kept, so the free checks can be limited per day."],
       ["How is this different from Grammarly's tone detector?", "Grammarly's tone detector is a general writing tool, used mostly for work and school. This checker is built for personal messages: it reads how a text may make the other person feel, and how they might react."],
-      ["Does it work in other languages?", "Yes. Write in your language and the read and the new versions come back in the same language."],
+      ["Does it work in other languages?", "Yes. Write in your language and the check comes back in the same language."],
     ],
   },
   {
     slug: "apology-text-checker", kind: "apology",
     title: "Apology Text Checker: Will Your Sorry Text Land? (Free)",
-    desc: "Free apology text checker. Paste your sorry text to your girlfriend, boyfriend or partner, see if it sounds sincere or defensive, and get a better version.",
-    card: ["Apology text checker", "See if your sorry text sounds sincere or defensive, and get a version that owns it."],
+    desc: "Free apology text checker. Paste your sorry text to your partner and see if it sounds sincere or defensive, and why. Rewrites with a free account.",
+    card: ["Apology text checker", "See if your sorry text sounds sincere or defensive, and what is missing."],
     h1: "Apology text checker: will your sorry text actually land?",
     lead: "Most apology texts fail on one word: \"but\". Paste yours below, to your girlfriend, boyfriend or anyone else, and see if it sounds sincere before you send it.",
     body: `
 <h2>How to use the apology text checker</h2>
-${steps(["Paste your apology as you would send it, or start from one of the examples.", "See how it is likely to land, checked against the six parts research links to apologies that work, plus what they may hear between the lines.", "Copy a version that keeps your words but takes clear responsibility. A free account adds their likely reply, a second version and a tip."])}
+${steps(["Paste your apology as you would send it, or start from one of the examples.", "See how it is likely to land, checked against the six parts research links to apologies that work, plus what they may hear between the lines.", "See the first problem explained. A free account adds two rewritten versions that take clear responsibility, every point explained, their likely reply and a tip."])}
 
 <h2>What makes an apology work, according to research</h2>
 <p>Researchers at Ohio State University, led by Roy Lewicki, tested six parts of an apology with 755 people: expressing regret, explaining what went wrong, acknowledging responsibility, declaring repentance, offering to repair, and asking for forgiveness.</p>
@@ -110,7 +110,7 @@ ${swap([
 <h3>Should I apologize over text or in person?</h3>
 <p>For small things, a text is fine. For something that really hurt, use a text to say you are sorry and ask for a time to talk, then apologize in person.</p>
 <h3>Is the apology checker free and private?</h3>
-<p>Yes. One check a day is free without an account, and the text you paste is not saved. A free account adds their likely reply, a second version and a tip.</p>
+<p>Yes. Two quick checks a day are free without an account, and the text you paste is not saved. A free account adds the rewritten versions, every point explained, their likely reply and a tip.</p>
 
 <h2>Read next</h2>
 <ul class="tl-others">
@@ -122,19 +122,19 @@ ${swap([
     faq: [
       ["How do I apologize over text to my girlfriend or boyfriend?", "Keep it short, name what you did, take responsibility without \"but\", and offer something concrete, like talking tonight. Avoid long explanations in the first message."],
       ["Should I apologize over text or in person?", "For small things, a text is fine. For something that really hurt, use a text to say you are sorry and ask for a time to talk, then apologize in person."],
-      ["Is the apology checker free and private?", "Yes. One check a day is free without an account, and the text you paste is not saved. A free account adds their likely reply, a second version and a tip."],
+      ["Is the apology checker free and private?", "Yes. Two quick checks a day are free without an account, and the text you paste is not saved. A free account adds the rewritten versions, every point explained, their likely reply and a tip."],
     ],
   },
   {
     slug: "passive-aggressive-text-checker", kind: "passive",
     title: "Is My Text Passive-Aggressive? Free Checker",
-    desc: "Free passive-aggressive text checker. Paste a message and see if it reads as calm or as a jab, which words cause it, and get a version that says what you mean.",
-    card: ["Passive-aggressive checker", "Find out if your text reads as a jab, and get a version that says what you mean."],
+    desc: "Free passive-aggressive text checker. Paste a message and see if it reads as calm or as a jab and why. Rewrites with a free account.",
+    card: ["Passive-aggressive checker", "Find out if your text reads as a jab, and which words do it."],
     h1: "Is my text passive-aggressive? Check it before you send it",
     lead: "Passive-aggressive texts usually are not planned. You are annoyed, you try to sound fine, and it leaks out anyway. Paste your message and see how it reads.",
     body: `
 <h2>How to use the passive-aggressive checker</h2>
-${steps(["Paste the message, or try one of the examples.", "See whether it reads as calm or as a jab, which words tip it over and what they may hear between the lines.", "Copy a version that says the real thing directly and kindly. A free account adds their likely reply, a second version and a tip."])}
+${steps(["Paste the message, or try one of the examples.", "See whether it reads as calm or as a jab, which words tip it over and what they may hear between the lines.", "See the first problem explained. A free account adds two rewritten versions that say the real thing directly and kindly, their likely reply and a tip."])}
 
 <h2>Common passive-aggressive phrases, and what to say instead</h2>
 ${swap([
@@ -159,7 +159,7 @@ ${swap([
 <h3>Is "K" or "Fine." passive-aggressive?</h3>
 <p>Often it is read that way, especially in a tense moment, even if you did not mean it. A few more words, or an exclamation mark, usually fixes it.</p>
 <h3>Is the checker free?</h3>
-<p>Yes. One check a day is free without an account, and the text you paste is not saved. A free account adds their likely reply, a second version and a tip.</p>
+<p>Yes. Two quick checks a day are free without an account, and the text you paste is not saved. A free account adds the rewritten versions, every point explained, their likely reply and a tip.</p>
 
 <h2>Read next</h2>
 <ul class="tl-others">
@@ -171,7 +171,7 @@ ${swap([
     faq: [
       ["What makes a text passive-aggressive?", "A text is passive-aggressive when it hides annoyance or criticism inside a polite or neutral sentence, for example \"Thanks for finally replying\". The other person feels the jab but can't easily respond to it."],
       ["Is \"K\" or \"Fine.\" passive-aggressive?", "Often it is read that way, especially in a tense moment, even if you did not mean it. A few more words, or an exclamation mark, usually fixes it."],
-      ["Is the checker free?", "Yes. One check a day is free without an account, and the text you paste is not saved. A free account adds their likely reply, a second version and a tip."],
+      ["Is the checker free?", "Yes. Two quick checks a day are free without an account, and the text you paste is not saved. A free account adds the rewritten versions, every point explained, their likely reply and a tip."],
     ],
   },
 ];

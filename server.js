@@ -4056,6 +4056,93 @@ async function checkMessage({ draft, theirs = "", mode, labels, partner, partner
   };
 }
 
+// ---------------------------------------------------------------------------
+// Free quick check for the public tool pages (/tools/... on the website), no account.
+// A teaser on purpose: how the text is likely to land, the subtext, and the checklist with
+// one explained problem. The rewrites, the other notes, their likely reply and the tip are
+// NOT generated here; they stay in the app (Coach tools). Nothing is stored.
+// Limited per IP per day and globally per day so it cannot run up the AI bill.
+// ---------------------------------------------------------------------------
+const TRY_PER_IP_PER_DAY = Number(process.env.TRY_PER_IP_PER_DAY) || 2;
+const TRY_GLOBAL_PER_DAY = Number(process.env.TRY_GLOBAL_PER_DAY) || 300;
+const tryState = { day: "", global: 0, ips: new Map() };
+function tryRoll() {
+  const today = todayKey();
+  if (tryState.day !== today) {
+    tryState.day = today;
+    tryState.global = 0;
+    tryState.ips = new Map();
+  }
+}
+const tryLeft = (ip) => Math.max(0, TRY_PER_IP_PER_DAY - (tryState.ips.get(ip) || 0));
+const PUBLIC_TRY_MODES = ["tone", "apology", "passive"];
+const PUBLIC_TRY_SHAPE = (m) => `{"read": "<how this message is likely to land with the other person, 1-2 plain sentences, honest>", "risk": "<low | medium | high: the chance it escalates or hurts>", "subtext": "<what the other person is likely to hear between the lines, 1 short sentence in their voice>", "checks": [{"label": "<label exactly as given>", "ok": <true|false>, "note": "<max 12 words: why, pointing at their words>"}]}
+"checks" has exactly these labels in this order: ${JSON.stringify(m.checks)} (translate the labels and notes into the language of the draft)`;
+
+app.get("/api/public/message-check", (req, res) => {
+  tryRoll();
+  res.json({ remaining: tryState.global >= TRY_GLOBAL_PER_DAY ? 0 : tryLeft(req.ip || "unknown"), perDay: TRY_PER_IP_PER_DAY });
+});
+
+app.post("/api/public/message-check", async (req, res) => {
+  tryRoll();
+  const ip = req.ip || "unknown";
+  const undo = () => {
+    tryState.global = Math.max(0, tryState.global - 1);
+    tryState.ips.set(ip, Math.max(0, (tryState.ips.get(ip) || 1) - 1));
+  };
+  try {
+    if (tryLeft(ip) <= 0) {
+      return res.status(429).json({ error: "You've used today's free checks. Create a free account to keep checking, with rewrites.", needAccount: true, remaining: 0 });
+    }
+    if (tryState.global >= TRY_GLOBAL_PER_DAY) {
+      return res.status(429).json({ error: "The free check is busy right now. Create a free account to check your message.", needAccount: true, remaining: 0 });
+    }
+    const b = req.body || {};
+    const draft = asStr(b.draft, 800);
+    if (draft.length < 3) return res.status(400).json({ error: "Paste the message you're thinking of sending." });
+    const modeKey = PUBLIC_TRY_MODES.includes(b.mode) ? b.mode : "tone";
+    const mode = TRY_MODES[modeKey];
+    // Count the attempt up front so parallel requests cannot bypass the limit.
+    tryState.global += 1;
+    tryState.ips.set(ip, (tryState.ips.get(ip) || 0) + 1);
+    let raw;
+    try {
+      raw = await aiJson(MESSAGE_CHECK_PROMPT + messageCheckPart(mode, PUBLIC_TRY_SHAPE(mode)), `The message they are thinking of sending:\n"""\n${draft}\n"""`, 0.6, STANDARD_MODEL);
+    } catch (e) {
+      undo();
+      throw e;
+    }
+    const read = asStr(raw && raw.read, 400);
+    const checks = modeChecks(raw || {}, mode);
+    if (!read || !checks.length) {
+      undo();
+      return res.status(500).json({ error: "Couldn't check that right now. Please try again." });
+    }
+    const risk = ["low", "medium", "high"].includes(String(raw.risk).toLowerCase()) ? String(raw.risk).toLowerCase() : "medium";
+    // Only the first problem is explained for free; the others show as a problem without the why.
+    let explained = false;
+    const shown = checks.map((c) => {
+      if (!c.ok && !explained) { explained = true; return { label: c.label, ok: false, note: c.note }; }
+      return { label: c.label, ok: c.ok, note: "" };
+    });
+    const anonId = typeof b.anonId === "string" ? b.anonId.replace(/[^a-z0-9_-]/gi, "").slice(0, 40) : null;
+    track("try_check", null, { mode: modeKey }, anonId);
+    res.json({
+      read,
+      risk,
+      subtext: asStr(raw.subtext, 200),
+      checks: shown,
+      locked: { notes: checks.filter((c) => !c.ok).length - (explained ? 1 : 0), versions: mode.labels, reply: true, tip: true },
+      help: globalThis.SafetyCheck.check(draft),
+      remaining: tryLeft(ip),
+    });
+  } catch (err) {
+    console.error("Public message check error:", err.message);
+    res.status(500).json({ error: "Couldn't check that right now. Please try again." });
+  }
+});
+
 app.get("/api/message-check", authMiddleware, (req, res) => {
   const partners =
     req.user.plan === "premium"

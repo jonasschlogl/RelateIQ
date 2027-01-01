@@ -184,3 +184,5 @@ body.hx .tl-lead { font-size: 19px; line-height: 1.55; color: #5a4036; margin: 1
 .tw-min .tw-ex button { background: #fff; border: 1.5px solid rgba(233,101,143,.55); border-radius: 99px; padding: 10px 16px; box-shadow: 0 2px 0 rgba(59,34,24,.12); }
 .tw-min .tw-ex button:hover { background: #fff3f6; border-color: #e9658f; transform: translateY(-1px); }
 @media (max-width: 900px) { .tw-min .tw-scr { height: 380px; } }
+
+.tw-checks li .tw-lk-note { color: #8a4a30; font-style: italic; opacity: .85; }
