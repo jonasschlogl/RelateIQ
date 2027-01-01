@@ -104,6 +104,7 @@ source: Roberts & David (2016), *Computers in Human Behavior*; 2025 meta-analysi
 | Turning away from most bids, little warmth | Real emotional distance | An honest conversation about the relationship |
 
 :::read Related reading
+/blog/my-girlfriend-doesnt-care-about-me/ | My girlfriend doesn't care about me | Stress, mismatch or real distance
 /blog/silent-treatment-vs-needing-space/ | Silent treatment vs needing space | When the distance follows an argument
 /blog/avoidant-attachment-partner/ | Avoidant attachment in a partner | When closeness makes them pull back
 /blog/should-i-break-up-with-my-partner/ | How do you know when to break up? | If you're asking a bigger question

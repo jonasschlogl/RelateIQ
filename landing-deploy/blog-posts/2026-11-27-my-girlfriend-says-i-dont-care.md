@@ -49,6 +49,7 @@ source: [Marriage.com survey](https://www.marriage.com/advice/research/couples-s
 So if you find feelings hard to talk about, you're not unusual. About a third of people avoid that kind of conversation entirely. The good news is that what she's asking for is much smaller than a long emotional talk.
 
 :::read Related reading
+/blog/my-girlfriend-doesnt-care-about-me/ | My girlfriend doesn't care about me | When you're the one who feels it
 /blog/what-to-say-when-you-hurt-your-partners-feelings/ | What to say when your partner says you hurt their feelings | The first five minutes, step by step
 /blog/how-to-support-your-partner-when-stressed/ | How to help your partner with stress | What to say and what to skip
 /blog/relationship-advice-communication-habits/ | How to communicate better in a relationship | 7 habits that change how you argue
