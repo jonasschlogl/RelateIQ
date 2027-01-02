@@ -44,5 +44,7 @@ Pick the next task from the top of this list unless something better shows up in
 - Broad head terms (situationship 84, trust issues 62-95, attachment style 93) and quizzes (toxic 82-95, codependency 75-94): only link to them, no new pages.
 - New posts from 8-9 Dec (fight fair 85, sex talk 74) are still settling; check again in 2 weeks.
 
+- 2027-01-02: published my-boyfriend-never-texts-first (GSC neighbour of takes-hours-to-text-back, queries 'boyfriend never texts first').
+
 ## Next check
 - Around 5 Jan 2027: compare CTR and position for the 6 edited posts against 18 Nov - 15 Dec. Do not change their titles again before then.

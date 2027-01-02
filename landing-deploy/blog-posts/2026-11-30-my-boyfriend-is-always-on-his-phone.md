@@ -60,6 +60,7 @@ Before you talk to him, it helps to know what's likely going on from his side. M
 Psychologist Brandon McDaniel calls the everyday version of this "technoference". In his study with Sarah Coyne, about 70% of the 143 women surveyed said technology interfered with their relationship at least sometimes, and more interference went with more conflict over technology and lower relationship satisfaction.
 
 :::read Related reading
+/blog/my-boyfriend-never-texts-first/ | My boyfriend never texts first | Responder or pulling away?
 /blog/how-to-keep-the-spark-alive/ | How to keep the spark alive | When attention is the spark that's fading
 /blog/love-languages/ | Are love languages real? | What research says about quality time
 /blog/my-boyfriend-gets-defensive/ | My boyfriend gets defensive when I bring something up | If this talk tends to go sideways

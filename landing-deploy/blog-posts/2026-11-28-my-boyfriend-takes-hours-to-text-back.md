@@ -49,6 +49,7 @@ source: [Pew Research Center](https://www.pewresearch.org/short-reads/2026/09/01
 That last number explains a lot. Expectations for a reply are short, much shorter than most people's actual days, so a three-hour gap can feel rude even when it isn't meant that way. Some people reply in two minutes, others in five hours, and both think they're being reasonable. And with almost half of Americans actively trying to use their phones less, a slow reply might mean he's doing exactly that.
 
 :::read Related reading
+/blog/my-boyfriend-never-texts-first/ | My boyfriend never texts first | When he replies but never starts
 /blog/how-to-stop-overthinking-in-a-relationship/ | How to stop overthinking in a relationship | For when one text turns into an hour of what-ifs
 /blog/relationship-anxiety/ | Relationship anxiety for no reason | Why it shows up even when things are good
 /blog/long-distance-relationship-tips/ | How to make a long distance relationship work | Where texting really does matter more
